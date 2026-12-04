@@ -1,0 +1,43 @@
+{
+  "format": "bizhiproof-private-migration-completion-v1",
+  "observed_at": "2026-12-04 19:09:28 UTC",
+  "private_copy": {
+    "status": "private_copy_committed_and_verified",
+    "repository": "LuckytoeUSTC/BiZhi",
+    "repository_id": 1482265102,
+    "visibility": "private",
+    "branch": "main",
+    "commit": "13ed38d934e9712eb7dd851ee0b91c7b1b1bcc87",
+    "tree": "426dbe4d61e5d00b076f5e560395745a0a062cef",
+    "files": 456,
+    "bytes": 20293227,
+    "canonical_items": 173,
+    "tide_items": 11,
+    "canonical_runs": 111,
+    "historical_publication_receipts": 7,
+    "all_path_mode_type_sha_equal": true,
+    "reference_closures_verified_by_exact_bytes": true,
+    "reader_deployed": false,
+    "old_repository_cleanup": "pending"
+  },
+  "old_repository": {
+    "repository": "LuckytoeUSTC/luckytoeustc.github.io",
+    "head": "ecce017f23669e9a984313dfbe5ac12d5c00ef2e",
+    "status": "cleanup_pending_explicit_deletion_confirmation",
+    "delete_paths": [
+      "bizhi-project/",
+      "bizhi/"
+    ],
+    "delete_files": 52,
+    "preserve_unrelated_files": 8,
+    "prepared_cleanup_tree": "107f6619c94fa240bb05fc24be941dc8eb22d558",
+    "cleanup_committed": false,
+    "history_rewritten": false
+  },
+  "publication_mode": "private_git_only",
+  "reader_url": null,
+  "public_feed_url": null,
+  "initial_inventory_sha256": "3e891eb75d91107c826c52a6af643d83cc5faa5922b16021585501413ed42d61",
+  "current_approval_status": "The user explicitly applied historical migration authorization to this conversation. All uploads completed. Automatic approval review separately requires explicit deletion approval for the two old project directories; a question is pending.",
+  "source_data_unchanged": true
+}

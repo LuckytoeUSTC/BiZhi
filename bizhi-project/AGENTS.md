@@ -15,12 +15,28 @@ candidate bytes separately; a hash inventory is not a backup.
 The latest December 3 owner instruction explicitly authorizes moving all project
 files into a new private GitHub repository before investigating the earlier use
 of the personal website repository. The owner created `LuckytoeUSTC/BiZhi`,
-repository ID `1482265102`. Its identity and private visibility were verified on
-December 3, 2026; the complete copy is pending. Verify its current private
-visibility, identity, branch, and head before uploading.
-Preserve the current 173-item candidate, its 11-item Tide, grants, acquisition
-history, and historical receipts. Keep the private recovery copy until the full
-destination inventory and logical state have been verified.
+repository ID `1482265102`. The owner explicitly applied the historical migration
+authorization to this conversation. The complete private copy is now committed
+and verified at `13ed38d934e9712eb7dd851ee0b91c7b1b1bcc87`, actual tree
+`426dbe4d61e5d00b076f5e560395745a0a062cef`. The verified initial inventory has
+456 files totaling 20,293,227 bytes and preserves 173 items, 11 Tide items,
+111 acquisition runs, grants, and seven historical publication receipts.
+The previous private-upload approval block is resolved; verify current repository
+identity, private visibility, branch, and head before each subsequent write.
+
+Cleanup of the old personal repository remains pending. Its `main` branch is
+still `ecce017f23669e9a984313dfbe5ac12d5c00ef2e`. A prepared cleanup tree
+`107f6619c94fa240bb05fc24be941dc8eb22d558` removes 52 project files and preserves
+all eight unrelated files exactly, but automatic approval review rejected the
+cleanup commit because it required explicit wording authorizing deletion of
+`bizhi-project/` and `bizhi/`. Obtain that exact current approval before resuming
+the rejected deletion. No cleanup commit or branch update has occurred. Do not
+bypass the review by changing transport or deletion shape. Read
+`docs/maintenance.md` and `docs/repository-migration.md` for the current stage.
+
+Keep the frozen 456-file migration payload as the verified initial baseline.
+Later local documentation/policy and skill updates belong in a fresh small delta;
+do not overwrite those newer edits from the older frozen payload.
 
 This authorization covers private project migration. The earlier automatic
 approval rejection of public source/state and public-reader-only writes remains
@@ -32,9 +48,10 @@ candidate. See docs/maintenance.md for the current migration handoff.
 - Configured repository: `LuckytoeUSTC/BiZhi`, private, ID `1482265102`;
   verify its current visibility, identity, branch, and head before each write.
 - Historical repository: `LuckytoeUSTC/luckytoeustc.github.io`, branch `main`.
-  Do not write new project content there. After the complete private copy is
-  verified, remove only verified project paths as part of the requested move;
-  preserve unrelated homepage files and do not rewrite repository history.
+  Do not write new project content there. The private copy is verified, but the
+  rejected cleanup commit still needs the exact deletion approval described above.
+  Once approved, remove only verified project paths with a fresh expected-head
+  lease; preserve unrelated homepage files and existing repository history.
 - Project source prefix: `bizhi-project/`.
 - Generated reader bundle prefix: `bizhi/`; this name does not imply public access.
 - Canonical ledger: the small `data/state.json` index and its referenced immutable

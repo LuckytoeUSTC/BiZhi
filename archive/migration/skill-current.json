@@ -1,0 +1,72 @@
+{
+  "active_pages_url": null,
+  "active_reader_url": null,
+  "bytes": 34951,
+  "created_at": "2026-12-04T19:10:18.713939+00:00",
+  "file_count": 7,
+  "files": [
+    {
+      "bytes": 9260,
+      "mode": "100644",
+      "path": "SKILL.md",
+      "sha": "12bd23712d95664113c9b5117bb59ad4808830a3",
+      "sha256": "c014280a47e8ac51c4a4f053f3ef72effa34b7644b14080e4a61f412905ebb5c",
+      "type": "blob"
+    },
+    {
+      "bytes": 379,
+      "mode": "100644",
+      "path": "agents/openai.yaml",
+      "sha": "248ffb88850145c2913071e4f123fdb4fc264257",
+      "sha256": "a18a686d9e4c1b89b9f1264bd81e8b675f9b4c0ebd22518cca41ee09fc015ca6",
+      "type": "blob"
+    },
+    {
+      "bytes": 2922,
+      "mode": "100644",
+      "path": "assets/icon.svg",
+      "sha": "f387e96b74b4a2a407760075db8859a99fdf91f1",
+      "sha256": "fbb6c7314886573cd56c3f86884a65afe3b5f4ce4bf1ee6baeeeb1fa50aea7a4",
+      "type": "blob"
+    },
+    {
+      "bytes": 4769,
+      "mode": "100644",
+      "path": "references/collection.md",
+      "sha": "84a5d0579f223e3c38c7959665f876fbf4862405",
+      "sha256": "79c9d41e714b1e6ed3720a279e17102c90611991d85f9a8691ba7d7cc38b4354",
+      "type": "blob"
+    },
+    {
+      "bytes": 8745,
+      "mode": "100644",
+      "path": "references/github-publishing.md",
+      "sha": "dcf92f21925c9f3e5e78cc7aa219971b2f095681",
+      "sha256": "df692e0db948f1f2020acb8ce648fc771251d9450548a6233b0ac4b5884c7333",
+      "type": "blob"
+    },
+    {
+      "bytes": 2160,
+      "mode": "100644",
+      "path": "references/project.json",
+      "sha": "65471175003715f1003ad3721ee065c8606967fa",
+      "sha256": "b2099606942914128bda69e7d51b4a10db4d890a49eb98a68abbf85f25217fb0",
+      "type": "blob"
+    },
+    {
+      "bytes": 6716,
+      "mode": "100644",
+      "path": "scripts/run_workflow.py",
+      "sha": "3da0f17bb74beda6cf90d3eabb10a4ccd6b3e73a",
+      "sha256": "9bbd1b3ea89734738c20fcc70d73ee16d56271e2d481a5095693c5e60da72ff1",
+      "type": "blob"
+    }
+  ],
+  "format": "bizhiproof-workflow-skill-snapshot-v1",
+  "historical_snapshot_unchanged": true,
+  "migration_status": "private_copy_verified_cleanup_pending_confirmation",
+  "repository_path": "workflow/bizhi-follow",
+  "skill": "bizhi-follow",
+  "stored_commit": "c96f31217c083affa2a046d43baeb1bb864e9ed2",
+  "verification": "Exact seven-file installed skill matches freshly fetched origin/master after successful save and reconciliation wait."
+}

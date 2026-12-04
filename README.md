@@ -21,7 +21,8 @@ updates compare the current private Git tree and upload only changed files and
 new immutable item files, followed by the small index. Do not upload a rebuilt
 monolithic state file.
 
-The migration starts with this README so that an empty repository has a branch.
-The complete snapshot and its verification are recorded in subsequent commits
-and `archive/migration/`. Old project paths may be removed from the personal
-website only after the complete private copy is verified.
+The complete initial private copy is verified at commit
+`13ed38d934e9712eb7dd851ee0b91c7b1b1bcc87`: all 456 initial files match
+the reviewed inventory. See `archive/migration/completion.json` for the verified
+copy and the separate status of old-repository cleanup. This repository is the
+active source of truth for future project work.

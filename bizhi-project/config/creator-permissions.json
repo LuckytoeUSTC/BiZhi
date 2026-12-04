@@ -334,7 +334,7 @@
     "repository": "LuckytoeUSTC/luckytoeustc.github.io"
   },
   "project_policy": {
-    "publication": "Existing standing authorization to publish the reader remains in force.",
+    "publication": "Current mode is private_git_only in verified private LuckytoeUSTC/BiZhi (repository ID 1482265102). No active reader or public-feed URL is configured. This permission registry does not authorize Pages activation or public deployment; preserve historical grants and provenance.",
     "scope_note": "This is a permission registry, not a following allowlist. It does not narrow or expand collection scope.",
     "subscription_scope": "config/sources.json",
     "video": "official_external_player_only"

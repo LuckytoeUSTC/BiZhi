@@ -6,23 +6,30 @@ and offline build tools use Python's standard library.
 
 ## Repository and deployment status
 
-The owner has requested migration of all project files to a new private GitHub
-repository. The owner created `LuckytoeUSTC/BiZhi` (repository ID `1482265102`),
-and its private visibility was verified on December 3, 2026. The complete copy
-is pending verification. The repository layout remains `bizhi-project/` for source, configuration, and canonical state, and
-`bizhi/` for the generated reader bundle.
+The complete project has been copied to the verified private repository
+`LuckytoeUSTC/BiZhi` (repository ID `1482265102`). Initial migration commit
+`13ed38d934e9712eb7dd851ee0b91c7b1b1bcc87`, tree
+`426dbe4d61e5d00b076f5e560395745a0a062cef`, contains the verified 456-file
+inventory totaling 20,293,227 bytes. The layout uses `bizhi-project/` for source,
+configuration, and canonical state, and `bizhi/` for the generated reader bundle.
+Workflow and archival material are preserved alongside them.
 
-The current candidate contains 173 Stream items and 11 newly discovered Tide
-items. It has not been publicly deployed. Private repository synchronization
+The private snapshot preserves 173 Stream items, 11 newly discovered Tide items,
+111 acquisition runs, and seven historical publication receipts. It has not been
+publicly deployed. Private repository synchronization
 preserves the project and does not enable GitHub Pages, create a public reader
 URL, or establish delivery. The earlier public-upload approval block remains
 in effect for public writes.
 
 The former reader address, `https://luckytoeustc.github.io/bizhi/`, and the
 `LuckytoeUSTC/luckytoeustc.github.io` repository are historical deployment
-references. They do not identify the new private destination. After the private
-copy is verified, only the old project's verified paths will be cleaned up;
-unrelated personal website files and repository history must be preserved.
+references. They do not identify the new private destination. The old project
+directories remain pending cleanup: automatic approval review rejected the
+cleanup commit and requires explicit approval to delete `bizhi-project/` and
+`bizhi/`. The prepared cleanup removes 52 project files and preserves all eight
+unrelated personal website files exactly. No cleanup commit has been made;
+repository history will be preserved. See `docs/repository-migration.md` for the
+evidence-supported original routing cause and current verification record.
 
 ## Reader
 

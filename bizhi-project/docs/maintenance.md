@@ -8,31 +8,63 @@ the current candidate; use the ledger's publication receipts to establish the
 last verified delivered digest. A source commit alone is not a delivery receipt.
 Derive current counts and gaps from the actual ledger before continuing.
 
-### Current action: private migration
+### Current action: private copy verified; old cleanup awaits exact approval
 
-The owner's latest December 3 instruction is to move all project files to a new
-private GitHub repository first, then investigate why the personal website
-repository was reused. The owner created `LuckytoeUSTC/BiZhi` (repository ID
-`1482265102`); its identity and private visibility were verified on December 3,
-2026. The complete copy is pending. Recheck its current private visibility,
-identity, branch, and head before writing. Retain the established
-`bizhi-project/` source/data and `bizhi/` generated-bundle layout. The authorization
-covers the complete project, canonical history, grants, tests, and current reader
-bundle in the private destination.
+The owner created `LuckytoeUSTC/BiZhi` (repository ID `1482265102`) and explicitly
+applied the historical move-all-project-files authorization to this conversation.
+The prior private-upload review block is resolved. All 62 upload batches completed,
+and the complete private snapshot was committed and verified at
+`13ed38d934e9712eb7dd851ee0b91c7b1b1bcc87`, actual tree
+`426dbe4d61e5d00b076f5e560395745a0a062cef`. The verified initial copy has 456
+files totaling 20,293,227 bytes, preserving 173 items, 11 Tide items, 111
+acquisition runs, creator grants, and seven historical publication receipts.
+Both current canonical and generated-reader item-reference closures were verified.
+This establishes private persistence, not reader deployment or a new receipt.
 
-Verify the complete destination inventory and both current item-reference
-closures before cleaning up the old repository. Until then, retain the private
-recovery package and current candidate. Do not send further project updates to
-`LuckytoeUSTC/luckytoeustc.github.io`; subsequent cleanup may remove only verified
-project paths after the private copy is confirmed. Preserve unrelated personal
-website files and existing history. No history rewrite or force push is part of
-this move. Investigate the earlier repository choice after migration; no cause
-has been established by this handoff.
+Old-repository cleanup remains pending. Its `main` branch is unchanged at
+`ecce017f23669e9a984313dfbe5ac12d5c00ef2e`, actual tree
+`f5d06a2f5b75c5a208b7584fe8ea3fa2a82fed4a`. The prepared cleanup tree
+`107f6619c94fa240bb05fc24be941dc8eb22d558` was verified to remove exactly 52
+project files under `bizhi-project/` and `bizhi/` while preserving the eight
+unrelated personal website files by exact mode and blob SHA. Automatic approval
+review rejected creation of the cleanup commit because it required explicit
+wording authorizing deletion of those two directories. No cleanup commit or
+old-branch update occurred. The owner has been asked to approve that exact scope.
+Do not execute the rejected deletion until that current approval is available;
+do not bypass it through another transport or deletion shape. After approval,
+recheck the old head and use an expected-head lease. Preserve unrelated files and
+existing Git history; no force push or history rewrite is part of this move.
 
-Private source/data synchronization is not public Pages deployment. Do not enable
-Pages, claim a new reader URL, or call `mark-published` for the migration. The
-public-write block below remains applicable to public writes; the latest owner
-instruction separately authorizes the private migration.
+For incident history: batch 055 initially failed automatic approval review, then
+passed reassessment after independent retrieval of the original user-authored
+migration instruction. Batch 058 was subsequently rejected because review did
+not accept retrieved historical authorization and tool-confirmed private visibility
+as authorization in the trusted current transcript. The owner's later direct
+instruction applying the historical authorization to this conversation resolved
+that upload boundary. Do not treat these historical upload rejections as a current
+block on the already-authorized private copy or ordinary permitted private updates.
+The separate directory-deletion review boundary above remains active.
+
+The frozen initial payload and its receipts remain recovery evidence. Its
+456-file inventory SHA-256 is
+`3e891eb75d91107c826c52a6af643d83cc5faa5922b16021585501413ed42d61`, matching the
+verified initial tree. Preserve those bytes unchanged. Later source-workdir edits
+to `AGENTS.md`, `README.md`, `docs/maintenance.md`, `docs/repository-migration.md`,
+`docs/data-model.md`, and `config/creator-permissions.json` belong in a fresh small
+manifest, together with reviewed skill updates. Do not restore older frozen
+payload copies over these newer edits. A later metadata-only commit does not
+alter the initial migration evidence or source acquisition timestamps.
+
+The read-only routing investigation is recorded in `docs/repository-migration.md`:
+the first implementation reused the existing Pages host and persisted that
+routing in project instructions. No inspected evidence demonstrates an attempted
+or failed creation of a separate repository. Active project routing now uses only
+the verified private `LuckytoeUSTC/BiZhi` destination.
+
+Private source/data synchronization is not public Pages deployment. No active
+reader or public-feed URL is configured. Do not enable Pages, claim a new reader
+URL, or call `mark-published` for this migration. The earlier public-write block
+below remains applicable to public writes.
 
 ### Prior public publication attempt
 
@@ -45,12 +77,14 @@ until the owner resolves that scope or a materially safer authorized alternative
 is established. One detached public tree and some blobs were created, but no
 commit or branch update was made. Do not call `mark-published` for this candidate.
 The private recovery package contains the current code, logical state closure,
-and validated reader build; the remote canonical state remains the older
-41-item baseline. Do not overwrite the preserved 173-item candidate from it.
+and validated reader build. That rejected attempt left the historical personal
+repository at its older 41-item baseline. The verified private repository now
+preserves all 173 items; never restore the older personal-site state over it.
 
 - Configured destination: `LuckytoeUSTC/BiZhi`, private, ID `1482265102`.
-  Identity/private visibility are verified; the complete copy is pending. Record
-  the actual branch and verified migration commit when available.
+  Identity/private visibility and the complete initial copy are verified at
+  `13ed38d934e9712eb7dd851ee0b91c7b1b1bcc87`. Read the latest private head before
+  each subsequent operation; later metadata commits may advance it.
 - Historical repository: `LuckytoeUSTC/luckytoeustc.github.io`, branch `main`.
   Its last verified unchanged head was `ecce017f23669e9a984313dfbe5ac12d5c00ef2e`.
   Obtain a fresh head and complete recursive tree before the later limited

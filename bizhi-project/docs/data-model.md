@@ -10,8 +10,8 @@ or transcode anything. Every supported video is an original Bilibili player embe
 - `config/sources.json`: the explicit collection scope.
 - `data/state.json`: the canonical index, with its referenced `data/items/` files,
   including internal delivery and retry history. The verified private repository
-  becomes the durable copy after migration. Until verification, retain the private
-  recovery package; temporary browser captures are not part of this data model.
+  is the durable project copy. Retain the frozen initial migration evidence;
+  temporary browser captures are not part of this data model.
 - `dist/data/feed.json`: a validated public projection. It contains
   `schema_version`, `updated_at`, `items`, `runs`, `sources`, `tide`, and `authors`.
 - `schemas/*.schema.json`: editor and integration descriptions. The stdlib
@@ -23,8 +23,9 @@ or transcode anything. Every supported video is an original Bilibili player embe
 
 The latest December 3 owner instruction authorizes moving all project files to
 a new private repository. The owner created `LuckytoeUSTC/BiZhi` (repository
-ID `1482265102`); its identity/private visibility were verified on December 3,
-2026. The complete copy remains pending verification. Keep the existing mapping:
+ID `1482265102`); the complete private copy is committed and verified at
+`13ed38d934e9712eb7dd851ee0b91c7b1b1bcc87`, actual tree
+`426dbe4d61e5d00b076f5e560395745a0a062cef`. Keep the existing mapping:
 source, configuration, tests, and canonical data under `bizhi-project/`; generated
 reader assets under `bizhi/`. Include the complete current reference closures,
 retaining all logical acquisition history, grants, and historical receipts.
@@ -32,10 +33,11 @@ retaining all logical acquisition history, grants, and historical receipts.
 Private synchronization does not deploy a reader, enable Pages, authorize public
 access, or call `mark-published`. The earlier automatic approval rejection of
 public source/state and public-reader-only uploads still applies to public
-writes. After the private copy has been verified, cleanup in the historical
-`LuckytoeUSTC/luckytoeustc.github.io` repository is limited to verified project
-paths. Preserve unrelated files and existing Git history; do not force push or
-rewrite the personal repository's history.
+writes. Cleanup in the historical `LuckytoeUSTC/luckytoeustc.github.io` repository
+is still pending explicit approval of the rejected directory-deletion commit.
+It is limited to verified project paths in `bizhi-project/` and `bizhi/`. Preserve
+unrelated files and existing Git history; do not force push or rewrite the
+personal repository's history. See `docs/repository-migration.md` for the stage.
 
 ## Tide and Stream
 
@@ -829,10 +831,13 @@ commands remain available without that backend.
 All JSON is written with ASCII escapes, and source code/comments contain ASCII
 only. No login credentials belong in config, batches, state, or public output.
 
-`build` validates before copying public assets and atomically swaps a complete new
+`build` validates before copying reader assets and atomically swaps a complete new
 output directory into place. Internal retry/delivery history is not part of the
-public projection. It does export source URLs and observed coverage because the
-user has chosen a public site. Keep unneeded account information out of metadata.
+reader projection. Source URLs and observed coverage remain in that projection
+for provenance. The current `private_git_only` mode keeps the prepared bundle in
+the verified private repository; no active reader or public-feed URL is configured.
+Building or synchronizing it does not authorize Pages activation or public
+deployment. Keep unneeded account information out of metadata.
 
 Run the behavioral gate with:
 

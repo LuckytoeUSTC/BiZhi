@@ -2,9 +2,17 @@
 
 Use the current GitHub connector and the project `tools/publication_manifest.py`. Keep transport in the connector and deterministic path/difference logic in that helper. Do not copy its implementation into chat or the skill.
 
-Read `project.json` first. Use only the configured `LuckytoeUSTC/BiZhi` destination and verify its repository metadata reports private and matches the configured repository ID before writing project content. The owner created this repository and its private visibility was verified on December 3, 2026. Its recorded migration status is `destination_private_verified_copy_pending`, not evidence that copying succeeded. If creation, access, or visibility verification is blocked, retain the prepared candidate and stop remote persistence. Never fall back to `LuckytoeUSTC/luckytoeustc.github.io`. That repository and its URLs are historical migration sources only; cleanup requires a verified private copy and explicit authorization.
+Read `project.json` first. Use only the configured `LuckytoeUSTC/BiZhi` destination and verify its repository metadata reports private and matches the configured repository ID before writing project content. The complete private copy is verified at commit `13ed38d934e9712eb7dd851ee0b91c7b1b1bcc87`; the migration stage is `private_copy_verified_cleanup_pending_confirmation`. Routine private updates are authorized. If access or visibility verification is blocked, preserve prepared work and stop that persistence action. Never fall back to `LuckytoeUSTC/luckytoeustc.github.io`. That repository and its URLs are historical sources only; the separately rejected deletion of its two project directories awaits explicit confirmation.
 
 The active mode is `private_git_only`, with no reader or public-feed URL. Private Git persistence does not deploy Pages or establish reader delivery. Do not enable Pages or run `mark-published` for this mode. Keep existing historical receipts as evidence; do not create a new delivery receipt for migration alone.
+
+## Current migration checkpoint
+
+Resolve the stage hint and `checkpoint/resume-status.json` from `project.json`. The complete 456-file, 20,293,227-byte payload is privately committed and verified, including 173 canonical items, 11 Tide items, 111 acquisition runs, and seven historical delivery receipts. All 62 upload batches succeeded; the final tree is `426dbe4d61e5d00b076f5e560395745a0a062cef`. The user explicitly applied historical authorization to the current conversation, resolving the earlier upload-review block. Do not repeat the completed upload or use its obsolete blocked checkpoint as current status.
+
+A separate automatic approval review rejected the commit removing 52 old project files under `bizhi-project/` and `bizhi/` from `LuckytoeUSTC/luckytoeustc.github.io`. Explicit confirmation for that deletion is pending. The prepared tree `107f6619c94fa240bb05fc24be941dc8eb22d558` preserves the eight unrelated personal-site files, but no cleanup commit or branch update has occurred. Do not bypass this deletion rejection. Authorized private source collection, builds, and incremental persistence may continue independently.
+
+After explicit deletion confirmation, reverify both repository heads and private-copy evidence, refresh the limited cleanup plan, and preserve every unrelated personal-site path and existing history. Commit only the reviewed project-path removals with an expected-head lease, then read back the complete old-repository tree before reporting cleanup. Preserve newer local source edits and persist reviewed changes through a fresh small difference plan against the private head. Keep the original archived workflow snapshot and its recorded hashes intact; record any later updated snapshot separately. Migration alone does not establish a reader deployment.
 
 ## Verify a consistent snapshot
 
@@ -57,4 +65,4 @@ After a disconnection, inspect the ref and known object results before retrying.
 
 Keep all approved source/state paths within the project prefix and generated assets within the public prefix. Do not publish internal operational metadata, browser/session material, or unapproved originals. An approval rejection is not a transport-size error and must not be evaded by another upload shape.
 
-Follow standing authorization for the requested private migration without asking again. If destination creation, privacy verification, or persistence fails, preserve completed work and report the exact unfinished stage.
+Follow standing authorization for private project work without asking again. The pending confirmation above applies only to the separately rejected old-directory deletion. If privacy verification or persistence fails, preserve completed work and report the exact unfinished stage.

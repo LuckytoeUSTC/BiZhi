@@ -2,7 +2,27 @@
   "repository_full_name": "LuckytoeUSTC/BiZhi",
   "required_repository_visibility": "private",
   "publication_mode": "private_git_only",
-  "migration_status": "destination_private_verified_copy_pending",
+  "migration_status": "private_copy_verified_cleanup_pending_confirmation",
+  "migration_checkpoint": {
+    "local_stage_hint": "/workspace/scratch/621b1bad6f04/private-migration-stage",
+    "resume_status_path": "checkpoint/resume-status.json",
+    "confirmed_batches": 62,
+    "total_batches": 62,
+    "remaining_batches": [],
+    "branch": "main",
+    "private_copy_commit": "13ed38d934e9712eb7dd851ee0b91c7b1b1bcc87",
+    "private_copy_tree": "426dbe4d61e5d00b076f5e560395745a0a062cef",
+    "inventory_sha256": "3e891eb75d91107c826c52a6af643d83cc5faa5922b16021585501413ed42d61",
+    "prepared_files": 456,
+    "complete_private_inventory_verified": true,
+    "old_repository_cleaned": false,
+    "cleanup_confirmation_required": true,
+    "cleanup_paths": ["bizhi-project/", "bizhi/"],
+    "cleanup_expected_old_head": "ecce017f23669e9a984313dfbe5ac12d5c00ef2e",
+    "prepared_cleanup_tree": "107f6619c94fa240bb05fc24be941dc8eb22d558",
+    "cleanup_commit_created": false,
+    "private_project_work_authorized": true
+  },
   "project_prefix": "bizhi-project",
   "published_prefix": "bizhi",
   "local_project_hint": "/workspace/sites/bizhiproof-tool",
@@ -25,5 +45,5 @@
   "video_policy": "official_embed_only",
   "schedule_policy": "manual_only",
   "repository_id": 1482265102,
-  "destination_verified_at": "2026-12-03T14:44:41Z"
+  "destination_verified_at": "2026-12-04T18:57:27Z"
 }

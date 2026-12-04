@@ -1,28 +1,21 @@
-# Private migration status and cleanup evidence
+# Migration evidence
 
-This is an offline prepared payload, not a completed migration or deployment.
-The owner created LuckytoeUSTC/BiZhi (repository ID 1482265102). Its identity
-and private visibility were verified on December 3, 2026; the complete copy is
-pending. Recheck its current private visibility and identity before uploads. Do not enable Pages or record reader delivery for a Git
-sync. The earlier rejection of public uploads remains unresolved.
+The initial complete private copy is commit
+`13ed38d934e9712eb7dd851ee0b91c7b1b1bcc87`, tree
+`426dbe4d61e5d00b076f5e560395745a0a062cef`.
+All 456 original payload paths, modes and blob hashes were verified after the
+branch update. Canonical and reader references preserve 173 items, 11 Tide IDs,
+111 acquisition runs and seven historical publication receipts.
 
-The current-inventory file identifies all 409 active project files. The adjacent
-historical-items archive preserves 196 additional superseded item files. The
-owner's latest private-migration instruction covers preserving both groups.
-The verified seven-file bizhi-follow skill snapshot is included under
-workflow/bizhi-follow. Its stored commit is
-c0559676bc94f232b9938782bbf290e24d5d310c; skill-snapshot.json lists exact hashes.
-The skill keeps private migration pending and has no active reader or Pages URL.
+`completion.json` records the current verified copy and old-repository cleanup
+status. The other initial inventories and `status.json` retain their original
+staging-time meaning; their pending labels are historical evidence.
 
-The old repository snapshot is ecce017f23669e9a984313dfbe5ac12d5c00ef2e.
-The proposed deletion list contains 52 project blobs; the preservation inventory
-contains 8 unrelated personal website blobs. These are review inputs, not an
-executed deletion. Before cleanup, verify the entire private migration, obtain a
-fresh old head and complete tree, recheck ownership and hashes, and preserve all
-unrelated files. Do not rewrite the personal repository's history or force push.
+`skill-snapshot.json` describes the seven-file workflow as it existed in the
+initial migration commit. `skill-current.json` describes the refreshed workflow
+snapshot currently stored under `workflow/bizhi-follow/`. The earlier stored
+skill commit and file hashes remain part of the initial migration provenance.
 
-Current canonical state is 173 items with 111 runs and 7 historical receipts;
-Tide has 11 new IDs. The latest actual receipt still covers 41 items. Neither
-staging nor private repository synchronization creates a new delivery receipt.
-Keep comments best-effort and stop at the first issue; this migration does not
-restart source collection or old comment backlogs.
+The historical item archive retains 196 superseded files without loss. Private
+Git persistence does not deploy a reader, enable Pages, refresh source data or
+create a delivery receipt. The old personal-site history is preserved.
