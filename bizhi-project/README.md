@@ -15,21 +15,28 @@ configuration, and canonical state, and `bizhi/` for the generated reader bundle
 Workflow and archival material are preserved alongside them.
 
 The private snapshot preserves 173 Stream items, 11 newly discovered Tide items,
-111 acquisition runs, and seven historical publication receipts. It has not been
-publicly deployed. Private repository synchronization
-preserves the project and does not enable GitHub Pages, create a public reader
-URL, or establish delivery. The earlier public-upload approval block remains
-in effect for public writes.
+111 acquisition runs, and seven historical publication receipts. The owner has
+explicitly selected private GitHub source storage and a public web reader. These
+are separate destinations and access decisions; GitHub Pages remains unused.
 
-The former reader address, `https://luckytoeustc.github.io/bizhi/`, and the
-`LuckytoeUSTC/luckytoeustc.github.io` repository are historical deployment
-references. They do not identify the new private destination. The old project
-directories remain pending cleanup: automatic approval review rejected the
-cleanup commit and requires explicit approval to delete `bizhi-project/` and
-`bizhi/`. The prepared cleanup removes 52 project files and preserves all eight
-unrelated personal website files exactly. No cleanup commit has been made;
-repository history will be preserved. See `docs/repository-migration.md` for the
-evidence-supported original routing cause and current verification record.
+The public Sites reader is deployed at
+<https://lucky-bizhi-reader.oddknoll4.chatgpt.site>. The deployment service reported
+success on December 5, 2026 at 05:50:28 Asia/Shanghai. Its prepared feed SHA-256 is
+`15f8b29ce04e0fa10abb51a81157808814d45b6fc1cc576948b6ae73b9fb2d7a`. Native
+deployment proof is verified. The cloud browser opened the public reader without
+login, rendered an original body, and verified both platforms and Tide/Stream
+counts (11 and 173). Canonical receipt
+`publication-15f8b29ce04e0fa10abb` records this 173-item delivery.
+
+Cleanup of the old personal website repository is complete at commit
+`49d1de62fdcff3d3e9ae619864bd700f17f3b086`, tree
+`107f6619c94fa240bb05fc24be941dc8eb22d558`: all 52 project files under
+`bizhi-project/` and `bizhi/` were removed, and all eight unrelated personal
+website files were preserved exactly. Existing Git history was retained.
+The former address `https://luckytoeustc.github.io/bizhi/` is a historical
+reference, not the current reader target. See `docs/repository-migration.md` for
+routing evidence and `docs/hardening-20261205.md` for the verified repairs,
+qualified local benchmarks, and continuation workflow.
 
 ## Reader
 
@@ -197,7 +204,7 @@ creators and AI interpretation of GalAster. The exact resolved IDs, grant scopes
 and per-author collection modes are stored in the same registry and sources.
 See `docs/data-model.md` for the intake format, permission usage, and merge behavior.
 
-## Private synchronization and later deployment
+## Private synchronization and public reader deployment
 
 Read a single remote head and complete recursive tree first. Reuse local files
 whose Git blob SHAs match that snapshot, and fetch only missing or changed files.
@@ -205,9 +212,10 @@ First confirm that the actual migration destination exists and is private.
 Build once, then update only `bizhi-project/` (source) and `bizhi/` (built output)
 in that verified private repository. Preserve the complete canonical history,
 permission registry, tests, and both current item-reference closures. Verify the
-destination inventory before any cleanup of the personal website repository.
-This is a private Git sync; do not activate Pages, change visibility, or assume
-that a reader is available at a new URL.
+destination inventory independently of the separately authorized Sites deployment.
+The historical personal-site cleanup is already verified. Keep the GitHub
+repository private and do not activate GitHub Pages. The public Sites reader
+requires its own deployment and live-byte verification before recording delivery.
 Build refuses a complete, available GalAster original whose required AI Review
 is pending, stale, or blocked, and lists the item IDs plus the review preparation
 command. Incomplete originals do not block publication of other ready material.

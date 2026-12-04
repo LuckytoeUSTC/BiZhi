@@ -30,14 +30,23 @@ source, configuration, tests, and canonical data under `bizhi-project/`; generat
 reader assets under `bizhi/`. Include the complete current reference closures,
 retaining all logical acquisition history, grants, and historical receipts.
 
-Private synchronization does not deploy a reader, enable Pages, authorize public
-access, or call `mark-published`. The earlier automatic approval rejection of
-public source/state and public-reader-only uploads still applies to public
-writes. Cleanup in the historical `LuckytoeUSTC/luckytoeustc.github.io` repository
-is still pending explicit approval of the rejected directory-deletion commit.
-It is limited to verified project paths in `bizhi-project/` and `bizhi/`. Preserve
-unrelated files and existing Git history; do not force push or rewrite the
-personal repository's history. See `docs/repository-migration.md` for the stage.
+Private synchronization does not deploy a reader or create a delivery receipt.
+The owner subsequently authorized a public web reader while requiring the GitHub
+repository to remain private. Use the separately configured public Sites target;
+do not enable GitHub Pages or publish internal source, grants, or operational
+checkpoints as part of the reader artifact. The public reader is deployed at
+`https://lucky-bizhi-reader.oddknoll4.chatgpt.site`; the deployment service reported
+success on December 5, 2026 at 05:50:28 Asia/Shanghai. Native deployment proof
+and public cloud-browser rendering were verified; the browser showed 173 Stream
+items and 11 Tide items across both platforms. Receipt
+`publication-15f8b29ce04e0fa10abb` records the verified 173-item delivery. Source
+acquisition history and timestamps remain separate from that receipt.
+
+Cleanup of the historical `LuckytoeUSTC/luckytoeustc.github.io` repository is
+verified at commit `49d1de62fdcff3d3e9ae619864bd700f17f3b086`, tree
+`107f6619c94fa240bb05fc24be941dc8eb22d558`. Exactly 52 files under
+`bizhi-project/` and `bizhi/` were removed. The eight unrelated personal files
+and existing Git history were preserved. See `docs/repository-migration.md`.
 
 ## Tide and Stream
 
@@ -834,10 +843,12 @@ only. No login credentials belong in config, batches, state, or public output.
 `build` validates before copying reader assets and atomically swaps a complete new
 output directory into place. Internal retry/delivery history is not part of the
 reader projection. Source URLs and observed coverage remain in that projection
-for provenance. The current `private_git_only` mode keeps the prepared bundle in
-the verified private repository; no active reader or public-feed URL is configured.
-Building or synchronizing it does not authorize Pages activation or public
-deployment. Keep unneeded account information out of metadata.
+for provenance. Canonical state, source code, permission evidence, and workflow
+checkpoints stay in the private GitHub repository. The owner separately authorized
+the public Sites reader; only its prepared reader artifact belongs in that
+deployment. A successful build or Git synchronization does not establish deployed
+bytes or reader delivery. GitHub Pages remains unused. Keep unneeded account
+information out of metadata.
 
 Run the behavioral gate with:
 
@@ -845,3 +856,31 @@ Run the behavioral gate with:
 python -m unittest discover -s tests -v
 ```
 
+
+## Bounded workflow continuation
+
+`status --compact` and `plan --compact` provide bounded summaries. Plan cursors
+bind the exact plan and its original time window; changed inputs invalidate the
+cursor. Full canonical material stays in its existing item files, not in chat
+output. The compact helper never changes source timestamps or claims delivery.
+
+`tools/workflow_progress.py` maintains private `data/workflow/current.json` and
+`data/workflow/runs/<run_id>.plan.json`. A frozen metadata plan and digest-bound
+progress distinguish acquisition, build, private persistence, and optional
+verified deployment. Stable ingest run IDs and idempotent result records allow a
+new chat to continue an interrupted action without restarting the collection.
+Default feed and implicit seek do not require historical comment-only backlog.
+
+The helper checks caller-verified private repository identity, current head,
+canonical index and item closure, source/grant configuration, optional
+`config/authorization.json` and `config/deployment.json`, frozen plans, and
+artifact hashes. Saved authorization references are evidence only; they cannot
+grant platform permission or override an approval rejection. Legitimate remote
+head drift after checkpoint persistence needs an explicitly reverified snapshot
+reconciliation, not another source collection or self-referential commit loop.
+
+The reader's run projection now contains at most two runtime records: the newest
+successful source check and a successful representative of the newest discovery
+collection. Its collection start remains the collection's actual earliest start,
+so retrying an older collection cannot falsely release Clean. Full acquisition
+history remains in canonical state. See `docs/hardening-20261205.md` for evidence.

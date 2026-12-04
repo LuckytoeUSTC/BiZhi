@@ -6,7 +6,9 @@ import json
 from pathlib import Path
 import tempfile
 import unittest
+from unittest.mock import patch
 
+from bizhiproof import public_bundle
 from bizhiproof.public_bundle import public_item_paths, read_public_bundle, write_public_bundle
 from bizhiproof.model import merge_item, new_state, public_feed
 from bizhiproof.safety import ValidationError
@@ -63,6 +65,48 @@ class PublicBundleTests(unittest.TestCase):
             path.write_text(json.dumps(full_feed()), encoding="ascii")
             self.assertEqual(read_public_bundle(path), full_feed())
             self.assertEqual(public_item_paths(path), [])
+
+    def test_shard_directory_flush_failure_keeps_previous_feed_index(self):
+        with tempfile.TemporaryDirectory() as temporary:
+            first = write_public_bundle(temporary, full_feed())
+            path = Path(first["feed"])
+            before = path.read_bytes()
+            updated = full_feed()
+            updated["items"][0]["body"]["text"] = "New body"
+            with patch.object(public_bundle, "_fsync_directory", side_effect=OSError("shards not durable")):
+                with self.assertRaisesRegex(OSError, "shards not durable"):
+                    write_public_bundle(temporary, updated)
+            self.assertEqual(path.read_bytes(), before)
+            self.assertEqual(read_public_bundle(path), full_feed())
+
+    def test_public_index_flush_is_last_before_success_and_empty_feed_roundtrips(self):
+        with tempfile.TemporaryDirectory() as temporary:
+            output = Path(temporary)
+            feed = full_feed()
+            feed["items"] = []
+            events = []
+            flush = public_bundle._fsync_directory
+
+            def record_flush(path):
+                events.append((Path(path), (output / "data/feed.json").exists()))
+                flush(path)
+
+            with patch.object(public_bundle, "_fsync_directory", side_effect=record_flush):
+                result = write_public_bundle(output, feed)
+            self.assertEqual(events, [(output / "data/items", False),
+                                      (output / "data", False), (output / "data", True)])
+            self.assertEqual(read_public_bundle(result["feed"]), feed)
+
+    def test_nonfinite_content_cannot_replace_the_previous_public_index(self):
+        with tempfile.TemporaryDirectory() as temporary:
+            initial = write_public_bundle(temporary, full_feed())
+            path = Path(initial["feed"])
+            before = path.read_bytes()
+            invalid = full_feed()
+            invalid["items"][0]["body"]["invalid"] = float("nan")
+            with self.assertRaises(ValueError):
+                write_public_bundle(temporary, invalid)
+            self.assertEqual(path.read_bytes(), before)
 
     def test_changed_item_adds_only_one_shard_and_replaces_index(self):
         with tempfile.TemporaryDirectory() as temporary:

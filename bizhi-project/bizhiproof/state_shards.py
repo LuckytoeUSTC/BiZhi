@@ -292,6 +292,7 @@ def _commit_index(path, raw):
             os.fsync(handle.fileno())
         _safe_path(path)
         os.replace(name, path)
+        _fsync_directory(path.parent)
     finally:
         if name and os.path.exists(name):
             os.unlink(name)

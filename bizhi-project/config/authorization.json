@@ -1,0 +1,65 @@
+{
+  "schema_version": 1,
+  "kind": "owner_instruction_evidence",
+  "platform_review_override": false,
+  "repository": {
+    "full_name": "LuckytoeUSTC/BiZhi",
+    "id": 1482265102,
+    "required_visibility": "private"
+  },
+  "standing_scope": {
+    "manual_feed_seek_status_resume": true,
+    "maintain_and_test_project": true,
+    "persist_project_incrementally": true,
+    "publish_validated_reader_projection": true,
+    "continue_existing_work_without_reconfirmation": true
+  },
+  "private_write_prefixes": [
+    "bizhi-project/",
+    "bizhi/",
+    "workflow/bizhi-follow/",
+    "archive/migration/"
+  ],
+  "public_reader": {
+    "provider": "sites",
+    "project_id": "appgprj_6b133223e54c8191b54ce6161528544f",
+    "audience": "public",
+    "only_artifact": "validated dist projection"
+  },
+  "completed_one_time_cleanup": {
+    "repository": "LuckytoeUSTC/luckytoeustc.github.io",
+    "prefixes": [
+      "bizhi-project/",
+      "bizhi/"
+    ],
+    "commit": "49d1de62fdcff3d3e9ae619864bd700f17f3b086"
+  },
+  "exclusions": [
+    "unrelated repositories or personal website changes",
+    "force pushes and history rewriting",
+    "canonical/workflow/session/permission data in public hosting",
+    "permission-setting changes",
+    "unrequested schedules",
+    "local user browser or cookie export"
+  ],
+  "evidence": [
+    {
+      "source": "prior user message",
+      "at": "2026-12-03T13:49:41Z",
+      "instruction": "Move all project files to a new private repository, then investigate prior routing."
+    },
+    {
+      "source": "current conversation direct user message",
+      "instruction": "Historical authorization applies to this conversation."
+    },
+    {
+      "source": "current conversation direct user message",
+      "instruction": "Approve deletion and complete all cleanup; repair robustness, shorten feed conversations and design continuation with prior authorization."
+    },
+    {
+      "source": "current conversation direct user clarification",
+      "instruction": "The reader entry URL should be public."
+    }
+  ],
+  "approval_handling": "Use existing user authorization within this exact scope. This evidence does not guarantee or override automatic approval. Stop the rejected action and report the real blocker."
+}

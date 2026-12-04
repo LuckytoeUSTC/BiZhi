@@ -1,72 +1,57 @@
 ---
 name: bizhi-follow
-description: Operate Liqi Ding's BiZhiProof-Tool reader with feed, status, seek, and launch. Use for manually checking Bilibili and Zhihu updates, inspecting saved progress, completing selected entries, or maintaining the private reader project. Reuse private GitHub state and the existing CLI; keep chat in Chinese and controls in English.
+description: Continue and operate Liqi Ding's BiZhiProof-Tool with resume, feed, status, seek, and launch. Use when the user says continue or resume this project, checks Bilibili and Zhihu updates, inspects saved progress, completes selected entries, or maintains the private source and public reader. Reuse verified GitHub state and compact durable checkpoints; keep chat in Chinese and controls in English.
 ---
 
 # BiZhi Follow
 
-Operate the existing reader through four modules. Keep chat in Chinese and controls in English. Reuse the repository implementation; do not recreate collectors, state storage, or publication code for a routine run. Do not schedule recurring work unless requested.
+Keep chat concise and Chinese, controls English, and all code/comments ASCII. Reuse repository collectors, normalizers, storage, and publishing helpers. Keep work manual unless scheduling is explicitly requested.
 
-| Request in this project's context | Module | Scope |
+| Request in this project's context | Module | Action |
 | --- | --- | --- |
-| Check followed creators or collect current updates | `feed` | Discover within the current window, resolve planned gaps, refresh requested discussions, and persist to the verified private repository under standing authorization. |
-| Inspect saved progress or remaining gaps | `status` | Read saved state and publication evidence; no browser collection or writes. |
-| Complete an item, recheck an edit, or retry saved gaps | `seek` | Use selected item targets, or saved gaps when no item is named; supplement without advancing Tide. |
-| Persist prepared work | `launch` | Build and validate, then persist and verify the private repository; no source collection or reader deployment. |
+| Continue, resume, or carry on in a new chat | `resume` (`continue` alias) | Read the existing checkpoint and its next action. Never start a new Feed pass. |
+| Check current followed-creator updates | `feed` | Start one discovery run within the requested window, or resume unfinished work. |
+| Inspect saved progress | `status` | Read compact status and checkpoint; no collection or writes. |
+| Complete selected entries or retry saved gaps | `seek` | Supplement selected targets; do not advance Tide. |
+| Build and deliver prepared work | `launch` | Prepare or resume the durable build, private persistence, and requested public delivery stages. |
 
-Do not trigger on unrelated uses of these common words.
+Do not trigger on unrelated uses of these words.
 
-## Establish the current project
+## Restore only necessary context
 
-1. Read [project.json](references/project.json) for the intended repository, required visibility, migration status, prefixes, and active URLs. The local path is a convenience, not proof of remote persistence. The configured destination is `LuckytoeUSTC/BiZhi`, required to be private. The complete 456-file copy was verified at commit `13ed38d934e9712eb7dd851ee0b91c7b1b1bcc87`, tree `426dbe4d61e5d00b076f5e560395745a0a062cef`. The current stage is `private_copy_verified_cleanup_pending_confirmation`: routine private project work is authorized; only deletion of the two old project directories awaits explicit confirmation. Read the saved checkpoint and verify the current private head before continuing.
-2. Discover current GitHub connector capabilities and verify the exact destination's repository metadata reports private and matches the configured repository ID before any project write. Create it as private only when authorized, then verify that metadata. If creation, access, or privacy verification is blocked, preserve prepared files and report that stage. Never substitute the existing personal website repository. Historical URLs are migration references only, not active reader or feed URLs. Resolve the private repository's default branch, exact head, and actual tree SHA, then read a complete recursive tree. For an empty new repository, establish its first verified snapshot without inventing a remote head.
-3. Compare local Git blob SHAs with that tree. Reuse a local file only when its bytes match the current remote SHA; fetch missing or changed files at the same head. Preserve unrelated local edits. Never assume an old checkout is current or run `init` during follow-up.
-4. Read the verified current `AGENTS.md`, `config/sources.json`, `config/creator-permissions.json`, and `data/state.json`. The project owns collection policies, permission scope, data semantics, and reader behavior. Do not copy those contracts into another skill reference.
-5. Use the bundled helper with the verified project path and exact head. The helper records that head; it does not independently verify the snapshot.
+1. Read [project.json](references/project.json). Use private repository `LuckytoeUSTC/BiZhi`, ID `1482265102`; its source/canonical data remain private. The public reader is a separate Sites deployment. The old personal-site cleanup is complete; never restart migration or use that repository as a fallback.
+2. Use current GitHub capabilities to verify repository identity/private visibility, default branch, exact head, actual tree SHA, and complete recursive tree. Reuse local files only after comparing their Git blob SHAs at that same head; preserve unrelated edits. Never run project initialization on continuation.
+3. Read verified `AGENTS.md`, `config/authorization.json`, `config/deployment.json`, and `data/workflow/current.json` when present. Read the short `docs/handoff.md` for current maintenance progress or when no workflow checkpoint exists. Read `docs/authorization-and-continuation.md` for authorization or handoff work, `docs/collection-contract.md` for collection, and `docs/reader-contract.md` for UI changes. Load only the relevant contract sections and source/creator configuration. Do not print the full canonical ledger, full plan, known-ID lists, originals, or manifest into chat.
+4. Save the caller-verified snapshot as scratch JSON with `repository_full_name`, integer `repository_id`, `private: true`, `branch`, `head`, and `tree_sha`. Both hashes are actual 40-character Git SHAs. Helpers check supplied bindings; they do not independently query or verify GitHub.
+5. For a continuation request, run `resume` first. Follow its saved next action and stable run IDs. A missing checkpoint means inspect saved status/task evidence; it does not authorize or start a replacement Feed pass.
 
-The user explicitly applied the historical migration authorization to this conversation, resolving the earlier upload block. All 62 upload batches and the complete private inventory were verified. Do not restart that upload. A separate automatic approval review rejected the commit deleting `bizhi-project/` and `bizhi/` from the personal website repository; that cleanup alone awaits explicit confirmation. Do not bypass this rejection or claim that old paths were removed. Continue authorized private `feed`, `seek`, `status`, and `launch` work independently. Read [github-publishing.md](references/github-publishing.md) before resuming cleanup.
-
-An old source head supplied for offline inspection is not a verified head of the private repository. Do not restore the older personal-site ledger over the verified private state. Preserve newer local source edits and prepare a small reviewed follow-up difference against the current private head. Keep the frozen migration snapshot and its historical evidence intact. Remove old project paths only after the cleanup confirmation and a fresh limited deletion plan; preserve unrelated personal-site files and history. This routing guard follows the owner's migration decision even if older project documents still name the personal repository.
-
-Use `tools/publication_manifest.py --mode index` when the build output is available to compare local paths and SHAs without dumping bodies. See [github-publishing.md](references/github-publishing.md) for missing-output and snapshot handling.
+Use standing authorization already supported by the session. If original authorization evidence is missing, retrieve the applicable original conversation or evidence reference once, record its provenance, and continue within its scope. A saved grant/checkpoint documents authority; it cannot transfer platform permissions, override automatic review, or guarantee one-word approval. Keep the current GitHub permission setting unchanged. Ask only when an actual approval block cannot be resolved through an authorized safer action; explain the blocked action and reviewer reason.
 
 ```bash
-python /absolute/skill/path/scripts/run_workflow.py status \
-  --repo-root /absolute/project/path --remote-head COMMIT_SHA
+python /absolute/skill/path/scripts/run_workflow.py resume \
+  --repo-root PROJECT --snapshot /absolute/scratch/verified-snapshot.json
 python /absolute/skill/path/scripts/run_workflow.py feed \
-  --repo-root /absolute/project/path --remote-head COMMIT_SHA --days 10
+  --repo-root PROJECT --snapshot /absolute/scratch/verified-snapshot.json \
+  --days 10 --authorization-ref ORIGINAL_EVIDENCE_REF --delivery-requested
 python /absolute/skill/path/scripts/run_workflow.py seek \
-  --repo-root /absolute/project/path --remote-head COMMIT_SHA \
-  --item-id PLATFORM_CONTENT_ID
-python /absolute/skill/path/scripts/run_workflow.py launch \
-  --repo-root /absolute/project/path --remote-head COMMIT_SHA --output dist
+  --repo-root PROJECT --snapshot /absolute/scratch/verified-snapshot.json \
+  --item-id PLATFORM_CONTENT_ID --delivery-requested
+python /absolute/skill/path/scripts/run_workflow.py status \
+  --repo-root PROJECT --snapshot /absolute/scratch/verified-snapshot.json
 ```
 
-Keep `--root` before subcommands when using `python -m bizhiproof` directly. Inspect current help before using an unfamiliar option.
+The wrapper returns compact JSON. `feed`, `seek`, and `launch` prepare durable work; perform only the reported next action. `launch --output dist` returns the build command, which must run after `begin`. The old `--remote-head` option remains a matching assertion with `--snapshot`; without a snapshot it permits only read-only compact status/planning. It never establishes remote verification.
 
-## Acquire or supplement
+## Execute one bounded action at a time
 
-Read [collection.md](references/collection.md) for `feed` or `seek`. Consume the repository plan rather than rebuilding selection logic in chat.
+Read [collection.md](references/collection.md) for source collection and the progress helper's exact begin/record recipe. Preserve original text, verified permissions, default comment-preview evidence, and current fingerprint-bound AI Reviews. Comments are best effort: stop at the first issue and record it; do not reopen a comment-only backlog automatically.
 
-- Use the configured source URLs and current following scope. Creator reuse grants do not narrow discovery subscriptions.
-- Apply current `comment_policy` exactly. Inspect only requested discussions; full and uploader-selected policies have different completeness requirements. Preserve default-preview evidence before expanding replies.
-- Prepare required AI Reviews after complete originals are available, using the current original fingerprint and review generation policy. Reuse an existing current review when both still match.
-- Reuse `browser-adapters/` and `tools/prepare_*.py` after checking the visible DOM and current contracts. Keep temporary observations outside published paths.
-- Use the installed Browser skill or documented CUA APIs. Never export sessions or substitute hidden state/private requests. Before unrelated work on a video page, verify it is paused; keep automatic playback disabled. Use official external embeds only.
-- Preserve partial failures and actual coverage. Never infer complete collection from a screen, count, title, or summary.
+Use compact `status --compact --limit 5` or `plan --mode feed|seek --compact --limit 5`. Request only the next needed plan section/page. Cursor tokens freeze the time window and reject changed plans. Read the frozen plan from its saved path when its exact action target is needed; do not emit the whole file. Keep `--root` before project CLI subcommands.
 
-## Persist prepared work privately
+Use the documented cloud browser for source interaction. Do not use the user's computer browser or export sessions, hidden state, cookies, or private requests. Pause video pages before other work and keep automatic playback disabled. Keep official external embeds only.
 
-Read [github-publishing.md](references/github-publishing.md). `launch` reuses the build's internal validation and returns the prepared path and digest. It does not collect, write to GitHub, or acknowledge delivery. The configured mode is `private_git_only`; no active reader or public-feed URL is configured.
+Read [github-publishing.md](references/github-publishing.md) for persistence/deployment. Public Sites delivery may contain only validated `dist` output. Never deploy canonical data, source configuration, authorization records, workflow checkpoints, or source-tree internals. A private commit and a prepared build are separate from a verified live public reader.
 
-Use the repository manifest's small index/plan/content modes, the same build output directory throughout, and the connector's current schemas. Upload only changed unique blobs; skip a publication commit when the plan has no changes. Delete only explicitly reviewed obsolete project files.
+## End with a small, durable handoff
 
-Build on the exact current private tree, use an expected-head lease, and never force. Verify the committed paths, bytes, and state reference closure after persistence. Private Git persistence is separate from Pages deployment or reader delivery: do not enable Pages, visit a historical URL as the current reader, or run `mark-published` for this mode. A future reader deployment needs its own authorized destination and verification. Source checks, UI reading/Clean, builds, private persistence, and delivery receipts remain separate events.
-
-Apply the current project's Reader contract for UI work. Reserve `feed` for chat acquisition. Browser reload only loads published data; double-click Clean affects local Tide and update validity, as specified by the project.
-
-## Recover and report
-
-On a head conflict, read the new snapshot, replay permitted observations through the existing ingester, and rebuild; preserve concurrent work. Follow browser handoff rules for an actual sign-in or verification blocker and continue other authorized sources where possible.
-
-For a maintenance request, change concrete defects or demonstrably redundant work. Keep active legacy compatibility and durable evidence unless their replacement has been verified. Report the verified private repository state, actual completed stages, relevant counts, and remaining coverage gaps. Report a reader URL only when an active deployment has separately been configured and verified. Do not equate prepared or privately committed work with reader delivery.
+Checkpoint each meaningful action and privately persist useful work. Keep completed stages and blockers on disk; report only the result, relevant counts, active URL when actually verified, and one next action. Avoid reprinting plans, policy text, inventories, and repeated validations. On resume, inspect in-flight results before retrying; use `record_existing_ingest` when supplied. Keep actual failure evidence and never relabel missing coverage as success.

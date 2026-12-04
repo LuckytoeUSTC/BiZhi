@@ -269,6 +269,45 @@ class StateShardTests(unittest.TestCase):
         atomic_json(self.path, changed)
         self.assertEqual(load_json(self.path), changed)
 
+    def test_index_rename_is_followed_by_directory_flush_before_success(self):
+        state = sample_state()
+        atomic_json(self.path, state)
+        state["runs"].append({"id": "another-run"})
+        events = []
+        replace = state_shards.os.replace
+        flush = state_shards._fsync_directory
+
+        def record_replace(source, target):
+            replace(source, target)
+            events.append(("replace", Path(target)))
+
+        def record_flush(directory):
+            flush(directory)
+            events.append(("directory", Path(directory)))
+
+        with patch.object(state_shards.os, "replace", side_effect=record_replace), \
+                patch.object(state_shards, "_fsync_directory", side_effect=record_flush):
+            atomic_json(self.path, state)
+        self.assertEqual(events[-2:], [("replace", self.path), ("directory", self.path.parent)])
+        self.assertEqual(load_json(self.path), state)
+
+    def test_post_rename_flush_failure_is_reported_with_readable_committed_state(self):
+        state = sample_state()
+        atomic_json(self.path, state)
+        state["runs"].append({"id": "retained-after-error"})
+        before = self.path.read_bytes()
+        flush = state_shards._fsync_directory
+
+        def fail_after_commit(directory):
+            if self.path.read_bytes() != before:
+                raise OSError("durability not confirmed")
+            flush(directory)
+
+        with patch.object(state_shards, "_fsync_directory", side_effect=fail_after_commit):
+            with self.assertRaisesRegex(OSError, "durability not confirmed"):
+                atomic_json(self.path, state)
+        self.assertEqual(load_json(self.path), state)
+
     def test_shard_flush_link_and_serialization_failures_preserve_prior_index(self):
         state = sample_state()
         atomic_json(self.path, state)

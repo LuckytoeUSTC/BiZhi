@@ -1,28 +1,23 @@
 # BiZhiProof-Tool
 
-Private source, reader build, and saved state for the owner's manual Bilibili and
-Zhihu reading workflow.
+Private source, canonical state and workflow records for the owner's manual Bilibili and Zhihu reading project.
 
-The active repository is `LuckytoeUSTC/BiZhi`, verified private before migration.
-This repository is separate from the owner's personal website. Private Git
-persistence does not enable a website, GitHub Pages, or a delivery receipt.
+## Active reader
 
-## Layout
+Public reader: https://lucky-bizhi-reader.oddknoll4.chatgpt.site/
 
-- `bizhi-project/`: application source, tests, configuration, and canonical state.
-- `bizhi/`: prepared reader bundle and its immutable content files.
-- `workflow/bizhi-follow/`: snapshot of the installed four-module workflow skill.
-- `archive/historical-items/`: lossless archive of superseded local item files.
-- `archive/migration/`: reviewed inventory and migration evidence.
+The website is public. This GitHub repository remains private. Only the validated reader bundle is copied to the dedicated Sites project; canonical state, acquisition history, permissions and workflow checkpoints stay here.
 
-Read `bizhi-project/AGENTS.md` and `bizhi-project/docs/maintenance.md` before work.
-Use the existing `feed`, `status`, `seek`, and `launch` workflow modules. Routine
-updates compare the current private Git tree and upload only changed files and
-new immutable item files, followed by the small index. Do not upload a rebuilt
-monolithic state file.
+## Layout and continuation
 
-The complete initial private copy is verified at commit
-`13ed38d934e9712eb7dd851ee0b91c7b1b1bcc87`: all 456 initial files match
-the reviewed inventory. See `archive/migration/completion.json` for the verified
-copy and the separate status of old-repository cleanup. This repository is the
-active source of truth for future project work.
+- `bizhi-project/`: application, tests, configuration and canonical data.
+- `bizhi/`: validated reader bundle and immutable reader item payloads.
+- `workflow/bizhi-follow/`: current installed skill snapshot.
+- `archive/historical-items/`: lossless superseded-item archive.
+- `archive/migration/`: initial migration evidence and current completion record.
+
+Start with `bizhi-project/AGENTS.md` and `bizhi-project/docs/handoff.md`. The `resume`/`continue` workflow restores a durable checkpoint without creating another acquisition run. Feed, seek and launch use bounded summaries, explicit phase receipts and expected-head verification. Read the current `config/authorization.json` and `config/deployment.json` before external writes; saved authorization does not bypass platform review.
+
+The old personal-site project directories were removed in commit `49d1de62fdcff3d3e9ae619864bd700f17f3b086`; all eight personal-site files and Git history were preserved. Initial private-copy evidence at `13ed38d934e9712eb7dd851ee0b91c7b1b1bcc87` remains unchanged.
+
+See `bizhi-project/docs/hardening-20261205.md` for the fixes, tests, performance measurements and remaining scale limits.

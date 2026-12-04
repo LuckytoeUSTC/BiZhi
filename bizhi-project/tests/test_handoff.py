@@ -1,0 +1,221 @@
+"""Interrupted manual work resumes without new collections or implicit authority."""
+
+from copy import deepcopy
+import hashlib
+import json
+from pathlib import Path
+import tempfile
+import unittest
+from unittest.mock import patch
+
+from bizhiproof import handoff
+from bizhiproof.cli import build_site, initialize, mark_published, read_sources, read_state
+from bizhiproof.model import ingest_document
+from bizhiproof.safety import ValidationError
+from bizhiproof.storage import StateLock, atomic_json, load_json
+
+
+REMOTE = {"repository_full_name": "LuckytoeUSTC/BiZhi", "repository_id": 1482265102,
+          "private": True, "branch": "main", "head": "a" * 40, "tree_sha": "b" * 40}
+
+
+class HandoffTests(unittest.TestCase):
+    def setUp(self):
+        temporary = tempfile.TemporaryDirectory()
+        self.addCleanup(temporary.cleanup)
+        self.root = Path(temporary.name)
+        initialize(self.root)
+
+    def start(self, **options):
+        return handoff.start(self.root, REMOTE, run_id="feed-20261204", **options)
+
+    def begin(self, view, remote=REMOTE):
+        return handoff.begin(self.root, remote, action_id=view["next_action"]["id"],
+                             expected_checkpoint=view["checkpoint_sha256"])
+
+    def record(self, view, evidence, remote=REMOTE, **options):
+        return handoff.record_result(self.root, remote, action_id=view["next_action"]["id"],
+                                     expected_checkpoint=view["checkpoint_sha256"], evidence=evidence, **options)
+
+    def test_ingest_interruption_resumes_existing_run_without_duplicate_or_restart(self):
+        first = self.start()
+        self.assertFalse(first["permission_granted_by_checkpoint"])
+        begun = self.begin(first)
+        action = begun["next_action"]
+        batch = {"schema_version": 1, "run": {"id": action["ingest_run_id"],
+                 "source_id": action["target_id"], "purpose": "discovery", "collection_id": action["collection_id"],
+                 "status": "partial", "started_at": "2026-12-04T21:30:00+00:00",
+                 "finished_at": "2026-12-04T21:30:00+00:00"}, "items": []}
+        state, _ = ingest_document(read_state(self.root), batch, sources=read_sources(self.root))
+        atomic_json(self.root / "data/state.json", state)
+        state_bytes = (self.root / "data/state.json").read_bytes()
+        resumed = handoff.show(self.root, REMOTE)
+        self.assertFalse(resumed["resumable"])
+        self.assertEqual(resumed["next_action"]["action"], "record_existing_ingest")
+        done = self.record(begun, {"run_id": action["ingest_run_id"]}, status="partial")
+        repeated = self.record(begun, {"run_id": action["ingest_run_id"]}, status="partial")
+        self.assertFalse(repeated["recorded"])
+        self.assertEqual(done["checkpoint_sha256"], repeated["checkpoint_sha256"])
+        self.assertNotEqual(done["next_action"]["id"], action["id"])
+        self.assertEqual(len(read_state(self.root)["runs"]), 1)
+        self.assertEqual((self.root / "data/state.json").read_bytes(), state_bytes)
+        with self.assertRaisesRegex(ValidationError, "unfinished"):
+            handoff.start(self.root, REMOTE, run_id="another")
+
+    def test_stale_remote_head_config_and_plan_digest_cannot_silently_resume(self):
+        view = self.start()
+        changed = {**REMOTE, "head": "c" * 40}
+        self.assertFalse(handoff.show(self.root, changed)["resumable"])
+        with self.assertRaisesRegex(ValidationError, "Remote head changed"):
+            self.begin(view, changed)
+        config = self.root / "config/sources.json"
+        config.write_text(config.read_text() + " ", encoding="ascii")
+        self.assertFalse(handoff.show(self.root, REMOTE)["resumable"])
+        plan = self.root / view["plan_ref"]["path"]
+        plan.write_text(plan.read_text() + " ", encoding="ascii")
+        with self.assertRaisesRegex(ValidationError, "plan digest changed"):
+            handoff.show(self.root, REMOTE)
+
+    def test_identity_path_escape_and_symlinks_are_rejected(self):
+        for changed in ({**REMOTE, "private": False}, {**REMOTE, "repository_id": 1},
+                        {**REMOTE, "repository_full_name": "LuckytoeUSTC/luckytoeustc.github.io"}):
+            with self.assertRaisesRegex(ValidationError, "repository identity"):
+                handoff.start(self.root, changed, run_id="safe")
+        for name in ("../escape", "/tmp/escape", "a/../../b", "a\\b"):
+            with self.assertRaises(ValidationError):
+                handoff.safe_path(self.root, name)
+        outside = self.root.parent / (self.root.name + "-outside")
+        (self.root / "data/workflow").symlink_to(outside)
+        with self.assertRaisesRegex(ValidationError, "Symlinks"):
+            self.start()
+
+    def test_interruption_between_frozen_plan_and_current_write_reuses_plan(self):
+        real_atomic = atomic_json
+        def interrupted(path, value):
+            if Path(path).name == "current.json":
+                raise OSError("simulated interruption")
+            real_atomic(path, value)
+        with patch.object(handoff, "atomic_json", interrupted), self.assertRaises(OSError):
+            self.start()
+        plan = self.root / "data/workflow/runs/feed-20261204.plan.json"
+        original = plan.read_bytes()
+        restored = self.start()
+        self.assertTrue(restored["created"])
+        self.assertEqual(plan.read_bytes(), original)
+        self.assertFalse(self.start()["created"])
+        with self.assertRaisesRegex(ValidationError, "cannot change mode or targets"):
+            self.start(days=7)
+
+    def _build(self, delivery=False):
+        view = self.begin(self.start(mode="launch", delivery=delivery))
+        result = build_site(self.root)
+        artifact = {"path": "dist/data/feed.json", "sha256": result["feed_sha256"]}
+        return self.record(view, {"artifact": artifact})
+
+    def test_build_private_persistence_and_delivery_have_separate_evidence(self):
+        built = self._build(delivery=True)
+        self.assertEqual(built["next_action"]["stage"], "private_persistence")
+        begun = self.begin(built)
+        new_remote = {**REMOTE, "head": "c" * 40, "tree_sha": "d" * 40}
+        evidence = {"commit": new_remote["head"], "tree_sha": new_remote["tree_sha"], "inventory_sha256": "e" * 64}
+        with self.assertRaisesRegex(ValidationError, "previous-head lease"):
+            self.record(begun, evidence, new_remote)
+        persisted = self.record(begun, evidence, new_remote, previous_head=REMOTE["head"])
+        self.assertEqual(persisted["next_action"]["stage"], "delivery")
+        self.assertEqual(len(read_state(self.root)["publications"]), 0)
+        delivering = self.begin(persisted, new_remote)
+        with self.assertRaisesRegex(ValidationError, "verified-deployment receipt"):
+            self.record(delivering, {"receipt_id": "invented", "url": "https://example.org/reader/",
+                                    "verification_ref": "observed-deployment"}, new_remote)
+        receipt = mark_published(self.root, self.root / "dist/data/feed.json", "https://example.org/reader/")
+        complete = self.record(delivering, {"receipt_id": receipt["id"], "url": "https://example.org/reader/",
+                                           "verification_ref": "observed-deployment"}, new_remote)
+        self.assertEqual(complete["status"], "complete")
+        self.assertEqual(complete["stages"]["delivery"]["outcomes"]["complete"], 1)
+        self.assertFalse(complete["remote_verified_by_helper"])
+
+    def test_changed_build_and_checkpoint_races_block_persistence(self):
+        built = self._build()
+        with self.assertRaisesRegex(ValidationError, "checkpoint changed"):
+            handoff.begin(self.root, REMOTE, action_id="persist", expected_checkpoint="0" * 64)
+        feed = self.root / "dist/data/feed.json"
+        feed.write_text(feed.read_text() + " ", encoding="ascii")
+        with self.assertRaisesRegex(ValidationError, "artifact digest changed"):
+            self.begin(built)
+
+    def test_blocked_source_moves_on_but_blocked_persistence_waits_for_evidence(self):
+        first = self.begin(self.start())
+        blocked = self.record(first, {"note": "Source unavailable; stop here"}, status="blocked")
+        self.assertEqual(blocked["stages"]["acquisition"]["outcomes"]["blocked"], 1)
+        self.assertNotEqual(blocked["next_action"]["id"], first["next_action"]["id"])
+        self.assertFalse(blocked["comment_backlog_required"])
+
+    def test_progress_contains_references_not_canonical_content(self):
+        view = self.start(evidence_refs=["user-message:current-explicit-request"])
+        current = load_json(self.root / handoff.CURRENT)
+        self.assertNotIn("items", current)
+        self.assertNotIn("runs", current)
+        self.assertLess(len(json.dumps(view)), 3500)
+        self.assertIn("cannot grant permission", current["authority_note"])
+
+    def test_implicit_seek_does_not_queue_a_comment_only_backlog(self):
+        item = {"platform": "bilibili", "kind": "text_post", "source_id": "100",
+                "url": "https://t.bilibili.com/100", "title": "Complete original",
+                "published_at": "2026-12-04T21:00:00+00:00",
+                "author": {"id": "2061331764", "name": "Fixture", "url": "https://space.bilibili.com/2061331764"},
+                "body": {"text": "An authorized original."},
+                "reuse": {"basis": "permission", "source": "Fixture grant"},
+                "status": {"body": "ready", "images": "not_applicable"}}
+        document = {"schema_version": 1, "run": {"id": "baseline", "source_id": "bilibili:following", "status": "partial"},
+                    "items": [item]}
+        state, _ = ingest_document(read_state(self.root), document, sources=read_sources(self.root))
+        atomic_json(self.root / "data/state.json", state)
+        view = self.start(mode="seek")
+        self.assertEqual(view["stages"]["acquisition"]["total"], 0)
+        self.assertEqual(view["next_action"]["stage"], "build")
+        with tempfile.TemporaryDirectory() as temporary:
+            other = Path(temporary)
+            initialize(other)
+            atomic_json(other / "data/state.json", state)
+            selected = handoff.start(other, REMOTE, run_id="explicit-comments", mode="seek", item_ids=["bilibili:dynamic:100"])
+            self.assertEqual(selected["stages"]["acquisition"]["total"], 1)
+
+    def test_build_respects_shared_state_and_manifest_lock(self):
+        with StateLock(self.root), self.assertRaisesRegex(ValidationError, "Another mutation"):
+            build_site(self.root)
+
+    def test_blocked_persistence_needs_external_resolution_and_never_grants_authority(self):
+        view = self.begin(self._build())
+        blocked = self.record(view, {"note": "Automatic approval review requires current scope confirmation"}, status="blocked")
+        self.assertEqual(blocked["status"], "blocked")
+        self.assertFalse(blocked["resumable"])
+        with self.assertRaisesRegex(ValidationError, "blocked"):
+            self.begin(blocked)
+        resolved = handoff.reconcile(self.root, REMOTE, expected_checkpoint=blocked["checkpoint_sha256"],
+                                     previous_head=REMOTE["head"], evidence_ref="user-message:explicit-current-approval", unblock=True)
+        self.assertTrue(resolved["resumable"])
+        self.assertFalse(resolved["permission_granted_by_checkpoint"])
+        self.assertEqual(resolved["stages"]["private_persistence"]["recorded"], 0)
+
+    def test_changed_optional_deployment_or_authorization_evidence_blocks_resume(self):
+        for name, before, after in (
+                ("deployment", {"site_id": "original-site"}, {"site_id": "different-site"}),
+                ("authorization", {"scope": "private-project"}, {"scope": "changed-scope"})):
+            with self.subTest(config=name):
+                root = self.root / name
+                initialize(root)
+                path = root / "config" / (name + ".json")
+                atomic_json(path, before)
+                view = handoff.start(root, REMOTE, run_id="guard-" + name, mode="launch")
+                self.assertTrue(view["resumable"])
+                self.assertFalse(view["permission_granted_by_checkpoint"])
+                atomic_json(path, after)
+                resumed = handoff.show(root, REMOTE)
+                self.assertFalse(resumed["resumable"])
+                with self.assertRaisesRegex(ValidationError, "digest changed"):
+                    handoff.begin(root, REMOTE, action_id=view["next_action"]["id"],
+                                  expected_checkpoint=view["checkpoint_sha256"])
+
+
+if __name__ == "__main__":
+    unittest.main()

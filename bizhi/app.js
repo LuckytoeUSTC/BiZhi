@@ -20,6 +20,11 @@ const CLEAN_STORAGE_KEY = "bizhiproof.clean.v1";
 const PUBLIC_BUNDLE_FORMAT = "bizhi-public-bundle-v1";
 const PUBLIC_CONTENT_FIELDS = new Set(["body", "images", "comments", "ai_review"]);
 const PUBLIC_INDEX_FIELDS = new Set(["last_checked_at", "change_kind"]);
+const ITEM_CACHE_MAX_ITEMS = 32;
+const ITEM_CACHE_MAX_BYTES = 16 * 1024 * 1024;
+const EXACT_DATE_FORMAT = new Intl.DateTimeFormat("en-GB", { timeZone: "Asia/Shanghai", year: "numeric", month: "2-digit", day: "2-digit", hour: "2-digit", minute: "2-digit", second: "2-digit", hourCycle: "h23" });
+const SHORT_DATE_FORMAT = new Intl.DateTimeFormat("en-GB", { timeZone: "Asia/Shanghai", year: "numeric", month: "short", day: "numeric" });
+const SHORT_TIME_FORMAT = new Intl.DateTimeFormat("en-GB", { timeZone: "Asia/Shanghai", year: "numeric", month: "short", day: "numeric", hour: "2-digit", minute: "2-digit", hourCycle: "h23" });
 const FRESHNESS_TIME_STOPS = [[0, 0], [HOUR_MS, .05], [DAY_MS, .13], [7 * DAY_MS, .50], [30 * DAY_MS, 1]];
 const FRESHNESS_COLOR_STOPS = [
   [0, 251, 178, 101], [.05, 245, 177, 106], [.1, 237, 175, 112],
@@ -42,7 +47,11 @@ const state = {
   loading: false,
   readerRequest: 0,
   itemContents: new Map(),
+  itemContentSizes: new Map(),
+  itemCacheBytes: 0,
   itemLoads: new Map(),
+  itemLoadControllers: new Map(),
+  timelineElements: new Map(),
   view: "directory"
 };
 const $ = (selector, root = document) => root.querySelector(selector);
@@ -191,7 +200,7 @@ function handleCleanStorage(event) {
 function formatExactDate(value, includeYear = true) {
   const date = parseDate(value);
   if (!date) return "";
-  const parts = new Intl.DateTimeFormat("en-GB", { timeZone: "Asia/Shanghai", year: "numeric", month: "2-digit", day: "2-digit", hour: "2-digit", minute: "2-digit", second: "2-digit", hourCycle: "h23" }).formatToParts(date);
+  const parts = EXACT_DATE_FORMAT.formatToParts(date);
   const values = Object.fromEntries(parts.map((part) => [part.type, part.value]));
   return `${includeYear ? `${values.year}-` : ""}${values.month}-${values.day} ${values.hour}:${values.minute}:${values.second}`;
 }
@@ -201,12 +210,13 @@ function formatDate(value, footer = false) {
   if (!date) return "";
   const dateOnly = /^\d{4}-\d{2}-\d{2}$/.test(String(value));
   if (footer) return formatExactDate(date, false);
-  return new Intl.DateTimeFormat("en-GB", { timeZone: "Asia/Shanghai", year: "numeric", month: "short", day: "numeric", ...(dateOnly ? {} : { hour: "2-digit", minute: "2-digit", hourCycle: "h23" }) }).format(date);
+  return (dateOnly ? SHORT_DATE_FORMAT : SHORT_TIME_FORMAT).format(date);
 }
 
 function latestSourceCheckTime(feed) {
-  const runs = (Array.isArray(feed?.runs) ? feed.runs : []).filter((run) => run?.activity !== "ai_review" && !["failed", "blocked"].includes(run?.status));
-  const tide = ["failed", "blocked"].includes(feed?.tide?.status) ? null : feed?.tide;
+  const recordedRuns = Array.isArray(feed?.runs) ? feed.runs : [];
+  const runs = recordedRuns.filter((run) => run?.activity !== "ai_review" && !["failed", "blocked"].includes(run?.status));
+  const tide = recordedRuns.length || ["failed", "blocked"].includes(feed?.tide?.status) ? null : feed?.tide;
   return [tide?.finished_at, tide?.started_at, ...runs.map((run) => run?.finished_at)]
     .map((value) => typeof value === "string" || typeof value === "number" ? parseDate(value) : null)
     .reduce((latest, date) => date && (!latest || date > latest) ? date : latest, null);
@@ -332,6 +342,7 @@ function renderDirectory(items) {
 function renderTimeline() {
   const list = $("#timeline-list");
   const scroll = list.scrollTop;
+  state.timelineElements.clear();
   list.setAttribute("aria-busy", String(state.loading && !state.feed));
   if (!state.feed && state.loading) {
     list.innerHTML = '<div class="list-empty">Loading...</div>';
@@ -347,6 +358,7 @@ function renderTimeline() {
     const typeTag = typeLabel ? `<span class="entry-type">${typeLabel}</span>` : "";
     return `<button class="timeline-entry" type="button" data-item="${escapeHTML(item.id)}" aria-current="${state.selectedId === item.id}"><span class="entry-title">${typeTag}${escapeHTML(itemTitle(item))}</span>${date ? `<time class="entry-time">${escapeHTML(date)}</time>` : ""}</button>`;
   }).join("");
+  state.timelineElements = new Map($$("button[data-item]", list).map((button) => [button.dataset.item, button]));
   list.scrollTop = scroll;
 }
 
@@ -438,7 +450,7 @@ function commentIndex(threads) {
     const comment = pending.pop();
     if (!comment || typeof comment !== "object" || index.has(String(comment.id))) continue;
     index.set(String(comment.id), comment);
-    if (Array.isArray(comment.replies)) pending.push(...comment.replies);
+    if (Array.isArray(comment.replies)) for (const reply of comment.replies) pending.push(reply);
   }
   return index;
 }
@@ -462,18 +474,32 @@ function renderCommentImages(comment) {
 }
 
 function renderComment(comment, context, depth = 0, parent = null, ancestors = new Set()) {
-  if (!comment || typeof comment !== "object" || ancestors.has(comment)) return "";
-  const path = new Set(ancestors);
-  path.add(comment);
-  const author = text(comment.author?.name);
-  const creator = String(comment.author?.id || "") === context.creatorId;
-  const targetId = comment.reply_to_id || comment.parent_id;
-  const target = targetId ? context.index.get(String(targetId)) : parent;
-  const targetName = text(comment.reply_to_name) || text(target?.author?.name);
-  const replyTo = depth > 0 && targetName ? `<span class="comment-reply-to">Reply to ${escapeHTML(targetName)}</span>` : "";
-  const children = Array.isArray(comment.replies) ? comment.replies.map((reply) => renderComment(reply, context, depth + 1, comment, path)).join("") : "";
-  const replies = children ? `<div class="comment-replies${depth >= 1 ? " comment-replies-flat" : ""}">${children}</div>` : "";
-  return `<div class="comment" data-comment-id="${escapeHTML(comment.id || "")}"><div class="comment-meta"><span class="comment-author${creator ? " comment-creator" : ""}">${escapeHTML(author)}</span>${commentTime(comment)}${replyTo}</div>${text(comment.text) ? `<div class="comment-text">${escapeHTML(comment.text)}</div>` : ""}${renderCommentImages(comment)}${replies}</div>`;
+  const output = [];
+  const active = new Set(ancestors);
+  const pending = [{ comment, depth, parent, close: false }];
+  while (pending.length) {
+    const frame = pending.pop();
+    const value = frame.comment;
+    if (frame.close) {
+      output.push(frame.hasReplies ? "</div></div>" : "</div>");
+      active.delete(value);
+      continue;
+    }
+    if (!value || typeof value !== "object" || active.has(value)) continue;
+    active.add(value);
+    const author = text(value.author?.name);
+    const creator = String(value.author?.id || "") === context.creatorId;
+    const targetId = value.reply_to_id || value.parent_id;
+    const target = targetId ? context.index.get(String(targetId)) : frame.parent;
+    const targetName = text(value.reply_to_name) || text(target?.author?.name);
+    const replyTo = frame.depth > 0 && targetName ? `<span class="comment-reply-to">Reply to ${escapeHTML(targetName)}</span>` : "";
+    const replies = (Array.isArray(value.replies) ? value.replies : []).filter((reply) => reply && typeof reply === "object" && !active.has(reply));
+    output.push(`<div class="comment" data-comment-id="${escapeHTML(value.id || "")}"><div class="comment-meta"><span class="comment-author${creator ? " comment-creator" : ""}">${escapeHTML(author)}</span>${commentTime(value)}${replyTo}</div>${text(value.text) ? `<div class="comment-text">${escapeHTML(value.text)}</div>` : ""}${renderCommentImages(value)}`);
+    if (replies.length) output.push(`<div class="comment-replies${frame.depth >= 1 ? " comment-replies-flat" : ""}">`);
+    pending.push({ comment: value, close: true, hasReplies: replies.length > 0 });
+    for (let index = replies.length - 1; index >= 0; index--) pending.push({ comment: replies[index], depth: frame.depth + 1, parent: value, close: false });
+  }
+  return output.join("");
 }
 
 function renderDiscussion(item) {
@@ -532,13 +558,51 @@ function validatedPublicItem(metadata, item) {
   };
 }
 
+function cachedPublicItem(digest) {
+  const item = state.itemContents.get(digest);
+  if (item !== undefined) {
+    state.itemContents.delete(digest);
+    state.itemContents.set(digest, item);
+  }
+  return item;
+}
+
+function cachePublicItem(digest, item, bytes) {
+  if (state.itemContents.has(digest)) {
+    state.itemContents.delete(digest);
+    state.itemCacheBytes -= state.itemContentSizes.get(digest) || 0;
+    state.itemContentSizes.delete(digest);
+  }
+  if (bytes > ITEM_CACHE_MAX_BYTES) return;
+  while (state.itemContents.size >= ITEM_CACHE_MAX_ITEMS || state.itemCacheBytes + bytes > ITEM_CACHE_MAX_BYTES) {
+    const oldest = state.itemContents.keys().next().value;
+    state.itemContents.delete(oldest);
+    state.itemCacheBytes -= state.itemContentSizes.get(oldest) || 0;
+    state.itemContentSizes.delete(oldest);
+  }
+  state.itemContents.set(digest, item);
+  state.itemContentSizes.set(digest, bytes);
+  state.itemCacheBytes += bytes;
+}
+
+function cancelOtherItemLoads(digest = null) {
+  for (const [key, controller] of state.itemLoadControllers) {
+    if (key === digest) continue;
+    state.itemLoadControllers.delete(key);
+    state.itemLoads.delete(key);
+    controller.abort();
+  }
+}
+
 async function loadPublicItem(metadata) {
   const reference = publicItemReference(metadata);
-  if (state.itemContents.has(reference.sha256)) return validatedPublicItem(metadata, state.itemContents.get(reference.sha256));
+  const cached = cachedPublicItem(reference.sha256);
+  if (cached !== undefined) return validatedPublicItem(metadata, cached);
   let pending = state.itemLoads.get(reference.sha256);
   if (!pending) {
+    const controller = new AbortController();
+    state.itemLoadControllers.set(reference.sha256, controller);
     pending = (async () => {
-      const controller = new AbortController();
       const timeout = setTimeout(() => controller.abort(), 15000);
       try {
         const url = new URL(reference.path, new URL("./data/feed.json", window.location.href));
@@ -550,27 +614,36 @@ async function loadPublicItem(metadata) {
         if (digest !== reference.sha256) throw new Error("Public item checksum mismatch");
         const item = JSON.parse(new TextDecoder("utf-8", { fatal: true }).decode(bytes));
         validatedPublicItem(metadata, item);
-        state.itemContents.set(reference.sha256, item);
+        if (controller.signal.aborted) throw new Error("Public item request was cancelled");
+        cachePublicItem(reference.sha256, item, bytes.byteLength);
         return item;
       } finally { clearTimeout(timeout); }
     })();
     state.itemLoads.set(reference.sha256, pending);
   }
   try { return validatedPublicItem(metadata, await pending); }
-  finally { if (state.itemLoads.get(reference.sha256) === pending) state.itemLoads.delete(reference.sha256); }
+  finally {
+    if (state.itemLoads.get(reference.sha256) === pending) {
+      state.itemLoads.delete(reference.sha256);
+      state.itemLoadControllers.delete(reference.sha256);
+    }
+  }
 }
 
 function renderReader() {
   const metadata = state.visible.find((entry) => entry.id === state.selectedId);
   const request = ++state.readerRequest;
-  if (!metadata || !("content_ref" in metadata)) { renderReaderItem(metadata); return Promise.resolve(); }
+  if (!metadata || !("content_ref" in metadata)) { cancelOtherItemLoads(); renderReaderItem(metadata); return Promise.resolve(); }
   try {
     const reference = publicItemReference(metadata);
-    if (state.itemContents.has(reference.sha256)) {
-      renderReaderItem(validatedPublicItem(metadata, state.itemContents.get(reference.sha256)));
+    cancelOtherItemLoads(reference.sha256);
+    const cached = cachedPublicItem(reference.sha256);
+    if (cached !== undefined) {
+      renderReaderItem(validatedPublicItem(metadata, cached));
       return Promise.resolve();
     }
   } catch (error) {
+    cancelOtherItemLoads();
     renderReaderItem(unavailablePublicItem(metadata));
     return Promise.resolve();
   }
@@ -611,7 +684,13 @@ function renderReaderItem(item, pending = false) {
   }, { once: true }));
 }
 
+function stopHiddenPlayer() {
+  const shell = $("#video-shell");
+  if (shell?.querySelector("iframe")) shell.innerHTML = '<button class="play-button" id="play-button" type="button">Play</button>';
+}
+
 function updateView(view) {
+  if (view !== "reader") stopHiddenPlayer();
   state.view = view;
   $("#workspace").dataset.view = view;
 }
@@ -641,8 +720,10 @@ function selectDirectory(platform, author = null) {
 
 function openItem(id) {
   if (!state.visible.some((item) => item.id === id)) return;
+  const previousId = state.selectedId;
   state.selectedId = id;
-  renderTimeline();
+  state.timelineElements.get(previousId)?.setAttribute("aria-current", "false");
+  state.timelineElements.get(id)?.setAttribute("aria-current", "true");
   renderReader();
   updateView("reader");
   $("#reader-pane").scrollTop = 0;

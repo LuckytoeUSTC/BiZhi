@@ -1,27 +1,29 @@
 {
   "repository_full_name": "LuckytoeUSTC/BiZhi",
   "required_repository_visibility": "private",
-  "publication_mode": "private_git_only",
-  "migration_status": "private_copy_verified_cleanup_pending_confirmation",
+  "publication_mode": "private_git_public_reader",
+  "migration_status": "old_project_cleanup_complete_public_reader_deployed",
   "migration_checkpoint": {
-    "local_stage_hint": "/workspace/scratch/621b1bad6f04/private-migration-stage",
-    "resume_status_path": "checkpoint/resume-status.json",
     "confirmed_batches": 62,
     "total_batches": 62,
-    "remaining_batches": [],
     "branch": "main",
     "private_copy_commit": "13ed38d934e9712eb7dd851ee0b91c7b1b1bcc87",
     "private_copy_tree": "426dbe4d61e5d00b076f5e560395745a0a062cef",
     "inventory_sha256": "3e891eb75d91107c826c52a6af643d83cc5faa5922b16021585501413ed42d61",
     "prepared_files": 456,
     "complete_private_inventory_verified": true,
-    "old_repository_cleaned": false,
-    "cleanup_confirmation_required": true,
-    "cleanup_paths": ["bizhi-project/", "bizhi/"],
-    "cleanup_expected_old_head": "ecce017f23669e9a984313dfbe5ac12d5c00ef2e",
-    "prepared_cleanup_tree": "107f6619c94fa240bb05fc24be941dc8eb22d558",
-    "cleanup_commit_created": false,
-    "private_project_work_authorized": true
+    "old_repository_cleaned": true,
+    "cleanup_confirmation_required": false,
+    "cleanup_paths": [
+      "bizhi-project/",
+      "bizhi/"
+    ],
+    "cleanup_commit_created": true,
+    "private_project_work_authorized": true,
+    "cleanup_commit": "49d1de62fdcff3d3e9ae619864bd700f17f3b086",
+    "cleanup_tree": "107f6619c94fa240bb05fc24be941dc8eb22d558",
+    "removed_project_files": 52,
+    "preserved_personal_files": 8
   },
   "project_prefix": "bizhi-project",
   "published_prefix": "bizhi",
@@ -31,8 +33,8 @@
   "sources_path": "bizhi-project/config/sources.json",
   "permissions_path": "bizhi-project/config/creator-permissions.json",
   "public_feed_path": "bizhi/data/feed.json",
-  "reader_url": null,
-  "public_feed_url": null,
+  "reader_url": "https://lucky-bizhi-reader.oddknoll4.chatgpt.site",
+  "public_feed_url": "https://lucky-bizhi-reader.oddknoll4.chatgpt.site/data/feed.json",
   "historical_migration_source": {
     "repository_full_name": "LuckytoeUSTC/luckytoeustc.github.io",
     "reader_url": "https://luckytoeustc.github.io/bizhi/",
@@ -45,5 +47,27 @@
   "video_policy": "official_embed_only",
   "schedule_policy": "manual_only",
   "repository_id": 1482265102,
-  "destination_verified_at": "2026-12-04T18:57:27Z"
+  "destination_verified_at": "2026-12-04T18:57:27Z",
+  "sites_project_id": "appgprj_6b133223e54c8191b54ce6161528544f",
+  "expected_reader_url": "https://lucky-bizhi-reader.oddknoll4.chatgpt.site",
+  "reader_deployment_status": "provider_confirmed",
+  "workflow_checkpoint_path": "bizhi-project/data/workflow/current.json",
+  "authorization_path": "bizhi-project/config/authorization.json",
+  "public_deployment_scope": "validated_dist_projection_only",
+  "deployment_path": "bizhi-project/config/deployment.json",
+  "handoff_path": "bizhi-project/docs/handoff.md",
+  "deployment_evidence": {
+    "provider": "sites",
+    "deployment_id": "appgdep_6b13359badd08191aeea5e9413b8506a",
+    "version_id": "appgprj_6b133223e54c8191b54ce6161528544f~appgver_131055ded4808191b77638550a7cba64",
+    "source_commit": "3f93020d1e19659464e78f06a13232f6dabfb520",
+    "provider_confirmed_at": "2026-12-04T21:50:28Z",
+    "prepared_feed_sha256": "15f8b29ce04e0fa10abb51a81157808814d45b6fc1cc576948b6ae73b9fb2d7a",
+    "verification_scope": "provider deployment result; live page and byte checks are separate"
+  },
+  "last_verified_source_snapshot": {
+    "head": "2df18fc9f4751fb049aea0976b5b3744905555df",
+    "tree_sha": "c2641de424966dbd6adaa54b5477d4896a9516e1",
+    "freshness_rule": "Resolve and verify the current remote head/tree at the start of each continuation."
+  }
 }

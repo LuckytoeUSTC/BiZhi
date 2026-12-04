@@ -609,6 +609,8 @@ def merge_item(existing, raw, observed_at, *, allow_author_correction=False):
             continue
         complete_before = item["status"][component] == "ready"
         incoming_status = supplied_status.get(component, "ready")
+        if stale and component_has_data(item, component):
+            continue
         if complete_before and (incoming_status != "ready" or stale):
             continue
         item[component] = value
@@ -668,6 +670,8 @@ def merge_item(existing, raw, observed_at, *, allow_author_correction=False):
         item["status"]["video"] = "not_applicable"
     for component, value in supplied_status.items():
         if component in accepted or component == "metadata":
+            continue
+        if stale and component in {"body", "images"} and component_has_data(item, component):
             continue
         if value == "ready" and not component_has_data(item, component):
             raise ValidationError(f"Ready status has no matching content: {component}")
@@ -748,10 +752,24 @@ def ingest_document(state, document, now=None, sources=None):
     previous_discoveries = discovered_ids_for_run(state, previous_run) if previous_run else []
     new_discoveries = []
     counts = {"new": 0, "edited": 0, "supplement": 0, "unchanged": 0}
+    identity_index = {}
+
+    def index_item(key, item, *, remove=False):
+        for token in {key, *item.get("aliases", [])}:
+            if remove:
+                owners = identity_index[token]
+                owners.discard(key)
+                if not owners:
+                    del identity_index[token]
+            else:
+                identity_index.setdefault(token, set()).add(key)
+
+    for key, item in result["items"].items():
+        index_item(key, item)
     for raw in document["items"]:
         identity, _, _, _, _, aliases = canonical_identity(raw)
         candidates = set([identity] + aliases)
-        matches = [key for key, value in result["items"].items() if key in candidates or candidates.intersection(value.get("aliases", []))]
+        matches = list(set().union(*(identity_index.get(token, ()) for token in candidates)))
         if len(matches) > 1:
             raise ValidationError("Ambiguous duplicate identities; reconcile the conflicting aliases first")
         existing = result["items"].get(matches[0]) if matches else None
@@ -765,9 +783,12 @@ def ingest_document(state, document, now=None, sources=None):
                                   allow_author_correction=run_input.get("purpose") == "supplement" and not review_only)
         if sources is not None:
             apply_item_policy(item, sources)
+        if matches:
+            index_item(matches[0], existing, remove=True)
         if matches and matches[0] != item["id"]:
             del result["items"][matches[0]]
         result["items"][item["id"]] = item
+        index_item(item["id"], item)
         if existing is None:
             new_discoveries.append(item["id"])
         counts[change] += 1
@@ -832,6 +853,53 @@ def validate_state(state):
             raise ValidationError("Run falsely claims complete coverage")
 
 
+def _public_runtime_runs(runs):
+    """Project only the evidence needed for freshness and persistent Clean."""
+    groups, latest_check = {}, None
+    for run in runs:
+        activity = run.get("activity", "source_collection")
+        if activity == "ai_review":
+            continue
+        successful = run.get("status") in {"complete", "partial"}
+        if successful and (latest_check is None or
+                           (time_value(run["finished_at"]), run["id"]) >
+                           (time_value(latest_check["finished_at"]), latest_check["id"])):
+            latest_check = run
+        if activity != "source_collection" or run_purpose(run) != "discovery":
+            continue
+        identity = run_collection_id(run)
+        started = run.get("started_at") or run["finished_at"]
+        group = groups.setdefault(identity, {"started_at": started, "successful": None})
+        if time_value(started) < time_value(group["started_at"]):
+            group["started_at"] = started
+        previous = group["successful"]
+        if successful and (previous is None or
+                           (time_value(run["finished_at"]), run["id"]) >
+                           (time_value(previous["finished_at"]), previous["id"])):
+            group["successful"] = run
+    successful_groups = [(identity, group) for identity, group in groups.items()
+                         if group["successful"] is not None]
+    selected = {}
+    if successful_groups:
+        _, group = max(successful_groups,
+                       key=lambda entry: (time_value(entry[1]["started_at"]), entry[0]))
+        selected[group["successful"]["id"]] = group["successful"]
+    if latest_check is not None:
+        selected[latest_check["id"]] = latest_check
+    projected = []
+    for run in selected.values():
+        purpose, identity = run_purpose(run), run_collection_id(run)
+        started = run.get("started_at") or run["finished_at"]
+        if purpose == "discovery" and identity in groups:
+            started = groups[identity]["started_at"]
+        projected.append({"id": run["id"], "source_id": run.get("source_id", "manual"),
+                          "activity": run.get("activity", "source_collection"),
+                          "purpose": purpose, "collection_id": identity,
+                          "started_at": started, "finished_at": run["finished_at"],
+                          "status": run["status"]})
+    return projected
+
+
 def public_feed(state, sources):
     validate_state(state)
     items = []
@@ -851,8 +919,17 @@ def public_feed(state, sources):
         validate_item(exported, public=True)
         items.append(exported)
     items.sort(key=lambda item: time_value(item["published_at"] or item["first_seen_at"]), reverse=True)
-    runs = [{key: deepcopy(value) for key, value in run.items() if key != "input_digest"} for run in state["runs"]]
-    return {"schema_version": SCHEMA_VERSION, "updated_at": state["updated_at"], "items": items, "runs": runs, "sources": deepcopy(sources), "tide": tide_view(state, sources), "authors": author_directory(state, sources)}
+    public_sources = []
+    for source in sources:
+        projected = {key: deepcopy(source[key]) for key in ("id", "enabled", "platform")
+                     if key in source}
+        if source.get("author"):
+            projected["author"] = {key: deepcopy(source["author"][key])
+                                   for key in ("id", "name", "url") if key in source["author"]}
+        public_sources.append(projected)
+    return {"schema_version": SCHEMA_VERSION, "updated_at": state["updated_at"], "items": items,
+            "runs": _public_runtime_runs(state["runs"]), "sources": public_sources,
+            "tide": tide_view(state, sources), "authors": author_directory(state, sources)}
 
 
 def walk_comments(threads):

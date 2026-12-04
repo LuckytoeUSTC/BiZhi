@@ -80,7 +80,7 @@ test("only selected items load and stale responses cannot replace a later select
   const releases = new Map();
   const view = reader((url, options) => {
     requests.push([String(url), options.cache]);
-    return new Promise((resolve) => releases.set(String(url), resolve));
+    return requests.length > 2 ? Promise.resolve(response(first.raw)) : new Promise((resolve) => releases.set(String(url), resolve));
   });
   view.state.visible = [first.metadata, second.metadata, neverSelected.metadata];
   view.state.selectedId = "first";
@@ -100,7 +100,7 @@ test("only selected items load and stale responses cannot replace a later select
   view.state.selectedId = "first";
   await view.renderReader();
   assert.match(view.content.innerHTML, /Body first/);
-  assert.equal(requests.length, 2, "Revisiting a verified item reuses its immutable content.");
+  assert.equal(requests.length, 3, "A cancelled obsolete selection is fetched again when selected.");
   assert.equal(view.content.attributes.get("aria-busy"), "false");
 });
 

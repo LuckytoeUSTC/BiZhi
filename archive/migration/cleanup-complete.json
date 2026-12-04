@@ -1,0 +1,12 @@
+{
+  "status": "cleanup_complete",
+  "repository": "LuckytoeUSTC/luckytoeustc.github.io",
+  "branch": "main",
+  "parent": "ecce017f23669e9a984313dfbe5ac12d5c00ef2e",
+  "commit": "49d1de62fdcff3d3e9ae619864bd700f17f3b086",
+  "tree": "107f6619c94fa240bb05fc24be941dc8eb22d558",
+  "deleted_project_files": 52,
+  "preserved_personal_files": 8,
+  "history_rewritten": false,
+  "private_copy_commit": "2df18fc9f4751fb049aea0976b5b3744905555df"
+}

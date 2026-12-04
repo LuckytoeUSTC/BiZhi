@@ -201,6 +201,64 @@ class IncrementalTests(unittest.TestCase):
         state, _ = put(state, answer(), T2)
         self.assertEqual(state["items"]["zhihu:answer:22"]["title"], "A corrected title")
 
+    def test_stale_body_and_images_cannot_replace_newer_partial_capture(self):
+        current = allowed(answer(), "Newer partial capture with retained material.")
+        current["images"] = [{"url": "https://example.org/current.png"}]
+        current["status"].update(body="partial", images="partial")
+        state, _ = put(new_state(), current, T3)
+        before = deepcopy(state["items"]["zhihu:answer:22"])
+        for incoming_status in ("partial", "ready"):
+            with self.subTest(status=incoming_status):
+                older = allowed(answer(), "An older truncated preview.")
+                older["images"] = [{"url": "https://example.org/old.png"}]
+                older["status"].update(body=incoming_status, images=incoming_status)
+                replay, _ = put(state, older, T2)
+                item = replay["items"]["zhihu:answer:22"]
+                self.assertEqual(item["body"], before["body"])
+                self.assertEqual(item["images"], before["images"])
+                self.assertEqual(item["status"]["body"], "partial")
+                self.assertEqual(item["status"]["images"], "partial")
+                self.assertEqual(item["version"], before["version"])
+
+    def test_stale_status_only_patch_cannot_promote_partial_original(self):
+        current = allowed(answer(), "Retained partial body.")
+        current["status"]["body"] = "partial"
+        state, _ = put(new_state(), current, T3)
+        older = {**answer(), "status": {"body": "ready"}}
+        replay, _ = put(state, older, T2)
+        self.assertEqual(replay["items"]["zhihu:answer:22"]["status"]["body"], "partial")
+
+    def test_alias_index_tracks_rekey_and_new_aliases_within_one_batch(self):
+        first = {"platform": "bilibili", "kind": "text_post", "source_id": "1000",
+                 "url": "https://t.bilibili.com/1000", "title": "First observation",
+                 "author": {"id": "123", "name": "Author"},
+                 "aliases": ["bilibili:dynamic:999"]}
+        second = {**first, "source_id": "1001", "url": "https://t.bilibili.com/1001",
+                  "title": "Alias observation"}
+        third = {**first, "aliases": [], "title": "Revisit old identity"}
+        document = {"run": {"id": "aliases", "finished_at": T2},
+                    "items": [first, second, third]}
+        state, counts = ingest_document(new_state(), document, now=T2)
+        self.assertEqual(set(state["items"]), {"bilibili:dynamic:1000"})
+        self.assertEqual(counts["new"], 1)
+        self.assertEqual(state["items"]["bilibili:dynamic:1000"]["title"], third["title"])
+        self.assertIn("bilibili:dynamic:1001", state["items"]["bilibili:dynamic:1000"]["aliases"])
+
+    def test_ambiguous_saved_aliases_remain_rejected_without_mutation(self):
+        first = {"platform": "bilibili", "kind": "text_post", "source_id": "1000",
+                 "url": "https://t.bilibili.com/1000", "title": "First",
+                 "author": {"id": "123", "name": "Author"}}
+        second = {**first, "source_id": "1001", "url": "https://t.bilibili.com/1001"}
+        state, _ = ingest_document(new_state(), {"run": {"finished_at": T1},
+                                                "items": [first, second]}, now=T1)
+        for item in state["items"].values():
+            item["aliases"].append("bilibili:dynamic:999")
+        before = deepcopy(state)
+        ambiguous = {**first, "source_id": "999", "url": "https://t.bilibili.com/999"}
+        with self.assertRaisesRegex(ValidationError, "Ambiguous duplicate"):
+            ingest_document(state, {"run": {"finished_at": T2}, "items": [ambiguous]}, now=T2)
+        self.assertEqual(state, before)
+
     def test_complete_coverage_is_explicit_not_inferred_from_item_count(self):
         document = batch(answer())
         document["run"]["status"] = "complete"

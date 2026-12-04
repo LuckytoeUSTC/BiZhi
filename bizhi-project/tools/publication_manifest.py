@@ -16,7 +16,7 @@ if str(PROJECT_ROOT) not in sys.path:
 
 from bizhiproof.layout import ROOT_FILES, SOURCE_DIRS, output_directory
 from bizhiproof.public_bundle import public_item_paths
-from bizhiproof.storage import state_item_paths
+from bizhiproof.storage import StateLock, state_item_paths
 
 
 SOURCE_SUFFIXES = {".py", ".js", ".css", ".html", ".json", ".md"}
@@ -75,7 +75,8 @@ def _walk_files(root, directory, excluded=()):
     if not directory.exists():
         return
     for path in sorted(directory.iterdir()):
-        if path.name == "__pycache__" or path in excluded:
+        if (path.name == "__pycache__" or path.name.startswith(".")
+                or path.name.endswith((".tmp", ".lock")) or path in excluded):
             continue
         _without_symlinks(root, path)
         if path.is_dir():
@@ -115,9 +116,33 @@ def _paths(root, receipt_only, destination):
         yield path, PUBLIC_PREFIX + path.relative_to(destination).as_posix(), PUBLIC_SUFFIXES
 
 
+def _generation(root, destination):
+    result = {}
+    for name, path in (("state", root / "data/state.json"),
+                       ("feed", destination / "data/feed.json")):
+        if path.exists():
+            raw = _read_file(root, path, SOURCE_SUFFIXES)
+            info = path.stat()
+            result[name] = (git_blob_sha(raw), info.st_dev, info.st_ino)
+        else:
+            result[name] = None
+    if destination.exists():
+        _without_symlinks(root, destination)
+        info = destination.stat()
+        result["output"] = (info.st_dev, info.st_ino)
+    return result
+
+
 def _collect(root, receipt_only=False, output="dist", inline=False):
     root = Path(root).resolve()
+    with StateLock(root):
+        return _collect_locked(root, receipt_only, output, inline)
+
+
+def _collect_locked(root, receipt_only=False, output="dist", inline=False):
+    root = Path(root).resolve()
     destination = output_directory(root, output)
+    generation = _generation(root, destination)
     entries = []
     feed_sha256 = None
     for path, target, allowed in _paths(root, receipt_only, destination):
@@ -138,6 +163,14 @@ def _collect(root, receipt_only=False, output="dist", inline=False):
     feed_path = destination / "data/feed.json"
     if receipt_only and feed_path.exists():
         feed_sha256 = hashlib.sha256(_read_file(root, feed_path, PUBLIC_SUFFIXES)).hexdigest()
+    if generation != _generation(root, destination):
+        raise ValueError("Publication generation changed during collection; retry from a fresh snapshot")
+    by_path = {entry["path"]: entry for entry in entries}
+    for name, target in (("state", PROJECT_PREFIX + "data/state.json"),
+                         ("feed", PUBLIC_PREFIX + "data/feed.json")):
+        if target in by_path and (generation[name] is None
+                                  or by_path[target]["sha"] != generation[name][0]):
+            raise ValueError("Publication index changed while reading its item closure")
     summary = {
         "files": len(entries),
         "bytes": sum(entry["bytes"] for entry in entries),
@@ -239,6 +272,17 @@ def prepare_plan(root, base_tree, receipt_only=False, output="dist", delete_path
 
 def read_content(root, target, expect_sha, receipt_only=False, output="dist", offset=0, limit=None):
     root = Path(root).resolve()
+    with StateLock(root):
+        destination = output_directory(root, output)
+        generation = _generation(root, destination)
+        result = _read_content_locked(root, target, expect_sha, receipt_only, output, offset, limit)
+        if generation != _generation(root, destination):
+            raise ValueError("Publication generation changed during content read; replan before uploading")
+        return result
+
+
+def _read_content_locked(root, target, expect_sha, receipt_only=False, output="dist", offset=0, limit=None):
+    root = Path(root).resolve()
     destination = output_directory(root, output)
     _repo_path(target)
     if receipt_only and target != PROJECT_PREFIX + "data/state.json":
@@ -248,7 +292,9 @@ def read_content(root, target, expect_sha, receipt_only=False, output="dist", of
         parts = relative.split("/")
         if relative in ROOT_FILES:
             allowed = None
-        elif parts[0] in SOURCE_DIRS and len(parts) > 1 and "__pycache__" not in parts:
+        elif (parts[0] in SOURCE_DIRS and len(parts) > 1 and "__pycache__" not in parts
+              and not any(part.startswith(".") for part in parts)
+              and not parts[-1].endswith((".tmp", ".lock"))):
             allowed = SOURCE_SUFFIXES
         else:
             raise ValueError(f"Path is outside the source publication allowlist: {target}")
@@ -260,6 +306,9 @@ def read_content(root, target, expect_sha, receipt_only=False, output="dist", of
                 raise ValueError(f"Unreferenced canonical item shard: {target}")
     elif target.startswith(PUBLIC_PREFIX):
         relative = target[len(PUBLIC_PREFIX):]
+        if (any(part.startswith(".") for part in relative.split("/"))
+                or relative.endswith((".tmp", ".lock"))):
+            raise ValueError("Runtime artifacts are outside the public allowlist")
         path = destination / relative
         if relative.split("/")[:2] == ["data", "items"]:
             _without_symlinks(root, destination / "data/feed.json")

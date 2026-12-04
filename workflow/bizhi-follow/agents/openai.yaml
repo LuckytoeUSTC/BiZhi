@@ -1,8 +1,8 @@
 interface:
   display_name: BiZhi Follow
-  short_description: Use feed, status, seek, and launch for your reader
-  default_prompt: Use $bizhi-follow feed to check updates and refresh my reader; report
-    progress in Chinese.
+  short_description: Resume saved work and update your public reader
+  default_prompt: Use $bizhi-follow resume to continue the saved project action and
+    report concise progress in Chinese.
   icon_small: assets/icon.svg
   icon_large: assets/icon.svg
 policy:

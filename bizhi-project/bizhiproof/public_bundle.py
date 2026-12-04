@@ -11,6 +11,7 @@ import re
 import tempfile
 
 from .safety import ValidationError
+from .state_shards import _fsync_directory
 
 
 PUBLIC_BUNDLE_FORMAT = "bizhi-public-bundle-v1"
@@ -20,7 +21,8 @@ ITEM_PATH = re.compile(r"items/([0-9a-f]{64})\.json\Z")
 
 
 def _json_bytes(value):
-    return (json.dumps(value, ensure_ascii=True, sort_keys=True, separators=(",", ":")) + "\n").encode("ascii")
+    return (json.dumps(value, ensure_ascii=True, sort_keys=True, separators=(",", ":"),
+                       allow_nan=False) + "\n").encode("ascii")
 
 
 def _read_json(path):
@@ -55,7 +57,7 @@ def _metadata(item):
 
 
 def _payload(item):
-    return {key: deepcopy(value) for key, value in item.items() if key not in INDEX_FIELDS}
+    return {key: value for key, value in item.items() if key not in INDEX_FIELDS}
 
 
 def write_public_bundle(output, full_feed):
@@ -69,11 +71,12 @@ def write_public_bundle(output, full_feed):
     item_directory = data / "items"
     if data.is_symlink() or item_directory.is_symlink():
         raise ValidationError("Public bundle directories cannot be symlinks")
-    index = deepcopy(full_feed)
+    index = {key: deepcopy(value) for key, value in full_feed.items() if key != "items"}
     index["storage_format"] = PUBLIC_BUNDLE_FORMAT
     index["items"] = []
     seen = set()
     paths = []
+    item_directory.mkdir(parents=True, exist_ok=True)
     for item in full_feed["items"]:
         if not isinstance(item, dict) or not isinstance(item.get("id"), str) or not item["id"] or item["id"] in seen or "content_ref" in item:
             raise ValidationError("Public bundle requires unique full item IDs")
@@ -91,7 +94,11 @@ def write_public_bundle(output, full_feed):
         index["items"].append(metadata)
     raw_index = _json_bytes(index)
     feed_path = data / "feed.json"
+    # Persist shard names and their directory before publishing references.
+    _fsync_directory(item_directory)
+    _fsync_directory(data)
     _atomic_bytes(feed_path, raw_index)
+    _fsync_directory(data)
     return {
         "feed": str(feed_path),
         "feed_sha256": hashlib.sha256(raw_index).hexdigest(),
@@ -113,7 +120,8 @@ def _expand_public_bundle(feed_path):
         raise ValidationError("Unknown public bundle format")
     if feed_path.is_symlink() or feed_path.parent.is_symlink() or (feed_path.parent / "items").is_symlink():
         raise ValidationError("Public bundle paths cannot be symlinks")
-    full_feed = {key: deepcopy(value) for key, value in index.items() if key != "storage_format"}
+    full_feed = {key: deepcopy(value) for key, value in index.items()
+                 if key not in {"storage_format", "items"}}
     full_feed["items"] = []
     paths = []
     seen = set()

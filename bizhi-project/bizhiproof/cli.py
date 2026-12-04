@@ -184,6 +184,12 @@ def make_plan(state, sources, *, days=10, now=None, mode="feed", item_ids=None):
 
 
 def build_site(root, output="dist"):
+    """Keep build input/output stable against cooperating manifest/state writers."""
+    with StateLock(root):
+        return _build_site(root, output)
+
+
+def _build_site(root, output="dist"):
     from .public_bundle import write_public_bundle
 
     destination = output_directory(root, output)
@@ -282,11 +288,18 @@ def parser():
     init.add_argument("--legacy-manifest", type=Path)
     status = commands.add_parser("status", help="Show component completeness and source coverage")
     status.add_argument("--json", action="store_true")
+    status.add_argument("--compact", action="store_true", help="Print bounded counts and source summaries")
+    status.add_argument("--limit", type=int, default=5)
     plan = commands.add_parser("plan", help="Plan the next manual collection pass")
     plan.add_argument("--json", action="store_true")
     plan.add_argument("--days", type=int, default=10)
     plan.add_argument("--mode", choices=("feed", "seek"), default="feed")
     plan.add_argument("--item-id", action="append", default=[], help="Select an indexed item for seek; may be repeated")
+    plan.add_argument("--compact", action="store_true", help="Print one bounded queue page, without historical deliveries")
+    plan.add_argument("--limit", type=int, default=5)
+    plan.add_argument("--section", choices=("sources", "targets", "pending", "discussion_refresh"))
+    plan.add_argument("--cursor", help="Resume a page from the same exact plan; rejects changed state")
+    plan.add_argument("--now", help="Fix the plan window for reproducible inspection")
     ingest = commands.add_parser("ingest", help="Merge an authorized JSON observation batch")
     ingest.add_argument("input", type=Path)
     ingest.add_argument("--run-id")
@@ -338,8 +351,19 @@ def main(argv=None):
             response = {"applied": state != before, "items": len(state["items"]), "collection_created": False}
         else:
             state, sources = read_state(root), read_sources(root)
-            response = status_report(state, sources) if args.command == "status" else make_plan(state, sources, days=args.days, mode=args.mode, item_ids=args.item_id)
-        print(json.dumps(response, ensure_ascii=True, indent=2))
+            from .compact import compact_plan, compact_status, cursor_time
+            if args.command == "status":
+                response = status_report(state, sources)
+                if args.compact:
+                    response = compact_status(response, limit=args.limit)
+            else:
+                if args.cursor and not args.compact:
+                    raise ValidationError("Plan cursors require --compact")
+                response = make_plan(state, sources, days=args.days, mode=args.mode, item_ids=args.item_id,
+                                     now=cursor_time(args.cursor) or args.now)
+                if args.compact:
+                    response = compact_plan(response, limit=args.limit, section=args.section, cursor=args.cursor)
+        print(json.dumps(response, ensure_ascii=True, indent=None if getattr(args, "compact", False) else 2))
         return 0
     except (ValidationError, OSError, KeyError, TypeError) as exc:
         print(f"error: {exc}", file=sys.stderr)

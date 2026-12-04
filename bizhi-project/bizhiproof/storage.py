@@ -14,7 +14,8 @@ except ImportError:
 
 from .safety import ValidationError
 from .state_shards import (is_logical_state, is_state_path, load_state,
-                           state_file_closure, state_item_paths, write_state)
+                           state_file_closure, state_item_paths, write_state,
+                           _fsync_directory)
 
 
 def load_json(path):
@@ -37,11 +38,13 @@ def atomic_json(path, value):
     try:
         with tempfile.NamedTemporaryFile(mode="w", encoding="ascii", dir=path.parent, prefix=f".{path.name}.", delete=False) as handle:
             name = handle.name
-            json.dump(value, handle, ensure_ascii=True, sort_keys=True, indent=2)
+            json.dump(value, handle, ensure_ascii=True, sort_keys=True, indent=2,
+                      allow_nan=False)
             handle.write("\n")
             handle.flush()
             os.fsync(handle.fileno())
         os.replace(name, path)
+        _fsync_directory(path.parent)
     finally:
         if name and os.path.exists(name):
             os.unlink(name)

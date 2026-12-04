@@ -1,72 +1,62 @@
 {
-  "active_pages_url": null,
-  "active_reader_url": null,
-  "bytes": 34951,
-  "created_at": "2026-12-04T19:10:18.713939+00:00",
-  "file_count": 7,
+  "skill_name": "bizhi-follow",
+  "snapshot_kind": "current_installed_skill",
+  "skill_commit": "165cc17d9535c3da64d3fc5edce614547f974401",
+  "remote_readback_verified": true,
+  "private_source_base_head": "2df18fc9f4751fb049aea0976b5b3744905555df",
+  "private_source_base_tree": "c2641de424966dbd6adaa54b5477d4896a9516e1",
+  "target_prefix": "workflow/bizhi-follow",
   "files": [
     {
-      "bytes": 9260,
-      "mode": "100644",
       "path": "SKILL.md",
-      "sha": "12bd23712d95664113c9b5117bb59ad4808830a3",
-      "sha256": "c014280a47e8ac51c4a4f053f3ef72effa34b7644b14080e4a61f412905ebb5c",
-      "type": "blob"
+      "repository_path": "workflow/bizhi-follow/SKILL.md",
+      "bytes": 6740,
+      "git_blob_sha": "2fb61d30746ec5a77ee10c74823f5778fd5d9f75",
+      "sha256": "bac93ff4d436216c5bd74ba78e097a3c4985dd0f4a0145c9f4c046f24bd0d7f1"
     },
     {
-      "bytes": 379,
-      "mode": "100644",
       "path": "agents/openai.yaml",
-      "sha": "248ffb88850145c2913071e4f123fdb4fc264257",
-      "sha256": "a18a686d9e4c1b89b9f1264bd81e8b675f9b4c0ebd22518cca41ee09fc015ca6",
-      "type": "blob"
+      "repository_path": "workflow/bizhi-follow/agents/openai.yaml",
+      "bytes": 387,
+      "git_blob_sha": "7477725e78cc3481348e7f5021212cd07cd89917",
+      "sha256": "4415b2366f9b719468a16ca582a5524521f993f227cb88551b832a59b50e3646"
     },
     {
-      "bytes": 2922,
-      "mode": "100644",
-      "path": "assets/icon.svg",
-      "sha": "f387e96b74b4a2a407760075db8859a99fdf91f1",
-      "sha256": "fbb6c7314886573cd56c3f86884a65afe3b5f4ce4bf1ee6baeeeb1fa50aea7a4",
-      "type": "blob"
-    },
-    {
-      "bytes": 4769,
-      "mode": "100644",
-      "path": "references/collection.md",
-      "sha": "84a5d0579f223e3c38c7959665f876fbf4862405",
-      "sha256": "79c9d41e714b1e6ed3720a279e17102c90611991d85f9a8691ba7d7cc38b4354",
-      "type": "blob"
-    },
-    {
-      "bytes": 8745,
-      "mode": "100644",
-      "path": "references/github-publishing.md",
-      "sha": "dcf92f21925c9f3e5e78cc7aa219971b2f095681",
-      "sha256": "df692e0db948f1f2020acb8ce648fc771251d9450548a6233b0ac4b5884c7333",
-      "type": "blob"
-    },
-    {
-      "bytes": 2160,
-      "mode": "100644",
       "path": "references/project.json",
-      "sha": "65471175003715f1003ad3721ee065c8606967fa",
-      "sha256": "b2099606942914128bda69e7d51b4a10db4d890a49eb98a68abbf85f25217fb0",
-      "type": "blob"
+      "repository_path": "workflow/bizhi-follow/references/project.json",
+      "bytes": 3484,
+      "git_blob_sha": "566a48427f3705b8e776d6d73c156666b452c637",
+      "sha256": "cc8cf7459e340d103fdf95e888004d34f0839c4ee2ecc2fccab6323ea899160e"
     },
     {
-      "bytes": 6716,
-      "mode": "100644",
+      "path": "references/collection.md",
+      "repository_path": "workflow/bizhi-follow/references/collection.md",
+      "bytes": 5126,
+      "git_blob_sha": "f16b1fe1ef5f5ee00cfaee40005bf8c3900107d0",
+      "sha256": "5fd32d1e67e813d132a5194347d275c2ddb0a4cf59141c47c3980891e4122679"
+    },
+    {
+      "path": "references/github-publishing.md",
+      "repository_path": "workflow/bizhi-follow/references/github-publishing.md",
+      "bytes": 5638,
+      "git_blob_sha": "2ab2f3c1f359ca09e8922f3f1e01070e66bf9ead",
+      "sha256": "77dc0bdbd3b160a915ace76089264d4ce97b70c52a6a6d35608b3485ab616749"
+    },
+    {
       "path": "scripts/run_workflow.py",
-      "sha": "3da0f17bb74beda6cf90d3eabb10a4ccd6b3e73a",
-      "sha256": "9bbd1b3ea89734738c20fcc70d73ee16d56271e2d481a5095693c5e60da72ff1",
-      "type": "blob"
+      "repository_path": "workflow/bizhi-follow/scripts/run_workflow.py",
+      "bytes": 8688,
+      "git_blob_sha": "f3ed1ff1be7b9753090d94503232f8e721db7147",
+      "sha256": "b2ebb7500648258a36b60a1251f60edfbed27289a3e22748f8f3389fa9bce4dc"
+    },
+    {
+      "path": "assets/icon.svg",
+      "repository_path": "workflow/bizhi-follow/assets/icon.svg",
+      "bytes": 2094,
+      "git_blob_sha": "f0ec0fb4fb305880342dc69ee33cec099fb4dd24",
+      "sha256": "d80a4c3e0fd2efa7af88433a53b25a92c78a644175c6669dd78fee50fb53acf6"
     }
   ],
-  "format": "bizhiproof-workflow-skill-snapshot-v1",
-  "historical_snapshot_unchanged": true,
-  "migration_status": "private_copy_verified_cleanup_pending_confirmation",
-  "repository_path": "workflow/bizhi-follow",
-  "skill": "bizhi-follow",
-  "stored_commit": "c96f31217c083affa2a046d43baeb1bb864e9ed2",
-  "verification": "Exact seven-file installed skill matches freshly fetched origin/master after successful save and reconciliation wait."
+  "total_files": 7,
+  "total_bytes": 32157
 }

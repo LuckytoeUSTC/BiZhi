@@ -45,6 +45,26 @@ class AtomicPersistenceTests(unittest.TestCase):
             self.assertEqual(target.read_bytes(), before)
             self.assertEqual(list(Path(directory).iterdir()), [target])
 
+    def test_nonfinite_json_is_rejected_without_replacing_existing_file(self):
+        with tempfile.TemporaryDirectory() as directory:
+            target = Path(directory) / "config.json"
+            atomic_json(target, {"limit": 10})
+            before = target.read_bytes()
+            for value in (float("nan"), float("inf"), float("-inf")):
+                with self.subTest(value=value), self.assertRaises(ValueError):
+                    atomic_json(target, {"limit": value})
+                self.assertEqual(target.read_bytes(), before)
+                self.assertEqual(list(Path(directory).iterdir()), [target])
+
+    def test_directory_flush_failure_does_not_report_success(self):
+        with tempfile.TemporaryDirectory() as directory:
+            target = Path(directory) / "config.json"
+            atomic_json(target, {"version": 1})
+            with patch.object(storage, "_fsync_directory", side_effect=OSError("directory flush failed")):
+                with self.assertRaisesRegex(OSError, "directory flush failed"):
+                    atomic_json(target, {"version": 2})
+            self.assertEqual(load_json(target), {"version": 2})
+
     def test_unavailable_lock_backend_fails_closed_but_reads_remain_available(self):
         with tempfile.TemporaryDirectory() as directory:
             root = Path(directory)
