@@ -1,0 +1,3282 @@
+{
+  "files": [
+    {
+      "bytes": 95,
+      "mode": "100644",
+      "path": "bizhi-project/.gitignore",
+      "sha": "7ca0bc26d41a90f8cb682aa59e454df125f2cb4a",
+      "sha256": "01b198952892cef6c1325688fb969e07c68d275f8592035d908e29a70e5e6fef",
+      "type": "blob"
+    },
+    {
+      "bytes": 18471,
+      "mode": "100644",
+      "path": "bizhi-project/AGENTS.md",
+      "sha": "ecd95dfe95256a9eedb76846ef375b3da1e4f0d6",
+      "sha256": "da8879d81b922cc7a772323d2ae1b5f8c7c438abe105251234827d4b806669dd",
+      "type": "blob"
+    },
+    {
+      "bytes": 14539,
+      "mode": "100644",
+      "path": "bizhi-project/README.md",
+      "sha": "9315b7893d9df0c78ab835489f1d66851eb34dd5",
+      "sha256": "bd40f5a002227a459525dab53d4f43a7f3aef1b52aebdcbfb9f3e415dbd57470",
+      "type": "blob"
+    },
+    {
+      "bytes": 84,
+      "mode": "100644",
+      "path": "bizhi-project/bizhiproof/__init__.py",
+      "sha": "1224639c82dd5dfdc27313bea84671605b129dc1",
+      "sha256": "891d2ebcfc953c93287275804613710655e7c0af1e7b84f0e1b4fb13fa72e327",
+      "type": "blob"
+    },
+    {
+      "bytes": 76,
+      "mode": "100644",
+      "path": "bizhi-project/bizhiproof/__main__.py",
+      "sha": "4a17ab8f3d21489aff0a2ee5998e71556ff6f879",
+      "sha256": "e3f817c199affafd701bbd1a5ff1388c61d40d32db02d7ef259239f91f88d8a1",
+      "type": "blob"
+    },
+    {
+      "bytes": 21072,
+      "mode": "100644",
+      "path": "bizhi-project/bizhiproof/cli.py",
+      "sha": "d333631cd5936b94388ae83e33c0d16c030bf8cf",
+      "sha256": "6dcb6ea034a07409f2ea181ae16aeec2a721ba7ff30d559377600c9a2ba0e8bb",
+      "type": "blob"
+    },
+    {
+      "bytes": 8385,
+      "mode": "100644",
+      "path": "bizhi-project/bizhiproof/collections.py",
+      "sha": "ae69d0c9b9d717ce613e8c4cccf54c4696dabdae",
+      "sha256": "e3d57ca9a6e8560ead876dbeeca3821a3c6f60f4f0c8ddd0f94a5b33de118b78",
+      "type": "blob"
+    },
+    {
+      "bytes": 1193,
+      "mode": "100644",
+      "path": "bizhi-project/bizhiproof/layout.py",
+      "sha": "f0ae27cf784e79ab4fd51ec5fb10f582302eb2e0",
+      "sha256": "c903c164cf0e6026a65e1cc34d216246ecc7bde02487562770ee31a5571b62bc",
+      "type": "blob"
+    },
+    {
+      "bytes": 51781,
+      "mode": "100644",
+      "path": "bizhi-project/bizhiproof/model.py",
+      "sha": "cd94d30c7bde00474df87f28d4b49c6b86c70f45",
+      "sha256": "423118c62aa1e6228c97b476f3c6d0469448afc8d7ab1896cb3320520be6b18f",
+      "type": "blob"
+    },
+    {
+      "bytes": 5533,
+      "mode": "100644",
+      "path": "bizhi-project/bizhiproof/policies.py",
+      "sha": "f725810679edf76c17f25a58e69f9e2c69d084b6",
+      "sha256": "085500e3db5eed4501cdd0fbb4a6de2755c1fcb61241cfae8be3741d166b4cea",
+      "type": "blob"
+    },
+    {
+      "bytes": 6373,
+      "mode": "100644",
+      "path": "bizhi-project/bizhiproof/public_bundle.py",
+      "sha": "3612e67c61c0bde4f6206ea04f60ad49ce02e497",
+      "sha256": "70315b15e3e9a72ca25b3d2adbf65ccd2ac0c4cd79283c8ce26c01e50e8515cf",
+      "type": "blob"
+    },
+    {
+      "bytes": 7125,
+      "mode": "100644",
+      "path": "bizhi-project/bizhiproof/safety.py",
+      "sha": "747f0e438e8b0d3af3bdcbdede5a862166b7d62a",
+      "sha256": "d9b0195c823b15c474f602bdd52ae4b552f9e538f82fee3bbbf7b18bb868a1f0",
+      "type": "blob"
+    },
+    {
+      "bytes": 13188,
+      "mode": "100644",
+      "path": "bizhi-project/bizhiproof/state_shards.py",
+      "sha": "3e6120e9b0d44940c8b2fd90bf38eb140e62e944",
+      "sha256": "19cd6493c067c811b75c00d1bac46eef473d90e00c719682eba95363c93d8610",
+      "type": "blob"
+    },
+    {
+      "bytes": 2980,
+      "mode": "100644",
+      "path": "bizhi-project/bizhiproof/storage.py",
+      "sha": "ffc3d205bc925f8e9d9761a5fe5ad34ff7b1da90",
+      "sha256": "9887e5b2b1292812df54df85b50d0bb7ab9c9deff957e4816aa52cdcb2f7534e",
+      "type": "blob"
+    },
+    {
+      "bytes": 12746,
+      "mode": "100644",
+      "path": "bizhi-project/browser-adapters/README.md",
+      "sha": "72350be129b36b938b17ef89db39f3620d31506c",
+      "sha256": "346e68e0904f4f765fca81233cd7ce7884f30b83d516a6614b8367c709b56818",
+      "type": "blob"
+    },
+    {
+      "bytes": 7851,
+      "mode": "100644",
+      "path": "bizhi-project/browser-adapters/bilibili-comments.js",
+      "sha": "1f3b11be508a10b78d169a6a5fc2e345b76a38b3",
+      "sha256": "7a574308ce6d036cbb19eea683362cf058d469eb30cbe0abfe7bd098a7338df8",
+      "type": "blob"
+    },
+    {
+      "bytes": 3071,
+      "mode": "100644",
+      "path": "bizhi-project/browser-adapters/bilibili-dynamic-original.js",
+      "sha": "bb6922578cad1b5956620fcb397241cd22cd9dd7",
+      "sha256": "58e873dfb861efbf4e83e84f978859b0fdb0c9add5df4f26a859ae05dc3ee47e",
+      "type": "blob"
+    },
+    {
+      "bytes": 744,
+      "mode": "100644",
+      "path": "bizhi-project/browser-adapters/bilibili-feed-metadata.js",
+      "sha": "3d34b582bcfa8d807675be677dc5579e90dd93e5",
+      "sha256": "833f53920736f40856105177931fd484cf2291033e6548985135eef08f6ddbce",
+      "type": "blob"
+    },
+    {
+      "bytes": 2195,
+      "mode": "100644",
+      "path": "bizhi-project/browser-adapters/bilibili-original.js",
+      "sha": "399f9b7f04cacc117ecf4375a46cf7862276c2cb",
+      "sha256": "26547c3781530e8c65ca90faed3fbe0ca3ca6b84fa1a3c54465c26a78711b74f",
+      "type": "blob"
+    },
+    {
+      "bytes": 655,
+      "mode": "100644",
+      "path": "bizhi-project/browser-adapters/zhihu-metadata.js",
+      "sha": "ae818d7a6bcfbaa6c1889c7aa5a639c0d9f7fef6",
+      "sha256": "c5864bf35789854b425ce022f297f0bc9bb09e3dcab77e54acddde0c7e3e7b0d",
+      "type": "blob"
+    },
+    {
+      "bytes": 4339,
+      "mode": "100644",
+      "path": "bizhi-project/browser-adapters/zhihu-original.js",
+      "sha": "bf26a83422989d0c4e9bd47bde9477eb8ef41bcc",
+      "sha256": "261df3312f548fb7b5fc89bf2ead05e3d935fe0676769d673338858812590fa4",
+      "type": "blob"
+    },
+    {
+      "bytes": 12460,
+      "mode": "100644",
+      "path": "bizhi-project/config/creator-permissions.json",
+      "sha": "d9bd9662119f2800e67f04281786182bb39b2ff8",
+      "sha256": "d715d849215044c6dc9eba6771f977a55def9827c854e57322c37b3d8e910a34",
+      "type": "blob"
+    },
+    {
+      "bytes": 2447,
+      "mode": "100644",
+      "path": "bizhi-project/config/sources.json",
+      "sha": "d811c0c59df65a9e198266d7cf000e4a12953736",
+      "sha256": "4307c59e22aaee90ea0802467f0a7d6bfd9f20b35cd6d2c0aa04d40db1d0f67f",
+      "type": "blob"
+    },
+    {
+      "bytes": 22169,
+      "mode": "100644",
+      "path": "bizhi-project/data/creator-comment-evidence.json",
+      "sha": "f5bce7e4dca085ed6c84ee7d77119ea3422d69f6",
+      "sha256": "92128ae8bc5f6792f9a0e066203ebff9edf25874253ec3a91808d34bcd1eb323",
+      "type": "blob"
+    },
+    {
+      "bytes": 12106,
+      "mode": "100644",
+      "path": "bizhi-project/data/pending-comment-evidence.json",
+      "sha": "bb5b176898ec95cb80b48316a5ed378e04cb7dbc",
+      "sha256": "349a4444164bbeec234b23ea7df7b664351e3ccd3301be8a9aaa57933486935f",
+      "type": "blob"
+    },
+    {
+      "bytes": 197575,
+      "mode": "100644",
+      "path": "bizhi-project/data/state.json",
+      "sha": "2635b0b8576280b2ace93684b4b929cd92f417bc",
+      "sha256": "978660001b943bacbb450e850e5e70cb3e45518ce5b3e357d007cdd27ee7ab68",
+      "type": "blob"
+    },
+    {
+      "bytes": 49102,
+      "mode": "100644",
+      "path": "bizhi-project/docs/data-model.md",
+      "sha": "2ff3c474fe792f67aeebce65c8f212d6e736080c",
+      "sha256": "3c98fb9dee875018f8322b9f5c689a836f198cc07b1d34c805147f1ed02aa5d9",
+      "type": "blob"
+    },
+    {
+      "bytes": 45225,
+      "mode": "100644",
+      "path": "bizhi-project/docs/maintenance.md",
+      "sha": "aaf623680b16a91a4c49f6c1980b9a5d785bfb11",
+      "sha256": "e8a3aebdd08105c508e2015776f40b98b74ba704a2806ca374522430fdbd2ba0",
+      "type": "blob"
+    },
+    {
+      "bytes": 19807,
+      "mode": "100644",
+      "path": "bizhi-project/schemas/feed.schema.json",
+      "sha": "6bf0c51f04aaac5a9c8abeee6ee0a85ccd7c4117",
+      "sha256": "efbd3e190dfa18839fc51679d3e9fb9bb92474cec6702f93b5e20ca8c7a27485",
+      "type": "blob"
+    },
+    {
+      "bytes": 31152,
+      "mode": "100644",
+      "path": "bizhi-project/schemas/ingest.schema.json",
+      "sha": "8cfcafa03f8ff998597806dacd791edf7328f584",
+      "sha256": "004b928cb074170bd389d3305f3e09fa7b2f4c07178e5e487f37f73fdc83a350",
+      "type": "blob"
+    },
+    {
+      "bytes": 236,
+      "mode": "100644",
+      "path": "bizhi-project/scripts/bizhi.py",
+      "sha": "3571e0d47f2f953cd56539b9d5dfcbf001059d03",
+      "sha256": "298a2abb134d92953cadb1acffa1f436b1a7d3801679930406a38f0f475d03d6",
+      "type": "blob"
+    },
+    {
+      "bytes": 17307,
+      "mode": "100644",
+      "path": "bizhi-project/tests/test_adapter_contracts.js",
+      "sha": "acec2575196d576b8012ae43ec1fb3c6be55bdb0",
+      "sha256": "d545b0553288b73220d1a4ea5d0c2f024b4068ee0a451ad560c5e8266fe70baa",
+      "type": "blob"
+    },
+    {
+      "bytes": 9608,
+      "mode": "100644",
+      "path": "bizhi-project/tests/test_author_identity.py",
+      "sha": "c01feb96211414d5382a73aef8d6a8da1697b724",
+      "sha256": "7a5b1d1d7fcb547e1b53496dba11e47b65625de9cfa6aa0c1bdc52cc63b29c3c",
+      "type": "blob"
+    },
+    {
+      "bytes": 3520,
+      "mode": "100644",
+      "path": "bizhi-project/tests/test_build_assets.py",
+      "sha": "09e1033fccac915820c3a8cd0f408a247568f1f2",
+      "sha256": "97aeb5fc4e40ae4375f6ab238c0a19d5328b2171af44f99eaed5421d150beb73",
+      "type": "blob"
+    },
+    {
+      "bytes": 9081,
+      "mode": "100644",
+      "path": "bizhi-project/tests/test_checkpoint.py",
+      "sha": "4d1b6cbdecb18b654e663b29df55f58792b90d75",
+      "sha256": "c6b3eabbf89e041b3e6b31d9afeb09bc9dad189e33db727c5d131c67871739d2",
+      "type": "blob"
+    },
+    {
+      "bytes": 13791,
+      "mode": "100644",
+      "path": "bizhi-project/tests/test_clean.js",
+      "sha": "8041c67ee9c66c4684ac829dbff19983110001c1",
+      "sha256": "22e0a8fbd2004d0933f7ce79d6e083a06bdcdebcf574205bc7c816d00082d239",
+      "type": "blob"
+    },
+    {
+      "bytes": 2000,
+      "mode": "100644",
+      "path": "bizhi-project/tests/test_dynamic_original.js",
+      "sha": "6ed2eaf0eca561e136724392a35a2c0e55619f2f",
+      "sha256": "c487bd6152c19b9257977e76e9d27ee449dca2fd156f1b8de20bdc965ddc845e",
+      "type": "blob"
+    },
+    {
+      "bytes": 12038,
+      "mode": "100644",
+      "path": "bizhi-project/tests/test_incremental.py",
+      "sha": "97163ff7cc8b734a1f39c624f6eae09b396dbd2f",
+      "sha256": "29b1065105110ca2b71c02e5961b384a4924d3d96c80105e9599fa1600632fe7",
+      "type": "blob"
+    },
+    {
+      "bytes": 5178,
+      "mode": "100644",
+      "path": "bizhi-project/tests/test_prepare_intake.py",
+      "sha": "9a51067a50ebcd7b7025758e2647b8fa1870298b",
+      "sha256": "6b20d2e509699886495f4981397e951777419c9d3bae8d1a15218eff81799e55",
+      "type": "blob"
+    },
+    {
+      "bytes": 11365,
+      "mode": "100644",
+      "path": "bizhi-project/tests/test_prepare_originals.py",
+      "sha": "05380578d6eb6a3ffad641a5f360263ebb1ff598",
+      "sha256": "20f3ca8685d34b9d5240d2d4827e9cf8cdc5658c5acec5bfe906c83a9ff97f69",
+      "type": "blob"
+    },
+    {
+      "bytes": 7607,
+      "mode": "100644",
+      "path": "bizhi-project/tests/test_public_bundle.py",
+      "sha": "db5fec01a16507d446c2e0d975c89b6a6800e7ce",
+      "sha256": "24676166444cd85f0a8196ed9f022cedb78f5d06b4722b34f3acff5627459bde",
+      "type": "blob"
+    },
+    {
+      "bytes": 7229,
+      "mode": "100644",
+      "path": "bizhi-project/tests/test_public_shards.js",
+      "sha": "60d1b05b6ec98916e9f08ab9bb8df289dc2d40d6",
+      "sha256": "623bbacd04385528d06315256d5b8be14cf98eb8a5516b31b347a5728c70778e",
+      "type": "blob"
+    },
+    {
+      "bytes": 19390,
+      "mode": "100644",
+      "path": "bizhi-project/tests/test_publication_manifest.py",
+      "sha": "54b1e523444895c9529c8e4dd75c140beb71a75e",
+      "sha256": "ddde1abe078ef5de7b7b1f77b3426bf790236ba215aefda744d372b771592340",
+      "type": "blob"
+    },
+    {
+      "bytes": 9509,
+      "mode": "100644",
+      "path": "bizhi-project/tests/test_review_rendering.js",
+      "sha": "bf5a9046c8b58811f5bc3ef6f22e2ebc29ec05a7",
+      "sha256": "97ff18dd33e688ba8b4593eeb6256c6b3f11af61059056fad36b7164c3c6e4b7",
+      "type": "blob"
+    },
+    {
+      "bytes": 30743,
+      "mode": "100644",
+      "path": "bizhi-project/tests/test_reviews.py",
+      "sha": "53b713be341837fa46aea4419dd1063e0546e4e2",
+      "sha256": "4c269d179c020b91d1384afa7bcbfd70d12a67219c34513818b74265d031e320",
+      "type": "blob"
+    },
+    {
+      "bytes": 20072,
+      "mode": "100644",
+      "path": "bizhi-project/tests/test_state_shards.py",
+      "sha": "f64b6d9e73890ebd6c1211e45ce93f6c4512c209",
+      "sha256": "118fbb2507ffa7080403da3ee17031535e4f41660f40191f6c01b9ccc28471a7",
+      "type": "blob"
+    },
+    {
+      "bytes": 5978,
+      "mode": "100644",
+      "path": "bizhi-project/tests/test_storage_recovery.py",
+      "sha": "cdc3cbd4507e8c1d91236227d510ae3cc8daf500",
+      "sha256": "4cafe262be442d01b9d21c7ebd3da99707334558180fa5b5c9b1779937871ea0",
+      "type": "blob"
+    },
+    {
+      "bytes": 9388,
+      "mode": "100644",
+      "path": "bizhi-project/tests/test_tide.py",
+      "sha": "4b6e6b498b578ec15e492137650361951865e01c",
+      "sha256": "3fd4b50fbbf132c185ff3c21674e29157f70c43e687a1500ef293546a29a2308",
+      "type": "blob"
+    },
+    {
+      "bytes": 9952,
+      "mode": "100644",
+      "path": "bizhi-project/tests/test_workflow.py",
+      "sha": "d774a8e28cabbd889c7427a9daeeaf1271b2c9b2",
+      "sha256": "cbfe18dc1a8ec9949ca2b3a50e849a75c9be696b3c57ddc090d71c17552ca309",
+      "type": "blob"
+    },
+    {
+      "bytes": 3490,
+      "mode": "100644",
+      "path": "bizhi-project/tests/test_zhihu_formulas.js",
+      "sha": "4a992a9b11545ef0c4f02ee7344437f436594172",
+      "sha256": "5bf390a830b69522abd0162f613e3db9b666ce6302f1e72945894e1d0f860b71",
+      "type": "blob"
+    },
+    {
+      "bytes": 8726,
+      "mode": "100644",
+      "path": "bizhi-project/tools/checkpoint.py",
+      "sha": "8ad2c4272b3ff41f5d6500840374f34047cc1fe8",
+      "sha256": "5366d2475ee65fc1f67e16d79f2a0d9ce6c92850b44bb9435836d75450f02f82",
+      "type": "blob"
+    },
+    {
+      "bytes": 6158,
+      "mode": "100644",
+      "path": "bizhi-project/tools/prepare_ai_reviews.py",
+      "sha": "78894f2065d639dc75ebc1e6ecda7cf07d811ab4",
+      "sha256": "71b7fe3d20930dbe02ce8346401fec53e4d2a4876eabd36d2c6913a717ab8fe0",
+      "type": "blob"
+    },
+    {
+      "bytes": 14353,
+      "mode": "100644",
+      "path": "bizhi-project/tools/prepare_comments.py",
+      "sha": "31099a8a76cc7af181322210ef60c1ece9fc4582",
+      "sha256": "0779f81b95af3d8f015dcf4ad85cb162314ac402fff9fb904eef5d4dbfbd2df2",
+      "type": "blob"
+    },
+    {
+      "bytes": 9573,
+      "mode": "100644",
+      "path": "bizhi-project/tools/prepare_intake.py",
+      "sha": "f4655f47ca370267cf8cc8cf837d393b1a7ebb75",
+      "sha256": "db99a822103c4b664b815fa798df844f2346285c0cfe9e596b2ccf2a7b5dee0d",
+      "type": "blob"
+    },
+    {
+      "bytes": 17329,
+      "mode": "100644",
+      "path": "bizhi-project/tools/prepare_originals.py",
+      "sha": "d600834a679eed0c7234b2793a9c749cef48ecca",
+      "sha256": "78162528491d9579572d713d6e1d8adf90f478800381928ef3d8485bb0c71665",
+      "type": "blob"
+    },
+    {
+      "bytes": 15396,
+      "mode": "100644",
+      "path": "bizhi-project/tools/publication_manifest.py",
+      "sha": "783213cf92d5f1d07c90bb8acd7fe347d00ab05a",
+      "sha256": "e98fd6bd713881faa3e20e839ab838c55adc150e772bbe6a6cd5288a6f29ac45",
+      "type": "blob"
+    },
+    {
+      "bytes": 36445,
+      "mode": "100644",
+      "path": "bizhi-project/web/app.js",
+      "sha": "4329ca285348b3c18a928a43fbd8cece3899ecae",
+      "sha256": "09338f18f3c13e961158d503a55ef05ccdc9b91b836a15942cd4816bbefe600c",
+      "type": "blob"
+    },
+    {
+      "bytes": 2035,
+      "mode": "100644",
+      "path": "bizhi-project/web/index.html",
+      "sha": "abb673e1cff5098c5439b3d45e708f12e60168fe",
+      "sha256": "c2204d1955c5e417ee4099e61d5277a28e9e98b695af064870a166476f5505ef",
+      "type": "blob"
+    },
+    {
+      "bytes": 14968,
+      "mode": "100644",
+      "path": "bizhi-project/web/styles.css",
+      "sha": "ead446c310091a4f4f5c7b70f3f2750cbf6518f6",
+      "sha256": "640c1225d140124e0e96d962dbffa23a223e6875d4005ca706878073c66b074a",
+      "type": "blob"
+    },
+    {
+      "bytes": 1511,
+      "mode": "100644",
+      "path": "bizhi-project/data/items/027d75f06fbe3cebca52dd53aa15fe3bc8c1776ff70a54aa196fd2fdde11cbbc.json",
+      "sha": "c830c1ddf79719d2f32bcff2d9d7b41428c7b4ad",
+      "sha256": "027d75f06fbe3cebca52dd53aa15fe3bc8c1776ff70a54aa196fd2fdde11cbbc",
+      "type": "blob"
+    },
+    {
+      "bytes": 2557,
+      "mode": "100644",
+      "path": "bizhi-project/data/items/05db38fb335ca99956c9348e9669de9721f4ef6b5530925729b366f1ceba28eb.json",
+      "sha": "37ffce5e4ff198e77ec99be45b06bf7ec6d78a3b",
+      "sha256": "05db38fb335ca99956c9348e9669de9721f4ef6b5530925729b366f1ceba28eb",
+      "type": "blob"
+    },
+    {
+      "bytes": 37928,
+      "mode": "100644",
+      "path": "bizhi-project/data/items/073c3201ff947d8aca02ca2b5a46793ea2d1a5c7095a131492d55166d63e948a.json",
+      "sha": "108fd540cbfcd988e26d298680584bdfcf682e7a",
+      "sha256": "073c3201ff947d8aca02ca2b5a46793ea2d1a5c7095a131492d55166d63e948a",
+      "type": "blob"
+    },
+    {
+      "bytes": 91262,
+      "mode": "100644",
+      "path": "bizhi-project/data/items/097da84aff52b4487fcc6347658557080db9bce472f929aa128bc5a81867f9e7.json",
+      "sha": "847105a422607d0c81d798d29ed7dd5675797f87",
+      "sha256": "097da84aff52b4487fcc6347658557080db9bce472f929aa128bc5a81867f9e7",
+      "type": "blob"
+    },
+    {
+      "bytes": 188605,
+      "mode": "100644",
+      "path": "bizhi-project/data/items/0abd6ed99dba127136c1480f917287bce8f277efc0d1941dc95ada5219caed9d.json",
+      "sha": "b006c60d70d18fa8c85f283e7c9b6e4341ce4586",
+      "sha256": "0abd6ed99dba127136c1480f917287bce8f277efc0d1941dc95ada5219caed9d",
+      "type": "blob"
+    },
+    {
+      "bytes": 3642,
+      "mode": "100644",
+      "path": "bizhi-project/data/items/0ae5734fb8abe21d0844a383688556b7800798879c833b58a8977629d646aefe.json",
+      "sha": "6a5c84052077f7cd680a636d933e59512964829a",
+      "sha256": "0ae5734fb8abe21d0844a383688556b7800798879c833b58a8977629d646aefe",
+      "type": "blob"
+    },
+    {
+      "bytes": 39027,
+      "mode": "100644",
+      "path": "bizhi-project/data/items/0c2000a47a4a2b5c60696c32a17a81a9a5c7453c4f7b3f328ebe50994888447c.json",
+      "sha": "513d3615a14525d89ded6fc1afb303e95274c44a",
+      "sha256": "0c2000a47a4a2b5c60696c32a17a81a9a5c7453c4f7b3f328ebe50994888447c",
+      "type": "blob"
+    },
+    {
+      "bytes": 67405,
+      "mode": "100644",
+      "path": "bizhi-project/data/items/0ea34e50320a3fbb78862c26fba7744d75fd70de83929b7628560d6f13ba3ed5.json",
+      "sha": "cb139652c215dfa826d86c3101efa1f77f961b85",
+      "sha256": "0ea34e50320a3fbb78862c26fba7744d75fd70de83929b7628560d6f13ba3ed5",
+      "type": "blob"
+    },
+    {
+      "bytes": 25246,
+      "mode": "100644",
+      "path": "bizhi-project/data/items/13d51bfd370d7af91442027f72553245c9d9f997fd4421fd2ff497ed5865ed8e.json",
+      "sha": "75dba51fd8808bd8caca0ac9f83fc8290acf48a6",
+      "sha256": "13d51bfd370d7af91442027f72553245c9d9f997fd4421fd2ff497ed5865ed8e",
+      "type": "blob"
+    },
+    {
+      "bytes": 227916,
+      "mode": "100644",
+      "path": "bizhi-project/data/items/158db0d2477a1ecd22121e10e429c3a488a1acaab5f4302b5d29d5e2b248d1b3.json",
+      "sha": "8ce11e3bba6cb639cdaa0561db608fd1b3cac1ba",
+      "sha256": "158db0d2477a1ecd22121e10e429c3a488a1acaab5f4302b5d29d5e2b248d1b3",
+      "type": "blob"
+    },
+    {
+      "bytes": 229719,
+      "mode": "100644",
+      "path": "bizhi-project/data/items/1652db849ab7bb5237ba501c9e0978a8aed8d269cc28f00191b08124978457c0.json",
+      "sha": "2f8f42ae3a85efa8b48800fb9c148698367d69f6",
+      "sha256": "1652db849ab7bb5237ba501c9e0978a8aed8d269cc28f00191b08124978457c0",
+      "type": "blob"
+    },
+    {
+      "bytes": 13168,
+      "mode": "100644",
+      "path": "bizhi-project/data/items/17ec7e8ef35ef1f944d7d32ca924fe2c1b4a558f4d393614ecfb7d8f3fdf225d.json",
+      "sha": "d416d0b8284455d6f5cd15536865c3b42bdfce90",
+      "sha256": "17ec7e8ef35ef1f944d7d32ca924fe2c1b4a558f4d393614ecfb7d8f3fdf225d",
+      "type": "blob"
+    },
+    {
+      "bytes": 14670,
+      "mode": "100644",
+      "path": "bizhi-project/data/items/182eb35368ae5cbab900945bdc11da3abcbaa1e719995a3e1445a6e7e14801bd.json",
+      "sha": "4190ae8c57f60438ea656367a4fc3b4fb02e8cbc",
+      "sha256": "182eb35368ae5cbab900945bdc11da3abcbaa1e719995a3e1445a6e7e14801bd",
+      "type": "blob"
+    },
+    {
+      "bytes": 25257,
+      "mode": "100644",
+      "path": "bizhi-project/data/items/1989a4ccd0cfbed49e47001903a6c9761866be0672c09eb31396603f6bb7b3dd.json",
+      "sha": "4219061f0de3e0317e33fba976df0dcb6a9bdfc6",
+      "sha256": "1989a4ccd0cfbed49e47001903a6c9761866be0672c09eb31396603f6bb7b3dd",
+      "type": "blob"
+    },
+    {
+      "bytes": 44243,
+      "mode": "100644",
+      "path": "bizhi-project/data/items/1a08fbff74400330094c33a999f900fffe1b0106d8f5f29301c0a0c8a0d6ce8d.json",
+      "sha": "f689d4f8da0fec5b0841f0c59ab2e1ff8383022d",
+      "sha256": "1a08fbff74400330094c33a999f900fffe1b0106d8f5f29301c0a0c8a0d6ce8d",
+      "type": "blob"
+    },
+    {
+      "bytes": 31660,
+      "mode": "100644",
+      "path": "bizhi-project/data/items/1a417788386807ed4cc1fcc8398139d458a0d4a0421631941030f2eb2902b0a0.json",
+      "sha": "cd6459f6595700232f0c9040bbac974f7575188b",
+      "sha256": "1a417788386807ed4cc1fcc8398139d458a0d4a0421631941030f2eb2902b0a0",
+      "type": "blob"
+    },
+    {
+      "bytes": 7950,
+      "mode": "100644",
+      "path": "bizhi-project/data/items/1b3dc34ef7d0c44fab2a1354df524e82adbcf19b3c5983da7c77bded9beb38be.json",
+      "sha": "9efab79a8816937a1d99b6f9a95975c4e335e5a0",
+      "sha256": "1b3dc34ef7d0c44fab2a1354df524e82adbcf19b3c5983da7c77bded9beb38be",
+      "type": "blob"
+    },
+    {
+      "bytes": 1592,
+      "mode": "100644",
+      "path": "bizhi-project/data/items/1ba807c7df41e9e259e52b7581b779a65d8d02c8b92bd71da5c0d6eff1e38de3.json",
+      "sha": "3300cb405674a74b8ab8f368137a5896828a81cb",
+      "sha256": "1ba807c7df41e9e259e52b7581b779a65d8d02c8b92bd71da5c0d6eff1e38de3",
+      "type": "blob"
+    },
+    {
+      "bytes": 41655,
+      "mode": "100644",
+      "path": "bizhi-project/data/items/1c60400491940db9b921ecd150ad9996d57b35e4056cea3b78cb2abeb8b71d51.json",
+      "sha": "c327d1403ee0239d2e5930370021539151372690",
+      "sha256": "1c60400491940db9b921ecd150ad9996d57b35e4056cea3b78cb2abeb8b71d51",
+      "type": "blob"
+    },
+    {
+      "bytes": 15806,
+      "mode": "100644",
+      "path": "bizhi-project/data/items/1d4e8afc91898675f43f4ad5eea40cb9266d3f7f419200fd58e6a09963bbf392.json",
+      "sha": "f9f39194cdf7777f2b53fa797b6c2bac176efaca",
+      "sha256": "1d4e8afc91898675f43f4ad5eea40cb9266d3f7f419200fd58e6a09963bbf392",
+      "type": "blob"
+    },
+    {
+      "bytes": 27950,
+      "mode": "100644",
+      "path": "bizhi-project/data/items/1dc3440eff833e0474da01110af48fd3c99c2281ec48188ad51f09c1e57068ca.json",
+      "sha": "f960f0ddc2bfc967b0329422a5cdccc37ce319af",
+      "sha256": "1dc3440eff833e0474da01110af48fd3c99c2281ec48188ad51f09c1e57068ca",
+      "type": "blob"
+    },
+    {
+      "bytes": 60890,
+      "mode": "100644",
+      "path": "bizhi-project/data/items/1f6ffbf326cd85bd26b408f6bffccec1c970488d36deb4de6bac34f59c10d6f7.json",
+      "sha": "54c9fd20dd18ebef335bd1f587dd9f5f3c502f8a",
+      "sha256": "1f6ffbf326cd85bd26b408f6bffccec1c970488d36deb4de6bac34f59c10d6f7",
+      "type": "blob"
+    },
+    {
+      "bytes": 130353,
+      "mode": "100644",
+      "path": "bizhi-project/data/items/20f59ddf9755e1052f59392445952a796a96454ce060a725a91e376941713051.json",
+      "sha": "ffa5ca5f641cc59916e1581c94ceee6e366c0642",
+      "sha256": "20f59ddf9755e1052f59392445952a796a96454ce060a725a91e376941713051",
+      "type": "blob"
+    },
+    {
+      "bytes": 258708,
+      "mode": "100644",
+      "path": "bizhi-project/data/items/21a51dc6f82436b6b3fd1eb115afd7b2e7d572bb82a95a77c339fe7fd9ae42f1.json",
+      "sha": "db8ed86780dfd1609f5966b7d473cf3b1a546f02",
+      "sha256": "21a51dc6f82436b6b3fd1eb115afd7b2e7d572bb82a95a77c339fe7fd9ae42f1",
+      "type": "blob"
+    },
+    {
+      "bytes": 6663,
+      "mode": "100644",
+      "path": "bizhi-project/data/items/221556b3eae62ba9bf2e4a3d4dcc05407985394762eedb9e8313a2b711913fd7.json",
+      "sha": "cc62adf93e7b92afd0267e2d09089ad7b9833c76",
+      "sha256": "221556b3eae62ba9bf2e4a3d4dcc05407985394762eedb9e8313a2b711913fd7",
+      "type": "blob"
+    },
+    {
+      "bytes": 52875,
+      "mode": "100644",
+      "path": "bizhi-project/data/items/226df216a2b98bdc7d64315a675d9cbefd15aae7a26f3d1b541e1f36d1a42143.json",
+      "sha": "4db338caa694703cdd6936e9f86fe6f068cd431f",
+      "sha256": "226df216a2b98bdc7d64315a675d9cbefd15aae7a26f3d1b541e1f36d1a42143",
+      "type": "blob"
+    },
+    {
+      "bytes": 60051,
+      "mode": "100644",
+      "path": "bizhi-project/data/items/24d4e729024e42a6dceb882c56a545d4bc88c9989b60c53e5a2a1e4862001ad4.json",
+      "sha": "6b8af63a5cf3781f2a8fc2b1ac329b2eaba9a8c0",
+      "sha256": "24d4e729024e42a6dceb882c56a545d4bc88c9989b60c53e5a2a1e4862001ad4",
+      "type": "blob"
+    },
+    {
+      "bytes": 188188,
+      "mode": "100644",
+      "path": "bizhi-project/data/items/2592ab81e1ea1207f8174f154112e8d2529e04da09e38cb7e60a374cbc53647c.json",
+      "sha": "495514a9dc65c7d01c4cd2b03da2a16725dde390",
+      "sha256": "2592ab81e1ea1207f8174f154112e8d2529e04da09e38cb7e60a374cbc53647c",
+      "type": "blob"
+    },
+    {
+      "bytes": 8350,
+      "mode": "100644",
+      "path": "bizhi-project/data/items/26e009fc3363fb2a7f73c78e8e1f607cefc6067fe39aa4b397660c206fa89761.json",
+      "sha": "ec604cbdfde3de014377222da919aff6628cd8c3",
+      "sha256": "26e009fc3363fb2a7f73c78e8e1f607cefc6067fe39aa4b397660c206fa89761",
+      "type": "blob"
+    },
+    {
+      "bytes": 3481,
+      "mode": "100644",
+      "path": "bizhi-project/data/items/271e3fc60f6ad41e790186c42f44c272ed8003dd114c11c5595655bc390302ae.json",
+      "sha": "6f77a031d7b3331fd610c2fa138d3a601f3430d1",
+      "sha256": "271e3fc60f6ad41e790186c42f44c272ed8003dd114c11c5595655bc390302ae",
+      "type": "blob"
+    },
+    {
+      "bytes": 94324,
+      "mode": "100644",
+      "path": "bizhi-project/data/items/280c3d1663ddc665412f8ff8b991450f2c67d0a85159583f0daf91d5a5bdb672.json",
+      "sha": "b9fb03f293a7ec1d199d65a8a5397ef8362a05aa",
+      "sha256": "280c3d1663ddc665412f8ff8b991450f2c67d0a85159583f0daf91d5a5bdb672",
+      "type": "blob"
+    },
+    {
+      "bytes": 116002,
+      "mode": "100644",
+      "path": "bizhi-project/data/items/28c37bcd4ee81dad0a0cdf7ac2b550a38b5d56cc784114d081e5fc3d21bc86ca.json",
+      "sha": "a9c1895ded384b635a0e4c28be5e00374c0b2b08",
+      "sha256": "28c37bcd4ee81dad0a0cdf7ac2b550a38b5d56cc784114d081e5fc3d21bc86ca",
+      "type": "blob"
+    },
+    {
+      "bytes": 16285,
+      "mode": "100644",
+      "path": "bizhi-project/data/items/2e1fbd440ed7022e7763ea476af29f0f3892f2b3e7b49fb06ecd125be2f5c9c7.json",
+      "sha": "4c75037024536573f43ede19ef9e35fe4e09a761",
+      "sha256": "2e1fbd440ed7022e7763ea476af29f0f3892f2b3e7b49fb06ecd125be2f5c9c7",
+      "type": "blob"
+    },
+    {
+      "bytes": 122912,
+      "mode": "100644",
+      "path": "bizhi-project/data/items/2ef8d18bbb27b58aac0f9e8039fbbb62379c2120cdb99c62841b7fcc16ef22f4.json",
+      "sha": "8dea2b55370963124d387aaae13a70d4ef29df39",
+      "sha256": "2ef8d18bbb27b58aac0f9e8039fbbb62379c2120cdb99c62841b7fcc16ef22f4",
+      "type": "blob"
+    },
+    {
+      "bytes": 13268,
+      "mode": "100644",
+      "path": "bizhi-project/data/items/2f8d63d526fef8ecd68d5dda61a0cf3cb7129487607c5b66f7a218d1fcb5892e.json",
+      "sha": "6a83f3fd563590562fcf80debe8b65c1b3c0a624",
+      "sha256": "2f8d63d526fef8ecd68d5dda61a0cf3cb7129487607c5b66f7a218d1fcb5892e",
+      "type": "blob"
+    },
+    {
+      "bytes": 21711,
+      "mode": "100644",
+      "path": "bizhi-project/data/items/303183d72038aaaaab1fd0b7f6d0ca41aaf652496ea3f553acb30385d68811ab.json",
+      "sha": "78d1db417a6639e604ef24f815a99c3f5e3775b8",
+      "sha256": "303183d72038aaaaab1fd0b7f6d0ca41aaf652496ea3f553acb30385d68811ab",
+      "type": "blob"
+    },
+    {
+      "bytes": 2538,
+      "mode": "100644",
+      "path": "bizhi-project/data/items/31198f8aeef6083958dda9562c5de64bf7386351eb5726d2f37ec080b245590a.json",
+      "sha": "2a10eec8a69e13db8a2beb254cf774079a712dd8",
+      "sha256": "31198f8aeef6083958dda9562c5de64bf7386351eb5726d2f37ec080b245590a",
+      "type": "blob"
+    },
+    {
+      "bytes": 23874,
+      "mode": "100644",
+      "path": "bizhi-project/data/items/312626ea640d5f90fed28db047fc4d9a67bb528c530dcc9588f40c7dc484c3ec.json",
+      "sha": "f377afa23578db96407a0e05f236bd8bc5c5d21a",
+      "sha256": "312626ea640d5f90fed28db047fc4d9a67bb528c530dcc9588f40c7dc484c3ec",
+      "type": "blob"
+    },
+    {
+      "bytes": 12231,
+      "mode": "100644",
+      "path": "bizhi-project/data/items/32d0160beb38ca34aca48d2098ea4e6e3827d2f46010f370a9c472a2d0c6b52b.json",
+      "sha": "a240c862418523220fe8c47e181382198fe7b6f0",
+      "sha256": "32d0160beb38ca34aca48d2098ea4e6e3827d2f46010f370a9c472a2d0c6b52b",
+      "type": "blob"
+    },
+    {
+      "bytes": 187865,
+      "mode": "100644",
+      "path": "bizhi-project/data/items/32d4b473776e8726cddb3f07c322fe0402bcc787e7951343e3832c96227a7cec.json",
+      "sha": "886ec4bb03bc504dd22a1784bc59767da247069d",
+      "sha256": "32d4b473776e8726cddb3f07c322fe0402bcc787e7951343e3832c96227a7cec",
+      "type": "blob"
+    },
+    {
+      "bytes": 12078,
+      "mode": "100644",
+      "path": "bizhi-project/data/items/362335dca6f01e738be3e51008387cd753d7bd6bae5dbd93059b1054c56ab8ed.json",
+      "sha": "ceddbefcc4c5ce1cce5899a5801adb420b1b102b",
+      "sha256": "362335dca6f01e738be3e51008387cd753d7bd6bae5dbd93059b1054c56ab8ed",
+      "type": "blob"
+    },
+    {
+      "bytes": 222820,
+      "mode": "100644",
+      "path": "bizhi-project/data/items/378bf9b3033db556f90cd309df49c09460930f7fc60495bfd9f433bce766d427.json",
+      "sha": "3a70f47e3438e59302ce39fc81ee589fdea11119",
+      "sha256": "378bf9b3033db556f90cd309df49c09460930f7fc60495bfd9f433bce766d427",
+      "type": "blob"
+    },
+    {
+      "bytes": 21423,
+      "mode": "100644",
+      "path": "bizhi-project/data/items/3892fc865e51fe80d8c1356eaa659aa876cf8e87f08c7164a9758b5ce51e4f55.json",
+      "sha": "35834ef4fdbb7c2c8f11f0624fbb93abe18f2258",
+      "sha256": "3892fc865e51fe80d8c1356eaa659aa876cf8e87f08c7164a9758b5ce51e4f55",
+      "type": "blob"
+    },
+    {
+      "bytes": 18116,
+      "mode": "100644",
+      "path": "bizhi-project/data/items/3a5e69603852a8663e64183e3f1a9e945e75bb43a2d556c9c6ea44456ece2426.json",
+      "sha": "e958f5e2eff2abde56071c95ddc19704603a1e9f",
+      "sha256": "3a5e69603852a8663e64183e3f1a9e945e75bb43a2d556c9c6ea44456ece2426",
+      "type": "blob"
+    },
+    {
+      "bytes": 19047,
+      "mode": "100644",
+      "path": "bizhi-project/data/items/3b511e8bdf3a316871a9d1eb127f92c0e139245080e28dd349abe68d62c7a2e5.json",
+      "sha": "f9ea9a099f4821800c23d89b4b903e211d7e46ab",
+      "sha256": "3b511e8bdf3a316871a9d1eb127f92c0e139245080e28dd349abe68d62c7a2e5",
+      "type": "blob"
+    },
+    {
+      "bytes": 145596,
+      "mode": "100644",
+      "path": "bizhi-project/data/items/3cdfb3486490ad2cf5d19f99c15eb86ea205a9b82acb5f20e3d03d154ff29d32.json",
+      "sha": "d37184120f2d4063eded7817e8d40d156dec55e1",
+      "sha256": "3cdfb3486490ad2cf5d19f99c15eb86ea205a9b82acb5f20e3d03d154ff29d32",
+      "type": "blob"
+    },
+    {
+      "bytes": 1563,
+      "mode": "100644",
+      "path": "bizhi-project/data/items/3e2f52512a681f33f0afb9c75f8004b5fbfdd40896058c0e01df3c18c0602af6.json",
+      "sha": "ddd3e90edb9eb4599694e4b001c5e4fee28ebddb",
+      "sha256": "3e2f52512a681f33f0afb9c75f8004b5fbfdd40896058c0e01df3c18c0602af6",
+      "type": "blob"
+    },
+    {
+      "bytes": 27917,
+      "mode": "100644",
+      "path": "bizhi-project/data/items/409f024fea5ab69b05a1df1fe0161af82768247b7e39629db5c38054212a76bb.json",
+      "sha": "a523864bb79fec14d9baeb001a5f189d2d93e01b",
+      "sha256": "409f024fea5ab69b05a1df1fe0161af82768247b7e39629db5c38054212a76bb",
+      "type": "blob"
+    },
+    {
+      "bytes": 17634,
+      "mode": "100644",
+      "path": "bizhi-project/data/items/41400d06c7a82e860870896565ec1a966b52b272a88f48e79037a1b426b25576.json",
+      "sha": "e5ea3be6a95ccba679f5969162a3cde6f421ff0b",
+      "sha256": "41400d06c7a82e860870896565ec1a966b52b272a88f48e79037a1b426b25576",
+      "type": "blob"
+    },
+    {
+      "bytes": 104088,
+      "mode": "100644",
+      "path": "bizhi-project/data/items/41871ab22a6a66bc0719ffd9e0bfe4be091cf6176d15c4b66c2effb9655013af.json",
+      "sha": "5d0fe30547db04deed854ae7a94d757a54422f2f",
+      "sha256": "41871ab22a6a66bc0719ffd9e0bfe4be091cf6176d15c4b66c2effb9655013af",
+      "type": "blob"
+    },
+    {
+      "bytes": 14866,
+      "mode": "100644",
+      "path": "bizhi-project/data/items/4481c47bcbe4d1749bff28b6da602e98c536c02c2eb7d59e101b3d1098a607d8.json",
+      "sha": "6a1dc2f487b1959bb3de4c005ede92d7989e2169",
+      "sha256": "4481c47bcbe4d1749bff28b6da602e98c536c02c2eb7d59e101b3d1098a607d8",
+      "type": "blob"
+    },
+    {
+      "bytes": 16706,
+      "mode": "100644",
+      "path": "bizhi-project/data/items/4611543628eef0e439571b4b587f639eb458e430394081039011ab3431a06e37.json",
+      "sha": "c4b8395f8d0711005667e6266e2be5f047f9aa50",
+      "sha256": "4611543628eef0e439571b4b587f639eb458e430394081039011ab3431a06e37",
+      "type": "blob"
+    },
+    {
+      "bytes": 115352,
+      "mode": "100644",
+      "path": "bizhi-project/data/items/464bd91953d1cdc6dfefb2858c3ebb9fef5c8026cf869712ceaed38dabd6d1d0.json",
+      "sha": "7dcd3bf058bb5290bd68b9c8c1394d7c5b7ed006",
+      "sha256": "464bd91953d1cdc6dfefb2858c3ebb9fef5c8026cf869712ceaed38dabd6d1d0",
+      "type": "blob"
+    },
+    {
+      "bytes": 12666,
+      "mode": "100644",
+      "path": "bizhi-project/data/items/48cf995b4a2dd367afa79517492dfedabd7d56547e9109499fa6b4170733133e.json",
+      "sha": "89882e8adefac2902ea9093cd8b21fcf63af763b",
+      "sha256": "48cf995b4a2dd367afa79517492dfedabd7d56547e9109499fa6b4170733133e",
+      "type": "blob"
+    },
+    {
+      "bytes": 218372,
+      "mode": "100644",
+      "path": "bizhi-project/data/items/490a0f3c4b59f115401d7cc640a565354d276282b66d0779d13bddab8b8ad232.json",
+      "sha": "0a4bc20df8ac0d7e57e9b0caf22145affba7a475",
+      "sha256": "490a0f3c4b59f115401d7cc640a565354d276282b66d0779d13bddab8b8ad232",
+      "type": "blob"
+    },
+    {
+      "bytes": 13358,
+      "mode": "100644",
+      "path": "bizhi-project/data/items/49697228804dbb9ef53b1f35474127d019e4e4983d32b90976266b1c28ed30e8.json",
+      "sha": "324c39584d8b635ad4f5dfb2001e6496f202fd88",
+      "sha256": "49697228804dbb9ef53b1f35474127d019e4e4983d32b90976266b1c28ed30e8",
+      "type": "blob"
+    },
+    {
+      "bytes": 26505,
+      "mode": "100644",
+      "path": "bizhi-project/data/items/4a0b62244337b5f0c8c6bb570420c7aeee060e8a0abdcd831e3b5af52196b4cd.json",
+      "sha": "63ead784e32e5b1dbf700b985cba4b56449815f2",
+      "sha256": "4a0b62244337b5f0c8c6bb570420c7aeee060e8a0abdcd831e3b5af52196b4cd",
+      "type": "blob"
+    },
+    {
+      "bytes": 12802,
+      "mode": "100644",
+      "path": "bizhi-project/data/items/4a678e91f7966598579f226024f9ccc0febc1a61aa9f75565a2fe2ea654bd402.json",
+      "sha": "f49e79585180c5ec2645cdc83973da0c7ee8dc85",
+      "sha256": "4a678e91f7966598579f226024f9ccc0febc1a61aa9f75565a2fe2ea654bd402",
+      "type": "blob"
+    },
+    {
+      "bytes": 14062,
+      "mode": "100644",
+      "path": "bizhi-project/data/items/4c3d2b9179be80aa1a06ffb30d4a0f711c49393df4949d2add72247730d85aa4.json",
+      "sha": "36512afd664cdbf414f04cafbdf4815101779867",
+      "sha256": "4c3d2b9179be80aa1a06ffb30d4a0f711c49393df4949d2add72247730d85aa4",
+      "type": "blob"
+    },
+    {
+      "bytes": 16728,
+      "mode": "100644",
+      "path": "bizhi-project/data/items/4c62e7317ed739c0ec15033ed892e410cec3227a254c4f45312f092615d72c99.json",
+      "sha": "60ea1b3c43620825591745ba1cd08acf3c9da71c",
+      "sha256": "4c62e7317ed739c0ec15033ed892e410cec3227a254c4f45312f092615d72c99",
+      "type": "blob"
+    },
+    {
+      "bytes": 79640,
+      "mode": "100644",
+      "path": "bizhi-project/data/items/4d34ad4eb32857c515738537f96d9071848c0d4af52b8b806d3752515792f1e3.json",
+      "sha": "4544ac77dbdb3eb080418baa74d3e5686dc959d5",
+      "sha256": "4d34ad4eb32857c515738537f96d9071848c0d4af52b8b806d3752515792f1e3",
+      "type": "blob"
+    },
+    {
+      "bytes": 23152,
+      "mode": "100644",
+      "path": "bizhi-project/data/items/5036f3646762f86738d838f7fe95ea064caa02f072805b4fa73986be0b2157ff.json",
+      "sha": "52b43411686a5b91962e8298d1383d3b02d79a73",
+      "sha256": "5036f3646762f86738d838f7fe95ea064caa02f072805b4fa73986be0b2157ff",
+      "type": "blob"
+    },
+    {
+      "bytes": 13138,
+      "mode": "100644",
+      "path": "bizhi-project/data/items/520b794206d2df29c4787d969077aae47c94631da70b466c56b17ff2d396625c.json",
+      "sha": "581c723bee750a6764fdb4860035d4c23618d012",
+      "sha256": "520b794206d2df29c4787d969077aae47c94631da70b466c56b17ff2d396625c",
+      "type": "blob"
+    },
+    {
+      "bytes": 49454,
+      "mode": "100644",
+      "path": "bizhi-project/data/items/5752f83de3f3bb9d5f9fbc7a54853d8f2c03aedb7d82e2853117bde38eb81f5a.json",
+      "sha": "3aa9e0a77c24ee5df41e5a0bab20915ba041ead3",
+      "sha256": "5752f83de3f3bb9d5f9fbc7a54853d8f2c03aedb7d82e2853117bde38eb81f5a",
+      "type": "blob"
+    },
+    {
+      "bytes": 25289,
+      "mode": "100644",
+      "path": "bizhi-project/data/items/578b630cca6f09786f9a1ee1b889a07f6b818c3c85e33ad2253c3bd9d84c1c8e.json",
+      "sha": "938b0730d6627e6fba996eb2898e074f78030b0f",
+      "sha256": "578b630cca6f09786f9a1ee1b889a07f6b818c3c85e33ad2253c3bd9d84c1c8e",
+      "type": "blob"
+    },
+    {
+      "bytes": 69782,
+      "mode": "100644",
+      "path": "bizhi-project/data/items/57fd0a98ffe12a1b15c2250d200e58224a3895888c0ec247baadd22669273f9e.json",
+      "sha": "4b8f0056ffb08a1052b2ec0c12b4fee1cce9ac7c",
+      "sha256": "57fd0a98ffe12a1b15c2250d200e58224a3895888c0ec247baadd22669273f9e",
+      "type": "blob"
+    },
+    {
+      "bytes": 5251,
+      "mode": "100644",
+      "path": "bizhi-project/data/items/5a726e82c7f3152f59262669fed7e696a4571b9d05f027a38375428cec7161db.json",
+      "sha": "52a6c3fe1661f77aaf89539da7f5530f39c80c3f",
+      "sha256": "5a726e82c7f3152f59262669fed7e696a4571b9d05f027a38375428cec7161db",
+      "type": "blob"
+    },
+    {
+      "bytes": 23471,
+      "mode": "100644",
+      "path": "bizhi-project/data/items/5f4f8054a2c3545ffff392698dafecab723fbe0a1e9697768e2bfe55af84cb3d.json",
+      "sha": "0e41dfe1664f1849f50a470dc3def55d4d3ad419",
+      "sha256": "5f4f8054a2c3545ffff392698dafecab723fbe0a1e9697768e2bfe55af84cb3d",
+      "type": "blob"
+    },
+    {
+      "bytes": 21139,
+      "mode": "100644",
+      "path": "bizhi-project/data/items/605b4d574c6990718698cae386858fa5523e8bb85257c5306e035dbfe8d02599.json",
+      "sha": "ce017db6278d89d62e240fcf51ba329d1d182747",
+      "sha256": "605b4d574c6990718698cae386858fa5523e8bb85257c5306e035dbfe8d02599",
+      "type": "blob"
+    },
+    {
+      "bytes": 186025,
+      "mode": "100644",
+      "path": "bizhi-project/data/items/60ce4289491348e917840804e702d3f17de4bc7d3dc6f675f53018f74612c471.json",
+      "sha": "13f5664dbadfdb7af9601858e48e930d69c7c1e7",
+      "sha256": "60ce4289491348e917840804e702d3f17de4bc7d3dc6f675f53018f74612c471",
+      "type": "blob"
+    },
+    {
+      "bytes": 1497,
+      "mode": "100644",
+      "path": "bizhi-project/data/items/621271fa4c9a6dd5d39934f195a06439d8050c6ff96a68860c8714972efcbcf2.json",
+      "sha": "5e8ca2a680ab046aa13a3a0373a219a0b35d9517",
+      "sha256": "621271fa4c9a6dd5d39934f195a06439d8050c6ff96a68860c8714972efcbcf2",
+      "type": "blob"
+    },
+    {
+      "bytes": 4406,
+      "mode": "100644",
+      "path": "bizhi-project/data/items/6239ec8738879aa39cf2bc6fdd5dfdad853d54c0379472abaddd3b5be7de74cc.json",
+      "sha": "f48946ed1d06a3759dd9e433854ca67b8c5babf3",
+      "sha256": "6239ec8738879aa39cf2bc6fdd5dfdad853d54c0379472abaddd3b5be7de74cc",
+      "type": "blob"
+    },
+    {
+      "bytes": 14186,
+      "mode": "100644",
+      "path": "bizhi-project/data/items/64958b0ca9ce42438f015dc8c8dc1b76309269cb515d9bac503e84754cb8efc2.json",
+      "sha": "1e1ba0d23391b1b22e4e77919aac31a81958d942",
+      "sha256": "64958b0ca9ce42438f015dc8c8dc1b76309269cb515d9bac503e84754cb8efc2",
+      "type": "blob"
+    },
+    {
+      "bytes": 34436,
+      "mode": "100644",
+      "path": "bizhi-project/data/items/64c75e1db320f3648c33ffed8ab5c876652efa3552f40522e4dee01ea3d9286e.json",
+      "sha": "af925b986cac189e6109f8b963952aa4b3fa57a0",
+      "sha256": "64c75e1db320f3648c33ffed8ab5c876652efa3552f40522e4dee01ea3d9286e",
+      "type": "blob"
+    },
+    {
+      "bytes": 126500,
+      "mode": "100644",
+      "path": "bizhi-project/data/items/6540a04d23c8a4bba5f8fb2ece63b9c91f2041405c6c386a98759f194c1a4924.json",
+      "sha": "b8c90c877db13bd6b1f0f2d1de70a4f43fe1251d",
+      "sha256": "6540a04d23c8a4bba5f8fb2ece63b9c91f2041405c6c386a98759f194c1a4924",
+      "type": "blob"
+    },
+    {
+      "bytes": 14186,
+      "mode": "100644",
+      "path": "bizhi-project/data/items/65ac40b040ced32be3b001293f64613f0504523ac0e11a52affc8fdd3905864b.json",
+      "sha": "d6c6aa771d7d59be7f1275a5ea80a9cf681ab2f5",
+      "sha256": "65ac40b040ced32be3b001293f64613f0504523ac0e11a52affc8fdd3905864b",
+      "type": "blob"
+    },
+    {
+      "bytes": 17814,
+      "mode": "100644",
+      "path": "bizhi-project/data/items/65db2d6ef037794c2b9cfd142cda8e53ff21eeb13628d6b6b15f59f233891bac.json",
+      "sha": "9397207a9abc6127783047e4097d1c5a6870d2a3",
+      "sha256": "65db2d6ef037794c2b9cfd142cda8e53ff21eeb13628d6b6b15f59f233891bac",
+      "type": "blob"
+    },
+    {
+      "bytes": 13754,
+      "mode": "100644",
+      "path": "bizhi-project/data/items/66b69bde05ea390dd100253379f89cfc06c3b5eb0f5de3b5d57ae2be63a101d3.json",
+      "sha": "982e3276716df4cf62ee348ed5e37ecac1aff0f7",
+      "sha256": "66b69bde05ea390dd100253379f89cfc06c3b5eb0f5de3b5d57ae2be63a101d3",
+      "type": "blob"
+    },
+    {
+      "bytes": 4507,
+      "mode": "100644",
+      "path": "bizhi-project/data/items/67d2c38e91aa16d446d9adde1d8bc1b3d531cd8d32dbe10924f9ecba83dbe77b.json",
+      "sha": "e96bd5eaa2bcfd3067cc45e1999b28d041ec2a46",
+      "sha256": "67d2c38e91aa16d446d9adde1d8bc1b3d531cd8d32dbe10924f9ecba83dbe77b",
+      "type": "blob"
+    },
+    {
+      "bytes": 122096,
+      "mode": "100644",
+      "path": "bizhi-project/data/items/6cf46e549b8e8b06cb87c9fe9432d8e837c699b379e5c04864c2a1d85b738283.json",
+      "sha": "92ef2c438c34eb372fd6aa0c89ac74a156a3b69f",
+      "sha256": "6cf46e549b8e8b06cb87c9fe9432d8e837c699b379e5c04864c2a1d85b738283",
+      "type": "blob"
+    },
+    {
+      "bytes": 149290,
+      "mode": "100644",
+      "path": "bizhi-project/data/items/6d3d34f8ce80400e38d31b21949b17fa0f5861b89eccbb0b967f1c532d4eb0b1.json",
+      "sha": "2027db6df48da9826fe3136059c32f68fc79abbe",
+      "sha256": "6d3d34f8ce80400e38d31b21949b17fa0f5861b89eccbb0b967f1c532d4eb0b1",
+      "type": "blob"
+    },
+    {
+      "bytes": 10843,
+      "mode": "100644",
+      "path": "bizhi-project/data/items/6df18c68c3da2038a9e20b2c5e19ffe517ebce306c63a6172aa0619900724b41.json",
+      "sha": "1b34b480338f9245daecf590c7e2e2fb5fcac00c",
+      "sha256": "6df18c68c3da2038a9e20b2c5e19ffe517ebce306c63a6172aa0619900724b41",
+      "type": "blob"
+    },
+    {
+      "bytes": 13705,
+      "mode": "100644",
+      "path": "bizhi-project/data/items/6f693863eb494667cae9f8aa2edf08e72a08c0c44a7d85120116bfc711a8a3e0.json",
+      "sha": "7a5000c2e3fc875f49a1631501076ff1d2daf2b6",
+      "sha256": "6f693863eb494667cae9f8aa2edf08e72a08c0c44a7d85120116bfc711a8a3e0",
+      "type": "blob"
+    },
+    {
+      "bytes": 17753,
+      "mode": "100644",
+      "path": "bizhi-project/data/items/701c9070bef3500685baa9a6aa0da65d0e19cea3985efe9364482755731eab2b.json",
+      "sha": "9a922ffa9cb3b275350ed8857e42eef6ee26071e",
+      "sha256": "701c9070bef3500685baa9a6aa0da65d0e19cea3985efe9364482755731eab2b",
+      "type": "blob"
+    },
+    {
+      "bytes": 11470,
+      "mode": "100644",
+      "path": "bizhi-project/data/items/711fed3826bb0cc36354174dc86177a4a5c26ddbbccdf4acb4d40a5f8e3f484a.json",
+      "sha": "64b5533a3676e44e854ca273d05d996f9542312c",
+      "sha256": "711fed3826bb0cc36354174dc86177a4a5c26ddbbccdf4acb4d40a5f8e3f484a",
+      "type": "blob"
+    },
+    {
+      "bytes": 196354,
+      "mode": "100644",
+      "path": "bizhi-project/data/items/7414ae90ec980928805ac8c2efd0fcaaf9891908da0213f2fd9ad6c71cb9335f.json",
+      "sha": "05cc6cee7b99415c4de938040ae1916e1b2d3435",
+      "sha256": "7414ae90ec980928805ac8c2efd0fcaaf9891908da0213f2fd9ad6c71cb9335f",
+      "type": "blob"
+    },
+    {
+      "bytes": 47935,
+      "mode": "100644",
+      "path": "bizhi-project/data/items/76037e25038ad0697e9131de41c2bfcb6fd27d02cae11cd0e2e6d27e045768d4.json",
+      "sha": "cbfc9414a771547776b08070de395a5ae0b74c5a",
+      "sha256": "76037e25038ad0697e9131de41c2bfcb6fd27d02cae11cd0e2e6d27e045768d4",
+      "type": "blob"
+    },
+    {
+      "bytes": 1416,
+      "mode": "100644",
+      "path": "bizhi-project/data/items/797c496ae6b3fd93d5e80e63fb2ca7a4c8b61c77143a9b4d4be14f2c09afbb84.json",
+      "sha": "bab470916dad9cd3e2c9d21ab9da2fe9c159612c",
+      "sha256": "797c496ae6b3fd93d5e80e63fb2ca7a4c8b61c77143a9b4d4be14f2c09afbb84",
+      "type": "blob"
+    },
+    {
+      "bytes": 10587,
+      "mode": "100644",
+      "path": "bizhi-project/data/items/7a1890fac595d6cc3f013f4e53d1ff373afa82227ec3b754ee6e71bc8243ad9d.json",
+      "sha": "6d9deeda45dfd4a682bb22b3c143925961530bc5",
+      "sha256": "7a1890fac595d6cc3f013f4e53d1ff373afa82227ec3b754ee6e71bc8243ad9d",
+      "type": "blob"
+    },
+    {
+      "bytes": 32241,
+      "mode": "100644",
+      "path": "bizhi-project/data/items/7fc64b1e678d235b9d75e5b26e5c1f4c32d86a445a1b1fb14e1f0b475691351f.json",
+      "sha": "595526a178dbab8110e9843550feaec0a5180fb7",
+      "sha256": "7fc64b1e678d235b9d75e5b26e5c1f4c32d86a445a1b1fb14e1f0b475691351f",
+      "type": "blob"
+    },
+    {
+      "bytes": 23747,
+      "mode": "100644",
+      "path": "bizhi-project/data/items/8038a810b104f6a0cdda964aafc200267477c5d26fcce51ab3cf3869e15b95dd.json",
+      "sha": "ef752cbe4fcb018b868d4b9309fb32602a2664bb",
+      "sha256": "8038a810b104f6a0cdda964aafc200267477c5d26fcce51ab3cf3869e15b95dd",
+      "type": "blob"
+    },
+    {
+      "bytes": 19743,
+      "mode": "100644",
+      "path": "bizhi-project/data/items/81259374486d34ac42f8eb4c18e5a4e1a145ff89c027863f955d7652f3e94024.json",
+      "sha": "ceedba60ebaad0c1216d09313a31f9602d79bc05",
+      "sha256": "81259374486d34ac42f8eb4c18e5a4e1a145ff89c027863f955d7652f3e94024",
+      "type": "blob"
+    },
+    {
+      "bytes": 15340,
+      "mode": "100644",
+      "path": "bizhi-project/data/items/821e172d7b92c4ed85cae57a3df05fba4870398e39c0ae865ae0266a662b7d77.json",
+      "sha": "184444254797def271098d52c5b80a8310bcea6a",
+      "sha256": "821e172d7b92c4ed85cae57a3df05fba4870398e39c0ae865ae0266a662b7d77",
+      "type": "blob"
+    },
+    {
+      "bytes": 20096,
+      "mode": "100644",
+      "path": "bizhi-project/data/items/83a100b8aa61f46326d4973ebfdfddcd94f3a021fbf21e55b86b65f0a53e8685.json",
+      "sha": "0d4ada4ddb8a84bafcd7c6fe2d4c1040f94e3657",
+      "sha256": "83a100b8aa61f46326d4973ebfdfddcd94f3a021fbf21e55b86b65f0a53e8685",
+      "type": "blob"
+    },
+    {
+      "bytes": 181750,
+      "mode": "100644",
+      "path": "bizhi-project/data/items/85005b128dd9dfc745877d9af8b30ff8c69cee19e2af3cd5042e8c69200d6685.json",
+      "sha": "0843fa5c3dd629698937e13f2b72190ed4d06bf3",
+      "sha256": "85005b128dd9dfc745877d9af8b30ff8c69cee19e2af3cd5042e8c69200d6685",
+      "type": "blob"
+    },
+    {
+      "bytes": 9596,
+      "mode": "100644",
+      "path": "bizhi-project/data/items/85beb294675b0c4710e5d97105058b69fbe46925ab04f1c371631ade60b9f797.json",
+      "sha": "79fb07668cbb27eef7820602fa6fcba53c44f4db",
+      "sha256": "85beb294675b0c4710e5d97105058b69fbe46925ab04f1c371631ade60b9f797",
+      "type": "blob"
+    },
+    {
+      "bytes": 16738,
+      "mode": "100644",
+      "path": "bizhi-project/data/items/86b48b34192b28679f3281d85cc34b57af51d0d3113003db729c5fc4983178f6.json",
+      "sha": "bb41ac5154f0b5fda2f8a5939ed0e1be3f53b244",
+      "sha256": "86b48b34192b28679f3281d85cc34b57af51d0d3113003db729c5fc4983178f6",
+      "type": "blob"
+    },
+    {
+      "bytes": 26955,
+      "mode": "100644",
+      "path": "bizhi-project/data/items/89cd1e10a51fac902973a7b6d1677e83cd599ead306f27dcc7ed1252f2d7f7f6.json",
+      "sha": "1e9b4987620098e7254d5e3d068f222165bd26ba",
+      "sha256": "89cd1e10a51fac902973a7b6d1677e83cd599ead306f27dcc7ed1252f2d7f7f6",
+      "type": "blob"
+    },
+    {
+      "bytes": 1934,
+      "mode": "100644",
+      "path": "bizhi-project/data/items/8a65a906e2c74ab5650e77080b2ffca313e756fecd9f1bf632594b51f15cc377.json",
+      "sha": "b9ae83c6afbe90ffbe83d274c688b7f5e2484f2e",
+      "sha256": "8a65a906e2c74ab5650e77080b2ffca313e756fecd9f1bf632594b51f15cc377",
+      "type": "blob"
+    },
+    {
+      "bytes": 4121,
+      "mode": "100644",
+      "path": "bizhi-project/data/items/8a8b729bef9b7f54ea72ebc789136572f44898b894bf626e7405b6aa4c82199e.json",
+      "sha": "40555ba6347c1f83864afc26eb5cfdaf7a810783",
+      "sha256": "8a8b729bef9b7f54ea72ebc789136572f44898b894bf626e7405b6aa4c82199e",
+      "type": "blob"
+    },
+    {
+      "bytes": 13371,
+      "mode": "100644",
+      "path": "bizhi-project/data/items/8b3a64b30d9046bd1efa0dda7144309d9b9bddd4533ef90593a9b159bb61d9e0.json",
+      "sha": "327bd86011f97456a09315afc8c1d501f87c6807",
+      "sha256": "8b3a64b30d9046bd1efa0dda7144309d9b9bddd4533ef90593a9b159bb61d9e0",
+      "type": "blob"
+    },
+    {
+      "bytes": 7404,
+      "mode": "100644",
+      "path": "bizhi-project/data/items/8ddf8c2abf900d0f5bee003d78cad3e005fa521cea6bf5d045ce3df372ae56b7.json",
+      "sha": "cbd9a89ce8a46f8c8f62eea167abfd5c17976367",
+      "sha256": "8ddf8c2abf900d0f5bee003d78cad3e005fa521cea6bf5d045ce3df372ae56b7",
+      "type": "blob"
+    },
+    {
+      "bytes": 4311,
+      "mode": "100644",
+      "path": "bizhi-project/data/items/8e12437787d37db8904c26e6bf3ff63d177dc6431a886c111fc19290aa35a670.json",
+      "sha": "ae197b2cb952b4d0091c397de61e0fed759ef0af",
+      "sha256": "8e12437787d37db8904c26e6bf3ff63d177dc6431a886c111fc19290aa35a670",
+      "type": "blob"
+    },
+    {
+      "bytes": 12812,
+      "mode": "100644",
+      "path": "bizhi-project/data/items/8eb6883c8b6eb6f15c91821444db366f138f44a30aa8dac36ce72e02e2d55bbe.json",
+      "sha": "24a47e5b42edb26e2f1b4829168755664590b6ee",
+      "sha256": "8eb6883c8b6eb6f15c91821444db366f138f44a30aa8dac36ce72e02e2d55bbe",
+      "type": "blob"
+    },
+    {
+      "bytes": 13415,
+      "mode": "100644",
+      "path": "bizhi-project/data/items/8f635ad15f61d29817cad210898917ab831cf8d84321ec71e00a34e3f185f01d.json",
+      "sha": "23189ea4dbf709adc342185b560c19f5ac0efd10",
+      "sha256": "8f635ad15f61d29817cad210898917ab831cf8d84321ec71e00a34e3f185f01d",
+      "type": "blob"
+    },
+    {
+      "bytes": 74269,
+      "mode": "100644",
+      "path": "bizhi-project/data/items/8f6bf4ea72a098833b99d7b4752f2ca5272dacafdf5a25a94121a20ff8080dc0.json",
+      "sha": "d67118f9af742385108499480b1ad9d3484cfc6a",
+      "sha256": "8f6bf4ea72a098833b99d7b4752f2ca5272dacafdf5a25a94121a20ff8080dc0",
+      "type": "blob"
+    },
+    {
+      "bytes": 13725,
+      "mode": "100644",
+      "path": "bizhi-project/data/items/8f72a50cc8104cd5d9935a86dbd9b55af61db211afd3b30b1fe02c9c8d9eb98a.json",
+      "sha": "dc550f000292030e83d2d547d1ed06cc0efc4bbd",
+      "sha256": "8f72a50cc8104cd5d9935a86dbd9b55af61db211afd3b30b1fe02c9c8d9eb98a",
+      "type": "blob"
+    },
+    {
+      "bytes": 51016,
+      "mode": "100644",
+      "path": "bizhi-project/data/items/922b00d8abd2a9cee9763dc7cae0e5b26249ce0e8bdfe9a5994cab1001fdc833.json",
+      "sha": "d08b99a34a55be7e8f77e2a142c6d1feb2480630",
+      "sha256": "922b00d8abd2a9cee9763dc7cae0e5b26249ce0e8bdfe9a5994cab1001fdc833",
+      "type": "blob"
+    },
+    {
+      "bytes": 135916,
+      "mode": "100644",
+      "path": "bizhi-project/data/items/92fea5dcb2343db9a44e12f89c48d267980610e77f40ea47ba2941301802afed.json",
+      "sha": "514d29d88d83eac24cd288b09b0930e94203e532",
+      "sha256": "92fea5dcb2343db9a44e12f89c48d267980610e77f40ea47ba2941301802afed",
+      "type": "blob"
+    },
+    {
+      "bytes": 14226,
+      "mode": "100644",
+      "path": "bizhi-project/data/items/9422927face383303d97f67b104117bc8a7c69e1041283bca6aedadebfc7fa2f.json",
+      "sha": "a7e8e502f5e45f7fc8d256c26ce84bbeddfe524b",
+      "sha256": "9422927face383303d97f67b104117bc8a7c69e1041283bca6aedadebfc7fa2f",
+      "type": "blob"
+    },
+    {
+      "bytes": 7855,
+      "mode": "100644",
+      "path": "bizhi-project/data/items/9674a09d0770019dcdffc297b7a01bf51cbc89069d0ada4bc15e27e2c1ba0841.json",
+      "sha": "0c995239cfcde3181fb1b046f53b7f32ad18a88a",
+      "sha256": "9674a09d0770019dcdffc297b7a01bf51cbc89069d0ada4bc15e27e2c1ba0841",
+      "type": "blob"
+    },
+    {
+      "bytes": 15015,
+      "mode": "100644",
+      "path": "bizhi-project/data/items/96a3cf53f6eef2fb1771005ff4cb1957a688ab9c7ca84b48dc267c270a0f24b1.json",
+      "sha": "897358d37d3a65079e1e0a69046a48821c89b215",
+      "sha256": "96a3cf53f6eef2fb1771005ff4cb1957a688ab9c7ca84b48dc267c270a0f24b1",
+      "type": "blob"
+    },
+    {
+      "bytes": 32901,
+      "mode": "100644",
+      "path": "bizhi-project/data/items/98b57e4ceb7fa4efc3312b6538942653e8466425874b463abfec4b35948d43eb.json",
+      "sha": "1fb9622b1a92f8747f0284e682fc1da87c06ae07",
+      "sha256": "98b57e4ceb7fa4efc3312b6538942653e8466425874b463abfec4b35948d43eb",
+      "type": "blob"
+    },
+    {
+      "bytes": 11620,
+      "mode": "100644",
+      "path": "bizhi-project/data/items/99577f1ae477c929946420bb00814474f657f0f8c36b0c953ffead513cc44553.json",
+      "sha": "137b94cba5abd28cef45e54d357c8be6d80bffdb",
+      "sha256": "99577f1ae477c929946420bb00814474f657f0f8c36b0c953ffead513cc44553",
+      "type": "blob"
+    },
+    {
+      "bytes": 21508,
+      "mode": "100644",
+      "path": "bizhi-project/data/items/9c11f09a88b6baa297d880d06d7bb99d17da8be7799ada487bbd36c858ff2d7a.json",
+      "sha": "20ba0a75fe825323c5686b433652560a420d8aef",
+      "sha256": "9c11f09a88b6baa297d880d06d7bb99d17da8be7799ada487bbd36c858ff2d7a",
+      "type": "blob"
+    },
+    {
+      "bytes": 3369,
+      "mode": "100644",
+      "path": "bizhi-project/data/items/9cb03ba8e392caf54e43bcf8acab97a19b6f5676f5e13a92b907a1426c526b9f.json",
+      "sha": "68b1f85e37027535b4e4255ffff9cd67ef6a6bc3",
+      "sha256": "9cb03ba8e392caf54e43bcf8acab97a19b6f5676f5e13a92b907a1426c526b9f",
+      "type": "blob"
+    },
+    {
+      "bytes": 259376,
+      "mode": "100644",
+      "path": "bizhi-project/data/items/a1784515759d22ba5663f6b3dbf7fb18f4e19ce56b56d5a323600f048f27d3ed.json",
+      "sha": "6a28be75b5456c0cdc03a4ffda4428d386492966",
+      "sha256": "a1784515759d22ba5663f6b3dbf7fb18f4e19ce56b56d5a323600f048f27d3ed",
+      "type": "blob"
+    },
+    {
+      "bytes": 7553,
+      "mode": "100644",
+      "path": "bizhi-project/data/items/a2298e4a208327ff8ad128c8cc0ad1d5df90eba8a6b59d4401d8808c66de0681.json",
+      "sha": "a4c3d34b4e8a0642bec1231eda86fac14cf93ef7",
+      "sha256": "a2298e4a208327ff8ad128c8cc0ad1d5df90eba8a6b59d4401d8808c66de0681",
+      "type": "blob"
+    },
+    {
+      "bytes": 120579,
+      "mode": "100644",
+      "path": "bizhi-project/data/items/a293564fa071d6669c0d00e2951d9793f336e0b84ce4fb5fa1637f2387696196.json",
+      "sha": "c11b711123870b612e8f9146a31e15fc0fa6da37",
+      "sha256": "a293564fa071d6669c0d00e2951d9793f336e0b84ce4fb5fa1637f2387696196",
+      "type": "blob"
+    },
+    {
+      "bytes": 277780,
+      "mode": "100644",
+      "path": "bizhi-project/data/items/a323db541ec47c0245fa6023fceb498529d6d2d4bc1bca7b8b749f4f929dd3df.json",
+      "sha": "b36d8a8ec1a19ad4cd323065b46e573566f6ce96",
+      "sha256": "a323db541ec47c0245fa6023fceb498529d6d2d4bc1bca7b8b749f4f929dd3df",
+      "type": "blob"
+    },
+    {
+      "bytes": 128748,
+      "mode": "100644",
+      "path": "bizhi-project/data/items/a32b240dde76019ff1900219401baadcc5776fe4892b64c2235cf91f9a73d9d4.json",
+      "sha": "d3419a1b52c93519c6ec65a5c800cc561bad5550",
+      "sha256": "a32b240dde76019ff1900219401baadcc5776fe4892b64c2235cf91f9a73d9d4",
+      "type": "blob"
+    },
+    {
+      "bytes": 137044,
+      "mode": "100644",
+      "path": "bizhi-project/data/items/a55f524d445120d31c5b1b05dc954f8725293d3f0ced9dd7fed1d2897be44e13.json",
+      "sha": "8c754a7ca76825f801e6e9010a0b6841cb58785e",
+      "sha256": "a55f524d445120d31c5b1b05dc954f8725293d3f0ced9dd7fed1d2897be44e13",
+      "type": "blob"
+    },
+    {
+      "bytes": 61693,
+      "mode": "100644",
+      "path": "bizhi-project/data/items/a57671b5c1fd260d0d7c553e754c9d4795b7784bfb6d3c51c9a8dd1c683022cd.json",
+      "sha": "9cdc9e5927c6cf710c9f68f6a67999f669f278cd",
+      "sha256": "a57671b5c1fd260d0d7c553e754c9d4795b7784bfb6d3c51c9a8dd1c683022cd",
+      "type": "blob"
+    },
+    {
+      "bytes": 18095,
+      "mode": "100644",
+      "path": "bizhi-project/data/items/a76a935fbf28e0365efb724d55d9f7b94a5fc6c15c143cd05403596720a207bd.json",
+      "sha": "46ff27adee10383a861aa8687aadf2d69a4c380a",
+      "sha256": "a76a935fbf28e0365efb724d55d9f7b94a5fc6c15c143cd05403596720a207bd",
+      "type": "blob"
+    },
+    {
+      "bytes": 5460,
+      "mode": "100644",
+      "path": "bizhi-project/data/items/a9d2bb13547c4873d4b46f198abfd9ccd38eaa2d5e662eee41ecf1488567d554.json",
+      "sha": "753db01c31ff7ef75a09627de62afbeb44f88670",
+      "sha256": "a9d2bb13547c4873d4b46f198abfd9ccd38eaa2d5e662eee41ecf1488567d554",
+      "type": "blob"
+    },
+    {
+      "bytes": 6958,
+      "mode": "100644",
+      "path": "bizhi-project/data/items/aba76e76be8e44e0a6c53b9406f15a58614f3f628db41e4f13fea7d5a5e37dff.json",
+      "sha": "7471b46d1829c293d65f542d9a5e05f815ed5d96",
+      "sha256": "aba76e76be8e44e0a6c53b9406f15a58614f3f628db41e4f13fea7d5a5e37dff",
+      "type": "blob"
+    },
+    {
+      "bytes": 77776,
+      "mode": "100644",
+      "path": "bizhi-project/data/items/ae0d6a502e645f7e38c28179680447d9cc15fb061e492c5f5580197a43bd0c28.json",
+      "sha": "1162e24966d205ff1175928ceb67c8a1683e1eb9",
+      "sha256": "ae0d6a502e645f7e38c28179680447d9cc15fb061e492c5f5580197a43bd0c28",
+      "type": "blob"
+    },
+    {
+      "bytes": 76144,
+      "mode": "100644",
+      "path": "bizhi-project/data/items/aeee5a14f74533e4d03a6467d8574e90b616f1463b5160f60632f89fc30049c8.json",
+      "sha": "fabed2ea8fd383a7d55f92e2c2b17924377c89eb",
+      "sha256": "aeee5a14f74533e4d03a6467d8574e90b616f1463b5160f60632f89fc30049c8",
+      "type": "blob"
+    },
+    {
+      "bytes": 37339,
+      "mode": "100644",
+      "path": "bizhi-project/data/items/b16cebb468150fa6d0b317fa7f066b252654983124e6e948ed43aa22a93ac5a6.json",
+      "sha": "ea87a30040c7b081dee175b8b6b6e1f48b175898",
+      "sha256": "b16cebb468150fa6d0b317fa7f066b252654983124e6e948ed43aa22a93ac5a6",
+      "type": "blob"
+    },
+    {
+      "bytes": 63603,
+      "mode": "100644",
+      "path": "bizhi-project/data/items/b23a9d0111d804256730cacc13f58a310d86c357691f2ffc0c9aff0799e604b4.json",
+      "sha": "988ea92fefa6029f0259723889d69152379f9494",
+      "sha256": "b23a9d0111d804256730cacc13f58a310d86c357691f2ffc0c9aff0799e604b4",
+      "type": "blob"
+    },
+    {
+      "bytes": 15990,
+      "mode": "100644",
+      "path": "bizhi-project/data/items/b33b2dd219e0fdac61ec29db27dcb08907990ccb46d66ff92d1afb8f49bd7b78.json",
+      "sha": "8036d41114d6baaf53337305741fa5cc9ce9809e",
+      "sha256": "b33b2dd219e0fdac61ec29db27dcb08907990ccb46d66ff92d1afb8f49bd7b78",
+      "type": "blob"
+    },
+    {
+      "bytes": 76846,
+      "mode": "100644",
+      "path": "bizhi-project/data/items/b4939f38b12b7edae02a66d8f3d241380d35cd074db8e6d24f04a5d4f792d35d.json",
+      "sha": "d690cbc5280143a4c2810a1e98f42e586590ef87",
+      "sha256": "b4939f38b12b7edae02a66d8f3d241380d35cd074db8e6d24f04a5d4f792d35d",
+      "type": "blob"
+    },
+    {
+      "bytes": 2533,
+      "mode": "100644",
+      "path": "bizhi-project/data/items/b5dd45e6fe521bc9ee098be4ba6e92aedca39ce6da6efd13f2495af79ed0f64a.json",
+      "sha": "ea2dce5b3dd9817923605153d56d9557aaa2dc47",
+      "sha256": "b5dd45e6fe521bc9ee098be4ba6e92aedca39ce6da6efd13f2495af79ed0f64a",
+      "type": "blob"
+    },
+    {
+      "bytes": 180345,
+      "mode": "100644",
+      "path": "bizhi-project/data/items/b7492595a68dfb0fa4a6b7fef9f204572a3f9357af6d2b685ebe001117ffc60e.json",
+      "sha": "ffe8b29e9d7f2e5bcb67c6054f9836c174ea3448",
+      "sha256": "b7492595a68dfb0fa4a6b7fef9f204572a3f9357af6d2b685ebe001117ffc60e",
+      "type": "blob"
+    },
+    {
+      "bytes": 120504,
+      "mode": "100644",
+      "path": "bizhi-project/data/items/b99f59214fb2d40a36563d6d1570fe72e91e2522c00576c5f8b1416c4023a560.json",
+      "sha": "12df6b854dbf33223d86ddd104dda3977194d3b7",
+      "sha256": "b99f59214fb2d40a36563d6d1570fe72e91e2522c00576c5f8b1416c4023a560",
+      "type": "blob"
+    },
+    {
+      "bytes": 3018,
+      "mode": "100644",
+      "path": "bizhi-project/data/items/babe44fe5a7d8ffe770f946a0a4760a0c4d014e824783fa0085ec8ca829caad4.json",
+      "sha": "9c9cc725c3a140e0aa87fdfd2673a2a6772ec9d8",
+      "sha256": "babe44fe5a7d8ffe770f946a0a4760a0c4d014e824783fa0085ec8ca829caad4",
+      "type": "blob"
+    },
+    {
+      "bytes": 69180,
+      "mode": "100644",
+      "path": "bizhi-project/data/items/be52b3b623886996ce32bc55a02ddadc457a2e227bd839b46d1d57033071bb4e.json",
+      "sha": "4e8a3c443f5a726627b2e680409f6b0530228b6e",
+      "sha256": "be52b3b623886996ce32bc55a02ddadc457a2e227bd839b46d1d57033071bb4e",
+      "type": "blob"
+    },
+    {
+      "bytes": 89797,
+      "mode": "100644",
+      "path": "bizhi-project/data/items/be616d2b5d16c7e0686a8a13b7ce5c49f3a6a4adf4bcffa8150064f5d7b753aa.json",
+      "sha": "b9cb18031e10bd4f4cb0327d10b80fa484725875",
+      "sha256": "be616d2b5d16c7e0686a8a13b7ce5c49f3a6a4adf4bcffa8150064f5d7b753aa",
+      "type": "blob"
+    },
+    {
+      "bytes": 3519,
+      "mode": "100644",
+      "path": "bizhi-project/data/items/c1d603ba642121ebb97c1af24cd826732484a2851d3f93f94da2d8289e7fe75f.json",
+      "sha": "1301ebeb27f5c0246b1f5a0a607cc902a8080bef",
+      "sha256": "c1d603ba642121ebb97c1af24cd826732484a2851d3f93f94da2d8289e7fe75f",
+      "type": "blob"
+    },
+    {
+      "bytes": 16678,
+      "mode": "100644",
+      "path": "bizhi-project/data/items/c255a9ca0381fb339f6cf256373aad5c0332938988240c9d749ae8cfec1d27a9.json",
+      "sha": "783cec205864d1b7a5163e511cd2a586c3169d24",
+      "sha256": "c255a9ca0381fb339f6cf256373aad5c0332938988240c9d749ae8cfec1d27a9",
+      "type": "blob"
+    },
+    {
+      "bytes": 30816,
+      "mode": "100644",
+      "path": "bizhi-project/data/items/c3629c9820be60b0ba89c2c7aa52424be9fa87a27268d1e17b5bee3c05bd15e9.json",
+      "sha": "5afe4f18379fd23ed177cdb97491b8ebdab71ee8",
+      "sha256": "c3629c9820be60b0ba89c2c7aa52424be9fa87a27268d1e17b5bee3c05bd15e9",
+      "type": "blob"
+    },
+    {
+      "bytes": 130672,
+      "mode": "100644",
+      "path": "bizhi-project/data/items/c4ecc55506cc3f6f2621cdb55bc212bc1205430158245d9f5f037d1b8ba0789f.json",
+      "sha": "78ad4a7b7c76b7f1f3f04cec011602a9ab539fff",
+      "sha256": "c4ecc55506cc3f6f2621cdb55bc212bc1205430158245d9f5f037d1b8ba0789f",
+      "type": "blob"
+    },
+    {
+      "bytes": 3993,
+      "mode": "100644",
+      "path": "bizhi-project/data/items/c64e32e06d6a30e74707d9ca7fb7d2be4108eb3fe99425945436fdd3f698a77a.json",
+      "sha": "5aee9bdd9cf5a940ff1cc39c6c74058d3881108b",
+      "sha256": "c64e32e06d6a30e74707d9ca7fb7d2be4108eb3fe99425945436fdd3f698a77a",
+      "type": "blob"
+    },
+    {
+      "bytes": 7675,
+      "mode": "100644",
+      "path": "bizhi-project/data/items/c7b8b57820f99fff731db827f3514a5dc465942d588f8f37f28f1c48908215d4.json",
+      "sha": "76ce04dddbc837f1c9340437feb789d6bf8cd743",
+      "sha256": "c7b8b57820f99fff731db827f3514a5dc465942d588f8f37f28f1c48908215d4",
+      "type": "blob"
+    },
+    {
+      "bytes": 6332,
+      "mode": "100644",
+      "path": "bizhi-project/data/items/cca9e78eb037aa119362853ac81d61af87cc43eb4f8e3670c90eccd5f5670d7c.json",
+      "sha": "d58364e8c88346f35ff42c841c5695f24015c318",
+      "sha256": "cca9e78eb037aa119362853ac81d61af87cc43eb4f8e3670c90eccd5f5670d7c",
+      "type": "blob"
+    },
+    {
+      "bytes": 15454,
+      "mode": "100644",
+      "path": "bizhi-project/data/items/ccc910a91da9076ec0e693d8a26e0a69f610c69a202b4a0aaff68689dd3ca940.json",
+      "sha": "8753ae336f88b22e0824d3970f884820fdabaabb",
+      "sha256": "ccc910a91da9076ec0e693d8a26e0a69f610c69a202b4a0aaff68689dd3ca940",
+      "type": "blob"
+    },
+    {
+      "bytes": 20964,
+      "mode": "100644",
+      "path": "bizhi-project/data/items/cd86f4d5eca6955ddddf89893af8e1485f5f601cbd236f0a7914b592d51dec6a.json",
+      "sha": "7b94ee710b87cbc911d758561dbad6f64ca12263",
+      "sha256": "cd86f4d5eca6955ddddf89893af8e1485f5f601cbd236f0a7914b592d51dec6a",
+      "type": "blob"
+    },
+    {
+      "bytes": 47078,
+      "mode": "100644",
+      "path": "bizhi-project/data/items/cd94de824477b0a7a4c3210e3b3688c198593992bf08b1d6f182178fe237210e.json",
+      "sha": "837b8682a47d76d3608fc764b543dc87aafaf286",
+      "sha256": "cd94de824477b0a7a4c3210e3b3688c198593992bf08b1d6f182178fe237210e",
+      "type": "blob"
+    },
+    {
+      "bytes": 172568,
+      "mode": "100644",
+      "path": "bizhi-project/data/items/d1b30d6904359bbcba064b6f9e78dbd76600d1872c863f7651a35b752b9309ee.json",
+      "sha": "bc84c96be0c49b5281636a8de9c6abc5ea0b4913",
+      "sha256": "d1b30d6904359bbcba064b6f9e78dbd76600d1872c863f7651a35b752b9309ee",
+      "type": "blob"
+    },
+    {
+      "bytes": 82416,
+      "mode": "100644",
+      "path": "bizhi-project/data/items/d64e12cead89939c15d6521ffab6b2e66e4a9d99e326f4e31977336ed99e83fa.json",
+      "sha": "b9086b60175ac331cfe8e373efe882c9a603977e",
+      "sha256": "d64e12cead89939c15d6521ffab6b2e66e4a9d99e326f4e31977336ed99e83fa",
+      "type": "blob"
+    },
+    {
+      "bytes": 41553,
+      "mode": "100644",
+      "path": "bizhi-project/data/items/d69e9cfa619a7c17df83ca854d972529775861c786f6d2adfbe9ccdf5c19f475.json",
+      "sha": "26b8a04fed99971a783d4cf663bc80e89646c081",
+      "sha256": "d69e9cfa619a7c17df83ca854d972529775861c786f6d2adfbe9ccdf5c19f475",
+      "type": "blob"
+    },
+    {
+      "bytes": 13760,
+      "mode": "100644",
+      "path": "bizhi-project/data/items/d97502ec299a54342cb5b9cdb1a0844569eabf39c2482650e0d22c237866fd0c.json",
+      "sha": "475fb0022b1fcb8367e543bc407e60f510e114f1",
+      "sha256": "d97502ec299a54342cb5b9cdb1a0844569eabf39c2482650e0d22c237866fd0c",
+      "type": "blob"
+    },
+    {
+      "bytes": 76220,
+      "mode": "100644",
+      "path": "bizhi-project/data/items/db63c8c58123354f3e5794a9115c2395eecf121001a7304dbdd4b5701522651a.json",
+      "sha": "25020b7e6a51c3d8c05eff9210a6b7f7b8b4ea5f",
+      "sha256": "db63c8c58123354f3e5794a9115c2395eecf121001a7304dbdd4b5701522651a",
+      "type": "blob"
+    },
+    {
+      "bytes": 55841,
+      "mode": "100644",
+      "path": "bizhi-project/data/items/db833c8d23bf15ddb7f822f85b264618ebc829ce9d097d8bd098110c140e3846.json",
+      "sha": "b703223423e08b9cbae92d653cc895937aec9602",
+      "sha256": "db833c8d23bf15ddb7f822f85b264618ebc829ce9d097d8bd098110c140e3846",
+      "type": "blob"
+    },
+    {
+      "bytes": 15506,
+      "mode": "100644",
+      "path": "bizhi-project/data/items/dc1b4b33914183a8fc0e730aeeb2c7fda93938699867cbc9f8c45d3a8c575f85.json",
+      "sha": "c0fbfdef50d2b79e884d2edc8b553d6958a2ab96",
+      "sha256": "dc1b4b33914183a8fc0e730aeeb2c7fda93938699867cbc9f8c45d3a8c575f85",
+      "type": "blob"
+    },
+    {
+      "bytes": 23539,
+      "mode": "100644",
+      "path": "bizhi-project/data/items/dd916f6fc5d82db031b69b15e8ba574061fc03cdf57e4a51a41221a7c17b1f9b.json",
+      "sha": "987d251ad9ef28ddc65b3ed79ab0f2b364799b33",
+      "sha256": "dd916f6fc5d82db031b69b15e8ba574061fc03cdf57e4a51a41221a7c17b1f9b",
+      "type": "blob"
+    },
+    {
+      "bytes": 6346,
+      "mode": "100644",
+      "path": "bizhi-project/data/items/df8ed755248e9ebddbc25935e22fb191138f13cc4d668dddba79211f58e58b84.json",
+      "sha": "6e3453ce572c2b5e44d61bd41cca353c47cb17c0",
+      "sha256": "df8ed755248e9ebddbc25935e22fb191138f13cc4d668dddba79211f58e58b84",
+      "type": "blob"
+    },
+    {
+      "bytes": 15446,
+      "mode": "100644",
+      "path": "bizhi-project/data/items/e330fa43f74a357b9764be997d918622da539de17cdd94435eac399d26080e91.json",
+      "sha": "80dd6d2a65c29d887badbc35bba258928a051218",
+      "sha256": "e330fa43f74a357b9764be997d918622da539de17cdd94435eac399d26080e91",
+      "type": "blob"
+    },
+    {
+      "bytes": 3539,
+      "mode": "100644",
+      "path": "bizhi-project/data/items/e40b44aaa7c8c613d535093bd7a5c093eed003e89e29ef45916729363b567275.json",
+      "sha": "b02613f8a5a9cf518b894531c4aa850faacdcd4f",
+      "sha256": "e40b44aaa7c8c613d535093bd7a5c093eed003e89e29ef45916729363b567275",
+      "type": "blob"
+    },
+    {
+      "bytes": 65552,
+      "mode": "100644",
+      "path": "bizhi-project/data/items/e6d258ed6b08554a89082359507c3371d71c4a5e1b995e58ddd0320661976154.json",
+      "sha": "f4c7175e486373b4c90408f96dc6ee2553f47541",
+      "sha256": "e6d258ed6b08554a89082359507c3371d71c4a5e1b995e58ddd0320661976154",
+      "type": "blob"
+    },
+    {
+      "bytes": 1906,
+      "mode": "100644",
+      "path": "bizhi-project/data/items/e6f8bc9d1ebb140fb7b0bc338e678475f7cf28c9546a7c75a066ae87524c6290.json",
+      "sha": "caef19b66c517e178043a1169f1cccbade306845",
+      "sha256": "e6f8bc9d1ebb140fb7b0bc338e678475f7cf28c9546a7c75a066ae87524c6290",
+      "type": "blob"
+    },
+    {
+      "bytes": 37647,
+      "mode": "100644",
+      "path": "bizhi-project/data/items/e7c865a026c21a84fabd71a55d0cb1a2dd8da74037afbe14b1d1a472479fe139.json",
+      "sha": "e3eb18c7c38f72ddcc96f7618afd5255eb0232b9",
+      "sha256": "e7c865a026c21a84fabd71a55d0cb1a2dd8da74037afbe14b1d1a472479fe139",
+      "type": "blob"
+    },
+    {
+      "bytes": 1421,
+      "mode": "100644",
+      "path": "bizhi-project/data/items/ed0c1bd1a3ddc4fc13799075f60b30311d0a9a4604eee01fe9e437bd57d19316.json",
+      "sha": "1af18475372d3b0d37403fa02f30f99c25082027",
+      "sha256": "ed0c1bd1a3ddc4fc13799075f60b30311d0a9a4604eee01fe9e437bd57d19316",
+      "type": "blob"
+    },
+    {
+      "bytes": 10496,
+      "mode": "100644",
+      "path": "bizhi-project/data/items/ed3284df610655d693378474832c1c9e45fd43f5fb5447b7a548d0312fec082d.json",
+      "sha": "680ae9accb9a9f521b2251c121214990fec9b40c",
+      "sha256": "ed3284df610655d693378474832c1c9e45fd43f5fb5447b7a548d0312fec082d",
+      "type": "blob"
+    },
+    {
+      "bytes": 47465,
+      "mode": "100644",
+      "path": "bizhi-project/data/items/ee097d95e5e2de3811d2e9fda69578500198766ed77634c69097129860190aeb.json",
+      "sha": "468d29dc67e3f19620d808a1a4464e032c2698fe",
+      "sha256": "ee097d95e5e2de3811d2e9fda69578500198766ed77634c69097129860190aeb",
+      "type": "blob"
+    },
+    {
+      "bytes": 67475,
+      "mode": "100644",
+      "path": "bizhi-project/data/items/f044e60098d40463efc063af35646465b82389bc901b4f048e1550f4d0bd45e3.json",
+      "sha": "80cdee6b9e36547dd7e0735d63ad34734f51f56e",
+      "sha256": "f044e60098d40463efc063af35646465b82389bc901b4f048e1550f4d0bd45e3",
+      "type": "blob"
+    },
+    {
+      "bytes": 68152,
+      "mode": "100644",
+      "path": "bizhi-project/data/items/f07437bc3f3ec8ba32946b20a3c2ab3cfea7480f6f0caf038692e3af7dfedf1c.json",
+      "sha": "34cbda1bb0e7987e5d06a43bfa558398d9ede1f7",
+      "sha256": "f07437bc3f3ec8ba32946b20a3c2ab3cfea7480f6f0caf038692e3af7dfedf1c",
+      "type": "blob"
+    },
+    {
+      "bytes": 113800,
+      "mode": "100644",
+      "path": "bizhi-project/data/items/f26726273885cb34c4bbebc27e166c06b1982dabc72c984141493ffac541969a.json",
+      "sha": "807fe63bb097c87784de12365cccc4f436c4052d",
+      "sha256": "f26726273885cb34c4bbebc27e166c06b1982dabc72c984141493ffac541969a",
+      "type": "blob"
+    },
+    {
+      "bytes": 65112,
+      "mode": "100644",
+      "path": "bizhi-project/data/items/f2e2cb6141d99d08d4f867c1b3e8b667f122121db05b1a0b186da345e519f2a1.json",
+      "sha": "251f82094ffce74940d5dad0d23ef667f1aa134c",
+      "sha256": "f2e2cb6141d99d08d4f867c1b3e8b667f122121db05b1a0b186da345e519f2a1",
+      "type": "blob"
+    },
+    {
+      "bytes": 173136,
+      "mode": "100644",
+      "path": "bizhi-project/data/items/f2e5208b5f6bf08da68757d014a157d331ac896b9f3e57e180576224bd61a0e1.json",
+      "sha": "0c76ddfafc765dc6fc058bdbc122cc52079cc0f4",
+      "sha256": "f2e5208b5f6bf08da68757d014a157d331ac896b9f3e57e180576224bd61a0e1",
+      "type": "blob"
+    },
+    {
+      "bytes": 4581,
+      "mode": "100644",
+      "path": "bizhi-project/data/items/f77ee00137bc0917ef0ea01f601f21bd6f5ff6353fba06089e92e839292f48f7.json",
+      "sha": "dd573f33d7a86cd11495d4c3dddba29259725bd9",
+      "sha256": "f77ee00137bc0917ef0ea01f601f21bd6f5ff6353fba06089e92e839292f48f7",
+      "type": "blob"
+    },
+    {
+      "bytes": 2314,
+      "mode": "100644",
+      "path": "bizhi-project/data/items/fcb50f9e86586b9b0a5400e4d656eb3d31330c64473dbb1018985e01e42b2442.json",
+      "sha": "3a22f4cdb969dbef12dfc51da94f612c6281b2b4",
+      "sha256": "fcb50f9e86586b9b0a5400e4d656eb3d31330c64473dbb1018985e01e42b2442",
+      "type": "blob"
+    },
+    {
+      "bytes": 84092,
+      "mode": "100644",
+      "path": "bizhi-project/data/items/ff3d428bdb5d2456d8537d3b08770adca77e5f96022415ec01e7922cda214f57.json",
+      "sha": "f30ee407f2e7f5b2540526d0029812ed0af5d793",
+      "sha256": "ff3d428bdb5d2456d8537d3b08770adca77e5f96022415ec01e7922cda214f57",
+      "type": "blob"
+    },
+    {
+      "bytes": 36445,
+      "mode": "100644",
+      "path": "bizhi/app.js",
+      "sha": "4329ca285348b3c18a928a43fbd8cece3899ecae",
+      "sha256": "09338f18f3c13e961158d503a55ef05ccdc9b91b836a15942cd4816bbefe600c",
+      "type": "blob"
+    },
+    {
+      "bytes": 307418,
+      "mode": "100644",
+      "path": "bizhi/data/feed.json",
+      "sha": "89facc76f9682189d9a63134984f52806e404f15",
+      "sha256": "6f22a6e2d8bcc89b4d194232f3a9be7bfe11005411cca492392d8e7044f62643",
+      "type": "blob"
+    },
+    {
+      "bytes": 2169,
+      "mode": "100644",
+      "path": "bizhi/index.html",
+      "sha": "1538cd9a655bd0b726bb5ce133c311187e1e9e7c",
+      "sha256": "59d8412e0978b746aaddb3ba656ef6fced9f4b68d1255e99cce0d71eec2cd307",
+      "type": "blob"
+    },
+    {
+      "bytes": 14968,
+      "mode": "100644",
+      "path": "bizhi/styles.css",
+      "sha": "ead446c310091a4f4f5c7b70f3f2750cbf6518f6",
+      "sha256": "640c1225d140124e0e96d962dbffa23a223e6875d4005ca706878073c66b074a",
+      "type": "blob"
+    },
+    {
+      "bytes": 13414,
+      "mode": "100644",
+      "path": "bizhi/data/items/03d7fe0c3ffc6f4946eedb2ae52d786015871117c752a81ed7747c0f0e6f81b7.json",
+      "sha": "6e252f8e4cee945c652d0ac33a014090b4c5a6a2",
+      "sha256": "03d7fe0c3ffc6f4946eedb2ae52d786015871117c752a81ed7747c0f0e6f81b7",
+      "type": "blob"
+    },
+    {
+      "bytes": 8291,
+      "mode": "100644",
+      "path": "bizhi/data/items/040c2302683f7d5b52f8bcce0858db83e712e83067f61d63746e0fc54fbe1b58.json",
+      "sha": "04df55d3f549bd27fe48611dd351d941f2d34268",
+      "sha256": "040c2302683f7d5b52f8bcce0858db83e712e83067f61d63746e0fc54fbe1b58",
+      "type": "blob"
+    },
+    {
+      "bytes": 6932,
+      "mode": "100644",
+      "path": "bizhi/data/items/09e69601fd01579f4e82528a890caf4cbc3d67ee0c850b06a70c64d738ca7754.json",
+      "sha": "6aa4d64f86d4c9379e20ee8472b8ac31444946c9",
+      "sha256": "09e69601fd01579f4e82528a890caf4cbc3d67ee0c850b06a70c64d738ca7754",
+      "type": "blob"
+    },
+    {
+      "bytes": 2385,
+      "mode": "100644",
+      "path": "bizhi/data/items/0a5fea4fb48021ce3d0f6d89a2146ddcac6db8fd21a5cddb61a27612be8b754f.json",
+      "sha": "95fd5461151ffa23107457ce68927a0127fc53cb",
+      "sha256": "0a5fea4fb48021ce3d0f6d89a2146ddcac6db8fd21a5cddb61a27612be8b754f",
+      "type": "blob"
+    },
+    {
+      "bytes": 7485,
+      "mode": "100644",
+      "path": "bizhi/data/items/0aec038885dae0469fa4ee389891d766ea5578c9d0642156b47ab24b61ee166a.json",
+      "sha": "86e22aa9de761eb0ceaf0726ac281be59c4a6ee1",
+      "sha256": "0aec038885dae0469fa4ee389891d766ea5578c9d0642156b47ab24b61ee166a",
+      "type": "blob"
+    },
+    {
+      "bytes": 11458,
+      "mode": "100644",
+      "path": "bizhi/data/items/0b074db190d7209cba8c0adac1b7a864e6dd77a9262958895521097dba1d6c82.json",
+      "sha": "aa2469ef3452ce9fe19b184b2bb1810d41e88743",
+      "sha256": "0b074db190d7209cba8c0adac1b7a864e6dd77a9262958895521097dba1d6c82",
+      "type": "blob"
+    },
+    {
+      "bytes": 3467,
+      "mode": "100644",
+      "path": "bizhi/data/items/0c53ec3cd354104cc76ac6447bb4d53bc305844490deedf025bd538971e33685.json",
+      "sha": "d56ece687601378868552c20c79e490a33e11cd1",
+      "sha256": "0c53ec3cd354104cc76ac6447bb4d53bc305844490deedf025bd538971e33685",
+      "type": "blob"
+    },
+    {
+      "bytes": 24984,
+      "mode": "100644",
+      "path": "bizhi/data/items/0d30211a4cd99b1bed05e8816e30bcb9253154caea42a9db68c5db758ead017d.json",
+      "sha": "c68ea62cdd873cdbb27862407fecfb0e5a5ce741",
+      "sha256": "0d30211a4cd99b1bed05e8816e30bcb9253154caea42a9db68c5db758ead017d",
+      "type": "blob"
+    },
+    {
+      "bytes": 1244,
+      "mode": "100644",
+      "path": "bizhi/data/items/0fd7c9eb8f0998ca97e05ebcaf9a9d4229fa15f298b6de23b4bd235d32c60488.json",
+      "sha": "4bff397e6a240773beb0720067f01fab3197444c",
+      "sha256": "0fd7c9eb8f0998ca97e05ebcaf9a9d4229fa15f298b6de23b4bd235d32c60488",
+      "type": "blob"
+    },
+    {
+      "bytes": 19383,
+      "mode": "100644",
+      "path": "bizhi/data/items/0ffd2ab7ffdb5cfce0926610c05f8d6cb36c8429707a3950deaaaaa502983500.json",
+      "sha": "84b5b310795ccbd73988434024ba876c9eebe277",
+      "sha256": "0ffd2ab7ffdb5cfce0926610c05f8d6cb36c8429707a3950deaaaaa502983500",
+      "type": "blob"
+    },
+    {
+      "bytes": 11920,
+      "mode": "100644",
+      "path": "bizhi/data/items/108e1f5e4d13dc89ad3c1630a66a843d98dd0592fd997efee4a06d33ad065ad7.json",
+      "sha": "bb37a107b8d034fd2881591bd6000a8c82325ca3",
+      "sha256": "108e1f5e4d13dc89ad3c1630a66a843d98dd0592fd997efee4a06d33ad065ad7",
+      "type": "blob"
+    },
+    {
+      "bytes": 17822,
+      "mode": "100644",
+      "path": "bizhi/data/items/11328a831dceca7ae9d9539f6d5571709fe220446142d115bf2a5fcc8a5c58c8.json",
+      "sha": "e1b01a456040472c388d7444d6b40e5a9836ac2b",
+      "sha256": "11328a831dceca7ae9d9539f6d5571709fe220446142d115bf2a5fcc8a5c58c8",
+      "type": "blob"
+    },
+    {
+      "bytes": 15112,
+      "mode": "100644",
+      "path": "bizhi/data/items/113e249a931e3e265782bae3a52bacb722a2c967b476ab6952ddf79d7dc8e2c3.json",
+      "sha": "e9d6f896feffabcefe9cb7fc09d83144d8ac43ae",
+      "sha256": "113e249a931e3e265782bae3a52bacb722a2c967b476ab6952ddf79d7dc8e2c3",
+      "type": "blob"
+    },
+    {
+      "bytes": 13913,
+      "mode": "100644",
+      "path": "bizhi/data/items/120f6dbf07821caf1164e9d8f8a272d66bb4d270731926a79c444e20721b8520.json",
+      "sha": "3fd570441aa052359a24ef3a63d6d6a03875a160",
+      "sha256": "120f6dbf07821caf1164e9d8f8a272d66bb4d270731926a79c444e20721b8520",
+      "type": "blob"
+    },
+    {
+      "bytes": 1339,
+      "mode": "100644",
+      "path": "bizhi/data/items/15243428090763966183b2a820b93b74f3f461159868d8bc2d98f0fa4a001447.json",
+      "sha": "87ea6af222a13de885df58bc54aa798d30b11bf7",
+      "sha256": "15243428090763966183b2a820b93b74f3f461159868d8bc2d98f0fa4a001447",
+      "type": "blob"
+    },
+    {
+      "bytes": 15477,
+      "mode": "100644",
+      "path": "bizhi/data/items/17ad32d21f119239ee10b7916ca05dd6f5d53e22a7c00aa8fac463c99c60a7cb.json",
+      "sha": "94c82b1f6a346c9ddd8d96284e3868e719c84e65",
+      "sha256": "17ad32d21f119239ee10b7916ca05dd6f5d53e22a7c00aa8fac463c99c60a7cb",
+      "type": "blob"
+    },
+    {
+      "bytes": 3470,
+      "mode": "100644",
+      "path": "bizhi/data/items/19cfeb316a08f149edfd90893629b9288f73509aa2ba330165b66a75e3930769.json",
+      "sha": "57eb1ba2a0c3ce095dd18d969c3ab478e120855f",
+      "sha256": "19cfeb316a08f149edfd90893629b9288f73509aa2ba330165b66a75e3930769",
+      "type": "blob"
+    },
+    {
+      "bytes": 21618,
+      "mode": "100644",
+      "path": "bizhi/data/items/1a8014d0b396de26ec6213ec9d88caabd3f53949181269a3f1f443998153d179.json",
+      "sha": "d32cb6df846b889b7632ab22adaeefe02bb84237",
+      "sha256": "1a8014d0b396de26ec6213ec9d88caabd3f53949181269a3f1f443998153d179",
+      "type": "blob"
+    },
+    {
+      "bytes": 3010,
+      "mode": "100644",
+      "path": "bizhi/data/items/1bb2a8b67531ba699f474fe743e3a84db2bdc6c921d82a89fb2bbfdb21ca758b.json",
+      "sha": "79a66d33fa8e14a2f20710c9dcf434bebe69ec0a",
+      "sha256": "1bb2a8b67531ba699f474fe743e3a84db2bdc6c921d82a89fb2bbfdb21ca758b",
+      "type": "blob"
+    },
+    {
+      "bytes": 13948,
+      "mode": "100644",
+      "path": "bizhi/data/items/1c621871855505a7b953e688f8178fcee9ce0a851288de50e9d506c4e32c1b1a.json",
+      "sha": "fe1a17238fa6cd876292b6e76e178339c09e72d5",
+      "sha256": "1c621871855505a7b953e688f8178fcee9ce0a851288de50e9d506c4e32c1b1a",
+      "type": "blob"
+    },
+    {
+      "bytes": 14748,
+      "mode": "100644",
+      "path": "bizhi/data/items/1d5139f63ea0eafdf4008b8ba6f7c276c13f8e1868a319b5395e6fdd9d69363c.json",
+      "sha": "b4eeb2d7e2dd7cd95a43c9c5a2cdaeb70fea7051",
+      "sha256": "1d5139f63ea0eafdf4008b8ba6f7c276c13f8e1868a319b5395e6fdd9d69363c",
+      "type": "blob"
+    },
+    {
+      "bytes": 9004,
+      "mode": "100644",
+      "path": "bizhi/data/items/1e7aa3f0679e9e5753c7ce832de2c791df81ded163140acb92c3f3f4db071191.json",
+      "sha": "d48c2194e1ca433ccb3af2ed8dfe941250d211af",
+      "sha256": "1e7aa3f0679e9e5753c7ce832de2c791df81ded163140acb92c3f3f4db071191",
+      "type": "blob"
+    },
+    {
+      "bytes": 20159,
+      "mode": "100644",
+      "path": "bizhi/data/items/1eb9b37f1bb67b4f555969f53c2fe872c1b8937cccf4d5db2ed427e900f8c039.json",
+      "sha": "7a4853a3a2525df6aad613db155d9bdc8940d9ab",
+      "sha256": "1eb9b37f1bb67b4f555969f53c2fe872c1b8937cccf4d5db2ed427e900f8c039",
+      "type": "blob"
+    },
+    {
+      "bytes": 2217,
+      "mode": "100644",
+      "path": "bizhi/data/items/1f147461824116e9155de25cc2c579018e02a65a32968731c0e9ef1308f20d47.json",
+      "sha": "ce2cb6a098ba23d615ca62974182b0ba73c33eb8",
+      "sha256": "1f147461824116e9155de25cc2c579018e02a65a32968731c0e9ef1308f20d47",
+      "type": "blob"
+    },
+    {
+      "bytes": 60457,
+      "mode": "100644",
+      "path": "bizhi/data/items/22a7f5bda0b3e929f6c8860764c0696ed3c41911a92b76e10e7f2f6112843401.json",
+      "sha": "cabf4424f77aab26fda0a307733cee94604bc4ab",
+      "sha256": "22a7f5bda0b3e929f6c8860764c0696ed3c41911a92b76e10e7f2f6112843401",
+      "type": "blob"
+    },
+    {
+      "bytes": 5542,
+      "mode": "100644",
+      "path": "bizhi/data/items/23a7ab0654b0e119948ba6dde2de8f4ef5471cf194b41dae418e09d1118c60e3.json",
+      "sha": "8cc47b8f3512cab1bd36d22f25da621c03330eb5",
+      "sha256": "23a7ab0654b0e119948ba6dde2de8f4ef5471cf194b41dae418e09d1118c60e3",
+      "type": "blob"
+    },
+    {
+      "bytes": 7544,
+      "mode": "100644",
+      "path": "bizhi/data/items/245049648dd4d1174d0e72f87ee1ccfb17a12e83da0f49b12ea5a7fbc5fafc0e.json",
+      "sha": "75d959188eea31291317547f817c9c2f92ca70aa",
+      "sha256": "245049648dd4d1174d0e72f87ee1ccfb17a12e83da0f49b12ea5a7fbc5fafc0e",
+      "type": "blob"
+    },
+    {
+      "bytes": 1173,
+      "mode": "100644",
+      "path": "bizhi/data/items/24b83924ec671e61395650c6160bf44525858250e5143cb8ebefa1976a9c5174.json",
+      "sha": "538825f502a53c13f8213454c9b1405654558d69",
+      "sha256": "24b83924ec671e61395650c6160bf44525858250e5143cb8ebefa1976a9c5174",
+      "type": "blob"
+    },
+    {
+      "bytes": 19474,
+      "mode": "100644",
+      "path": "bizhi/data/items/255480005ff2c8b9c5e5ec1832ce841e17fe1e209abcfd78004cba3dc7b35e07.json",
+      "sha": "2a838d0c22091b9faafa935eb81a5ca3fc94bfea",
+      "sha256": "255480005ff2c8b9c5e5ec1832ce841e17fe1e209abcfd78004cba3dc7b35e07",
+      "type": "blob"
+    },
+    {
+      "bytes": 16122,
+      "mode": "100644",
+      "path": "bizhi/data/items/26446db20b3af1cab397c198a10d3540a656296242ec8024e7c665a94e07eb83.json",
+      "sha": "ed083771f3b010482e08078c2f16620a163f0e0a",
+      "sha256": "26446db20b3af1cab397c198a10d3540a656296242ec8024e7c665a94e07eb83",
+      "type": "blob"
+    },
+    {
+      "bytes": 11223,
+      "mode": "100644",
+      "path": "bizhi/data/items/26d63ed6697b5cc58af66740e8cdef92c84ca90d5b5b4aaad80acc53da2fa429.json",
+      "sha": "75144b8b1205c0eb6b503a7ceb88b12b6c85700d",
+      "sha256": "26d63ed6697b5cc58af66740e8cdef92c84ca90d5b5b4aaad80acc53da2fa429",
+      "type": "blob"
+    },
+    {
+      "bytes": 2984,
+      "mode": "100644",
+      "path": "bizhi/data/items/277b82fd80cdbe711e84cbf94aad8e9d04b29f2e99691d2b217f3483a00a6069.json",
+      "sha": "ea8f4e8b0a6e82c0fa43b079aee21d8d4ab34507",
+      "sha256": "277b82fd80cdbe711e84cbf94aad8e9d04b29f2e99691d2b217f3483a00a6069",
+      "type": "blob"
+    },
+    {
+      "bytes": 3318,
+      "mode": "100644",
+      "path": "bizhi/data/items/2862b8c5f8cfd3773efcab13c8bfc663308367bb7483807c2a70fac61dbb842a.json",
+      "sha": "a4fd124c5bcdd7940dcc842cf834868d26a5380a",
+      "sha256": "2862b8c5f8cfd3773efcab13c8bfc663308367bb7483807c2a70fac61dbb842a",
+      "type": "blob"
+    },
+    {
+      "bytes": 19010,
+      "mode": "100644",
+      "path": "bizhi/data/items/28e08cdd8c932db7cc0a65e9ae799a9968f1146b16185129484a7247471a2368.json",
+      "sha": "a9bf7384b9e94a8ba1eb986665d3921af223662b",
+      "sha256": "28e08cdd8c932db7cc0a65e9ae799a9968f1146b16185129484a7247471a2368",
+      "type": "blob"
+    },
+    {
+      "bytes": 6196,
+      "mode": "100644",
+      "path": "bizhi/data/items/2964b06ccf66f907fac3ced824d08c1535ce508257261d72a7f84a9aa34918aa.json",
+      "sha": "d841846801fc942f84c32244358f71c7db2519ad",
+      "sha256": "2964b06ccf66f907fac3ced824d08c1535ce508257261d72a7f84a9aa34918aa",
+      "type": "blob"
+    },
+    {
+      "bytes": 12754,
+      "mode": "100644",
+      "path": "bizhi/data/items/29e5ff91e3e2f1ae33fa0016702be3d520797c3b8e963abbcae492dccdc85812.json",
+      "sha": "91ede0b4813d0644c608e02e341455f9f5adc69d",
+      "sha256": "29e5ff91e3e2f1ae33fa0016702be3d520797c3b8e963abbcae492dccdc85812",
+      "type": "blob"
+    },
+    {
+      "bytes": 15886,
+      "mode": "100644",
+      "path": "bizhi/data/items/2a27b32fc88837bd390a87c6e9adc7b1a5ec8cb3e39fedb25269e346e695e02d.json",
+      "sha": "f5155da143afc095bb0fc1153624dd2e70ce5363",
+      "sha256": "2a27b32fc88837bd390a87c6e9adc7b1a5ec8cb3e39fedb25269e346e695e02d",
+      "type": "blob"
+    },
+    {
+      "bytes": 27644,
+      "mode": "100644",
+      "path": "bizhi/data/items/2ee680ad965bd5766e34506108c8514db140c9c22296fcf9341384479e7e9bee.json",
+      "sha": "d76cc7491cc75518e999d8639543e5e7df01578e",
+      "sha256": "2ee680ad965bd5766e34506108c8514db140c9c22296fcf9341384479e7e9bee",
+      "type": "blob"
+    },
+    {
+      "bytes": 3367,
+      "mode": "100644",
+      "path": "bizhi/data/items/30a2b08a6bd8720e36768c73549f19ad2c7164777d8d7e77a9cfc2baa88c8953.json",
+      "sha": "6543718b357faa37f599748c09845393ef774729",
+      "sha256": "30a2b08a6bd8720e36768c73549f19ad2c7164777d8d7e77a9cfc2baa88c8953",
+      "type": "blob"
+    },
+    {
+      "bytes": 1249,
+      "mode": "100644",
+      "path": "bizhi/data/items/346b1c5f0502c4c99d9ba8ca7ff01c21eb52f0d4f766d458f983469971e217c2.json",
+      "sha": "bd989f2fcc20df2d2ac8d37300e162f5bf673484",
+      "sha256": "346b1c5f0502c4c99d9ba8ca7ff01c21eb52f0d4f766d458f983469971e217c2",
+      "type": "blob"
+    },
+    {
+      "bytes": 18534,
+      "mode": "100644",
+      "path": "bizhi/data/items/39a889aa685a524fe47e4df612897b0f056ca894d7f9ea26f6344522fab9678d.json",
+      "sha": "cff223755de18e0cef1fef75947b9a4ef8e53190",
+      "sha256": "39a889aa685a524fe47e4df612897b0f056ca894d7f9ea26f6344522fab9678d",
+      "type": "blob"
+    },
+    {
+      "bytes": 24973,
+      "mode": "100644",
+      "path": "bizhi/data/items/3a4c472e58574fa6afd6c3355b133ea17489d8e1e43749f4d7753791c5e6346f.json",
+      "sha": "ede3775c8558100f521a021f27faecf64cf49fad",
+      "sha256": "3a4c472e58574fa6afd6c3355b133ea17489d8e1e43749f4d7753791c5e6346f",
+      "type": "blob"
+    },
+    {
+      "bytes": 15577,
+      "mode": "100644",
+      "path": "bizhi/data/items/3acabc6244822876e40574f78ac212a0e5ad5dc780f45ec19cfe7bf596454c93.json",
+      "sha": "ab016cde2dc920b5fe40425bc731a41c6b073404",
+      "sha256": "3acabc6244822876e40574f78ac212a0e5ad5dc780f45ec19cfe7bf596454c93",
+      "type": "blob"
+    },
+    {
+      "bytes": 5327,
+      "mode": "100644",
+      "path": "bizhi/data/items/3acf4a96851aae5ce623b7d11cde9e19489806327dccd97d76c69c5e73f2fe6c.json",
+      "sha": "94236819051211bf2c7d58bc439ee1cbd285b714",
+      "sha256": "3acf4a96851aae5ce623b7d11cde9e19489806327dccd97d76c69c5e73f2fe6c",
+      "type": "blob"
+    },
+    {
+      "bytes": 23241,
+      "mode": "100644",
+      "path": "bizhi/data/items/3b2e2ad0d7c5e3053eb7975c7670379204be0377223686e0d28a6695bb8165e9.json",
+      "sha": "c375e7b6011a1e88533e48da282d7003d6a5cf4a",
+      "sha256": "3b2e2ad0d7c5e3053eb7975c7670379204be0377223686e0d28a6695bb8165e9",
+      "type": "blob"
+    },
+    {
+      "bytes": 5191,
+      "mode": "100644",
+      "path": "bizhi/data/items/3b772e0c3a2d35b79f07357fcd521c5e3dcb5ac16903b9d21901c99e33d9bf7d.json",
+      "sha": "e574b07d36870d3a05a8128f0caf7a31423c9754",
+      "sha256": "3b772e0c3a2d35b79f07357fcd521c5e3dcb5ac16903b9d21901c99e33d9bf7d",
+      "type": "blob"
+    },
+    {
+      "bytes": 7748,
+      "mode": "100644",
+      "path": "bizhi/data/items/3c125a76cb17b9760535f18f5c5b5460736d99e6e56bebe9f5de1ef44bb3c2ef.json",
+      "sha": "97de1cc46aeef3484db2d8dcaa0f4ace24617eb3",
+      "sha256": "3c125a76cb17b9760535f18f5c5b5460736d99e6e56bebe9f5de1ef44bb3c2ef",
+      "type": "blob"
+    },
+    {
+      "bytes": 73487,
+      "mode": "100644",
+      "path": "bizhi/data/items/3c999323113dce992c5be91425d740867aa8a9aa3ff95015b30ee8a828fdc8f4.json",
+      "sha": "00a3b1f1a5b72ed2100f3205f6aa2ece746ac9f4",
+      "sha256": "3c999323113dce992c5be91425d740867aa8a9aa3ff95015b30ee8a828fdc8f4",
+      "type": "blob"
+    },
+    {
+      "bytes": 6573,
+      "mode": "100644",
+      "path": "bizhi/data/items/3ed631d0194e3f5ac43dade69a9fb4133cd5baf10c16ecc8d0a78ae1bfdb107e.json",
+      "sha": "e3325e029adbe1636b4900fdcde5f2e7bf997416",
+      "sha256": "3ed631d0194e3f5ac43dade69a9fb4133cd5baf10c16ecc8d0a78ae1bfdb107e",
+      "type": "blob"
+    },
+    {
+      "bytes": 9693,
+      "mode": "100644",
+      "path": "bizhi/data/items/413f53718555c66de1678993b005c520c718f7d46ba1d384526304ae9098820f.json",
+      "sha": "bffe384ba98c1eb9cbab17866a95fa7af997f1d7",
+      "sha256": "413f53718555c66de1678993b005c520c718f7d46ba1d384526304ae9098820f",
+      "type": "blob"
+    },
+    {
+      "bytes": 15405,
+      "mode": "100644",
+      "path": "bizhi/data/items/4441249e28de51342ed94e3100bb8add5b4012d64d4b0269af9be43821efa7f1.json",
+      "sha": "473d5aec1f7e2d1ae02cc3dc4f14637e408c1557",
+      "sha256": "4441249e28de51342ed94e3100bb8add5b4012d64d4b0269af9be43821efa7f1",
+      "type": "blob"
+    },
+    {
+      "bytes": 17515,
+      "mode": "100644",
+      "path": "bizhi/data/items/459a7a3ef3e50efdebffe1c66ebe46b115830843a1f1c5e04b71768d0ba38ba2.json",
+      "sha": "61996c7bcfe97d2d0a16fe8cc55ae47b44c28df3",
+      "sha256": "459a7a3ef3e50efdebffe1c66ebe46b115830843a1f1c5e04b71768d0ba38ba2",
+      "type": "blob"
+    },
+    {
+      "bytes": 14704,
+      "mode": "100644",
+      "path": "bizhi/data/items/4c96fe11cabdc7b823ff2e52a5b4156c30b00cbd58c74a02fc7bda1b47f7baff.json",
+      "sha": "bcdbc04c6f9732f6fefdfd232d4f6715f9a4c9cb",
+      "sha256": "4c96fe11cabdc7b823ff2e52a5b4156c30b00cbd58c74a02fc7bda1b47f7baff",
+      "type": "blob"
+    },
+    {
+      "bytes": 11821,
+      "mode": "100644",
+      "path": "bizhi/data/items/4cc18d35a25e24983a12d71024fdcbaf6275d2f17ad868e82f492ed3728822b7.json",
+      "sha": "cc56f0f58fa1a910c3241316952b12ae8fa7bc6f",
+      "sha256": "4cc18d35a25e24983a12d71024fdcbaf6275d2f17ad868e82f492ed3728822b7",
+      "type": "blob"
+    },
+    {
+      "bytes": 2361,
+      "mode": "100644",
+      "path": "bizhi/data/items/4d6182bc91ec4c3e7628b5651d91528305aec309bce6cd50e7893f12362dbaca.json",
+      "sha": "69082a33cc70982be492569a01a6e06603fe58ee",
+      "sha256": "4d6182bc91ec4c3e7628b5651d91528305aec309bce6cd50e7893f12362dbaca",
+      "type": "blob"
+    },
+    {
+      "bytes": 3160,
+      "mode": "100644",
+      "path": "bizhi/data/items/4efb79be8ba5a814b7c337a0c83833ff5a5af1ae2c1352934db32945cfeaf102.json",
+      "sha": "9488fb02a7b552bcc53e9bd7d7faea6f9572bae0",
+      "sha256": "4efb79be8ba5a814b7c337a0c83833ff5a5af1ae2c1352934db32945cfeaf102",
+      "type": "blob"
+    },
+    {
+      "bytes": 1734,
+      "mode": "100644",
+      "path": "bizhi/data/items/4fbbbff79f8b5aeacc61c29eef6e509df4588b34b3f18542d3a2b2eacaa73313.json",
+      "sha": "26b0f28aade9c3476c074cb5bb89776aebedb313",
+      "sha256": "4fbbbff79f8b5aeacc61c29eef6e509df4588b34b3f18542d3a2b2eacaa73313",
+      "type": "blob"
+    },
+    {
+      "bytes": 15848,
+      "mode": "100644",
+      "path": "bizhi/data/items/532a890e110817ec3e58ea89902f282a97768b3947ab53bde3f30ee5522514ae.json",
+      "sha": "714aa385f0ed7fecf6763393dc5c06482bb8fdeb",
+      "sha256": "532a890e110817ec3e58ea89902f282a97768b3947ab53bde3f30ee5522514ae",
+      "type": "blob"
+    },
+    {
+      "bytes": 7093,
+      "mode": "100644",
+      "path": "bizhi/data/items/53e412fec2388fe1c7425a89acdcab110512bafa10edda5f3a23f6725d9f0dd9.json",
+      "sha": "03ce2736c19a3ddd277413314c40681c73956af3",
+      "sha256": "53e412fec2388fe1c7425a89acdcab110512bafa10edda5f3a23f6725d9f0dd9",
+      "type": "blob"
+    },
+    {
+      "bytes": 40513,
+      "mode": "100644",
+      "path": "bizhi/data/items/5491ee48080a37df44b51a242b0ad950207d73cb5d492ec87119291d967ba360.json",
+      "sha": "22d320bba54bf8681101e69731405fd558377b3e",
+      "sha256": "5491ee48080a37df44b51a242b0ad950207d73cb5d492ec87119291d967ba360",
+      "type": "blob"
+    },
+    {
+      "bytes": 13368,
+      "mode": "100644",
+      "path": "bizhi/data/items/55890689d52c377fcfda52ce855facf855f316883aa00a0b6ef4b1a43981ab20.json",
+      "sha": "a4617ecb957e69333a2969ef7717bf61cc22150b",
+      "sha256": "55890689d52c377fcfda52ce855facf855f316883aa00a0b6ef4b1a43981ab20",
+      "type": "blob"
+    },
+    {
+      "bytes": 4335,
+      "mode": "100644",
+      "path": "bizhi/data/items/5733eae9111066d9e0bb90360054a597bdc0e9e6b1df5dbe245c790f61ffd8d0.json",
+      "sha": "ad32a79ef7e44533ba267feac4964f608c63d436",
+      "sha256": "5733eae9111066d9e0bb90360054a597bdc0e9e6b1df5dbe245c790f61ffd8d0",
+      "type": "blob"
+    },
+    {
+      "bytes": 2366,
+      "mode": "100644",
+      "path": "bizhi/data/items/5861a0629a7abc4c119099323e88b8911325be8238cdc27cb9e39067bd31c0ce.json",
+      "sha": "f5d34bef0f21d7a5259504e3b2b5aaf0421d516e",
+      "sha256": "5861a0629a7abc4c119099323e88b8911325be8238cdc27cb9e39067bd31c0ce",
+      "type": "blob"
+    },
+    {
+      "bytes": 27778,
+      "mode": "100644",
+      "path": "bizhi/data/items/599e98dee890f8a2f45d1a8e59812dbbc5053017cf262a914c66764257851c1a.json",
+      "sha": "2eb99cb2a67073d1474b24a05f700936c4177b8c",
+      "sha256": "599e98dee890f8a2f45d1a8e59812dbbc5053017cf262a914c66764257851c1a",
+      "type": "blob"
+    },
+    {
+      "bytes": 21438,
+      "mode": "100644",
+      "path": "bizhi/data/items/5ab454b852479fdd3520ddaf7f266b6ebe59fdfe0c9ff8bc39ab745b89a42f2e.json",
+      "sha": "0e435e861e661b4a19504b020770e8434e1aaacf",
+      "sha256": "5ab454b852479fdd3520ddaf7f266b6ebe59fdfe0c9ff8bc39ab745b89a42f2e",
+      "type": "blob"
+    },
+    {
+      "bytes": 8639,
+      "mode": "100644",
+      "path": "bizhi/data/items/5e0a3a00c317e774eb40b8c861805ff0f591c22263f490dc36ff649082236aee.json",
+      "sha": "6c6c689d9b5bcc3fafe323c5ad426e5137a0f911",
+      "sha256": "5e0a3a00c317e774eb40b8c861805ff0f591c22263f490dc36ff649082236aee",
+      "type": "blob"
+    },
+    {
+      "bytes": 23480,
+      "mode": "100644",
+      "path": "bizhi/data/items/5ec6042593a35adc832c4678de917ea1d45e0e621a911e79404bd6de525693ad.json",
+      "sha": "8cc1090ad3a29e3cd814722f8e7fabb178607102",
+      "sha256": "5ec6042593a35adc832c4678de917ea1d45e0e621a911e79404bd6de525693ad",
+      "type": "blob"
+    },
+    {
+      "bytes": 5968,
+      "mode": "100644",
+      "path": "bizhi/data/items/5fe598ae28eab17d54f17956db626a6883920ba7c7519ab448b22ffbb50b14d4.json",
+      "sha": "d4328fcd2b54a13e0d1ccb84f2c3d35704b43d80",
+      "sha256": "5fe598ae28eab17d54f17956db626a6883920ba7c7519ab448b22ffbb50b14d4",
+      "type": "blob"
+    },
+    {
+      "bytes": 3309,
+      "mode": "100644",
+      "path": "bizhi/data/items/61b03bd8bd1fd80a117d537ec1a4cf8ce9a572864a53911105422ac60e1a5a24.json",
+      "sha": "ee3289e60f030a26b826e63e8845c8bdf0a21419",
+      "sha256": "61b03bd8bd1fd80a117d537ec1a4cf8ce9a572864a53911105422ac60e1a5a24",
+      "type": "blob"
+    },
+    {
+      "bytes": 14367,
+      "mode": "100644",
+      "path": "bizhi/data/items/642edcb859d709318692220c2aff532a800b52668a1e239db0683a379b3ecde8.json",
+      "sha": "9afe0f688e3075c958c52d57a6b725dddd50e5d1",
+      "sha256": "642edcb859d709318692220c2aff532a800b52668a1e239db0683a379b3ecde8",
+      "type": "blob"
+    },
+    {
+      "bytes": 32069,
+      "mode": "100644",
+      "path": "bizhi/data/items/65b490672826a86481f612897d318b478aa9194c44cfc012e6ce80b9d1ba7c67.json",
+      "sha": "5285bfb9212e410ad487ec9dd60c4036f2072c49",
+      "sha256": "65b490672826a86481f612897d318b478aa9194c44cfc012e6ce80b9d1ba7c67",
+      "type": "blob"
+    },
+    {
+      "bytes": 13915,
+      "mode": "100644",
+      "path": "bizhi/data/items/65b55d6bf6ef9311aa9f58d9216e0895a067ad9bbaa0018c54ae014f4b1e51ca.json",
+      "sha": "f40ad53f58ca1fa5fbd26213b554d369b40e09cb",
+      "sha256": "65b55d6bf6ef9311aa9f58d9216e0895a067ad9bbaa0018c54ae014f4b1e51ca",
+      "type": "blob"
+    },
+    {
+      "bytes": 57580,
+      "mode": "100644",
+      "path": "bizhi/data/items/67a0828c5955312c77a4c0ac86ef5e9e1ba1396dadf8e185644c93073933c5cd.json",
+      "sha": "1221af76050c169a8732c344f2180134e70468b7",
+      "sha256": "67a0828c5955312c77a4c0ac86ef5e9e1ba1396dadf8e185644c93073933c5cd",
+      "type": "blob"
+    },
+    {
+      "bytes": 30757,
+      "mode": "100644",
+      "path": "bizhi/data/items/68deec7cd737ca535e53bc457a62ddf6686f4a00cf132cd122601e7efb6a27ad.json",
+      "sha": "ef5499a126603d480a3d2a445f3df70bb2e166f0",
+      "sha256": "68deec7cd737ca535e53bc457a62ddf6686f4a00cf132cd122601e7efb6a27ad",
+      "type": "blob"
+    },
+    {
+      "bytes": 19438,
+      "mode": "100644",
+      "path": "bizhi/data/items/6b48e312d57f4be4d4a0be5c3f2ae805ef768b9f08ff29e2da4dd19094cdddb2.json",
+      "sha": "9d29f5a8519f708130f744d8c8a508edfaddd6d6",
+      "sha256": "6b48e312d57f4be4d4a0be5c3f2ae805ef768b9f08ff29e2da4dd19094cdddb2",
+      "type": "blob"
+    },
+    {
+      "bytes": 12219,
+      "mode": "100644",
+      "path": "bizhi/data/items/6bc44cc6db199c634ddce8b671077a689e4df971249c4edcef21e0c4b9de232a.json",
+      "sha": "eade8e0bc8f6a7b6de0ee87be015daee847c50c2",
+      "sha256": "6bc44cc6db199c634ddce8b671077a689e4df971249c4edcef21e0c4b9de232a",
+      "type": "blob"
+    },
+    {
+      "bytes": 7976,
+      "mode": "100644",
+      "path": "bizhi/data/items/6beacb85306a4b8d794251ea8eba1b6c4b92d9505b35af46da6553df7588b47d.json",
+      "sha": "5c266c11dee9cb3ab0f6bac3d859196184904ca9",
+      "sha256": "6beacb85306a4b8d794251ea8eba1b6c4b92d9505b35af46da6553df7588b47d",
+      "type": "blob"
+    },
+    {
+      "bytes": 23601,
+      "mode": "100644",
+      "path": "bizhi/data/items/6c676a987f6df42ddec89a8e025ccd49caf077afda043b8436be4b9de77360ba.json",
+      "sha": "3ff1fe408c060c8e9463f998a005240fd7554217",
+      "sha256": "6c676a987f6df42ddec89a8e025ccd49caf077afda043b8436be4b9de77360ba",
+      "type": "blob"
+    },
+    {
+      "bytes": 26402,
+      "mode": "100644",
+      "path": "bizhi/data/items/6ca121c3278068bda88e45f86811d48f6dc94cdd377fb76a6fea5d81d505543a.json",
+      "sha": "f6647832270a08b3a5e5dc5699c33870fffe3049",
+      "sha256": "6ca121c3278068bda88e45f86811d48f6dc94cdd377fb76a6fea5d81d505543a",
+      "type": "blob"
+    },
+    {
+      "bytes": 6338,
+      "mode": "100644",
+      "path": "bizhi/data/items/6ce32937d6fa54f3ae1272379675c1e0071ad91f621387117d172e31a78ea2ec.json",
+      "sha": "bc7532eff9ea2b01ce10111f2073dcb5a3247846",
+      "sha256": "6ce32937d6fa54f3ae1272379675c1e0071ad91f621387117d172e31a78ea2ec",
+      "type": "blob"
+    },
+    {
+      "bytes": 29385,
+      "mode": "100644",
+      "path": "bizhi/data/items/6ea7c5a8292194ee3efec36928ceeb8a950d29d5b8179ade2c5f19f45298606d.json",
+      "sha": "dd2156e8befe503460c3ecaaeb2d846391065785",
+      "sha256": "6ea7c5a8292194ee3efec36928ceeb8a950d29d5b8179ade2c5f19f45298606d",
+      "type": "blob"
+    },
+    {
+      "bytes": 8601,
+      "mode": "100644",
+      "path": "bizhi/data/items/6ed2c4642ae34b45245292e2771b42b6f9d9bd33fb11b59a88c34abb866bab22.json",
+      "sha": "85f37ab2f1ce7472652d6fd63716bacdf3108a96",
+      "sha256": "6ed2c4642ae34b45245292e2771b42b6f9d9bd33fb11b59a88c34abb866bab22",
+      "type": "blob"
+    },
+    {
+      "bytes": 11497,
+      "mode": "100644",
+      "path": "bizhi/data/items/6f1f2c4340d95b5b7cd961ce2ce91fa0c9849515136496aa7f79c3e4fe15ee01.json",
+      "sha": "33193fc629a1e0d5b30a1971e77170f4613a2327",
+      "sha256": "6f1f2c4340d95b5b7cd961ce2ce91fa0c9849515136496aa7f79c3e4fe15ee01",
+      "type": "blob"
+    },
+    {
+      "bytes": 15713,
+      "mode": "100644",
+      "path": "bizhi/data/items/6f65a9c07aed5f3a6c622ba8f4b82b56aedfc468c79600a4c8c465630f3a5a1c.json",
+      "sha": "31980603f77711d424ff71147d07cbf138e318af",
+      "sha256": "6f65a9c07aed5f3a6c622ba8f4b82b56aedfc468c79600a4c8c465630f3a5a1c",
+      "type": "blob"
+    },
+    {
+      "bytes": 16219,
+      "mode": "100644",
+      "path": "bizhi/data/items/71cec3f08b98aefaf18e3a0ce24e761de668d68ff5c280001d5b862c07c5e2fd.json",
+      "sha": "b73d48d0d46ca1e6e843e95abc389dce2cd0b746",
+      "sha256": "71cec3f08b98aefaf18e3a0ce24e761de668d68ff5c280001d5b862c07c5e2fd",
+      "type": "blob"
+    },
+    {
+      "bytes": 30991,
+      "mode": "100644",
+      "path": "bizhi/data/items/75ac126e0f27462680d563d6db483806789b93347efbc6b909559f24a4979d34.json",
+      "sha": "99e43d550a680bb17bbb694cd688e0d033f03898",
+      "sha256": "75ac126e0f27462680d563d6db483806789b93347efbc6b909559f24a4979d34",
+      "type": "blob"
+    },
+    {
+      "bytes": 15717,
+      "mode": "100644",
+      "path": "bizhi/data/items/75b6d7dc5de321fb224256bccfcd8d514c56f05e98a3978e78c4640d62771133.json",
+      "sha": "dcf3fdd160d959ee9ad0067bfaa74c2875363edf",
+      "sha256": "75b6d7dc5de321fb224256bccfcd8d514c56f05e98a3978e78c4640d62771133",
+      "type": "blob"
+    },
+    {
+      "bytes": 12525,
+      "mode": "100644",
+      "path": "bizhi/data/items/772dae381a918e501afc847331a5d202ba6a8aaaed8cdd08c07bfc4d4506b57b.json",
+      "sha": "8bfa194205a1e22d132c2b5220b7f1b6a85d250b",
+      "sha256": "772dae381a918e501afc847331a5d202ba6a8aaaed8cdd08c07bfc4d4506b57b",
+      "type": "blob"
+    },
+    {
+      "bytes": 5288,
+      "mode": "100644",
+      "path": "bizhi/data/items/7954c0fd24e4cf673a3a1ee64b2a77a8a4385f652c1723e09528a91fd3db1628.json",
+      "sha": "7d2b528d761197b8000e60031eab16fea8334a2b",
+      "sha256": "7954c0fd24e4cf673a3a1ee64b2a77a8a4385f652c1723e09528a91fd3db1628",
+      "type": "blob"
+    },
+    {
+      "bytes": 8551,
+      "mode": "100644",
+      "path": "bizhi/data/items/79711814b0334014a4acecb228ce2527aae9d88d56d74fc7715565a45391b17d.json",
+      "sha": "9a3c37e25afa31e34c687adb42a687c461b5ce47",
+      "sha256": "79711814b0334014a4acecb228ce2527aae9d88d56d74fc7715565a45391b17d",
+      "type": "blob"
+    },
+    {
+      "bytes": 22879,
+      "mode": "100644",
+      "path": "bizhi/data/items/7ac95ab85f1b694bf11d05a20cb5a55853b35a29d55d946dde40683e63f2a5be.json",
+      "sha": "cfd994366c5a372ba60f20eded984cd36495c771",
+      "sha256": "7ac95ab85f1b694bf11d05a20cb5a55853b35a29d55d946dde40683e63f2a5be",
+      "type": "blob"
+    },
+    {
+      "bytes": 20691,
+      "mode": "100644",
+      "path": "bizhi/data/items/8035a7ab72130a6702e7077b4b4f52e639bc0b3b5fa23181d5d5cf85df0ddd22.json",
+      "sha": "ae2294ab777c69bd52c3fe5c6f3f3126ce7a987f",
+      "sha256": "8035a7ab72130a6702e7077b4b4f52e639bc0b3b5fa23181d5d5cf85df0ddd22",
+      "type": "blob"
+    },
+    {
+      "bytes": 26015,
+      "mode": "100644",
+      "path": "bizhi/data/items/82b45d51968a296d46cf9f1f2278540946375b0de368e47b35576fb81c8cef76.json",
+      "sha": "7a8fd60d710b2ebcb45a0fcf6732bc2ce793ebca",
+      "sha256": "82b45d51968a296d46cf9f1f2278540946375b0de368e47b35576fb81c8cef76",
+      "type": "blob"
+    },
+    {
+      "bytes": 12491,
+      "mode": "100644",
+      "path": "bizhi/data/items/8515a75d8c49972176d225a9fc14c7045a1002a41e441411401110737934e63e.json",
+      "sha": "6058068789052768207111f8be6557a9d32c53cd",
+      "sha256": "8515a75d8c49972176d225a9fc14c7045a1002a41e441411401110737934e63e",
+      "type": "blob"
+    },
+    {
+      "bytes": 10835,
+      "mode": "100644",
+      "path": "bizhi/data/items/8591e7bcbe3fdbaad3e119c62a9f9b408ca4f10c9b5e3b8e2f4c34fed043c2bc.json",
+      "sha": "6c1d3f7c2bc8ce0e8c5b0da3353788aa808ebc29",
+      "sha256": "8591e7bcbe3fdbaad3e119c62a9f9b408ca4f10c9b5e3b8e2f4c34fed043c2bc",
+      "type": "blob"
+    },
+    {
+      "bytes": 7242,
+      "mode": "100644",
+      "path": "bizhi/data/items/85d3711a602423259e2ae2b6025d5e31940e4b00bf66e33ae8b53c9df9fa7d39.json",
+      "sha": "63abb5f99f580c8e5696b1da8943fff606437bce",
+      "sha256": "85d3711a602423259e2ae2b6025d5e31940e4b00bf66e33ae8b53c9df9fa7d39",
+      "type": "blob"
+    },
+    {
+      "bytes": 1762,
+      "mode": "100644",
+      "path": "bizhi/data/items/862234ea49614184528f5dc906931da41edc0297993fd9b9e869e82662881ed0.json",
+      "sha": "e72fa4cde6da469d4f67b90b545f00fa13df3fa3",
+      "sha256": "862234ea49614184528f5dc906931da41edc0297993fd9b9e869e82662881ed0",
+      "type": "blob"
+    },
+    {
+      "bytes": 12264,
+      "mode": "100644",
+      "path": "bizhi/data/items/87144b3029ef0461557cebb59274fd0bb6133c1b548526521e9d1b499314e732.json",
+      "sha": "e17036572191ab25af8a36ace384961bf2c3c7b7",
+      "sha256": "87144b3029ef0461557cebb59274fd0bb6133c1b548526521e9d1b499314e732",
+      "type": "blob"
+    },
+    {
+      "bytes": 1984,
+      "mode": "100644",
+      "path": "bizhi/data/items/87c19982ea38a6d4b83524a4249d6d33e408060900fb4a12a8eff42509d3b539.json",
+      "sha": "e055664e99859a3f5872fef0480c6ca95f80f67c",
+      "sha256": "87c19982ea38a6d4b83524a4249d6d33e408060900fb4a12a8eff42509d3b539",
+      "type": "blob"
+    },
+    {
+      "bytes": 2908,
+      "mode": "100644",
+      "path": "bizhi/data/items/87eb35957e50ee16dbc22753dd63d0bd60f1f97c92306e7446198e4e3e50d23b.json",
+      "sha": "455e05de55b3d98c95da649428671d30a2174cea",
+      "sha256": "87eb35957e50ee16dbc22753dd63d0bd60f1f97c92306e7446198e4e3e50d23b",
+      "type": "blob"
+    },
+    {
+      "bytes": 7665,
+      "mode": "100644",
+      "path": "bizhi/data/items/8ad19654730043a4281c7b68d20fb5d811e5fb83821f81c7f8392f2b9d3f7192.json",
+      "sha": "dfa5d94d6e7801aba80564b1119ed8e90a280bb5",
+      "sha256": "8ad19654730043a4281c7b68d20fb5d811e5fb83821f81c7f8392f2b9d3f7192",
+      "type": "blob"
+    },
+    {
+      "bytes": 3709,
+      "mode": "100644",
+      "path": "bizhi/data/items/8bd1243b071e6d4d5cf1af56cb4c9c4134cc7d50673fa6406947690d12b36ec0.json",
+      "sha": "59e07ce72f8b9eb97d83105a0bdc2eb65b0a731b",
+      "sha256": "8bd1243b071e6d4d5cf1af56cb4c9c4134cc7d50673fa6406947690d12b36ec0",
+      "type": "blob"
+    },
+    {
+      "bytes": 23500,
+      "mode": "100644",
+      "path": "bizhi/data/items/903414f22687f9f8b2cc2e2466890145a61c8ebc44a78e7f1a7113014a2e7266.json",
+      "sha": "9d7694edd9132682cb385aee4c118ca7e8dd7273",
+      "sha256": "903414f22687f9f8b2cc2e2466890145a61c8ebc44a78e7f1a7113014a2e7266",
+      "type": "blob"
+    },
+    {
+      "bytes": 13478,
+      "mode": "100644",
+      "path": "bizhi/data/items/91a15bdad53e38cb6e4e88a8b925bd792ec5d76c662a854eb47ce979b73e72e8.json",
+      "sha": "51efa7d93f2351f2b047730a95588f78b8bd7597",
+      "sha256": "91a15bdad53e38cb6e4e88a8b925bd792ec5d76c662a854eb47ce979b73e72e8",
+      "type": "blob"
+    },
+    {
+      "bytes": 2368,
+      "mode": "100644",
+      "path": "bizhi/data/items/932856a53842d01c7d34d669ba1cbbdf9cd7fb7f3a0ea1116bfa31aebc54dbfc.json",
+      "sha": "5cb0a28220bcdb2386ac8889fa00da9d75f03ab2",
+      "sha256": "932856a53842d01c7d34d669ba1cbbdf9cd7fb7f3a0ea1116bfa31aebc54dbfc",
+      "type": "blob"
+    },
+    {
+      "bytes": 13302,
+      "mode": "100644",
+      "path": "bizhi/data/items/9450797336940c0d2061286a696ff57b4bd5055f24f3aea395723ab111d3ef1f.json",
+      "sha": "b81683ea302e41ebcc1e00f3be70c6956ec65f89",
+      "sha256": "9450797336940c0d2061286a696ff57b4bd5055f24f3aea395723ab111d3ef1f",
+      "type": "blob"
+    },
+    {
+      "bytes": 6866,
+      "mode": "100644",
+      "path": "bizhi/data/items/94f1cff3555011320c79387af7edfd67e8a019b8eaf6b71f21337d08ba40a8ee.json",
+      "sha": "75a335e5bbbcf855653004342b699ec794d22044",
+      "sha256": "94f1cff3555011320c79387af7edfd67e8a019b8eaf6b71f21337d08ba40a8ee",
+      "type": "blob"
+    },
+    {
+      "bytes": 1343,
+      "mode": "100644",
+      "path": "bizhi/data/items/96748c6089882b49d05a886e3d02c73c8a30cf8ae9f3373861daa65d166d2e33.json",
+      "sha": "33dac69eeb12ca9e614822ca6527dc30addd578d",
+      "sha256": "96748c6089882b49d05a886e3d02c73c8a30cf8ae9f3373861daa65d166d2e33",
+      "type": "blob"
+    },
+    {
+      "bytes": 7639,
+      "mode": "100644",
+      "path": "bizhi/data/items/9926b9e440cf9cdd3d29504e281eac9e5a5c5a20bce8ff3dd3fbcb7e49ee8f89.json",
+      "sha": "b6570293ae300ec18c692455bd39c3dfcdfea5ec",
+      "sha256": "9926b9e440cf9cdd3d29504e281eac9e5a5c5a20bce8ff3dd3fbcb7e49ee8f89",
+      "type": "blob"
+    },
+    {
+      "bytes": 9179,
+      "mode": "100644",
+      "path": "bizhi/data/items/996dabec020500cab3dadc75ae695ab3fb66cf507e779b37974844eb0c017e97.json",
+      "sha": "6570e05ebdb0f7effb321a3356e7ef965b5eae0d",
+      "sha256": "996dabec020500cab3dadc75ae695ab3fb66cf507e779b37974844eb0c017e97",
+      "type": "blob"
+    },
+    {
+      "bytes": 7364,
+      "mode": "100644",
+      "path": "bizhi/data/items/99831c93071388ed3678d4ef55d6e282845261278976fea3d926e74c91ea9f77.json",
+      "sha": "dad2f33a3cbc1521fa19c4e25fe6bc655a6cb274",
+      "sha256": "99831c93071388ed3678d4ef55d6e282845261278976fea3d926e74c91ea9f77",
+      "type": "blob"
+    },
+    {
+      "bytes": 15282,
+      "mode": "100644",
+      "path": "bizhi/data/items/9c46faf1ac31de6ad6219e0c621470a4aff64711ffa5d83be7d7202b28879cfb.json",
+      "sha": "bd2fa2b5191d3bdf2a1a4ec4c56835b9285f4e98",
+      "sha256": "9c46faf1ac31de6ad6219e0c621470a4aff64711ffa5d83be7d7202b28879cfb",
+      "type": "blob"
+    },
+    {
+      "bytes": 47662,
+      "mode": "100644",
+      "path": "bizhi/data/items/a3ca713f242c015cf749428b7073a1f162e184f2e463b8ccc4cc645705f0e41d.json",
+      "sha": "e836523b2e9ffad80d13648df2b9deb915e03925",
+      "sha256": "a3ca713f242c015cf749428b7073a1f162e184f2e463b8ccc4cc645705f0e41d",
+      "type": "blob"
+    },
+    {
+      "bytes": 12716,
+      "mode": "100644",
+      "path": "bizhi/data/items/a5bbe2bf22f1393ebd8fc42ef44f8f9b15b50e8937f09c9b7483f62021a03d88.json",
+      "sha": "50c24efa71f87f81086508a70e247446b7624c25",
+      "sha256": "a5bbe2bf22f1393ebd8fc42ef44f8f9b15b50e8937f09c9b7483f62021a03d88",
+      "type": "blob"
+    },
+    {
+      "bytes": 13060,
+      "mode": "100644",
+      "path": "bizhi/data/items/a6553b292a7e04b3fed57fba19acf29914e4a16e42a0e925873e24ca0e75f82e.json",
+      "sha": "130e9d64f11f8cd24cb0dbeab7216b85d1badde7",
+      "sha256": "a6553b292a7e04b3fed57fba19acf29914e4a16e42a0e925873e24ca0e75f82e",
+      "type": "blob"
+    },
+    {
+      "bytes": 13104,
+      "mode": "100644",
+      "path": "bizhi/data/items/a8a9bb915a73c4f566ed4e8c56d9c5ece7ccb649abd1ba940f96fe5454441436.json",
+      "sha": "568357be6b122525c877aee9df12215d10da8c6f",
+      "sha256": "a8a9bb915a73c4f566ed4e8c56d9c5ece7ccb649abd1ba940f96fe5454441436",
+      "type": "blob"
+    },
+    {
+      "bytes": 13443,
+      "mode": "100644",
+      "path": "bizhi/data/items/a93342ba15233cddf35e484e8ae2420eef33ea2fda0193415eee3d748a535715.json",
+      "sha": "ec6feef91299150eebc86470d67233f04da61fc3",
+      "sha256": "a93342ba15233cddf35e484e8ae2420eef33ea2fda0193415eee3d748a535715",
+      "type": "blob"
+    },
+    {
+      "bytes": 37655,
+      "mode": "100644",
+      "path": "bizhi/data/items/a946074fde113d2b3eed6db9010da9d97a38b39c0b53907364251a29a3438e3a.json",
+      "sha": "30ff3bafc858eabd90d804dbfcf1163177c5e257",
+      "sha256": "a946074fde113d2b3eed6db9010da9d97a38b39c0b53907364251a29a3438e3a",
+      "type": "blob"
+    },
+    {
+      "bytes": 22070,
+      "mode": "100644",
+      "path": "bizhi/data/items/a9f6d359c1bc814b3e2d60c91cd5d8f40cbbd4dd3b94298fb8f2449f5b18509f.json",
+      "sha": "2994febeefc0ce54c562dd4bf72a369abada06b4",
+      "sha256": "a9f6d359c1bc814b3e2d60c91cd5d8f40cbbd4dd3b94298fb8f2449f5b18509f",
+      "type": "blob"
+    },
+    {
+      "bytes": 13086,
+      "mode": "100644",
+      "path": "bizhi/data/items/aadc57aad5cec555049b27418ee54fc5ac7fb3d2c0853fa4874865227852887a.json",
+      "sha": "8bf46713c048a649130468630b382e7bc9593a44",
+      "sha256": "aadc57aad5cec555049b27418ee54fc5ac7fb3d2c0853fa4874865227852887a",
+      "type": "blob"
+    },
+    {
+      "bytes": 6160,
+      "mode": "100644",
+      "path": "bizhi/data/items/ab72b132a907c0a628991e98af7fbc3a0d30bb59ee3f3dd78ff2dd22bccabb45.json",
+      "sha": "5957f9a8c31bb7da780023c9a44cc98f6da34fe2",
+      "sha256": "ab72b132a907c0a628991e98af7fbc3a0d30bb59ee3f3dd78ff2dd22bccabb45",
+      "type": "blob"
+    },
+    {
+      "bytes": 1420,
+      "mode": "100644",
+      "path": "bizhi/data/items/b131a7f00db7ee35b4ad7763ab46e0148bd15ebe23cd79d25ea79ca8c3674f36.json",
+      "sha": "ca410cd6ad9b15d362c6bd56aab711a853ce52da",
+      "sha256": "b131a7f00db7ee35b4ad7763ab46e0148bd15ebe23cd79d25ea79ca8c3674f36",
+      "type": "blob"
+    },
+    {
+      "bytes": 3791,
+      "mode": "100644",
+      "path": "bizhi/data/items/b2b693c9827e40faf762385ce53ee7204da8b09a36b3b69682debb2271b6b55b.json",
+      "sha": "bbb3fb6068fb516ce348c700e182700b4dc7f217",
+      "sha256": "b2b693c9827e40faf762385ce53ee7204da8b09a36b3b69682debb2271b6b55b",
+      "type": "blob"
+    },
+    {
+      "bytes": 12501,
+      "mode": "100644",
+      "path": "bizhi/data/items/b4eefe75683053b1afe90900f7f2a7e59bf2b0089aed0221aa3f4fadbafaba38.json",
+      "sha": "e1e4036a81616fb57455735ce7a9e4f0f058b33a",
+      "sha256": "b4eefe75683053b1afe90900f7f2a7e59bf2b0089aed0221aa3f4fadbafaba38",
+      "type": "blob"
+    },
+    {
+      "bytes": 37167,
+      "mode": "100644",
+      "path": "bizhi/data/items/b83e7fd01c2b83795c1b235d922ced26026b3014a7d683e31ed7461c22739f7d.json",
+      "sha": "19cc71b71738566b3267a971624e1b99bb186f28",
+      "sha256": "b83e7fd01c2b83795c1b235d922ced26026b3014a7d683e31ed7461c22739f7d",
+      "type": "blob"
+    },
+    {
+      "bytes": 15062,
+      "mode": "100644",
+      "path": "bizhi/data/items/b8bd10979d1e1cad47608550da160b94fc936eb13158701b7c25442c8ce05f6e.json",
+      "sha": "58ce443c68b95bd365dd2940a89b9875b3ed6c7b",
+      "sha256": "b8bd10979d1e1cad47608550da160b94fc936eb13158701b7c25442c8ce05f6e",
+      "type": "blob"
+    },
+    {
+      "bytes": 13481,
+      "mode": "100644",
+      "path": "bizhi/data/items/bb2848b724a7e968fdf9539b9a72d30b48fd5e46556ebab4e5f0e8b05c2b0bba.json",
+      "sha": "65ddaf0268445828fcb1b7a10cbb24f885ca285d",
+      "sha256": "bb2848b724a7e968fdf9539b9a72d30b48fd5e46556ebab4e5f0e8b05c2b0bba",
+      "type": "blob"
+    },
+    {
+      "bytes": 32628,
+      "mode": "100644",
+      "path": "bizhi/data/items/bcdc9a3f33ba15c569208a10aef120e5d11d9a80513d4ab5673c950b211a1fa0.json",
+      "sha": "e7898704544bf7a0cc599dffd72136418d22a85c",
+      "sha256": "bcdc9a3f33ba15c569208a10aef120e5d11d9a80513d4ab5673c950b211a1fa0",
+      "type": "blob"
+    },
+    {
+      "bytes": 11448,
+      "mode": "100644",
+      "path": "bizhi/data/items/bd83f78d285d82c5fafccff55808fad226c7f486d8d8c5b75abad5fb5bf411f4.json",
+      "sha": "458e5ea855f0fcd2f4733bfad1703d098d461eee",
+      "sha256": "bd83f78d285d82c5fafccff55808fad226c7f486d8d8c5b75abad5fb5bf411f4",
+      "type": "blob"
+    },
+    {
+      "bytes": 12997,
+      "mode": "100644",
+      "path": "bizhi/data/items/c0ed5869b389c7d34b19714735e3b7fa75adf2ab5d99b64c3652e9af9a08ce07.json",
+      "sha": "aef5cd519ddf2a341fbc634c0dec968f47e3bc31",
+      "sha256": "c0ed5869b389c7d34b19714735e3b7fa75adf2ab5d99b64c3652e9af9a08ce07",
+      "type": "blob"
+    },
+    {
+      "bytes": 13047,
+      "mode": "100644",
+      "path": "bizhi/data/items/c1d318f7cbaabfd7e71c49af2583eb69582e9dbc1970cbc5088eef57d9ca13b6.json",
+      "sha": "959e2a83a81e7d08107eaf59b30b4bd71704d64f",
+      "sha256": "c1d318f7cbaabfd7e71c49af2583eb69582e9dbc1970cbc5088eef57d9ca13b6",
+      "type": "blob"
+    },
+    {
+      "bytes": 15029,
+      "mode": "100644",
+      "path": "bizhi/data/items/c3201e4932d5428e6ae94daa3e7c2ce6f5d84d6e295b0fee144ce31f4148e231.json",
+      "sha": "faef2908c9a24cbb6fc1ef40b90d2a9c3b128995",
+      "sha256": "c3201e4932d5428e6ae94daa3e7c2ce6f5d84d6e295b0fee144ce31f4148e231",
+      "type": "blob"
+    },
+    {
+      "bytes": 15851,
+      "mode": "100644",
+      "path": "bizhi/data/items/c381d529c7da71edff8a6d0657d3e1aa7b8568aa872fceca59aaadadffa1ce39.json",
+      "sha": "c554fa322a629cf5c58fd6e7c65d8de8fe88a980",
+      "sha256": "c381d529c7da71edff8a6d0657d3e1aa7b8568aa872fceca59aaadadffa1ce39",
+      "type": "blob"
+    },
+    {
+      "bytes": 22225,
+      "mode": "100644",
+      "path": "bizhi/data/items/c9b56ca3281ef7d7069ee08955831fd66e8cc003853d40ac6682d53b281fafc8.json",
+      "sha": "e226d181bf6eddedb80639d245ab347bd7506a41",
+      "sha256": "c9b56ca3281ef7d7069ee08955831fd66e8cc003853d40ac6682d53b281fafc8",
+      "type": "blob"
+    },
+    {
+      "bytes": 57960,
+      "mode": "100644",
+      "path": "bizhi/data/items/cb1dd67e6ede0ac1e0bf4c39e004a1c045b37f6af18e00808921adf00027e673.json",
+      "sha": "a0043f512c361dcac5cf246649c1bafc62740f57",
+      "sha256": "cb1dd67e6ede0ac1e0bf4c39e004a1c045b37f6af18e00808921adf00027e673",
+      "type": "blob"
+    },
+    {
+      "bytes": 59778,
+      "mode": "100644",
+      "path": "bizhi/data/items/cbb63805140d0d4085c4db7c39355085cd0c18fdd2466ff7463dc660891fd70c.json",
+      "sha": "55ee4bb4d20b5b04fdd22937b022baa145ee09a5",
+      "sha256": "cbb63805140d0d4085c4db7c39355085cd0c18fdd2466ff7463dc660891fd70c",
+      "type": "blob"
+    },
+    {
+      "bytes": 13824,
+      "mode": "100644",
+      "path": "bizhi/data/items/cbf42e8e533907f93d976ccba094d1b409a85064c619e913905c2b1db8ef1366.json",
+      "sha": "a8ff101757437b0e9e34257f915a8b634b2a76f0",
+      "sha256": "cbf42e8e533907f93d976ccba094d1b409a85064c619e913905c2b1db8ef1366",
+      "type": "blob"
+    },
+    {
+      "bytes": 3949,
+      "mode": "100644",
+      "path": "bizhi/data/items/cc2530e19d2565d35f67f4fcc2a4ea059a2ccf38f882af3cbe33bc03deb10db1.json",
+      "sha": "6ad411a8ad8d7bb0f8026dd7db77406c3aa1af9b",
+      "sha256": "cc2530e19d2565d35f67f4fcc2a4ea059a2ccf38f882af3cbe33bc03deb10db1",
+      "type": "blob"
+    },
+    {
+      "bytes": 4749,
+      "mode": "100644",
+      "path": "bizhi/data/items/cc3a29594f7d48e09638c9066f5919390e5983a12777ffdd70c0fc80aeb8940c.json",
+      "sha": "d234dccee974cee27bd9285b52095f1105174ede",
+      "sha256": "cc3a29594f7d48e09638c9066f5919390e5983a12777ffdd70c0fc80aeb8940c",
+      "type": "blob"
+    },
+    {
+      "bytes": 19879,
+      "mode": "100644",
+      "path": "bizhi/data/items/ccbffd1e1ddd0954ac356ea30ee5e8068a4a3edc9c50725925ef72b631a1f0a7.json",
+      "sha": "d60fde6095ec4d90a92987c47c4eecb8fa96a9d5",
+      "sha256": "ccbffd1e1ddd0954ac356ea30ee5e8068a4a3edc9c50725925ef72b631a1f0a7",
+      "type": "blob"
+    },
+    {
+      "bytes": 11698,
+      "mode": "100644",
+      "path": "bizhi/data/items/cd09b2376d0eb7ea0e4034bb5fb34b24f35a4c867c3346e6207ef2eaf4c18bf4.json",
+      "sha": "9423e98bc5c7abd48344d6bad0371f34cebfb6c0",
+      "sha256": "cd09b2376d0eb7ea0e4034bb5fb34b24f35a4c867c3346e6207ef2eaf4c18bf4",
+      "type": "blob"
+    },
+    {
+      "bytes": 26156,
+      "mode": "100644",
+      "path": "bizhi/data/items/ce345dc302bd91d7b748bc51ec08ff631d7c114e719e004a40516a6d308ceab9.json",
+      "sha": "24f3a05ef47152969d026caa1f2dd1a2c7420f03",
+      "sha256": "ce345dc302bd91d7b748bc51ec08ff631d7c114e719e004a40516a6d308ceab9",
+      "type": "blob"
+    },
+    {
+      "bytes": 17843,
+      "mode": "100644",
+      "path": "bizhi/data/items/cec144c03309fc056ecefd792f9e5cd64e88576c3d098ccf56a6c91427ac412f.json",
+      "sha": "c2076f62f824c910dee744c2a8e6494e7df1a852",
+      "sha256": "cec144c03309fc056ecefd792f9e5cd64e88576c3d098ccf56a6c91427ac412f",
+      "type": "blob"
+    },
+    {
+      "bytes": 38729,
+      "mode": "100644",
+      "path": "bizhi/data/items/d0ec99ebcf35668cfdf41ba996e1f02dae8609e18524ce227f16cc0fe819d16b.json",
+      "sha": "90704258f1fc6d3584795438f179c80a513d91fa",
+      "sha256": "d0ec99ebcf35668cfdf41ba996e1f02dae8609e18524ce227f16cc0fe819d16b",
+      "type": "blob"
+    },
+    {
+      "bytes": 37475,
+      "mode": "100644",
+      "path": "bizhi/data/items/d15a8bf3f271ed74afbdc13976e623ef44bef314a19b31215d325e362dc5bba6.json",
+      "sha": "710e0c4653720ca1c14ffb5c1a06238b5920c1b3",
+      "sha256": "d15a8bf3f271ed74afbdc13976e623ef44bef314a19b31215d325e362dc5bba6",
+      "type": "blob"
+    },
+    {
+      "bytes": 2846,
+      "mode": "100644",
+      "path": "bizhi/data/items/d1edb728263494afdaf31997073a77d23413040cc43ba063d0a388abce911175.json",
+      "sha": "4be593f325c27f6329fe74490ffda4402bcb50ec",
+      "sha256": "d1edb728263494afdaf31997073a77d23413040cc43ba063d0a388abce911175",
+      "type": "blob"
+    },
+    {
+      "bytes": 3720,
+      "mode": "100644",
+      "path": "bizhi/data/items/d42aa524ecd56146f31104727699f411f3ee2d56d2587763cef58788fc0b593f.json",
+      "sha": "4cf7323fea2446a6c4c3342ccdca56e1eaaa8b63",
+      "sha256": "d42aa524ecd56146f31104727699f411f3ee2d56d2587763cef58788fc0b593f",
+      "type": "blob"
+    },
+    {
+      "bytes": 6645,
+      "mode": "100644",
+      "path": "bizhi/data/items/d449a7f4f12d513050356d7df80f8479567c20c69967262ea883ad6ff326fcb1.json",
+      "sha": "cdc9eceab10cc80014dc9a711d2525d9e6d3df84",
+      "sha256": "d449a7f4f12d513050356d7df80f8479567c20c69967262ea883ad6ff326fcb1",
+      "type": "blob"
+    },
+    {
+      "bytes": 9892,
+      "mode": "100644",
+      "path": "bizhi/data/items/d62f638f4149f3bf9f05cc1fd8bb8bb0395874717769b1638759f6ab06a54135.json",
+      "sha": "3dd089ca08904347620764106ca96c8ea54200ec",
+      "sha256": "d62f638f4149f3bf9f05cc1fd8bb8bb0395874717769b1638759f6ab06a54135",
+      "type": "blob"
+    },
+    {
+      "bytes": 26186,
+      "mode": "100644",
+      "path": "bizhi/data/items/dadd44256b43fdb788b54cd5b5e02ab3136cc94f17cd0fb3a9b1187a86f6909a.json",
+      "sha": "4456aaa1629290400c9476ecc37977ec79b5c8f9",
+      "sha256": "dadd44256b43fdb788b54cd5b5e02ab3136cc94f17cd0fb3a9b1187a86f6909a",
+      "type": "blob"
+    },
+    {
+      "bytes": 4234,
+      "mode": "100644",
+      "path": "bizhi/data/items/dbbf825e978a8d3d23e632d07e8555940e81fdf3a0baf875b003783599da048b.json",
+      "sha": "f1b7f277b45274e5324edf9793b2247c13e9dc49",
+      "sha256": "dbbf825e978a8d3d23e632d07e8555940e81fdf3a0baf875b003783599da048b",
+      "type": "blob"
+    },
+    {
+      "bytes": 32106,
+      "mode": "100644",
+      "path": "bizhi/data/items/df645c6ce78efc04e6ec98510b0169abea08f0fdd0295f01ba5b77e152bfddd8.json",
+      "sha": "b393d2e4a3c2b0110a82eabe512a153382cd7925",
+      "sha256": "df645c6ce78efc04e6ec98510b0169abea08f0fdd0295f01ba5b77e152bfddd8",
+      "type": "blob"
+    },
+    {
+      "bytes": 7827,
+      "mode": "100644",
+      "path": "bizhi/data/items/df73b12e78cfdc904b6fae6968b16c11781213f03ea5acf478571bea022395c0.json",
+      "sha": "7c01f9465484d0cfe4305048a30c99ae948122d5",
+      "sha256": "df73b12e78cfdc904b6fae6968b16c11781213f03ea5acf478571bea022395c0",
+      "type": "blob"
+    },
+    {
+      "bytes": 3792,
+      "mode": "100644",
+      "path": "bizhi/data/items/e0640ce538de0bf88a1705ef5a119ed01d566e07f068a83f4d1b73f9b90088b5.json",
+      "sha": "07907bf5b964e0794929ebe2fc611206ac93fa41",
+      "sha256": "e0640ce538de0bf88a1705ef5a119ed01d566e07f068a83f4d1b73f9b90088b5",
+      "type": "blob"
+    },
+    {
+      "bytes": 2856,
+      "mode": "100644",
+      "path": "bizhi/data/items/e1441ef077a071230b56fddcfaf988d25c646d349de68b1fc7ba51cdf3cbefaa.json",
+      "sha": "e05362e8d892ddf503f0781d05114a245026dbbb",
+      "sha256": "e1441ef077a071230b56fddcfaf988d25c646d349de68b1fc7ba51cdf3cbefaa",
+      "type": "blob"
+    },
+    {
+      "bytes": 21210,
+      "mode": "100644",
+      "path": "bizhi/data/items/e2f0edccf09dc2336dd59df894052541d5790c71e19135698e4743a09d8b777c.json",
+      "sha": "54f3375d3511d6c89512cd51a89848707f9d8d11",
+      "sha256": "e2f0edccf09dc2336dd59df894052541d5790c71e19135698e4743a09d8b777c",
+      "type": "blob"
+    },
+    {
+      "bytes": 12430,
+      "mode": "100644",
+      "path": "bizhi/data/items/e38bf376d0bf57e0f202cb49d9e466c167fa7b84569a417e6d2ba7aa23ba1881.json",
+      "sha": "347d39329f6a408002ddbb0e9746d4279e3c9d30",
+      "sha256": "e38bf376d0bf57e0f202cb49d9e466c167fa7b84569a417e6d2ba7aa23ba1881",
+      "type": "blob"
+    },
+    {
+      "bytes": 13751,
+      "mode": "100644",
+      "path": "bizhi/data/items/e70af83cceaf0579b0bd12fbd9fd3f09dbc18b47528fc5f7a2b6d437147e097c.json",
+      "sha": "9dcc623ae3ab65898f580c4aa6ac1c5994acb9c8",
+      "sha256": "e70af83cceaf0579b0bd12fbd9fd3f09dbc18b47528fc5f7a2b6d437147e097c",
+      "type": "blob"
+    },
+    {
+      "bytes": 42108,
+      "mode": "100644",
+      "path": "bizhi/data/items/e765c547fb0de0dbf563ecad828149854577905955341a427b2de149888c0a3f.json",
+      "sha": "1d19012a87a303a8e3d0a6bcb62e3b553f1f586e",
+      "sha256": "e765c547fb0de0dbf563ecad828149854577905955341a427b2de149888c0a3f",
+      "type": "blob"
+    },
+    {
+      "bytes": 12957,
+      "mode": "100644",
+      "path": "bizhi/data/items/e8673df07504794d3ab77f28c1c1cd0ba4b489aeb437cb473ca6f06856f44172.json",
+      "sha": "ed922d55627cf94203612b5ed1a0979798036fb1",
+      "sha256": "e8673df07504794d3ab77f28c1c1cd0ba4b489aeb437cb473ca6f06856f44172",
+      "type": "blob"
+    },
+    {
+      "bytes": 4185,
+      "mode": "100644",
+      "path": "bizhi/data/items/ea96837c595bdd8bbc95d201f768438a03515fd8769a60ef7f606d827f6e929d.json",
+      "sha": "d2eca92994dcad96a4a9e58304ab1c750f9da859",
+      "sha256": "ea96837c595bdd8bbc95d201f768438a03515fd8769a60ef7f606d827f6e929d",
+      "type": "blob"
+    },
+    {
+      "bytes": 21543,
+      "mode": "100644",
+      "path": "bizhi/data/items/eebfd002284f7ae4326707701056c11819ad780236e8649bd65b366e0a73f684.json",
+      "sha": "f42fc5be8aae87d737ae077418d7907a0dbecee3",
+      "sha256": "eebfd002284f7ae4326707701056c11819ad780236e8649bd65b366e0a73f684",
+      "type": "blob"
+    },
+    {
+      "bytes": 8012,
+      "mode": "100644",
+      "path": "bizhi/data/items/f1bb565361fda4fcdcaad2e54008aa6c7f88036382635151f27eff03c34a65bb.json",
+      "sha": "de456f95cced573ccdf46bfc22e18404dfafc77d",
+      "sha256": "f1bb565361fda4fcdcaad2e54008aa6c7f88036382635151f27eff03c34a65bb",
+      "type": "blob"
+    },
+    {
+      "bytes": 13052,
+      "mode": "100644",
+      "path": "bizhi/data/items/f1e56c98d879d105ecb46c16b9f85f8d3824de74f7b48b9a4196d610f37edc6c.json",
+      "sha": "a86ee63b4205c869fc022751879e9aca18d760e0",
+      "sha256": "f1e56c98d879d105ecb46c16b9f85f8d3824de74f7b48b9a4196d610f37edc6c",
+      "type": "blob"
+    },
+    {
+      "bytes": 10232,
+      "mode": "100644",
+      "path": "bizhi/data/items/f2784a4acda2cef29919cd9926a5ac7df6e10c8f93c39bed5ed5caf61355dbf3.json",
+      "sha": "4924ec1e7588edf58e9de67a4152c5d039d5089c",
+      "sha256": "f2784a4acda2cef29919cd9926a5ac7df6e10c8f93c39bed5ed5caf61355dbf3",
+      "type": "blob"
+    },
+    {
+      "bytes": 24487,
+      "mode": "100644",
+      "path": "bizhi/data/items/f4e3b1f2e7dfdb8a81695c2c625a5b0e65f6d4eaabb935dd0f3b618e39438bee.json",
+      "sha": "c3e9a91d2d156fb64dd5bffe49b045f0613c5984",
+      "sha256": "f4e3b1f2e7dfdb8a81695c2c625a5b0e65f6d4eaabb935dd0f3b618e39438bee",
+      "type": "blob"
+    },
+    {
+      "bytes": 12287,
+      "mode": "100644",
+      "path": "bizhi/data/items/f5fb5580e736c7169e23a432608e257ad6748cf22c3c9bcb40c002799958fc77.json",
+      "sha": "dd70c6957b2e958ce79a3e52735a70a6803076db",
+      "sha256": "f5fb5580e736c7169e23a432608e257ad6748cf22c3c9bcb40c002799958fc77",
+      "type": "blob"
+    },
+    {
+      "bytes": 11804,
+      "mode": "100644",
+      "path": "bizhi/data/items/f60d8e51cedc0474b66a7bfd1cecb85142983a62c09f1a0ab43ee6cd269bfd32.json",
+      "sha": "f182d923fbdb74a3e49f566ccef121c464d6624b",
+      "sha256": "f60d8e51cedc0474b66a7bfd1cecb85142983a62c09f1a0ab43ee6cd269bfd32",
+      "type": "blob"
+    },
+    {
+      "bytes": 12460,
+      "mode": "100644",
+      "path": "bizhi/data/items/fa5d4040a266db00ea3e5c6c1689ff11dc94de474c522c213fe100fa13f96c58.json",
+      "sha": "e332d569a436c739f6b1d0e1b7fd6352b509074a",
+      "sha256": "fa5d4040a266db00ea3e5c6c1689ff11dc94de474c522c213fe100fa13f96c58",
+      "type": "blob"
+    },
+    {
+      "bytes": 2156,
+      "mode": "100644",
+      "path": "bizhi/data/items/fc1e762726dc2c52bc4d43efb14900546fb59135208dc9f15d9da6d81d362a5d.json",
+      "sha": "7e4eac986ba14e125956df403b3c82250a2e9549",
+      "sha256": "fc1e762726dc2c52bc4d43efb14900546fb59135208dc9f15d9da6d81d362a5d",
+      "type": "blob"
+    },
+    {
+      "bytes": 24354,
+      "mode": "100644",
+      "path": "bizhi/data/items/ff56a215bc2b885abccd7f3d5af84ddf6ee2887ed29f7782eaadfd0d684f601e.json",
+      "sha": "d76e2664f060df776a50d1efa832cdbf59194b85",
+      "sha256": "ff56a215bc2b885abccd7f3d5af84ddf6ee2887ed29f7782eaadfd0d684f601e",
+      "type": "blob"
+    },
+    {
+      "bytes": 8527,
+      "mode": "100644",
+      "path": "bizhi/data/items/ff82abf60bce5299fce9b830b0877b5d5eb26ad1b03eb3bf90dfdcd0d9492915.json",
+      "sha": "cea04e04991273a07ba1b4ff46bc067e1b7d0eb9",
+      "sha256": "ff82abf60bce5299fce9b830b0877b5d5eb26ad1b03eb3bf90dfdcd0d9492915",
+      "type": "blob"
+    },
+    {
+      "bytes": 1277,
+      "mode": "100644",
+      "path": "bizhi/data/items/ffe60aca34ca51c5fdb76d9b818795b50790650bb3693cd7a5c05d0e760c8ba6.json",
+      "sha": "71ec2c9a03b861df55a14971982c64b2f72dbaac",
+      "sha256": "ffe60aca34ca51c5fdb76d9b818795b50790650bb3693cd7a5c05d0e760c8ba6",
+      "type": "blob"
+    }
+  ],
+  "summary": {
+    "bytes": 12874952,
+    "feed_sha256": "6f22a6e2d8bcc89b4d194232f3a9be7bfe11005411cca492392d8e7044f62643",
+    "files": 409,
+    "receipt_only": false
+  }
+}

@@ -1,0 +1,14 @@
+interface:
+  display_name: BiZhi Follow
+  short_description: Use feed, status, seek, and launch for your reader
+  default_prompt: Use $bizhi-follow feed to check updates and refresh my reader; report
+    progress in Chinese.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

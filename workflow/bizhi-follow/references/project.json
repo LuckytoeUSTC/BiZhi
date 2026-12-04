@@ -1,0 +1,29 @@
+{
+  "repository_full_name": "LuckytoeUSTC/BiZhi",
+  "required_repository_visibility": "private",
+  "publication_mode": "private_git_only",
+  "migration_status": "destination_private_verified_copy_pending",
+  "project_prefix": "bizhi-project",
+  "published_prefix": "bizhi",
+  "local_project_hint": "/workspace/sites/bizhiproof-tool",
+  "instructions_path": "bizhi-project/AGENTS.md",
+  "state_path": "bizhi-project/data/state.json",
+  "sources_path": "bizhi-project/config/sources.json",
+  "permissions_path": "bizhi-project/config/creator-permissions.json",
+  "public_feed_path": "bizhi/data/feed.json",
+  "reader_url": null,
+  "public_feed_url": null,
+  "historical_migration_source": {
+    "repository_full_name": "LuckytoeUSTC/luckytoeustc.github.io",
+    "reader_url": "https://luckytoeustc.github.io/bizhi/",
+    "public_feed_url": "https://luckytoeustc.github.io/bizhi/data/feed.json",
+    "historical_only": true
+  },
+  "timezone": "Asia/Shanghai",
+  "lookback_days": 10,
+  "bilibili_entry_url": "https://t.bilibili.com/?tab=all",
+  "video_policy": "official_embed_only",
+  "schedule_policy": "manual_only",
+  "repository_id": 1482265102,
+  "destination_verified_at": "2026-12-03T14:44:41Z"
+}
