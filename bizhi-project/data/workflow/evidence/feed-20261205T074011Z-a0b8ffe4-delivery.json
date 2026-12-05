@@ -1,0 +1,175 @@
+{
+  "provider": {
+    "id": "appgdep_6b13c4dd83a0819182e334a64e896f78",
+    "project_id": "appgprj_6b133223e54c8191b54ce6161528544f",
+    "title": "BiZhi Reader",
+    "version_id": "appgprj_6b133223e54c8191b54ce6161528544f~appgver_36148b1b9d548191bd974d5ab7ce9d4c",
+    "type": "publish",
+    "status": "succeeded",
+    "url": "https://lucky-bizhi-reader.oddknoll4.chatgpt.site",
+    "has_mcp": false,
+    "screenshot_asset_pointer": null,
+    "provider_deployment_id": "release---6b13359badd08191aeea5e9413b8506a",
+    "failure_message": null,
+    "env_set_revision": 0,
+    "updated_at": "2026-12-05T08:01:38.373381+00:00",
+    "site_source_commit": "9f417a2de1fadab6c28eb927cf5a74400131987e",
+    "feed_sha256": "c85961b7a3b116e77de7ec4cbbd0d30fa06335a821655743ce19dde9c06b59c9"
+  },
+  "live": {
+    "verified_at": "2026-12-05T08:03:08.067Z",
+    "url": "https://lucky-bizhi-reader.oddknoll4.chatgpt.site/",
+    "feed_sha256": "c85961b7a3b116e77de7ec4cbbd0d30fa06335a821655743ce19dde9c06b59c9",
+    "expected_feed_sha256": "c85961b7a3b116e77de7ec4cbbd0d30fa06335a821655743ce19dde9c06b59c9",
+    "canonical_items": 192,
+    "tide_items": 19,
+    "coverage_complete": false,
+    "shards": [
+      {
+        "item_id": "bilibili:video:BV1CnkhzEEea",
+        "path": "items/b1c1054780fde622ab1557a55a5cea61bf500559f8eec4d104c33cd09048d15d.json",
+        "expected": "b1c1054780fde622ab1557a55a5cea61bf500559f8eec4d104c33cd09048d15d",
+        "actual": "b1c1054780fde622ab1557a55a5cea61bf500559f8eec4d104c33cd09048d15d",
+        "match": true
+      },
+      {
+        "item_id": "zhihu:answer:2112537165607466405",
+        "path": "items/3cfcc4d3cb6804903d85fe65e04b90465be07ad03de93e7730ce5d3a0e488535.json",
+        "expected": "3cfcc4d3cb6804903d85fe65e04b90465be07ad03de93e7730ce5d3a0e488535",
+        "actual": "3cfcc4d3cb6804903d85fe65e04b90465be07ad03de93e7730ce5d3a0e488535",
+        "match": true
+      },
+      {
+        "item_id": "bilibili:video:BV16Skaz7ETa",
+        "path": "items/cef4e9c1ae000fa5789c147ceb69ae8a144635a71357d7211c20e2e2327156d6.json",
+        "expected": "cef4e9c1ae000fa5789c147ceb69ae8a144635a71357d7211c20e2e2327156d6",
+        "actual": "cef4e9c1ae000fa5789c147ceb69ae8a144635a71357d7211c20e2e2327156d6",
+        "match": true
+      },
+      {
+        "item_id": "bilibili:video:BV1CCkazHEuM",
+        "path": "items/56bcccd99fd26b8e544f0dc052c2cdac2321192a00058e42724b2fe4f61fda7d.json",
+        "expected": "56bcccd99fd26b8e544f0dc052c2cdac2321192a00058e42724b2fe4f61fda7d",
+        "actual": "56bcccd99fd26b8e544f0dc052c2cdac2321192a00058e42724b2fe4f61fda7d",
+        "match": true
+      },
+      {
+        "item_id": "bilibili:video:BV1zR1rz1EKv",
+        "path": "items/5059395922ad3954a1890a1f75168081e7933705609d95fe087b2c70f30aaf8e.json",
+        "expected": "5059395922ad3954a1890a1f75168081e7933705609d95fe087b2c70f30aaf8e",
+        "actual": "5059395922ad3954a1890a1f75168081e7933705609d95fe087b2c70f30aaf8e",
+        "match": true
+      },
+      {
+        "item_id": "bilibili:video:BV1sbkxzqEM7",
+        "path": "items/8a8f568f4865c69bdd3482bc3141afda996903266a6a33d1cc2ba88aa71f5a50.json",
+        "expected": "8a8f568f4865c69bdd3482bc3141afda996903266a6a33d1cc2ba88aa71f5a50",
+        "actual": "8a8f568f4865c69bdd3482bc3141afda996903266a6a33d1cc2ba88aa71f5a50",
+        "match": true
+      },
+      {
+        "item_id": "bilibili:video:BV1stkxzMEyX",
+        "path": "items/e163074749a3a6de1177a172e18a2bec6da8d1523b6dc80ec3c93ba38fd7ad9a.json",
+        "expected": "e163074749a3a6de1177a172e18a2bec6da8d1523b6dc80ec3c93ba38fd7ad9a",
+        "actual": "e163074749a3a6de1177a172e18a2bec6da8d1523b6dc80ec3c93ba38fd7ad9a",
+        "match": true
+      },
+      {
+        "item_id": "zhihu:answer:2112335245311743667",
+        "path": "items/4945b340de410db7d2875f4d46ff2f15eaa998cdc0e6a5ec45a1af7ce111d986.json",
+        "expected": "4945b340de410db7d2875f4d46ff2f15eaa998cdc0e6a5ec45a1af7ce111d986",
+        "actual": "4945b340de410db7d2875f4d46ff2f15eaa998cdc0e6a5ec45a1af7ce111d986",
+        "match": true
+      },
+      {
+        "item_id": "bilibili:video:BV1cZk4zqEjk",
+        "path": "items/8876646f94d40d6480571de27170bcdf224b2a48fea425d1d1becec1da84fc49.json",
+        "expected": "8876646f94d40d6480571de27170bcdf224b2a48fea425d1d1becec1da84fc49",
+        "actual": "8876646f94d40d6480571de27170bcdf224b2a48fea425d1d1becec1da84fc49",
+        "match": true
+      },
+      {
+        "item_id": "bilibili:video:BV1Kmk4z5EcG",
+        "path": "items/aacbef44bb6f6a4e1a6956763afc03fec0c2c00b226541727dead2eaa6903b6d.json",
+        "expected": "aacbef44bb6f6a4e1a6956763afc03fec0c2c00b226541727dead2eaa6903b6d",
+        "actual": "aacbef44bb6f6a4e1a6956763afc03fec0c2c00b226541727dead2eaa6903b6d",
+        "match": true
+      },
+      {
+        "item_id": "bilibili:dynamic:1277960629848637440",
+        "path": "items/c100a67f29f3d0b08a3172be32789de401bc52a780feae22a904397ce1446462.json",
+        "expected": "c100a67f29f3d0b08a3172be32789de401bc52a780feae22a904397ce1446462",
+        "actual": "c100a67f29f3d0b08a3172be32789de401bc52a780feae22a904397ce1446462",
+        "match": true
+      },
+      {
+        "item_id": "bilibili:video:BV1TjkHzcEWa",
+        "path": "items/307d5a7c481823db4427c5b6163add6ac3295a1e56d38b63b2cb73465c9009f0.json",
+        "expected": "307d5a7c481823db4427c5b6163add6ac3295a1e56d38b63b2cb73465c9009f0",
+        "actual": "307d5a7c481823db4427c5b6163add6ac3295a1e56d38b63b2cb73465c9009f0",
+        "match": true
+      },
+      {
+        "item_id": "bilibili:dynamic:1277772432930766888",
+        "path": "items/7f83e5354ee87b41b526d407dbfa3b5afc178aa899f95f92d33353325c2f840f.json",
+        "expected": "7f83e5354ee87b41b526d407dbfa3b5afc178aa899f95f92d33353325c2f840f",
+        "actual": "7f83e5354ee87b41b526d407dbfa3b5afc178aa899f95f92d33353325c2f840f",
+        "match": true
+      },
+      {
+        "item_id": "bilibili:video:BV1tckmzKEjY",
+        "path": "items/d7dbdb950ca4242c468a493bb7817ec91d6a0ba402d12b0e391b1e4db3ec7848.json",
+        "expected": "d7dbdb950ca4242c468a493bb7817ec91d6a0ba402d12b0e391b1e4db3ec7848",
+        "actual": "d7dbdb950ca4242c468a493bb7817ec91d6a0ba402d12b0e391b1e4db3ec7848",
+        "match": true
+      },
+      {
+        "item_id": "zhihu:answer:2111971307336345047",
+        "path": "items/95e3bab06b50a95bd2bfec661156beb48f403eea4772d045e4a43bee34c78d84.json",
+        "expected": "95e3bab06b50a95bd2bfec661156beb48f403eea4772d045e4a43bee34c78d84",
+        "actual": "95e3bab06b50a95bd2bfec661156beb48f403eea4772d045e4a43bee34c78d84",
+        "match": true
+      },
+      {
+        "item_id": "zhihu:answer:2111958334005957434",
+        "path": "items/e39a169dd70c053419388b589e0a507d1a6e96a54f9c7daec6766bbabab9a178.json",
+        "expected": "e39a169dd70c053419388b589e0a507d1a6e96a54f9c7daec6766bbabab9a178",
+        "actual": "e39a169dd70c053419388b589e0a507d1a6e96a54f9c7daec6766bbabab9a178",
+        "match": true
+      },
+      {
+        "item_id": "bilibili:video:BV12Rkkz9EhC",
+        "path": "items/42406b8698e28a93b1f98380c6ccf0f5496770a0ef4f2155b5689b77f92b5438.json",
+        "expected": "42406b8698e28a93b1f98380c6ccf0f5496770a0ef4f2155b5689b77f92b5438",
+        "actual": "42406b8698e28a93b1f98380c6ccf0f5496770a0ef4f2155b5689b77f92b5438",
+        "match": true
+      },
+      {
+        "item_id": "bilibili:dynamic:1277590309172150276",
+        "path": "items/bfecf0b034c314ebd658e55f3f00f759f1f7b2a79fee3a4a6f0a3c0c45ba63cc.json",
+        "expected": "bfecf0b034c314ebd658e55f3f00f759f1f7b2a79fee3a4a6f0a3c0c45ba63cc",
+        "actual": "bfecf0b034c314ebd658e55f3f00f759f1f7b2a79fee3a4a6f0a3c0c45ba63cc",
+        "match": true
+      },
+      {
+        "item_id": "bilibili:video:BV1NJkyz4Efi",
+        "path": "items/9a6cedffd9f7c3a959c18f23c3d666bd16ff5b68bc710dc2c03a52837bdbc92f.json",
+        "expected": "9a6cedffd9f7c3a959c18f23c3d666bd16ff5b68bc710dc2c03a52837bdbc92f",
+        "actual": "9a6cedffd9f7c3a959c18f23c3d666bd16ff5b68bc710dc2c03a52837bdbc92f",
+        "match": true
+      }
+    ],
+    "ui": {
+      "bilibili_tide": 15,
+      "zhihu_tide": 4,
+      "bilibili_stream": 164,
+      "zhihu_stream": 28,
+      "answer_body_loaded": true,
+      "ai_review_headings_present": true,
+      "mode_restored": "Tide"
+    }
+  },
+  "publication_receipt": "publication-c85961b7a3b116e77de7",
+  "source_checks_complete": true,
+  "coverage_label": "partial due to recorded endpoint mismatch; correction uses saved observations"
+}

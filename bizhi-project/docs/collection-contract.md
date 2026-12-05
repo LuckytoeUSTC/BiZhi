@@ -61,3 +61,16 @@
   continuous playback or count a paused frame as a playback test.
 - Do not create scheduled tasks unless the owner asks for a schedule.
 
+## Requested window and observed coverage
+
+Keep the frozen requested cutoff in the workflow plan and acquisition notes.
+Source coverage records the interval actually observed: use the top-of-list
+snapshot time for coverage.window_end when the observed listing supports it,
+and retain the actual run and per-item observation times. Do not replace that
+endpoint with an earlier planning timestamp. A bounded feed may cover slightly
+more than the requested ten days; it must not claim unobserved later coverage.
+
+The December 5 feed initially encoded the frozen cutoff as the observed end,
+which conservatively marked all four checked sources partial. The correction
+reused saved source evidence, preserved the original collection and all item
+IDs, and did not perform or claim another source check.

@@ -1,0 +1,56 @@
+{
+  "after_status": "complete",
+  "all_item_content_hashes_unchanged": true,
+  "before_status": "partial",
+  "canonical_state_written": false,
+  "collection_id": "feed-20261205T074011Z-a0b8ffe4",
+  "counts": {
+    "edited": 0,
+    "new": 0,
+    "supplement": 0,
+    "unchanged": 0
+  },
+  "details": [
+    {
+      "correction_run_id": "feed-20261205T074011Z-a0b8ffe4-acquire-c041478246c141f3-coverage",
+      "original_run_id": "feed-20261205T074011Z-a0b8ffe4-acquire-c041478246c141f3",
+      "source_id": "bilibili:following",
+      "window_end": "2026-12-05T07:42:12+00:00",
+      "window_start": "2026-11-25T07:40:12+00:00"
+    },
+    {
+      "correction_run_id": "feed-20261205T074011Z-a0b8ffe4-acquire-eff3150682b3de4b-coverage",
+      "original_run_id": "feed-20261205T074011Z-a0b8ffe4-acquire-eff3150682b3de4b",
+      "source_id": "zhihu:GalAster:answers",
+      "window_end": "2026-12-05T07:51:50+00:00",
+      "window_start": "2026-11-25T07:40:12+00:00"
+    },
+    {
+      "correction_run_id": "feed-20261205T074011Z-a0b8ffe4-acquire-59c37a5220e94b39-coverage",
+      "original_run_id": "feed-20261205T074011Z-a0b8ffe4-acquire-59c37a5220e94b39",
+      "source_id": "zhihu:he-luo-wu:answers",
+      "window_end": "2026-12-05T07:53:38+00:00",
+      "window_start": "2026-11-25T07:40:12+00:00"
+    },
+    {
+      "correction_run_id": "feed-20261205T074011Z-a0b8ffe4-acquire-22b751e20045f2ee-coverage",
+      "original_run_id": "feed-20261205T074011Z-a0b8ffe4-acquire-22b751e20045f2ee",
+      "source_id": "zhihu:he-luo-wu:posts",
+      "window_end": "2026-12-05T07:54:32+00:00",
+      "window_start": "2026-11-25T07:40:12+00:00"
+    }
+  ],
+  "items_unchanged": true,
+  "paths": [
+    "/workspace/shared/bizhi-feed-20261205/coverage-correction/bilibili.json",
+    "/workspace/shared/bizhi-feed-20261205/coverage-correction/galaster.json",
+    "/workspace/shared/bizhi-feed-20261205/coverage-correction/heluowu_answers.json",
+    "/workspace/shared/bizhi-feed-20261205/coverage-correction/heluowu_posts.json"
+  ],
+  "publication_receipts_unchanged": true,
+  "source_state_index_sha256": "27f4f679a797d8e600559c1f8dea4330c7155658590590a912f5eefc4d2a09af",
+  "tide_item_count": 19,
+  "tide_membership_unchanged": true,
+  "tide_timestamps_unchanged": true,
+  "updated_at_behavior": "The existing ingest engine advances state.updated_at to the real ingestion time when run metadata changes. Original item last_checked_at, source run timestamps, Tide start/end and the saved acquisition evidence remain unchanged."
+}
