@@ -63,11 +63,13 @@
     "source_commit": "3f93020d1e19659464e78f06a13232f6dabfb520",
     "provider_confirmed_at": "2026-12-04T21:50:28Z",
     "prepared_feed_sha256": "15f8b29ce04e0fa10abb51a81157808814d45b6fc1cc576948b6ae73b9fb2d7a",
-    "verification_scope": "provider deployment result; live page and byte checks are separate"
+    "verification_scope": "Historical initial deployment evidence; read the verified current config/deployment.json for the latest delivery."
   },
   "last_verified_source_snapshot": {
-    "head": "2df18fc9f4751fb049aea0976b5b3744905555df",
-    "tree_sha": "c2641de424966dbd6adaa54b5477d4896a9516e1",
+    "head": "9c07348458349e490d97985b86b4bc707081c0c8",
+    "tree_sha": "95b4543e41ba1a70ef9c8e98e82a1c01e38e04dd",
     "freshness_rule": "Resolve and verify the current remote head/tree at the start of each continuation."
-  }
+  },
+  "retention_path": "bizhi-project/config/retention.json",
+  "storage_maintenance_path": "bizhi-project/docs/storage-maintenance.md"
 }

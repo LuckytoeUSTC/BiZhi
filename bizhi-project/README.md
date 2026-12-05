@@ -228,6 +228,22 @@ source checks update index metadata without re-uploading content. Recording
 delivery changes the state index alone. The first migration writes existing
 items once; later synchronizations reuse unchanged Git blobs.
 
+Storage maintenance runs automatically when a durable workflow records its final
+successful required action. It preserves every current Stream item and all
+canonical history, and protects active checkpoints and orphaned plans. Unreferenced
+canonical shards normally receive a 30-day grace period measured from their first
+verified unreferenced observation. A duplicate copy already verified in an archive
+can be removed immediately. Obsolete public shards may also be removed immediately:
+the latest reader is the only supported public version, and old open tabs do not
+require retaining obsolete public payloads.
+
+Maintenance archives, journals, and deletion proofs join the next private sync
+when changed. They do not invalidate the completed Feed or impersonate a delivery
+receipt. No independent polling task is installed. Archives can continue growing,
+and removing files from the current repository tree does not rewrite or shrink
+existing Git history. See [storage maintenance](docs/storage-maintenance.md) for
+the exact retention policy, safeguards, and compact reporting.
+
 The existing manifest tool provides small metadata and delta outputs:
 
 ```bash
@@ -239,9 +255,12 @@ Index lists exact Git blob SHAs. Plan compares a complete recursive remote tree,
 deduplicates changed blobs, and produces small SHA-based tree entries. A no-op
 plan needs no upload or commit. Read planned bytes through content mode with
 `--path` and `--expect-sha`; optional `--offset`/`--limit` support exact transport
-chunks. Use the same `--output` as build, including a custom directory. Only
-explicit `--delete-path` arguments produce deletions; listed obsolete candidates
-are retained by default, and unrelated repository paths are preserved.
+chunks. Use the same `--output` as build, including a custom directory. A verified
+maintenance deletion manifest selects only exact obsolete item paths whose base
+Git blob SHAs still match its proof. Latest-only public shards and obsolete derived
+maintenance pages are also selected against the verified current closure and
+exact base SHAs. Other deletions require explicit reviewed
+`--delete-path` arguments; unrelated paths and unproved candidates are preserved.
 
 The default full-inline output and Python prepare API remain compatible. Add
 `--receipt-only` for the acknowledgement plan against a newly read remote tree.

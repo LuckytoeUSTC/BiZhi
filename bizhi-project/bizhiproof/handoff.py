@@ -61,7 +61,7 @@ def fingerprint(root):
     state_path = safe_path(root, "data/state.json")
     state_file_closure(state_path)
     result = {"state_index_sha256": _file_hash(state_path)}
-    for name in ("sources", "creator-permissions", "authorization", "deployment"):
+    for name in ("sources", "creator-permissions", "authorization", "deployment", "retention"):
         path = safe_path(root, "config/" + name + ".json")
         if path.exists():
             result[name + "_sha256"] = _file_hash(path)
@@ -139,11 +139,12 @@ def _verify_artifacts(root, record):
 
 def _summary(root, record, plan, checkpoint_sha, supplied):
     blockers = []
+    superseded = []
     try:
         _guard(record, supplied, fingerprint(root))
         _verify_artifacts(root, record)
-    except ValidationError as exc:
-        blockers.append(str(exc))
+    except (ValidationError, OSError) as exc:
+        (superseded if record["status"] == "complete" else blockers).append(str(exc))
     if record.get("blocker"):
         blockers.append(record["blocker"])
     action = _next(record, plan)
@@ -164,12 +165,61 @@ def _summary(root, record, plan, checkpoint_sha, supplied):
               for stage in STAGES}
     return {"format": FORMAT, "run_id": record["run_id"], "workflow": record["workflow"],
             "status": record["status"], "resumable": not blockers, "blockers": blockers,
+            "superseded_inputs": superseded,
+            "needs_new_workflow": record["status"] == "complete",
             "checkpoint_path": CURRENT, "checkpoint_sha256": checkpoint_sha,
             "plan_ref": record["plan_ref"], "base_head": record["base"]["head"],
             "stages": counts, "next_action": next_action,
             "authorization_evidence_count": len(record["authorization_evidence"]),
             "permission_granted_by_checkpoint": False, "remote_verified_by_helper": False,
-            "comment_backlog_required": False}
+            "comment_backlog_required": False,
+            "maintenance": record.get("maintenance"),
+            "private_persistence_required": bool(record.get("maintenance", {}).get("private_persistence_required")),
+            "persistence_status_basis": "completion_hint; supply the verified base tree for a current comparison"}
+
+
+def _preserve_completed(root, record):
+    """Keep exact completed history before replacing the current-run pointer."""
+    path = safe_path(root, "data/workflow/runs/" + record["run_id"] + ".complete.json")
+    if path.exists():
+        if load_json(path) != record:
+            raise ValidationError("Completed workflow history already exists with different evidence")
+        return
+    atomic_json(path, record)
+
+
+def _completion_maintenance(root, record):
+    """Cleanup failure cannot undo a completed acquisition/persistence/delivery."""
+    try:
+        from .maintenance import run_maintenance_locked
+        result = run_maintenance_locked(root)
+        if not isinstance(result, dict):
+            raise ValidationError("Maintenance did not return a summary")
+        keys = ("format", "status", "scanned", "referenced", "candidates", "archived_files",
+                "deleted_local_files", "reclaimed_bytes", "remote_delete_manifest", "blocked_reason",
+                "changed", "private_persistence_required", "journal_sha256")
+        report = {key: result[key] for key in keys if key in result}
+        if len(json.dumps(report, ensure_ascii=True)) > 4096:
+            raise ValidationError("Maintenance summary exceeded its bounded output contract")
+        report.setdefault("private_persistence_required", bool(result.get("changed")))
+        report["trigger"] = "workflow_completion"
+        report["completed_at"] = utc_now()
+    except Exception as exc:
+        report = {"status": "failed", "trigger": "workflow_completion", "completed_at": utc_now(),
+                  "error_type": type(exc).__name__, "error": str(exc)[:300],
+                  "private_persistence_required": True,
+                  "resume_recommendation": "Inspect the maintenance journal and rerun maintenance; do not restart the completed workflow."}
+    record["maintenance"] = report
+    record["updated_at"] = utc_now()
+    try:
+        atomic_json(safe_path(root, CURRENT), record)
+    except Exception as exc:
+        # The completed phase and pending marker were saved before invoking cleanup.
+        report["result_saved"] = False
+        report["save_error"] = str(exc)[:200]
+        report["private_persistence_required"] = True
+        report["resume_recommendation"] = "The completed checkpoint has a pending marker; recover maintenance without restarting the workflow."
+    return record
 
 
 def show(root, remote):
@@ -197,10 +247,14 @@ def start(root, remote, *, run_id, mode="feed", days=10, item_ids=None, evidence
             if current["run_id"] == run_id:
                 if current["workflow"] != mode or saved_plan.get("options") != options:
                     raise ValidationError("A workflow run ID cannot change mode or targets")
-                _guard(current, supplied, fingerprint(root))
+                if current["status"] != "complete":
+                    _guard(current, supplied, fingerprint(root))
                 return {**_summary(root, current, saved_plan, current_sha, supplied), "created": False}
             if current["status"] != "complete":
                 raise ValidationError("An unfinished workflow exists; resume it instead of starting over")
+            _preserve_completed(root, current)
+        if safe_path(root, "data/workflow/runs/" + run_id + ".complete.json").exists():
+            raise ValidationError("Historical completed run IDs cannot be reused after plan archival")
         full = make_plan(read_state(root), read_sources(root), days=days, mode=mode, item_ids=item_ids) if mode != "launch" else {"workflow": "launch"}
         actions = []
         rows = full.get("sources", []) if mode == "feed" else full.get("targets", [])
@@ -280,7 +334,17 @@ def record_result(root, remote, *, action_id, expected_checkpoint, evidence, sta
         if action_id in record["receipts"]:
             if record["receipts"][action_id]["result"] != result:
                 raise ValidationError("A completed action cannot be silently replaced")
-            _guard(record, supplied, fingerprint(root))
+            if record["status"] == "complete":
+                if record.get("maintenance", {}).get("status") == "pending":
+                    try:
+                        _guard(record, supplied, fingerprint(root))
+                    except (ValidationError, OSError) as exc:
+                        return {**_summary(root, record, plan, current_sha, supplied), "recorded": False,
+                                "maintenance_resume_blocked": str(exc)[:300]}
+                    record = _completion_maintenance(root, record)
+                    current_sha = _file_hash(safe_path(root, CURRENT))
+            else:
+                _guard(record, supplied, fingerprint(root))
             return {**_summary(root, record, plan, current_sha, supplied), "recorded": False}
         action = _next(record, plan)
         if not action or action["id"] != action_id or record.get("in_flight") != action_id:
@@ -341,7 +405,12 @@ def record_result(root, remote, *, action_id, expected_checkpoint, evidence, sta
             record["status"] = "active" if _next(record, plan) else "complete"
             record["fingerprint"] = current
         record["updated_at"] = utc_now()
+        if record["status"] == "complete":
+            record["maintenance"] = {"status": "pending", "trigger": "workflow_completion",
+                                     "private_persistence_required": False}
         atomic_json(safe_path(root, CURRENT), record)
+        if record["status"] == "complete":
+            record = _completion_maintenance(root, record)
         return {**_summary(root, record, plan, _file_hash(safe_path(root, CURRENT)), supplied), "recorded": True}
 
 

@@ -29,7 +29,8 @@ Use standing authorization already supported by the session. If original authori
 
 ```bash
 python /absolute/skill/path/scripts/run_workflow.py resume \
-  --repo-root PROJECT --snapshot /absolute/scratch/verified-snapshot.json
+  --repo-root PROJECT --snapshot /absolute/scratch/verified-snapshot.json \
+  --base-tree /absolute/scratch/verified-recursive-tree.json
 python /absolute/skill/path/scripts/run_workflow.py feed \
   --repo-root PROJECT --snapshot /absolute/scratch/verified-snapshot.json \
   --days 10 --authorization-ref ORIGINAL_EVIDENCE_REF --delivery-requested
@@ -40,7 +41,7 @@ python /absolute/skill/path/scripts/run_workflow.py status \
   --repo-root PROJECT --snapshot /absolute/scratch/verified-snapshot.json
 ```
 
-The wrapper returns compact JSON. `feed`, `seek`, and `launch` prepare durable work; perform only the reported next action. `launch --output dist` returns the build command, which must run after `begin`. The old `--remote-head` option remains a matching assertion with `--snapshot`; without a snapshot it permits only read-only compact status/planning. It never establishes remote verification.
+The wrapper returns compact JSON. `feed`, `seek`, and `launch` prepare durable work; perform only the reported next action. `launch --output dist` returns the build command, which must run after `begin`. Optional `--base-tree` compares completed maintenance with the matching caller-verified remote tree without writing an acknowledgement. The old `--remote-head` option remains a matching assertion with `--snapshot`; without a snapshot it permits only read-only compact status/planning. It never establishes remote verification.
 
 ## Execute one bounded action at a time
 
@@ -55,3 +56,7 @@ Read [github-publishing.md](references/github-publishing.md) for persistence/dep
 ## End with a small, durable handoff
 
 Checkpoint each meaningful action and privately persist useful work. Keep completed stages and blockers on disk; report only the result, relevant counts, active URL when actually verified, and one next action. Avoid reprinting plans, policy text, inventories, and repeated validations. On resume, inspect in-flight results before retrying; use `record_existing_ingest` when supplied. Keep actual failure evidence and never relabel missing coverage as success.
+
+After the final successful durable action, consume its compact automatic maintenance result. Follow verified `config/retention.json` and `docs/storage-maintenance.md`; do not install a polling task or rerun cleanup on each status/resume. Include changed archives/journals/proofs in the next private sync when `private_persistence_required` is reported, without reopening completed phases or chasing a saved flag with repeated commits. Retain all current Stream items and canonical history; only the latest public reader is supported. Use verified archive and deletion proofs, never directory age or unreviewed shell removal.
+
+If the compact publication/maintenance summary reports missing canonical restore candidates, perform the bounded post-success restore in `github-publishing.md`: at most eight blobs and 8 MiB per pass, then normal maintenance. Skip a zero count, defer unverified or over-budget work, and never claim all remote history copies were reclaimed while candidates remain.

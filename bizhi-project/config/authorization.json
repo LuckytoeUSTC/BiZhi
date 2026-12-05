@@ -12,7 +12,9 @@
     "maintain_and_test_project": true,
     "persist_project_incrementally": true,
     "publish_validated_reader_projection": true,
-    "continue_existing_work_without_reconfirmation": true
+    "continue_existing_work_without_reconfirmation": true,
+    "reclaim_unreferenced_redundant_storage": true,
+    "archive_completed_workflow_material": true
   },
   "private_write_prefixes": [
     "bizhi-project/",
@@ -24,7 +26,8 @@
     "provider": "sites",
     "project_id": "appgprj_6b133223e54c8191b54ce6161528544f",
     "audience": "public",
-    "only_artifact": "validated dist projection"
+    "only_artifact": "validated dist projection",
+    "retention": "latest_validated_publication_only"
   },
   "completed_one_time_cleanup": {
     "repository": "LuckytoeUSTC/luckytoeustc.github.io",
@@ -59,7 +62,21 @@
     {
       "source": "current conversation direct user clarification",
       "instruction": "The reader entry URL should be public."
+    },
+    {
+      "source": "current conversation direct user instruction",
+      "at": "2026-12-05",
+      "instruction": "Old browser tabs need no compatibility; use the latest reader. Complete the remaining proposed storage optimization, based on the Feed just completed in another conversation."
     }
   ],
-  "approval_handling": "Use existing user authorization within this exact scope. This evidence does not guarantee or override automatic approval. Stop the rejected action and report the real blocker."
+  "approval_handling": "Use existing user authorization within this exact scope. This evidence does not guarantee or override automatic approval. Stop the rejected action and report the real blocker.",
+  "storage_maintenance": {
+    "preserve_current_originals": true,
+    "preserve_canonical_history": true,
+    "protect_unfinished_work": true,
+    "allow_verified_archive_duplicate_reclaim": true,
+    "allow_post_success_maintenance": true,
+    "public_generation_compatibility_required": false,
+    "independent_schedule_requested": false
+  }
 }

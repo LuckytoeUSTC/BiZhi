@@ -5,11 +5,11 @@
   ],
   "base": {
     "branch": "main",
-    "head": "41a957c9f51254a54c63137e6ff2343700a41e09",
+    "head": "9c07348458349e490d97985b86b4bc707081c0c8",
     "private": true,
     "repository_full_name": "LuckytoeUSTC/BiZhi",
     "repository_id": 1482265102,
-    "tree_sha": "dcfc5ef5a4b2992b4176775d86cf709d88d9645a"
+    "tree_sha": "95b4543e41ba1a70ef9c8e98e82a1c01e38e04dd"
   },
   "blocker": null,
   "created_at": "2026-12-05T08:08:27+00:00",
@@ -22,6 +22,7 @@
   },
   "format": "bizhi-workflow-progress-v1",
   "in_flight": null,
+  "last_reconciliation_evidence": "github:LuckytoeUSTC/BiZhi@9c07348458349e490d97985b86b4bc707081c0c8:tree-95b4543e41ba1a70ef9c8e98e82a1c01e38e04dd",
   "plan_ref": {
     "path": "data/workflow/runs/launch-20261205-feed-coverage.plan.json",
     "sha256": "422c56836e144e01fac7b58723758248e3e4cf0b9eeb3bcdd114993651970c50"
@@ -67,6 +68,6 @@
   },
   "run_id": "launch-20261205-feed-coverage",
   "status": "complete",
-  "updated_at": "2026-12-05T08:12:12+00:00",
+  "updated_at": "2026-12-05T08:14:47+00:00",
   "workflow": "launch"
 }

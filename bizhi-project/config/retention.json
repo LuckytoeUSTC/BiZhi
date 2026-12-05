@@ -1,0 +1,11 @@
+{
+  "format": "bizhi-storage-retention-v1",
+  "enabled": true,
+  "grace_days": 30,
+  "completed_plan_days": 30,
+  "public_history": "latest_only",
+  "max_deletions_per_run": 256,
+  "max_archive_raw_bytes_per_run": 33554432,
+  "archive_part_raw_bytes": 170000,
+  "archive_part_file_bytes": 240000
+}

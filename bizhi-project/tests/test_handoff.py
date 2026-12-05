@@ -200,7 +200,8 @@ class HandoffTests(unittest.TestCase):
     def test_changed_optional_deployment_or_authorization_evidence_blocks_resume(self):
         for name, before, after in (
                 ("deployment", {"site_id": "original-site"}, {"site_id": "different-site"}),
-                ("authorization", {"scope": "private-project"}, {"scope": "changed-scope"})):
+                ("authorization", {"scope": "private-project"}, {"scope": "changed-scope"}),
+                ("retention", {"grace_days": 30}, {"grace_days": 60})):
             with self.subTest(config=name):
                 root = self.root / name
                 initialize(root)
@@ -215,6 +216,102 @@ class HandoffTests(unittest.TestCase):
                 with self.assertRaisesRegex(ValidationError, "digest changed"):
                     handoff.begin(root, REMOTE, action_id=view["next_action"]["id"],
                                   expected_checkpoint=view["checkpoint_sha256"])
+
+    def _finish_launch(self, maintenance=None):
+        begun = self.begin(self._build())
+        remote = {**REMOTE, "head": "c" * 40, "tree_sha": "d" * 40}
+        evidence = {"commit": remote["head"], "tree_sha": remote["tree_sha"], "inventory_sha256": "e" * 64}
+        if maintenance is None:
+            result = self.record(begun, evidence, remote, previous_head=REMOTE["head"])
+        else:
+            with patch("bizhiproof.maintenance.run_maintenance_locked", side_effect=maintenance):
+                result = self.record(begun, evidence, remote, previous_head=REMOTE["head"])
+        return begun, result, remote, evidence
+
+    def test_completion_saved_before_locked_cleanup_and_duplicate_does_not_repeat(self):
+        observed = []
+        def cleanup(root):
+            saved = load_json(root / handoff.CURRENT)
+            observed.append(saved["status"])
+            self.assertEqual(saved["maintenance"]["status"], "pending")
+            with self.assertRaisesRegex(ValidationError, "Another mutation"):
+                with StateLock(root):
+                    pass
+            return {"status": "complete", "changed": True, "private_persistence_required": True}
+        begun, complete, remote, evidence = self._finish_launch(cleanup)
+        self.assertEqual(observed, ["complete"])
+        self.assertEqual(complete["status"], "complete")
+        self.assertTrue(complete["private_persistence_required"])
+        with patch("bizhiproof.maintenance.run_maintenance_locked") as cleanup_again:
+            repeated = self.record(begun, evidence, remote, previous_head=REMOTE["head"])
+        cleanup_again.assert_not_called()
+        self.assertFalse(repeated["recorded"])
+        self.assertEqual(repeated["checkpoint_sha256"], complete["checkpoint_sha256"])
+
+    def test_cleanup_failure_retains_success_and_requires_separate_followup(self):
+        begun, complete, remote, evidence = self._finish_launch(OSError("simulated archive disk failure"))
+        self.assertEqual(complete["status"], "complete")
+        self.assertTrue(complete["resumable"])
+        self.assertEqual(complete["maintenance"]["status"], "failed")
+        self.assertIn("do not restart", complete["maintenance"]["resume_recommendation"])
+        with patch("bizhiproof.maintenance.run_maintenance_locked") as cleanup:
+            self.record(begun, evidence, remote, previous_head=REMOTE["head"])
+        cleanup.assert_not_called()
+
+    def test_pending_cleanup_after_interruption_replays_once_without_workflow_restart(self):
+        with self.assertRaises(KeyboardInterrupt):
+            self._finish_launch(KeyboardInterrupt())
+        saved = load_json(self.root / handoff.CURRENT)
+        self.assertEqual(saved["status"], "complete")
+        self.assertEqual(saved["maintenance"]["status"], "pending")
+        remote = saved["base"]
+        evidence = saved["receipts"]["persist"]["result"]["evidence"]
+        with patch("bizhiproof.maintenance.run_maintenance_locked", return_value={"status": "complete", "changed": False}) as cleanup:
+            result = handoff.record_result(self.root, remote, action_id="persist", expected_checkpoint="f" * 64,
+                                           evidence=evidence, previous_head=REMOTE["head"])
+        cleanup.assert_called_once()
+        self.assertEqual(result["status"], "complete")
+        self.assertFalse(result["recorded"])
+        self.assertEqual(result["stages"]["private_persistence"]["recorded"], 1)
+
+    def test_completed_config_drift_stays_historical_and_new_run_preserves_exact_checkpoint(self):
+        _, complete, remote, _ = self._finish_launch()
+        original = (self.root / handoff.CURRENT).read_bytes()
+        original_record = load_json(self.root / handoff.CURRENT)
+        atomic_json(self.root / "config/retention.json", {"grace_days": 60})
+        current_remote = {**remote, "head": "f" * 40, "tree_sha": "1" * 40}
+        historical = handoff.show(self.root, current_remote)
+        self.assertEqual(historical["status"], "complete")
+        self.assertTrue(historical["resumable"])
+        self.assertTrue(historical["superseded_inputs"])
+        self.assertEqual((self.root / handoff.CURRENT).read_bytes(), original)
+        fresh = handoff.start(self.root, current_remote, run_id="new-launch", mode="launch")
+        archived = self.root / "data/workflow/runs/feed-20261204.complete.json"
+        self.assertEqual(archived.read_bytes(), original)
+        self.assertEqual(load_json(archived)["fingerprint"], original_record["fingerprint"])
+        self.assertTrue(fresh["created"])
+
+    def test_archived_historical_run_id_cannot_be_reused_when_plan_is_missing(self):
+        self._finish_launch()
+        current = load_json(self.root / handoff.CURRENT)
+        atomic_json(self.root / "data/workflow/runs/old-run.complete.json", {"run_id": "old-run"})
+        with self.assertRaisesRegex(ValidationError, "Historical completed run IDs"):
+            handoff.start(self.root, current["base"], run_id="old-run", mode="launch")
+        self.assertEqual(load_json(self.root / handoff.CURRENT), current)
+
+    def test_pending_cleanup_does_not_silently_adopt_changed_retention(self):
+        with self.assertRaises(KeyboardInterrupt):
+            self._finish_launch(KeyboardInterrupt())
+        saved = load_json(self.root / handoff.CURRENT)
+        original = (self.root / handoff.CURRENT).read_bytes()
+        atomic_json(self.root / "config/retention.json", {"grace_days": 60})
+        with patch("bizhiproof.maintenance.run_maintenance_locked") as cleanup:
+            result = handoff.record_result(self.root, saved["base"], action_id="persist", expected_checkpoint="f" * 64,
+                                           evidence=saved["receipts"]["persist"]["result"]["evidence"])
+        cleanup.assert_not_called()
+        self.assertEqual(result["status"], "complete")
+        self.assertIn("digest changed", result["maintenance_resume_blocked"])
+        self.assertEqual((self.root / handoff.CURRENT).read_bytes(), original)
 
 
 if __name__ == "__main__":

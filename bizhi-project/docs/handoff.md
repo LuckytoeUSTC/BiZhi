@@ -4,6 +4,29 @@ Canonical private repository: LuckytoeUSTC/BiZhi, ID 1482265102. Verify the
 current remote identity, visibility, head and complete recursive tree before
 continuing. Source/canonical data remain private; the reader is publicly hosted.
 
+## Storage maintenance enabled on December 5
+
+The owner explicitly chose the latest public reader only; no older-tab or
+multigeneration reader compatibility is required. config/retention.json enables
+bounded post-success maintenance. Preserve all current originals and canonical
+history. Reclaim only unreferenced, verified archived duplicates or aged copies;
+normal grace starts at the first unreferenced observation and lasts 30 days.
+Protect active/blocked work and unproven orphan plans.
+
+The maintenance pass reclaimed 196 already archived local copies (28,644,882
+bytes). All 192 current item records, 19 Tide IDs, 124 runs, 10 publication
+receipts, state-index bytes, public-feed bytes and body references are unchanged.
+The remaining 27 recent item versions and one completed frozen plan are waiting
+for grace. An immediate repeat reclaimed nothing and changed no journal bytes.
+Read docs/storage-maintenance.md for the command and recovery contract, and
+docs/storage-maintenance-result-20261205.json for exact checks.
+
+A successful Feed/seek/launch now runs maintenance once at completion. Persist
+its private evidence with the normal final receipt/checkpoint save. A fresh
+recursive-tree comparison determines whether persistence is still needed; do
+not create acknowledgment-only commits. No independent scheduled task exists.
+This maintenance did not run another source acquisition or redeploy older data.
+
 ## Completed December 5 feed
 
 Source collection: feed-20261205T074011Z-a0b8ffe4. All four configured sources

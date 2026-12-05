@@ -284,11 +284,14 @@ the decompressed logical payload. This is lossless and keeps large comment
 histories within the observed connector transport size. Smaller item files
 retain their existing bytes, and old uncompressed shards remain readable.
 
-Only the current index reference closure belongs to a new repository sync. Historical
-unreferenced shards may remain in Git, but they are neither uploaded again nor
-selected automatically from a local directory walk. Paths and content hashes
-are checked before loading or publishing. A source restore reads the index first
-and materializes its referenced item files; it need not fetch every old shard.
+Canonical item uploads use the current index reference closure. Maintenance adds
+verified archives, proof payloads, and its live metadata-page closure to private
+sync. Historical unreferenced shards are tracked for bounded
+retention instead of being uploaded again from a directory walk. Preserve their
+history in verified archives before removing canonical storage copies. Paths and
+content hashes are checked before loading, archiving, or publishing. A source
+restore reads the index first and materializes its referenced item files; it need
+not fetch every old shard.
 
 The website uses `storage_format: bizhi-public-bundle-v1` in `data/feed.json`.
 It retains the directory, timeline, source timestamps, and Tide metadata, while
@@ -312,6 +315,31 @@ manifest. Keep shared hashes deduplicated and use SHA references for confirmed
 objects. The branch advances only after the complete final tree is verified;
 small batches are a transport optimization, not a change to item incrementality.
 
+### Retention and archival storage
+
+`config/retention.json` defines maintenance policy. The normal 30-day grace period
+for canonical shards starts when maintenance first verifies that a file is
+unreferenced; filesystem modification time does not establish eligibility. A file
+that becomes referenced again resets this age and is protected. An exact duplicate
+already verified in an archive can be pruned immediately. Current index/feed
+closures and every current Stream item
+remain available. All logical acquisition history, publication receipts, original
+content, and retained historical revisions survive maintenance.
+
+An active checkpoint or a plan without proven workflow completion is protected.
+Starting another workflow preserves the preceding completed checkpoint. The
+completion hook runs after the final required successful private-persistence or
+delivery action, saves its real receipt first, and keeps any cleanup failure
+separate from that completed result. Changed maintenance evidence needs follow-up
+private synchronization; it is not an acquisition or delivery event.
+
+Only the latest public reader is supported. Obsolete public payloads may be
+removed immediately; old versions are not retained to keep old open tabs working.
+Archives remain private and may grow; cleanup of
+active files never rewrites existing Git history. See
+`docs/storage-maintenance.md` for the CLI, exact proof requirements, and compact
+maintenance report.
+
 ## Publication preparation
 
 `tools/publication_manifest.py` owns the file allowlist, hashing, delta plan, and
@@ -328,7 +356,7 @@ directories; symlinks are rejected. Published file contents must be ASCII.
 | --- | --- |
 | `full` (default) | The compatible full-inline `summary` and `tree_elements` output. |
 | `index` | `files` containing repository path, mode, type, Git blob SHA, and byte count; no file bodies. |
-| `plan` | A small summary, SHA-based `tree_elements`, distinct blobs to upload, and unselected obsolete candidates. |
+| `plan` | A small summary, SHA-based `tree_elements`, distinct blobs, verified maintenance deletions, and unselected obsolete candidates. |
 | `content` | One hash-checked file or ASCII byte slice from the same allowlist. |
 
 The Python `prepare(root, receipt_only=False, output="dist")` API remains
@@ -374,12 +402,18 @@ read can be one slice rather than the whole file. Concatenate
 ordered slices exactly before a normal blob upload; this is not a connector
 chunk-append API. No newline conversion or additional escaping may alter bytes.
 
-Obsolete owned blobs appear only as candidates. Add repeated `--delete-path`
-arguments to include exact deletions in the plan; paths must be existing blobs
-under the two project prefixes and absent from the current publication. Current
-files, missing paths, directories, submodules, and paths outside the prefixes
-cannot be deleted. Plan never infers deletion from an incomplete local checkout.
-It also refuses to replace a remote directory or submodule with a file.
+The planner selects maintenance deletions only from verified SHA-bound evidence:
+each obsolete item path must still have its recorded blob SHA in the complete
+base tree, and canonical deletions require the corresponding archive and proof
+in the desired private inventory or verified base. Other obsolete owned blobs
+remain candidates. Repeated `--delete-path` arguments explicitly select separately
+reviewed deletions; paths must be existing blobs under the two project prefixes
+and absent from the current publication. Current files, directories, submodules,
+and paths outside the prefixes cannot be deleted. Latest-only obsolete public
+shards and derived maintenance pages can also be selected by their exact base
+SHAs after validating the current closure. Plan never infers deletion from an
+incomplete local checkout, and refuses to replace a remote directory or submodule
+with a file.
 
 After uploading required blobs, create the tree on `base_tree_sha`, then commit
 and update the private destination's ref with the expected-head lease. Do not
@@ -873,11 +907,14 @@ Default feed and implicit seek do not require historical comment-only backlog.
 
 The helper checks caller-verified private repository identity, current head,
 canonical index and item closure, source/grant configuration, optional
-`config/authorization.json` and `config/deployment.json`, frozen plans, and
+`config/authorization.json`, `config/deployment.json`, and `config/retention.json`, frozen plans, and
 artifact hashes. Saved authorization references are evidence only; they cannot
-grant platform permission or override an approval rejection. Legitimate remote
-head drift after checkpoint persistence needs an explicitly reverified snapshot
-reconciliation, not another source collection or self-referential commit loop.
+grant platform permission or override an approval rejection. An active workflow's
+remote-head drift after checkpoint persistence needs an explicitly reverified
+snapshot reconciliation, not another source collection or self-referential commit
+loop. Completed workflows report superseded inputs as history; an optional
+`--base-tree` comparison reports current maintenance persistence without writing
+another acknowledgement.
 
 The reader's run projection now contains at most two runtime records: the newest
 successful source check and a successful representative of the newest discovery

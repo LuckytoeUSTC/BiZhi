@@ -98,6 +98,8 @@ def prepare_transport(root, base_tree, snapshot, staging, output="dist",
                    "staging": str(staging), "batch_count": len(batches),
                    "upload_blobs": len(plan["blobs"]), "max_request_bytes": max_request_bytes,
                    "noop": plan["summary"]["noop"], "expected_head": snapshot["head"],
+                   "maintenance_deleted_files": plan["summary"]["maintenance_deleted_files"],
+                   "missing_restore_candidates": plan["summary"]["missing_restore_candidates"],
                    "plan_summary": plan["summary"], "inventory": inventory}
         summary["inventory_sha256"] = hashlib.sha256(encoded(inventory)).hexdigest()
         (temporary / "checkpoint.json").write_bytes(encoded(summary))

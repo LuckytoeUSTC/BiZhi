@@ -16,6 +16,7 @@ def parse_args():
     parser.add_argument("module", choices=("feed", "status", "seek", "launch", "resume", "continue"))
     parser.add_argument("--repo-root", type=Path, required=True)
     parser.add_argument("--snapshot", type=Path, help="Caller-verified private repository identity/head/tree JSON")
+    parser.add_argument("--base-tree", type=Path, help="Matching verified recursive tree for read-only maintenance persistence status")
     parser.add_argument("--remote-head", help="Compatible head assertion; must match --snapshot when supplied")
     parser.add_argument("--days", type=int, default=10)
     parser.add_argument("--item-id", action="append", default=[])
@@ -42,9 +43,12 @@ def run_cli(root, arguments):
     return run_json(root, [sys.executable, "-m", "bizhiproof", "--root", str(root), *arguments])
 
 
-def progress(root, snapshot, arguments):
-    return run_json(root, [sys.executable, str(root / "tools/workflow_progress.py"),
-                          "--root", str(root), "--snapshot", str(snapshot), *arguments], accepted=(0, 3))
+def progress(root, snapshot, arguments, base_tree=None):
+    command = [sys.executable, str(root / "tools/workflow_progress.py"),
+               "--root", str(root), "--snapshot", str(snapshot)]
+    if base_tree is not None:
+        command.extend(["--base-tree", str(base_tree)])
+    return run_json(root, [*command, *arguments], accepted=(0, 3))
 
 
 def main():
@@ -73,6 +77,9 @@ def main():
                                   or deployment.get("canonical_data_public") is not False):
         raise ValueError("The verified deployment contract changed; reconcile routing before proceeding.")
     snapshot_path = args.snapshot.resolve() if args.snapshot else None
+    base_tree_path = args.base_tree.resolve() if args.base_tree else None
+    if base_tree_path is not None and snapshot_path is None:
+        raise ValueError("--base-tree requires the matching --snapshot identity/head/tree.")
     supplied = json.loads(snapshot_path.read_text()) if snapshot_path else None
     if snapshot_path is not None:
         if (not isinstance(supplied, dict)
@@ -99,7 +106,7 @@ def main():
               "reader_url": deployment.get("reader_url") if deployment else settings["reader_url"],
               "publication_performed": False}
     checkpoint_exists = (root / "data/workflow/current.json").is_file()
-    current = progress(root, snapshot_path, ["show"]) if snapshot_path and checkpoint_exists else None
+    current = progress(root, snapshot_path, ["show"], base_tree_path) if snapshot_path and checkpoint_exists else None
     if module in ("status", "resume"):
         output["checkpoint"] = current
         if module == "status" or current is None:
@@ -119,7 +126,7 @@ def main():
             arguments.extend(["--authorization-ref", ref])
         if args.delivery_requested:
             arguments.append("--delivery-requested")
-        output["checkpoint"] = progress(root, snapshot_path, arguments)
+        output["checkpoint"] = progress(root, snapshot_path, arguments, base_tree_path)
         output["next_action"] = "Begin the saved next_action before side effects; record its evidence afterward."
     elif module in ("feed", "seek"):
         arguments = ["plan", "--mode", module, "--compact", "--limit", str(args.limit), "--days", str(args.days)]

@@ -1,0 +1,24 @@
+{
+  "candidate_count": 196,
+  "candidate_pages": [
+    {
+      "bytes": 67033,
+      "count": 128,
+      "path": "data/maintenance/pages/delete-candidates/b175d83d15d211f1ae7b8b3aeacfb8a2e0ad9ca9414570fdfee05647a5c47cf9.json",
+      "sha": "9d3dcf17b65d0faf11e7e3e89938a9c1f283ee73",
+      "sha256": "4a633ea4832a81cda0d582cc4cc15193577f6c028d9e6bf5fa3c733154481942"
+    },
+    {
+      "bytes": 35652,
+      "count": 68,
+      "path": "data/maintenance/pages/delete-candidates/12c01f4ead7b43a4828a8164b18c347bda64131b7593f71e7936abe380ef7ff2.json",
+      "sha": "8501729b58e79a2cc469325375a7393611516cc1",
+      "sha256": "de2c2af6e7c5b2cdcef7b80a3cf8dcc89d35d53a7f52eb69e53f5a2157680339"
+    }
+  ],
+  "format": "bizhi-storage-delete-candidates-v1",
+  "public_index_sha256": "d9446e9d5959cf07ec3f0e7d078cf896f960fd4958093c4e2dad85b72df298b7",
+  "repository_full_name": "LuckytoeUSTC/BiZhi",
+  "repository_id": 1482265102,
+  "state_index_sha256": "fdf23c82e9964f119757569f1685d8db059e7352ad78f3a390a60a6e5f423eb9"
+}

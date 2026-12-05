@@ -18,6 +18,7 @@ def main(argv=None):
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--root", type=Path, default=PROJECT_ROOT)
     parser.add_argument("--snapshot", type=Path, required=True, help="Caller-verified private identity/head/tree JSON")
+    parser.add_argument("--base-tree", type=Path, help="Complete caller-verified recursive tree for read-only maintenance persistence comparison")
     commands = parser.add_subparsers(dest="command", required=True)
     start = commands.add_parser("start")
     start.add_argument("--run-id", required=True)
@@ -58,9 +59,15 @@ def main(argv=None):
         else:
             result = handoff.reconcile(args.root, remote, expected_checkpoint=args.expect_checkpoint,
                                        evidence_ref=args.evidence_ref, previous_head=args.previous_head, unblock=args.unblock)
+        if args.base_tree and result.get("status") == "complete":
+            from tools.publication_manifest import maintenance_persistence_status
+            persistence = maintenance_persistence_status(args.root, load_json(args.base_tree), remote)
+            result["maintenance_persistence"] = persistence
+            result["private_persistence_required"] = persistence["private_persistence_required"]
+            result["persistence_status_basis"] = "caller_verified_recursive_tree"
         print(json.dumps(result, ensure_ascii=True, separators=(",", ":")))
         return 0 if result.get("resumable", True) else 3
-    except (ValidationError, OSError, KeyError, TypeError) as exc:
+    except (ValueError, OSError, KeyError, TypeError) as exc:
         print("Workflow rejected: " + str(exc), file=sys.stderr)
         return 2
 

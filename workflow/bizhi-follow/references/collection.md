@@ -54,3 +54,7 @@ python tools/workflow_progress.py --root PROJECT --snapshot NEW_SNAPSHOT \
 ```
 
 Use `--unblock` only after the external blocker is actually resolved and evidenced. It records resolution; it never grants platform permission. Keep `data/workflow/current.json` and `data/workflow/runs/*.plan.json` private and preserve them across chats. Never create a new run merely because a previous conversation ended.
+
+Recording the final successful required action also runs the local storage-maintenance hook once. Read its bounded summary and preserve the real completion receipt even if cleanup fails. Changed maintenance evidence joins the next private sync; it does not restart collection or create a second delivery. Follow `docs/storage-maintenance.md` for retention and `github-publishing.md` for proof-bound persistence.
+
+For completed-workflow inspection, add global `--base-tree VERIFIED_RECURSIVE_TREE_JSON` before `show`. The helper compares maintenance files/deletion evidence with that exact caller-verified tree and reports current persistence needs without writing an acknowledgement. A historical stored dirty hint need not cause another commit; completed inputs may be superseded while active-workflow guards remain strict. If completion was saved with maintenance still `pending`, inspect the journal and repeat the exact saved final result to recover that unfinished hook; saved successful or failed maintenance is not rerun automatically.

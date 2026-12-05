@@ -256,22 +256,26 @@ class PublicationManifestTests(unittest.TestCase):
         remote = self.remote()
         remote["tree"].extend(self.row(path) for path in stale_paths)
         plan = manifest.prepare_plan(self.root, remote)
-        self.assertTrue(plan["summary"]["noop"])
-        self.assertEqual({entry["path"] for entry in plan["obsolete_candidates"]}, set(stale_paths))
+        self.assertEqual(plan["summary"]["maintenance_deleted_files"], 1)
+        self.assertEqual(plan["tree_elements"], [{**self.row(stale_paths[1]), "sha": None}])
+        self.assertEqual({entry["path"] for entry in plan["obsolete_candidates"]}, {stale_paths[0]})
         for path in stale_paths:
             with self.subTest(path=path), self.assertRaisesRegex(ValueError, "Unreferenced"):
                 manifest.read_content(self.root, path, self.row(path)["sha"])
 
     def test_one_item_update_and_receipt_only_leave_other_shards_out_of_plan(self):
         item = {"id": "bilibili:dynamic:10", "title": "old"}
-        self.shard_indexes(item)
+        _, previous_public = self.shard_indexes(item)
         remote = self.remote()
         source, public = self.shard_indexes({**item, "title": "new"})
         plan = manifest.prepare_plan(self.root, remote)
         self.assertEqual({entry["path"] for entry in plan["tree_elements"]}, {
             "bizhi-project/data/state.json", "bizhi-project/data/" + source["path"],
             "bizhi/data/feed.json", "bizhi/data/" + public["path"],
+            "bizhi/data/" + previous_public["path"],
         })
+        removed = [entry for entry in plan["tree_elements"] if entry["sha"] is None]
+        self.assertEqual([entry["path"] for entry in removed], ["bizhi/data/" + previous_public["path"]])
         current = self.remote()
         state = json.loads((self.root / "data/state.json").read_text())
         state["publications"].append({"id": "receipt"})
