@@ -1,35 +1,77 @@
 # Current handoff
 
-Canonical private repository: LuckytoeUSTC/BiZhi, ID1482265102. Verify the live
-head; never treat a remembered commit as current. Old personal-site cleanup is
-complete at49d1de62fdcff3d3e9ae619864bd700f17f3b086:52project files removed,
-eight personal-site files and Git history preserved.
+Canonical private repository: LuckytoeUSTC/BiZhi, ID 1482265102. Verify the
+current remote identity, visibility, head and complete recursive tree before
+continuing. Source/canonical data remain private; the reader is publicly hosted.
 
-The December5 hardening pass preserves173canonical items,11Tide IDs and source
-observations. It adds bounded CLI output, durable phase/receipt checkpoints,
-safer ingestion/persistence, bounded reader caches and strict public export.
-Read docs/hardening-20261205.md for evidence and tested limits.
+## Completed December 5 feed
 
-Public reader hosting is declared in config/deployment.json. Its status and URL
-must be verified separately from private Git persistence. Canonical state,
-permission registry and data/workflow never belong in the public Site.
+Source collection: feed-20261205T074011Z-a0b8ffe4. All four configured sources
+crossed the requested ten-day boundary. Latest actual source observation:
+2026-12-05T07:54:32Z (15:54:32 Asia/Shanghai).
 
-For continue/resume, first inspect tools/workflow_progress.py show using the
-fresh verified snapshot. Keep full plans in data/workflow/runs; print only the
-bounded summary. If no active workflow exists, no unfinished feed should be
-invented. The current source data comes from the existing December3 acquisition;
-maintenance, publication and AI-only work do not make source checks newer.
+Added 19 items: 12 Bilibili videos, 3 Bilibili dynamics and 4 Zhihu answers.
+Stream contains 192 items (164 Bilibili, 28 Zhihu); Tide contains these 19 new
+items. All available new original descriptions/bodies and the one Zhihu image
+were acquired. Four videos explicitly have no description. The third-party
+repost retains only its authorized creator caption, with honest partial status.
+Three new GalAster AI Reviews are current and include checked primary references.
 
-User authorization persists within config/authorization.json's scope. Actual
-platform approval refusals remain binding; see docs/authorization-and-continuation.md.
+Comments were best effort: 93 acquired nodes are preserved privately; the
+public selection retains 8 nodes. Seven comment components did not load and
+were skipped. Do not reopen comment-only gaps automatically. Failure evidence:
+data/workflow/evidence/feed-20261205T074011Z-a0b8ffe4-comment-errors.json.
 
-## Verified delivery
+## Latest verified public delivery
 
-Public reader: https://lucky-bizhi-reader.oddknoll4.chatgpt.site/
+Reader: https://lucky-bizhi-reader.oddknoll4.chatgpt.site/
+Site: appgprj_6b133223e54c8191b54ce6161528544f
+Deployment: appgdep_6b13c71e8f7481918ca938664bb5b8c8
+Site source commit: 8c034fc899f81479cbb1bc53c7b89853463ce391
+Feed SHA-256: d9446e9d5959cf07ec3f0e7d078cf896f960fd4958093c4e2dad85b72df298b7
+Receipt: publication-d9446e9d5959cf07ec3f
+Verified at: 2026-12-05T08:11:34.826Z
+Latest evidence: data/workflow/evidence/launch-20261205-feed-coverage-delivery.json
 
-Native deployment succeeded at 2026-12-04T21:50:28Z. Live cloud browser
-loaded the reader without sign-in and verified Bilibili Stream 149, Zhihu Stream
-24, Tide 11, body loading, platform selection, and mode switching.
-The matching delivery receipt is publication-15f8b29ce04e0fa10abb.
-Final validation: 171 Python tests and 44 JavaScript tests passed.
-No new acquisition run was started during maintenance.
+The live feed bytes match the prepared hash. All 19 new item shards were checked
+against their hashes; the correction preserved every one of the 192 shard refs.
+Live UI verified Stream 164+28, Tide 15+4, full body loading and AI Review sections.
+Tide coverage is complete. Last update retains the real source observation time.
+
+config/deployment.json continues to define routing and audience. Its older
+provider receipt fields describe the prior baseline; the latest delivery above
+and canonical publication receipts take precedence for delivery freshness.
+
+## Resumption
+
+Both the acquisition and follow-up coverage correction are complete. The active
+checkpoint is the completed launch-20261205-feed-coverage workflow. The original
+completed feed checkpoint is retained under data/workflow/runs. No new source
+acquisition was performed by the correction or publication stages.
+
+A checkpoint can store the parent of the commit that saves it. After verifying
+the new head and unchanged logical state/configuration/plan/artifact bindings,
+reconcile that sole head drift with its actual checkpoint digest, saved previous
+head and verified tree evidence. Do not use --unblock for ordinary head drift,
+and do not make repeated commits just to chase self-referential head equality.
+A resume request does not create a new feed; an explicit feed request may start
+the next bounded discovery run.
+
+## Learned collection rule
+
+The frozen requested cutoff and the actual observed coverage endpoint are
+separate. An earlier planning cutoff initially produced a conservative partial
+flag. Four metadata-only correction runs reused saved acquisition evidence in
+the same collection, changed no item or observation time, and restored complete
+coverage. See docs/collection-contract.md and the saved coverage-correction
+report. Keep actual source times; never backdate a check or infer later coverage.
+
+## Standing boundaries
+
+Use config/authorization.json within its existing owner-authorized scope. Actual
+platform review remains binding. Only the cloud browser is allowed. Keep manual
+operation, official player embeds and the existing English reader controls.
+Old personal-site cleanup is complete at
+49d1de62fdcff3d3e9ae619864bd700f17f3b086; do not restart migration or route new work
+to that repository. The earlier hardening evidence remains in
+docs/hardening-20261205.md.
