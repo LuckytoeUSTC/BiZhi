@@ -11,18 +11,18 @@
   ],
   "record_pages": [
     {
-      "bytes": 88925,
+      "bytes": 87873,
       "count": 128,
-      "path": "data/maintenance/pages/journal-records/7c456cf920587347eb838e0b995d4a073ff185ba1c8334cb8b109e8c7c853714.json",
-      "sha": "49f3c63a51a0c2b9737fcbdf579813138fc73315",
-      "sha256": "0f2f274625b8f3e5c9db32cfdd35ba3dcd0160b13e7f93efee8784ee74ef34e1"
+      "path": "data/maintenance/pages/journal-records/f6158f52252e6237d86ab2620a834ccf9ffda687d27479d80a898051e91f978f.json",
+      "sha": "37a648c199a263b7f849cc371769f0bf2aa6e391",
+      "sha256": "f1b26922608c64591fbe720d34ae519ba0bfb1ac0ba9bba81a9a4af76e8b02ad"
     },
     {
-      "bytes": 66966,
-      "count": 97,
-      "path": "data/maintenance/pages/journal-records/67ddb401f73264c85e7a6f8c316c25e50e84cd64e2013c40165a484cf29bfa3a.json",
-      "sha": "166ddfd4da942fb5c394d72507c8e5ba5c5f2f20",
-      "sha256": "d320ced2336039d0dbc9c06e2295dc254c3f990ae26f67629dfc655332f67c90"
+      "bytes": 72819,
+      "count": 106,
+      "path": "data/maintenance/pages/journal-records/6fd92f980c56101c39bf28ae739538daca2b199b05c34e9845776b83ad93f5c3.json",
+      "sha": "1f8169cfb487bb6c7373643efaf50c93b9daf6d8",
+      "sha256": "33d66ff409d32ea7ef7f8d2cf7cb108c4a0c8a1e54becd12569a3a72df8f2cd9"
     }
   ]
 }

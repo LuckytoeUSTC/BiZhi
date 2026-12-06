@@ -44,11 +44,17 @@ A checkpoint's stored base can be the parent of the commit that saves it: do not
 create a self-referential loop of checkpoint-only commits.
 
 config/authorization.json records standing owner instructions and their scope.
-Treat applicable prior user authorization as persistent; do not ask again merely
-because a new chat starts. Recorded evidence cannot override platform review.
-An actual review rejection stops that operation; preserve progress, report the
-exact reason and request only the missing approval. Do not change transport to
-evade a refusal. See docs/authorization-and-continuation.md.
+The owner's explicit December 6 reply, preserved verbatim in evidence
+owner-approval-20261206-project-inheritance, approves saving the prepared repair
+code, authorization records, raw comments, acquisition evidence and progress to
+private LuckytoeUSTC/BiZhi, and inherits the established authorization across all
+current and future project tasks and project chats. Apply this standing approval
+within the existing destinations, operations and exclusions; do not ask again
+solely because the task or conversation changes. Follow later user changes or
+revocations. Recorded evidence cannot override platform review or change plugin
+permissions. An actual review rejection stops that operation; preserve progress,
+report the exact action and reason, and request only genuinely missing approval.
+Do not change transport to evade a refusal. See docs/authorization-and-continuation.md.
 
 ## Contracts to load only when needed
 

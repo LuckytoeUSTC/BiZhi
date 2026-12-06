@@ -4,14 +4,14 @@ Canonical private repository: LuckytoeUSTC/BiZhi, ID 1482265102. Verify the
 current remote identity, visibility, head and complete recursive tree before
 continuing. Source/canonical data remain private; the reader is public.
 
-## Current repair: public verified, private persistence blocked
+## Completed December 6 repair
 
 The explicit December 6 repair is seek-20261206-feed-repair. It supplements the
 existing December 5 collection; no new Feed was run. Stream remains 192 items,
 and Tide retains the same 19 IDs. The owner clarified that permitted creators'
 public dynamics include permission to copy their rendered reposts, quotations,
 images and link cards. This scope and its provenance are now recorded in the
-prepared registry and original-content normalizer.
+registry and original-content normalizer.
 
 Dai's dynamic 1277960629848637440 now contains the full creator caption, quoted
 course announcement and card, attribution, actual reference link and loaded
@@ -29,21 +29,39 @@ The repaired public reader is VERIFIED LIVE:
 - Public tree: 2acafc7bea7a3f58e5e67a579f43c39bcaa04487
 - Successful Pages workflow: 47621689715
 - Feed SHA-256: 2ec0c6950b1ff3330fbc3ed10e734b2e7afcf3dd25aa8d125634ad846035d293
+- Formal publication receipt: publication-2ec0c6950b1ff3330fbc
 - Live evidence: data/workflow/evidence/seek-20261206-feed-repair-public-live.json
-- Pending receipt evidence: data/workflow/evidence/seek-20261206-feed-repair-public-delivery-pending.json
+- Historical pending receipt evidence: data/workflow/evidence/seek-20261206-feed-repair-public-delivery-pending.json
 
 Cloud browser verification matched the exact feed and all seven changed public
 item shards. It also confirmed Dai's full caption, quoted card and loaded cover,
 and the prize video's uploader root/default reply in the actual reader.
 
-PRIVATE PERSISTENCE IS BLOCKED by automatic approval review. The active workflow
-remains blocked at persist. Do not retry the rejected private operation or use
-another transport until the owner explicitly approves the blocked action.
-The prepared local code, registry, canonical supplements, build and live evidence
-must be preserved. No mark-published call or formal delivery receipt has yet
-been recorded for these repaired bytes; the verified public deployment is a
-separate fact from private durability and workflow completion. The prior
-deployment configuration and publication receipts remain historical evidence.
+The repair source, registry, canonical supplements, build and live evidence were
+successfully persisted to private LuckytoeUSTC/BiZhi and verified at:
+
+- Private source-repair commit: 08a293854af84c7ff6c52e44ef8baea2e8ac0e49
+- Private source-repair tree: d37e01d200bc2c7e476a706177a48f834fd23a20
+
+mark-published has recorded the formal receipt above, and
+seek-20261206-feed-repair is COMPLETE. Its completion-maintenance hook ran once,
+deleted zero local files, reclaimed zero bytes and updated the journal.
+Do not rerun acquisition, publication or maintenance to save these receipts.
+
+Automatic approval review initially rejected the private persistence operation.
+That historical blocker was resolved by the owner's explicit December 6 approval
+to save the prepared repair materials and inherit authorization across all project
+tasks. The exact reply and existing scope boundaries are recorded in
+config/authorization.json as owner-approval-20261206-project-inheritance.
+Future project tasks and chats inherit applicable authorization without repeating
+confirmation solely because a task or conversation changes; actual platform
+review and later user instructions remain binding.
+
+The private commit above identifies the verified source repair. Subsequent saves
+of completion receipts, standing authorization and maintenance evidence are
+identified through the freshly verified current repository tree. Do not create
+self-referential commits merely to make this handoff name its containing commit.
+Prior deployment and publication receipts remain unchanged historical evidence.
 
 ## Current hosting correction
 
@@ -159,27 +177,22 @@ the old receipt unchanged.
 
 ## Resumption
 
-The December 5 acquisition, coverage correction and Pages restoration are
-complete historical workflows. The active checkpoint is now
-seek-20261206-feed-repair, blocked at private persistence after the public repair
-was independently deployed and verified. Earlier completed checkpoints remain
-under data/workflow/runs. Preserve the current local work; do not replace it with
-the older private snapshot or start another Feed to recover this operation.
+The December 5 acquisition, coverage correction, Pages restoration and December 6
+repair are complete. The current checkpoint is the completed
+seek-20261206-feed-repair workflow, with its actual private-persistence and formal
+delivery receipts. Earlier completed checkpoints remain under data/workflow/runs.
+The one timed-out comment section is not an automatic backlog.
 
-After explicit owner approval resolves the automatic review block, obtain fresh
-verified private repository identity, head and complete recursive tree evidence.
-Compare concurrent remote changes without overwriting the prepared repair files.
-Regenerate the private transport against that snapshot, include the saved public
-verification evidence, and persist the actual prepared source/state/artifacts
-with an expected-head lease. Record the external resolution and private result
-through the existing checkpoint API; only use --unblock for the genuinely
-resolved approval blocker, never to create permission or evade review.
-
-Then register the already-verified public delivery through mark-published and
-the workflow delivery receipt, using the saved live evidence and exact feed
-digest. If the prepared and live bytes are still the verified repair bytes, no
-recollection or redeployment is needed. Save the final receipts privately and
-consume the completion-maintenance result once through the normal workflow.
+For a new task, verify the current private repository identity, head and complete
+recursive tree, then inspect the compact workflow state and the actual requested
+work. Use the recorded project-wide standing authorization in
+config/authorization.json and docs/authorization-and-continuation.md; do not ask
+for the same approval merely because this is a new task or chat. Completed
+workflow fingerprints can predate the final authorization/receipt save and remain
+historical. Inspect the current tree for those final records instead of reopening
+completed phases or treating expected post-completion configuration drift as a
+new blocker. No recollection or redeployment is needed for the already-verified
+repair bytes.
 
 The owner has taken over deletion of the extra Sites project manually. Preserve
 owner_managed_site_deletion and the null retiring_site pointer; do not authenticate

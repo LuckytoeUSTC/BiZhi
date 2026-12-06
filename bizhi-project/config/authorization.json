@@ -1,50 +1,56 @@
 {
-  "schema_version": 1,
-  "kind": "owner_instruction_evidence",
-  "platform_review_override": false,
-  "repository": {
-    "full_name": "LuckytoeUSTC/BiZhi",
-    "id": 1482265102,
-    "required_visibility": "private"
-  },
-  "standing_scope": {
-    "manual_feed_seek_status_resume": true,
-    "maintain_and_test_project": true,
-    "persist_project_incrementally": true,
-    "publish_validated_reader_projection": true,
-    "continue_existing_work_without_reconfirmation": true,
-    "reclaim_unreferenced_redundant_storage": true,
-    "archive_completed_workflow_material": true
-  },
-  "private_write_prefixes": [
-    "bizhi-project/",
-    "bizhi/",
-    "workflow/bizhi-follow/",
-    "archive/migration/"
-  ],
-  "public_reader": {
-    "provider": "github_pages",
-    "repository_full_name": "LuckytoeUSTC/luckytoeustc.github.io",
-    "repository_id": 1450026826,
-    "required_visibility": "public",
-    "branch": "main",
-    "path_prefix": "bizhi/",
-    "url": "https://luckytoeustc.github.io/bizhi/",
-    "audience": "public",
-    "only_artifact": "validated dist reader closure",
-    "retention": "latest_validated_publication_only",
-    "preserve_paths_outside_prefix": true,
-    "canonical_data_public": false,
-    "selection_basis": "current_user_explicit_request"
-  },
+  "approval_handling": "Apply the explicit December 6 approval and applicable prior owner instructions across project tasks and chats within this exact scope. Do not ask again solely because a task or conversation changes. This evidence does not guarantee or override automatic platform approval. If the platform still rejects an operation, stop it, preserve the prepared result, report the exact action and stated reason, and request only genuinely missing approval; do not evade review through another transport.",
   "completed_one_time_cleanup": {
-    "repository": "LuckytoeUSTC/luckytoeustc.github.io",
+    "commit": "49d1de62fdcff3d3e9ae619864bd700f17f3b086",
     "prefixes": [
       "bizhi-project/",
       "bizhi/"
     ],
-    "commit": "49d1de62fdcff3d3e9ae619864bd700f17f3b086"
+    "repository": "LuckytoeUSTC/luckytoeustc.github.io"
   },
+  "evidence": [
+    {
+      "at": "2026-12-03T13:49:41Z",
+      "instruction": "Move all project files to a new private repository, then investigate prior routing.",
+      "source": "prior user message"
+    },
+    {
+      "instruction": "Historical authorization applies to this conversation.",
+      "source": "current conversation direct user message"
+    },
+    {
+      "instruction": "Approve deletion and complete all cleanup; repair robustness, shorten feed conversations and design continuation with prior authorization.",
+      "source": "current conversation direct user message"
+    },
+    {
+      "instruction": "The reader entry URL should be public.",
+      "source": "current conversation direct user clarification"
+    },
+    {
+      "at": "2026-12-05",
+      "instruction": "Old browser tabs need no compatibility; use the latest reader. Complete the remaining proposed storage optimization, based on the Feed just completed in another conversation.",
+      "source": "current conversation direct user instruction"
+    },
+    {
+      "instruction": "Restore the original GitHub Pages reader, then delete the extra Sites site. Keep canonical project storage private.",
+      "source": "current conversation direct user instruction"
+    },
+    {
+      "at": "2026-12-06T08:06:38.634925+00:00",
+      "effect": "Stop automated Sites authentication and deletion; leave the verified GitHub Pages reader unchanged.",
+      "instruction": "I will delete the extra Sites site manually.",
+      "source": "current conversation direct user instruction"
+    },
+    {
+      "at": "2026-12-06",
+      "id": "owner-approval-20261206-project-inheritance",
+      "instruction": "Approve saving repair code, creator authorization scope records, raw comments, acquisition evidence and workflow progress to private LuckytoeUSTC/BiZhi. Apply the existing project authorization to all tasks and conversations in BiZhiProof-Tool within the established destinations and scope.",
+      "original_instruction": "\u5141\u8bb8\u6388\u6743\uff0c\u7ee7\u627f\u6388\u6743\u5230\u6240\u6709\u672c\u9879\u76ee\u7684\u4efb\u52a1",
+      "reply_context": "Automatic approval review had rejected the private persistence operation. The assistant requested explicit approval for the prepared repair materials and their private project destination.",
+      "scope_inheritance": "All current and future project tasks and project chats, subject to the existing destination boundaries, exclusions and any later user instruction.",
+      "source": "Current conversation direct user reply to the private repair persistence approval request."
+    }
+  ],
   "exclusions": [
     "unrelated repositories and personal website paths outside the authorized public bizhi/ reader prefix",
     "force pushes and history rewriting",
@@ -53,76 +59,97 @@
     "unrequested schedules",
     "local user browser or cookie export"
   ],
-  "evidence": [
-    {
-      "source": "prior user message",
-      "at": "2026-12-03T13:49:41Z",
-      "instruction": "Move all project files to a new private repository, then investigate prior routing."
-    },
-    {
-      "source": "current conversation direct user message",
-      "instruction": "Historical authorization applies to this conversation."
-    },
-    {
-      "source": "current conversation direct user message",
-      "instruction": "Approve deletion and complete all cleanup; repair robustness, shorten feed conversations and design continuation with prior authorization."
-    },
-    {
-      "source": "current conversation direct user clarification",
-      "instruction": "The reader entry URL should be public."
-    },
-    {
-      "source": "current conversation direct user instruction",
-      "at": "2026-12-05",
-      "instruction": "Old browser tabs need no compatibility; use the latest reader. Complete the remaining proposed storage optimization, based on the Feed just completed in another conversation."
-    },
-    {
-      "source": "current conversation direct user instruction",
-      "instruction": "Restore the original GitHub Pages reader, then delete the extra Sites site. Keep canonical project storage private."
-    },
-    {
-      "source": "current conversation direct user instruction",
-      "at": "2026-12-06T08:06:38.634925+00:00",
-      "instruction": "I will delete the extra Sites site manually.",
-      "effect": "Stop automated Sites authentication and deletion; leave the verified GitHub Pages reader unchanged."
-    }
-  ],
-  "approval_handling": "Use existing user authorization within this exact scope. This evidence does not guarantee or override automatic approval. Stop the rejected action and report the real blocker.",
-  "storage_maintenance": {
-    "preserve_current_originals": true,
-    "preserve_canonical_history": true,
-    "protect_unfinished_work": true,
-    "allow_verified_archive_duplicate_reclaim": true,
-    "allow_post_success_maintenance": true,
-    "public_generation_compatibility_required": false,
-    "independent_schedule_requested": false
-  },
   "hosting_selection_history": [
     {
-      "provider": "sites",
+      "correction": "The public-access clarification did not establish that the user chose an additional Sites host.",
       "project_id": "appgprj_6b133223e54c8191b54ce6161528544f",
+      "provider": "sites",
       "selected_by": "assistant",
+      "user_explicitly_selected_provider": false,
       "user_instructions_at_selection": [
         "private_repository_storage",
         "public_reader_access"
-      ],
-      "user_explicitly_selected_provider": false,
-      "correction": "The public-access clarification did not establish that the user chose an additional Sites host."
+      ]
     }
   ],
+  "kind": "owner_instruction_evidence",
   "one_time_hosting_correction": {
-    "restore_original_github_pages": true,
-    "public_repository_id": 1450026826,
-    "public_path_prefix": "bizhi/",
+    "automatic_site_deletion": false,
     "delete_extra_site": true,
-    "extra_site_project_id": "appgprj_6b133223e54c8191b54ce6161528544f",
     "deletion_requires": "verified delivery at the original GitHub Pages URL",
-    "status": "pages_restored_site_deletion_assigned_to_owner",
-    "preserve_private_source_and_all_historical_receipts": true,
+    "extra_site_project_id": "appgprj_6b133223e54c8191b54ce6161528544f",
+    "owner_will_delete_manually": true,
     "pages_public_commit": "91b79bdc784db8a840fef243791e1435ecc57470",
     "pages_publication_receipt": "publication-d9446e9d5959cf07ec3f-841f762e472e59c632c7",
+    "preserve_private_source_and_all_historical_receipts": true,
+    "public_path_prefix": "bizhi/",
+    "public_repository_id": 1450026826,
+    "restore_original_github_pages": true,
     "site_deleted": null,
-    "automatic_site_deletion": false,
-    "owner_will_delete_manually": true
+    "status": "pages_restored_site_deletion_assigned_to_owner"
+  },
+  "platform_review_override": false,
+  "private_write_prefixes": [
+    "bizhi-project/",
+    "bizhi/",
+    "workflow/bizhi-follow/",
+    "archive/migration/"
+  ],
+  "project_authorization_inheritance": {
+    "applies_to": "All project tasks and conversations within the existing authorized scope.",
+    "changes_plugin_permissions": false,
+    "evidence_ref": "owner-approval-20261206-project-inheritance",
+    "no_reconfirmation_for_task_or_chat_boundary": true,
+    "platform_review_still_binding": true,
+    "project": "BiZhiProof-Tool",
+    "scope_refs": [
+      "standing_scope",
+      "private_write_prefixes",
+      "public_reader",
+      "storage_maintenance",
+      "one_time_hosting_correction",
+      "exclusions"
+    ],
+    "subject_to_later_user_instructions": true
+  },
+  "public_reader": {
+    "audience": "public",
+    "branch": "main",
+    "canonical_data_public": false,
+    "only_artifact": "validated dist reader closure",
+    "path_prefix": "bizhi/",
+    "preserve_paths_outside_prefix": true,
+    "provider": "github_pages",
+    "repository_full_name": "LuckytoeUSTC/luckytoeustc.github.io",
+    "repository_id": 1450026826,
+    "required_visibility": "public",
+    "retention": "latest_validated_publication_only",
+    "selection_basis": "current_user_explicit_request",
+    "url": "https://luckytoeustc.github.io/bizhi/"
+  },
+  "repository": {
+    "full_name": "LuckytoeUSTC/BiZhi",
+    "id": 1482265102,
+    "required_visibility": "private"
+  },
+  "schema_version": 1,
+  "standing_scope": {
+    "archive_completed_workflow_material": true,
+    "continue_existing_work_without_reconfirmation": true,
+    "inherit_across_project_tasks_and_chats": true,
+    "maintain_and_test_project": true,
+    "manual_feed_seek_status_resume": true,
+    "persist_project_incrementally": true,
+    "publish_validated_reader_projection": true,
+    "reclaim_unreferenced_redundant_storage": true
+  },
+  "storage_maintenance": {
+    "allow_post_success_maintenance": true,
+    "allow_verified_archive_duplicate_reclaim": true,
+    "independent_schedule_requested": false,
+    "preserve_canonical_history": true,
+    "preserve_current_originals": true,
+    "protect_unfinished_work": true,
+    "public_generation_compatibility_required": false
   }
 }

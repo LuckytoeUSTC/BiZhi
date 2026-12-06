@@ -20,12 +20,15 @@
   "new_public_comment_nodes": 12,
   "official_video_embed_policy_changed": false,
   "original_feed_collection": "feed-20261205T074011Z-a0b8ffe4",
-  "private_persistence": "blocked_by_auto_review",
+  "private_persistence": "verified",
+  "private_repair_commit": "08a293854af84c7ff6c52e44ef8baea2e8ac0e49",
   "public_commit": "458372bc5963c3cd75fcd9fd36e39d4f08f619b5",
-  "public_delivery_evidence": "data/workflow/evidence/seek-20261206-feed-repair-public-delivery-pending.json",
+  "public_delivery_evidence": "data/workflow/evidence/seek-20261206-feed-repair-public-delivery.json",
   "public_delivery_live_verified": true,
+  "publication_receipt": "publication-2ec0c6950b1ff3330fbc",
   "source_window_rediscovered": false,
+  "standing_authorization_evidence_id": "owner-approval-20261206-project-inheritance",
   "tide_membership_changed": false,
-  "workflow_completion_recorded": false,
+  "workflow_completion_recorded": true,
   "workflow_id": "seek-20261206-feed-repair"
 }
