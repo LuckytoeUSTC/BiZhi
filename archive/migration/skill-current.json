@@ -1,23 +1,29 @@
 {
   "skill_name": "bizhi-follow",
   "snapshot_kind": "current_installed_skill",
-  "skill_commit": "e537d4f8c90a2b2e788f7447d1d591b5d5cd7007",
+  "skill_commit": "2b5e203da8a93dd350dc59b9ee5760f8bbe1ea8c",
   "remote_readback_verified": true,
-  "verified_at": "2026-12-05T09:10:16.446337+00:00",
-  "private_source_base_head": "9c07348458349e490d97985b86b4bc707081c0c8",
-  "private_source_base_tree": "95b4543e41ba1a70ef9c8e98e82a1c01e38e04dd",
+  "verified_at": "2026-12-06T06:49:12.178710+00:00",
+  "private_source_base_head": "7936fca37018f6c3f35078eaca56eb248093e2ff",
+  "private_source_base_tree": "e5f98e0735446a479c13357bbcfb7739712addf8",
+  "verified_public_head": "91b79bdc784db8a840fef243791e1435ecc57470",
+  "verified_public_tree": "9e8325834ec44c95bd0c1e9a467cafef2c9af040",
+  "reader_url": "https://luckytoeustc.github.io/bizhi/",
+  "sites_retirement_status": "authentication_required",
   "target_prefix": "workflow/bizhi-follow",
   "files": [
     {
       "path": "SKILL.md",
       "repository_path": "workflow/bizhi-follow/SKILL.md",
-      "bytes": 7931,
-      "git_blob_sha": "20b12cb6da7bdf6389729ef6e994318f9fd9f189",
-      "sha256": "4c721fef80967976862ffe5b2e33f7b5126ecc825f035f742e0b23d8efc5eafd"
+      "local_path": "/workspace/scratch/b71ba4a335f3/pages-restoration/skill-current/SKILL.md",
+      "bytes": 8943,
+      "git_blob_sha": "4b911017ce17f4ebf7863ee121003394871b7d69",
+      "sha256": "27d10882140289f95b6f1f549c37f9887585660d15b612d2bf06c076d02befbe"
     },
     {
       "path": "agents/openai.yaml",
       "repository_path": "workflow/bizhi-follow/agents/openai.yaml",
+      "local_path": "/workspace/scratch/b71ba4a335f3/pages-restoration/skill-current/agents/openai.yaml",
       "bytes": 387,
       "git_blob_sha": "7477725e78cc3481348e7f5021212cd07cd89917",
       "sha256": "4415b2366f9b719468a16ca582a5524521f993f227cb88551b832a59b50e3646"
@@ -25,13 +31,15 @@
     {
       "path": "references/project.json",
       "repository_path": "workflow/bizhi-follow/references/project.json",
-      "bytes": 3665,
-      "git_blob_sha": "7f520ab9b699a2d189b6dedef32c6de159636576",
-      "sha256": "432a33e7b88fb659b6cbe241706051a0a9782b8e04acc00c56ac12db8dd8b2a7"
+      "local_path": "/workspace/scratch/b71ba4a335f3/pages-restoration/skill-current/references/project.json",
+      "bytes": 6399,
+      "git_blob_sha": "eccd2e1510906fc57e56addbf94a817f00f219d6",
+      "sha256": "e105177c33fad497b22529fdb24fc76afd81b8920ef182a5284a4de9a315a43d"
     },
     {
       "path": "references/collection.md",
       "repository_path": "workflow/bizhi-follow/references/collection.md",
+      "local_path": "/workspace/scratch/b71ba4a335f3/pages-restoration/skill-current/references/collection.md",
       "bytes": 6170,
       "git_blob_sha": "3c895a807903646252eac5c0768c0ec181ecd1b1",
       "sha256": "4ab1a9313cdcfc2f2c911d03e0199608db70b2a4b76c49b39b978e7ef3508ef7"
@@ -39,25 +47,28 @@
     {
       "path": "references/github-publishing.md",
       "repository_path": "workflow/bizhi-follow/references/github-publishing.md",
-      "bytes": 8921,
-      "git_blob_sha": "cadc8215fb0a50f7f734dfc6a8cf1d24d016be01",
-      "sha256": "ec5d4d288c3a2bd4e16f69dcdabac50e385aaf712c26f473523526b2aa2d382f"
+      "local_path": "/workspace/scratch/b71ba4a335f3/pages-restoration/skill-current/references/github-publishing.md",
+      "bytes": 13353,
+      "git_blob_sha": "d1e57ac60ab7f2a7d4b933418183f75b547dd49d",
+      "sha256": "1ce318aca1701af05bf33a2b727aff9cafe54c04acbd47603c961a8bf7bd293c"
     },
     {
       "path": "scripts/run_workflow.py",
       "repository_path": "workflow/bizhi-follow/scripts/run_workflow.py",
-      "bytes": 9200,
-      "git_blob_sha": "8fb9726d95ff0d2d407dbec6ad3c486c7c6db28f",
-      "sha256": "7ac14e000a899447b30887e88b44790f55c9675acb4c04815e9e213a09b1bda6"
+      "local_path": "/workspace/scratch/b71ba4a335f3/pages-restoration/skill-current/scripts/run_workflow.py",
+      "bytes": 12064,
+      "git_blob_sha": "bbe2ef2184e5f10c0664f1b0535d37db31440b49",
+      "sha256": "6dc73276f8f6b1ec1ff9424d5f86326c36fdae03a845314f22406b054f5257d8"
     },
     {
       "path": "assets/icon.svg",
       "repository_path": "workflow/bizhi-follow/assets/icon.svg",
+      "local_path": "/workspace/scratch/b71ba4a335f3/pages-restoration/skill-current/assets/icon.svg",
       "bytes": 2094,
       "git_blob_sha": "f0ec0fb4fb305880342dc69ee33cec099fb4dd24",
       "sha256": "d80a4c3e0fd2efa7af88433a53b25a92c78a644175c6669dd78fee50fb53acf6"
     }
   ],
   "total_files": 7,
-  "total_bytes": 38368
+  "total_bytes": 49410
 }

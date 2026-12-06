@@ -51,6 +51,57 @@ def progress(root, snapshot, arguments, base_tree=None):
     return run_json(root, [*command, *arguments], accepted=(0, 3))
 
 
+def reader_url_for(settings, deployment):
+    expected = {
+        "provider": "github_pages", "repository_full_name": "LuckytoeUSTC/luckytoeustc.github.io",
+        "repository_id": 1450026826, "required_visibility": "public", "branch": "main",
+        "path_prefix": "bizhi/", "audience": "public", "static_directory": "dist",
+        "expected_url": "https://luckytoeustc.github.io/bizhi/",
+    }
+    reader = settings.get("public_reader")
+    if (settings.get("reader_provider") != expected["provider"] or not isinstance(reader, dict)
+            or any(reader.get(key) != value for key, value in expected.items())):
+        raise ValueError("The skill must retain the owner's exact authorized GitHub Pages route.")
+    url = expected["expected_url"]
+    if (settings.get("reader_url") not in (None, url)
+            or settings.get("public_feed_url") not in (None, url + "data/feed.json")):
+        raise ValueError("An alternative reader provider or domain requires explicit owner direction.")
+    if deployment is None:
+        return settings.get("reader_url")
+    if (not isinstance(deployment, dict)
+            or any(deployment.get(key) != value for key, value in expected.items())
+            or deployment.get("mode") != settings["publication_mode"]
+            or deployment.get("source_repository") != settings["repository_full_name"]
+            or deployment.get("source_repository_id") != settings["repository_id"]
+            or deployment.get("canonical_data_public") is not False
+            or deployment.get("reader_url") not in (None, url)
+            or deployment.get("public_feed_url") not in (None, url + "data/feed.json")):
+        raise ValueError("The verified deployment contract does not match the authorized Pages route; reconcile it before proceeding.")
+    return deployment.get("reader_url")
+
+
+def retirement_followup(settings, deployment, reader_url):
+    if deployment is not None:
+        retirement = deployment.get("retiring_site")
+    else:
+        retirement = settings.get("historical_sites_reader")
+    if retirement is None:
+        return None
+    if (not isinstance(retirement, dict) or retirement.get("provider") != "sites"
+            or retirement.get("project_id") != "appgprj_6b133223e54c8191b54ce6161528544f"):
+        raise ValueError("Only the explicitly identified extra Sites project may be retired.")
+    status = retirement.get("status", retirement.get("deletion_status", "pending"))
+    if status in ("deleted", "deleted_verified"):
+        return None
+    result = {"project_id": retirement["project_id"], "status": str(status)[:80],
+              "next_action": ("Resume the authorized Sites deletion and resolve its recorded access blocker; do not start a new Feed."
+                              if reader_url else "Complete Pages delivery verification before retiring the extra Sites project.")}
+    blocker = retirement.get("blocked_reason", retirement.get("blocker"))
+    if isinstance(blocker, str) and blocker:
+        result["blocked_reason"] = blocker[:300]
+    return result
+
+
 def main():
     args = parse_args()
     root = args.repo_root.resolve()
@@ -71,11 +122,8 @@ def main():
         raise ValueError("Expected private source with an independently deployed public reader.")
     deployment_path = root / "config/deployment.json"
     deployment = json.loads(deployment_path.read_text()) if deployment_path.is_file() else None
-    if deployment is not None and (not isinstance(deployment, dict)
-                                  or deployment.get("mode") != settings["publication_mode"]
-                                  or deployment.get("source_repository") != settings["repository_full_name"]
-                                  or deployment.get("canonical_data_public") is not False):
-        raise ValueError("The verified deployment contract changed; reconcile routing before proceeding.")
+    reader_url = reader_url_for(settings, deployment)
+    retirement = retirement_followup(settings, deployment, reader_url)
     snapshot_path = args.snapshot.resolve() if args.snapshot else None
     base_tree_path = args.base_tree.resolve() if args.base_tree else None
     if base_tree_path is not None and snapshot_path is None:
@@ -103,7 +151,7 @@ def main():
     output = {"module": module, "remote_head_supplied": supplied["head"] if supplied else args.remote_head.lower(),
               "repository_locator": settings["repository_full_name"],
               "publication_mode": settings["publication_mode"], "remote_verification_performed": False,
-              "reader_url": deployment.get("reader_url") if deployment else settings["reader_url"],
+              "reader_url": reader_url,
               "publication_performed": False}
     checkpoint_exists = (root / "data/workflow/current.json").is_file()
     current = progress(root, snapshot_path, ["show"], base_tree_path) if snapshot_path and checkpoint_exists else None
@@ -140,6 +188,10 @@ def main():
         output["build_output"] = str(destination)
         output["build_command"] = [sys.executable, "-m", "bizhiproof", "--root", str(root),
                                    "build", "--output", str(destination)]
+    if retirement:
+        output["retirement"] = retirement
+        if module == "resume" and (current is None or current.get("status") == "complete"):
+            output["next_action"] = retirement["next_action"]
     print(json.dumps(output, ensure_ascii=True, separators=(",", ":")))
 
 

@@ -22,15 +22,21 @@ The active public target is `https://luckytoeustc.github.io/bizhi/`, served from
 public `LuckytoeUSTC/luckytoeustc.github.io`, ID `1450026826`, branch `main`,
 prefix `bizhi/`. Only the validated reader projection may be restored there.
 Source, canonical state, grants, workflow records and archives stay private;
-all unrelated personal-site paths remain unchanged. Pages restoration and the
-following deletion of the extra Sites reader are pending verified execution.
+all unrelated personal-site paths remain unchanged. Pages restoration is verified
+at public commit `91b79bdc784db8a840fef243791e1435ecc57470`, actual tree
+`9e8325834ec44c95bd0c1e9a467cafef2c9af040`. GitHub Pages workflow 47619213628
+succeeded. All 196 live reader assets match their expected hashes; all eight
+personal-site files are unchanged. The extra Sites project has not been deleted:
+the cloud ChatGPT manager requires authentication, and native Sites tools expose
+no delete/unpublish operation. Its exact pending scope is in
+`config/deployment.json` under `retiring_site`.
 
 Previous Sites delivery is retained as historical evidence, including the initial
 173-item receipt `publication-15f8b29ce04e0fa10abb` and the later 192-item receipt
 listed in `docs/handoff.md`. Historical success does not establish that the owner
 selected Sites, and it does not prove that Pages restoration or site deletion has
-already occurred. `config/deployment.json` separates pending routing from those
-old provider receipts.
+already occurred. `config/deployment.json` separates verified Pages routing and pending Sites
+retirement from those old provider receipts.
 
 ## What the Git history establishes
 

@@ -25,9 +25,14 @@ The owner explicitly requests the original public reader URL,
 <https://luckytoeustc.github.io/bizhi/>, while keeping source and canonical data in
 private `LuckytoeUSTC/BiZhi`. Only the validated reader projection belongs under
 `bizhi/` in public `LuckytoeUSTC/luckytoeustc.github.io` (ID `1450026826`, branch
-`main`). Restoring that Pages reader and then deleting the extra Sites site are
-currently prepared, pending actual publication and deletion verification.
-`config/deployment.json` separates the target from historical deployment evidence.
+`main`). The original Pages reader was restored and fully verified on December 6,
+2026 at 14:44 Asia/Shanghai. Public commit
+`91b79bdc784db8a840fef243791e1435ecc57470` preserves every unrelated personal-site
+file. All 196 public assets match the prepared reader; Stream/Tide remain 192/19.
+The extra Sites project still exists: its deletion requires authentication in the
+cloud ChatGPT manager, because the native Sites tools expose no deletion operation.
+`config/deployment.json` records the verified active Pages URL and that pending
+retirement separately from historical deployment evidence.
 
 The earlier user instructions authorized private source storage and public reader
 access. Choosing Sites was the assistant's implementation decision; those

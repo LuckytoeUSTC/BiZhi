@@ -9,8 +9,8 @@
   "path_prefix": "bizhi/",
   "audience": "public",
   "expected_url": "https://luckytoeustc.github.io/bizhi/",
-  "reader_url": null,
-  "status": "restoration_pending",
+  "reader_url": "https://luckytoeustc.github.io/bizhi/",
+  "status": "deployed",
   "static_directory": "dist",
   "source_repository": "LuckytoeUSTC/BiZhi",
   "source_repository_id": 1482265102,
@@ -50,7 +50,24 @@
     "reader_url": "https://lucky-bizhi-reader.oddknoll4.chatgpt.site/",
     "selection_provenance": "assistant_implementation_choice",
     "requested_action": "delete_after_verified_github_pages_delivery",
-    "status": "pending_pages_verification",
-    "preserve_historical_receipts": true
-  }
+    "status": "authentication_required",
+    "preserve_historical_receipts": true,
+    "deleted": false,
+    "public_pages_verified": true,
+    "blocker": "Native Sites tools expose no delete or unpublish operation. The cloud ChatGPT manager is signed out.",
+    "next_action": "Authenticate in the cloud ChatGPT manager, then delete only the identified extra Sites project and verify its absence.",
+    "evidence_ref": "data/workflow/evidence/launch-20261206-pages-restore-sites-retirement.json"
+  },
+  "feed_sha256": "d9446e9d5959cf07ec3f0e7d078cf896f960fd4958093c4e2dad85b72df298b7",
+  "public_commit": "91b79bdc784db8a840fef243791e1435ecc57470",
+  "public_tree_sha": "9e8325834ec44c95bd0c1e9a467cafef2c9af040",
+  "pages_workflow_run_id": 47619213628,
+  "pages_workflow_conclusion": "success",
+  "verified_at": "2026-12-06T06:44:26.449142+00:00",
+  "browser_verified_at": "2026-12-06T06:44:24.949468+00:00",
+  "verified_stream_items": 192,
+  "verified_tide_items": 19,
+  "verified_public_files": 196,
+  "publication_receipt": "publication-d9446e9d5959cf07ec3f-841f762e472e59c632c7",
+  "verification_ref": "data/workflow/evidence/launch-20261206-pages-restore-live.json"
 }

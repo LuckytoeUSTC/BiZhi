@@ -1128,6 +1128,20 @@
       "path": "bizhi-project/data/workflow/runs/feed-20261205T074011Z-a0b8ffe4.plan.json",
       "sha": "6ac2320dd56e3b860095a558a5ee476a3a42aa12",
       "sha256": "6bb350e483abd61ff595006917317a71b8ca509f1141f4a3b7a436b1ae6d6bdd"
+    },
+    {
+      "bytes": 1191,
+      "completed_at": "2026-12-05T08:14:47+00:00",
+      "completion_age_ready": false,
+      "completion_receipt_path": "bizhi-project/data/workflow/runs/launch-20261205-feed-coverage.complete.json",
+      "completion_receipt_sha": "3486aea231862d3b860f5de16c0f6a35c66dfc26",
+      "deleted_local": false,
+      "first_unreferenced_at": "2026-12-06T06:44:38+00:00",
+      "kind": "completed_plan",
+      "local_path": "data/workflow/runs/launch-20261205-feed-coverage.plan.json",
+      "path": "bizhi-project/data/workflow/runs/launch-20261205-feed-coverage.plan.json",
+      "sha": "8cb013dbaa2682c2c2e7551e3aa8d42e5660b3ad",
+      "sha256": "422c56836e144e01fac7b58723758248e3e4cf0b9eeb3bcdd114993651970c50"
     }
   ]
 }

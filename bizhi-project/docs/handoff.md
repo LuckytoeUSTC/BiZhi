@@ -13,12 +13,40 @@ Private source storage remains LuckytoeUSTC/BiZhi, ID 1482265102. Use a fresh
 verified public snapshot independently of the private snapshot, preserve every
 personal-site path outside bizhi/, and publish only the validated reader closure.
 
-Routing is prepared; Pages restoration and deletion of the extra site remain
-pending actual execution proofs. Verify Pages with the current 192-item/19-Tide
-feed before deleting Site appgprj_6b133223e54c8191b54ce6161528544f. Do not restart
-source acquisition or rewrite old receipts. Earlier instructions authorized
-private migration and public access; the assistant chose Sites. The present
-instruction explicitly selects the original GitHub Pages host.
+Pages restoration is COMPLETE. All 196 live assets match the prepared feed and
+body hashes; the eight personal-site files outside bizhi/ are unchanged.
+Source acquisition was not rerun. The original source check time remains
+2026-12-05T07:54:32Z; current Stream/Tide remain 192/19.
+
+The extra Site appgprj_6b133223e54c8191b54ce6161528544f STILL EXISTS and deletion
+is pending authentication. Native Sites tools expose no delete/unpublish action;
+the cloud ChatGPT manager is signed out. Continue from retiring_site in
+config/deployment.json and its evidence reference. Authenticate only through the
+cloud browser's documented secure flow, then delete that exact Site and verify
+absence. Never delete the private repository or personal Pages host. Do not
+restart the completed Pages workflow or source acquisition to handle retirement.
+Earlier instructions authorized private migration and public access; the assistant
+chose Sites. The present instruction explicitly selects the original Pages host.
+
+## Latest verified public delivery
+
+Reader: https://luckytoeustc.github.io/bizhi/
+Public repository: LuckytoeUSTC/luckytoeustc.github.io, ID 1450026826
+Commit: 91b79bdc784db8a840fef243791e1435ecc57470
+Tree: 9e8325834ec44c95bd0c1e9a467cafef2c9af040
+Pages workflow: 47619213628, completed successfully
+Feed SHA-256: d9446e9d5959cf07ec3f0e7d078cf896f960fd4958093c4e2dad85b72df298b7
+Receipt: publication-d9446e9d5959cf07ec3f-841f762e472e59c632c7
+Verified at: 2026-12-06T06:44:26.449142+00:00
+Evidence: data/workflow/evidence/launch-20261206-pages-restore-live.json
+Browser: data/workflow/evidence/launch-20261206-pages-restore-browser.json
+
+The 196 files total 3,060,923 bytes. Cloud browser verification loaded Bilibili
+originals/reviews and Zhihu originals/AI Reviews without login. Last update showed
+12-05 15:54:32 Beijing time. Clean and playback were not invoked. Python regression
+suite: 220 tests passed. Source item bodies, comments, AI reviews, all 124 runs,
+Tide membership and prior receipts remain unchanged; one real Pages receipt was
+added. URL-aware idempotency preserves the prior Sites receipt for identical bytes.
 
 ## Storage maintenance enabled on December 5
 
@@ -78,7 +106,7 @@ Live UI verified Stream 164+28, Tide 15+4, full body loading and AI Review secti
 Tide coverage is complete. Last update retains the real source observation time.
 
 The preceding delivery remains historical Sites evidence.
-config/deployment.json now defines the pending GitHub Pages target and retains
+config/deployment.json now defines the verified GitHub Pages target and retains
 the older provider configuration under historical_deployments. Neither the new
 configuration nor the historical Sites receipt proves restored Pages delivery or
 site deletion. Record each new result only after its actual verification; keep
@@ -86,10 +114,12 @@ the old receipt unchanged.
 
 ## Resumption
 
-Both the acquisition and follow-up coverage correction are complete. The active
-checkpoint is the completed launch-20261205-feed-coverage workflow. The original
-completed feed checkpoint is retained under data/workflow/runs. No new source
-acquisition was performed by the correction or publication stages.
+The acquisition, coverage correction and Pages restoration are complete. The
+active checkpoint is the completed launch-20261206-pages-restore workflow. Earlier
+completed workflow checkpoints are retained under data/workflow/runs. The remaining
+user-requested action is deletion of the extra Sites project after authentication;
+read retiring_site even when the main workflow reports complete. No new source
+acquisition was performed by the hosting correction.
 
 A checkpoint can store the parent of the commit that saves it. After verifying
 the new head and unchanged logical state/configuration/plan/artifact bindings,
