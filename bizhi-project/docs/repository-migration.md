@@ -26,10 +26,10 @@ all unrelated personal-site paths remain unchanged. Pages restoration is verifie
 at public commit `91b79bdc784db8a840fef243791e1435ecc57470`, actual tree
 `9e8325834ec44c95bd0c1e9a467cafef2c9af040`. GitHub Pages workflow 47619213628
 succeeded. All 196 live reader assets match their expected hashes; all eight
-personal-site files are unchanged. The extra Sites project has not been deleted:
-the cloud ChatGPT manager requires authentication, and native Sites tools expose
-no delete/unpublish operation. Its exact pending scope is in
-`config/deployment.json` under `retiring_site`.
+personal-site files are unchanged. The owner subsequently took over deletion of
+the extra Sites project manually. Automated authentication and deletion are stopped;
+no completed deletion is claimed. The handoff is recorded in
+`config/deployment.json` under `owner_managed_site_deletion`; `retiring_site` is null.
 
 Previous Sites delivery is retained as historical evidence, including the initial
 173-item receipt `publication-15f8b29ce04e0fa10abb` and the later 192-item receipt

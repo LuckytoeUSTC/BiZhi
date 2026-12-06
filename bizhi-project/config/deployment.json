@@ -44,20 +44,7 @@
       "publication_receipt": "publication-15f8b29ce04e0fa10abb"
     }
   ],
-  "retiring_site": {
-    "provider": "sites",
-    "project_id": "appgprj_6b133223e54c8191b54ce6161528544f",
-    "reader_url": "https://lucky-bizhi-reader.oddknoll4.chatgpt.site/",
-    "selection_provenance": "assistant_implementation_choice",
-    "requested_action": "delete_after_verified_github_pages_delivery",
-    "status": "authentication_required",
-    "preserve_historical_receipts": true,
-    "deleted": false,
-    "public_pages_verified": true,
-    "blocker": "Native Sites tools expose no delete or unpublish operation. The cloud ChatGPT manager is signed out.",
-    "next_action": "Authenticate in the cloud ChatGPT manager, then delete only the identified extra Sites project and verify its absence.",
-    "evidence_ref": "data/workflow/evidence/launch-20261206-pages-restore-sites-retirement.json"
-  },
+  "retiring_site": null,
   "feed_sha256": "d9446e9d5959cf07ec3f0e7d078cf896f960fd4958093c4e2dad85b72df298b7",
   "public_commit": "91b79bdc784db8a840fef243791e1435ecc57470",
   "public_tree_sha": "9e8325834ec44c95bd0c1e9a467cafef2c9af040",
@@ -69,5 +56,21 @@
   "verified_tide_items": 19,
   "verified_public_files": 196,
   "publication_receipt": "publication-d9446e9d5959cf07ec3f-841f762e472e59c632c7",
-  "verification_ref": "data/workflow/evidence/launch-20261206-pages-restore-live.json"
+  "verification_ref": "data/workflow/evidence/launch-20261206-pages-restore-live.json",
+  "owner_managed_site_deletion": {
+    "provider": "sites",
+    "project_id": "appgprj_6b133223e54c8191b54ce6161528544f",
+    "reader_url": "https://lucky-bizhi-reader.oddknoll4.chatgpt.site/",
+    "selection_provenance": "assistant_implementation_choice",
+    "requested_action": "owner_will_delete_manually",
+    "status": "owner_managed",
+    "preserve_historical_receipts": true,
+    "deleted": null,
+    "public_pages_verified": true,
+    "next_action": "The owner is handling deletion. Do not authenticate or retry deletion unless explicitly requested again.",
+    "evidence_ref": "data/workflow/evidence/sites-retirement-owner-handoff-20261206.json",
+    "deletion_verified": false,
+    "automatic_followup": false,
+    "last_agent_status": "authentication_required"
+  }
 }

@@ -79,6 +79,12 @@
     {
       "source": "current conversation direct user instruction",
       "instruction": "Restore the original GitHub Pages reader, then delete the extra Sites site. Keep canonical project storage private."
+    },
+    {
+      "source": "current conversation direct user instruction",
+      "at": "2026-12-06T08:06:38.634925+00:00",
+      "instruction": "I will delete the extra Sites site manually.",
+      "effect": "Stop automated Sites authentication and deletion; leave the verified GitHub Pages reader unchanged."
     }
   ],
   "approval_handling": "Use existing user authorization within this exact scope. This evidence does not guarantee or override automatic approval. Stop the rejected action and report the real blocker.",
@@ -111,10 +117,12 @@
     "delete_extra_site": true,
     "extra_site_project_id": "appgprj_6b133223e54c8191b54ce6161528544f",
     "deletion_requires": "verified delivery at the original GitHub Pages URL",
-    "status": "pages_restored_site_deletion_waiting_authentication",
+    "status": "pages_restored_site_deletion_assigned_to_owner",
     "preserve_private_source_and_all_historical_receipts": true,
     "pages_public_commit": "91b79bdc784db8a840fef243791e1435ecc57470",
     "pages_publication_receipt": "publication-d9446e9d5959cf07ec3f-841f762e472e59c632c7",
-    "site_deleted": false
+    "site_deleted": null,
+    "automatic_site_deletion": false,
+    "owner_will_delete_manually": true
   }
 }

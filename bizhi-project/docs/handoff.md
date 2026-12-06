@@ -60,13 +60,12 @@ outside bizhi/ were unchanged. That hosting operation did not rerun source
 acquisition: its source check time was 2026-12-05T07:54:32Z and its Stream/Tide
 counts were 192/19. The targeted repair above is a later, separate supplement.
 
-The extra Site appgprj_6b133223e54c8191b54ce6161528544f STILL EXISTS and deletion
-is pending authentication. Native Sites tools expose no delete/unpublish action;
-the cloud ChatGPT manager is signed out. Continue from retiring_site in
-config/deployment.json and its evidence reference. Authenticate only through the
-cloud browser's documented secure flow, then delete that exact Site and verify
-absence. Never delete the private repository or personal Pages host. Do not
-restart the completed Pages workflow or source acquisition to handle retirement.
+The owner now handles deletion of the extra Site
+appgprj_6b133223e54c8191b54ce6161528544f manually. Automated authentication and
+deletion are stopped. Do not request login, retry deletion, or restart a Feed for
+this handoff unless the owner explicitly asks again. Deletion has not been
+verified. config/deployment.json records owner_managed_site_deletion and sets
+retiring_site to null so the resume wrapper does not schedule automatic retirement.
 Earlier instructions authorized private migration and public access; the assistant
 chose Sites. The present instruction explicitly selects the original Pages host.
 
@@ -182,9 +181,9 @@ digest. If the prepared and live bytes are still the verified repair bytes, no
 recollection or redeployment is needed. Save the final receipts privately and
 consume the completion-maintenance result once through the normal workflow.
 
-Deleting the extra Sites project remains separate outstanding work from the
-other conversation. Preserve retiring_site in config/deployment.json and its
-authentication-required status; do not attempt retirement as part of this repair.
+The owner has taken over deletion of the extra Sites project manually. Preserve
+owner_managed_site_deletion and the null retiring_site pointer; do not authenticate
+or attempt retirement as part of this repair.
 The public Pages reader and private repository must remain intact.
 
 A checkpoint can store the parent of the commit that saves it. After verifying

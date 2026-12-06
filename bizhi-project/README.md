@@ -29,8 +29,8 @@ private `LuckytoeUSTC/BiZhi`. Only the validated reader projection belongs under
 2026 at 14:44 Asia/Shanghai. Public commit
 `91b79bdc784db8a840fef243791e1435ecc57470` preserves every unrelated personal-site
 file. All 196 public assets match the prepared reader; Stream/Tide remain 192/19.
-The extra Sites project still exists: its deletion requires authentication in the
-cloud ChatGPT manager, because the native Sites tools expose no deletion operation.
+The owner subsequently chose to delete the extra Sites project manually.
+Automated authentication/deletion is stopped; deletion is not claimed or verified.
 `config/deployment.json` records the verified active Pages URL and that pending
 retirement separately from historical deployment evidence.
 
