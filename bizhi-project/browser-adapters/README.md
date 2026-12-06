@@ -80,7 +80,11 @@ internals, or download video files. Preserve an explicit empty-description obser
 replacement text. Collection must distinguish an initial loading placeholder from
 a loaded page whose description container is explicitly hidden and empty.
 
-Creator-body grants cover only their stated scope. Separate December 2 grants
+Creator-body grants cover only their stated scope. When the exact creator's
+current registry grant explicitly includes `rendered_dynamic`, it also permits
+the third-party content displayed inside that creator's dynamic, including a
+quoted repost, within the recorded body/image scope. Otherwise retain only the
+authorized creator content and leave excluded material partial. Separate December 2 grants
 permit all commenters in exactly five creators' discussions; match that grant
 and the configured full/selected mode before using the discussion collector.
 Historical `data/pending-comment-evidence.json` is evidence of the older partial
@@ -114,9 +118,11 @@ were confirmed in the enlarged viewer and retain their observed `@1052w` suffix.
 Use `tools/prepare_originals.py` on the reviewed evidence. It keeps the existing
 publication timestamps instead of replacing them with the minute-only label,
 checks the current registry, and prepares a supplement without collecting or
-publishing. The inspected self-repost required manual assembly of its own text,
-its creator-owned quoted original, references, and `related_item_id`. No universal
-self-repost selector was established; do not fabricate one.
+publishing. Reposts require explicit assembly of the observed caption, authorized
+quoted content, references, and `related_item_id` when the quoted item is indexed.
+Use the registry's explicit `rendered_dynamic` scope when it covers the rendered
+third-party body and images; do not infer that scope from a creator-only grant.
+No universal repost selector was established; do not fabricate one.
 
 ## Authorized discussions
 
@@ -131,16 +137,54 @@ obtain every comment before publication.
 Check `comment_policy` by exact creator UID before opening comments. Do not scan
 the other creators. Reuse `bilibili-comments.js` on an inspected video or Opus page.
 Before expanding any reply controls, verify that every loaded floor is still in
-its initial preview state, then capture that explicit phase:
+its initial preview state. Activate the comment region once with an ordinary
+cloud-browser scroll, inspect that UI, then use one bounded initial readiness
+wait before the first snapshot:
 
 ```js
-const observation = await tab.playwright.evaluate(
-  source + "(" + JSON.stringify({url: canonicalUrl, item_id: stableItemId,
-    preview_phase: "initial"}) + ")"
-);
+const initial = {url: canonicalUrl, item_id: stableItemId, preview_phase: "initial"};
+const evaluateComments = (options) => tab.playwright.evaluate(
+  source + "(" + JSON.stringify(options) + ")");
+const probe = await evaluateComments({...initial, readiness_only: true});
+let observation;
+if (probe.error) {
+  observation = probe;
+} else {
+  let waitError = "";
+  if (!probe.ready) {
+    try {
+      await tab.playwright.locator(probe.wait_selector).first()
+        .waitFor({state: "visible", timeout: 10000});
+    } catch (error) {
+      waitError = String(error);
+    }
+  }
+  observation = await evaluateComments({...initial,
+    ...(waitError ? {initial_readiness_error: waitError} : {})});
+}
 ```
 
-Normalize and ingest this initial snapshot before collecting an expanded one.
+Here `source` is the adapter's complete function-expression text. The readiness
+probe is read-only and is not an ingestible snapshot. Its selector waits for a
+mounted comment with rendered author/content, an explicit terminal marker, or
+source error UI; a bare `bili-comments` host is insufficient. The collector
+distinguishes a missing component, an unmounted shadow root, loading content,
+explicit source errors/blocks, and a verified empty discussion. Empty success
+requires both the visible terminal marker and an exact zero count. A remaining
+incomplete snapshot after the single wait stops the item. Do not reload, expand,
+repeat the wait, or schedule another attempt after a timeout or other problem.
+The ordinary activation plus this bounded wait belong to the first load, before
+any acquisition is declared failed. A visible block should stop immediately.
+
+An error observation carries `item_id`, the actual `observed_at`, `error_code`,
+`attempt_status`, and readiness diagnostics; it has no synthetic `threads` or
+completeness flags. The timeout path records evidence without acquiring comments,
+even if content arrives just after the timeout. Preserve that failure and move
+on. If the browser itself cannot evaluate, save the requested item ID/URL, actual
+failure time, and exact operation error as an attempt observation outside the page.
+Never invent an observation timestamp for an older unlabelled error.
+
+Normalize and ingest a valid initial snapshot before collecting an expanded one.
 Then use `preview_phase: "expanded"` for subsequent snapshots. The existing
 normalizer matches platform IDs or unique prior author/content/floor identities,
 and the merge preserves earlier `is_default_preview: true` evidence even when an
@@ -166,7 +210,8 @@ Before any video inspection, confirm actual playback is paused. Disable the
 ordinary automatic-start control when available, and recheck after navigation.
 The observed comments load when their section enters view: moving roughly one
 viewport is usually enough. Jumping two viewports can skip the loading trigger.
-Wait for the real comment heading, then inspect root and reply continuation UI.
+Use the single bounded readiness step above, then inspect root and reply
+continuation UI. A heading alone does not prove that comments have loaded.
 
 For full mode, preserve acquired roots and replies without editorial filtering.
 Untraversed pages or a displayed count discrepancy may remain partial; stop at
@@ -192,7 +237,13 @@ when source media is missing.
 Prepare the observed batch with `tools/prepare_comments.py`, inspect its report,
 and ingest the generated source batch. Raw observations and browser diagnostics
 stay outside published directories. Supplement runs do not alter Tide or prove
-coverage of the following feed's ten-day discovery window.
+coverage of the following feed's ten-day discovery window. The normalizer keeps
+failed/blocked observations as attempt-only patches, preserving prior comment
+content, coverage, and status. It writes separate `-failed`/`-blocked` batches
+with their own observed-time bounds so they do not become successful source
+checks. Empty observations without explicit zero/terminal evidence also remain
+failed attempts. A failure must not contain acquired threads; save any valid
+earlier snapshot separately before recording the later problem.
 
 ## GalAster interpretation
 

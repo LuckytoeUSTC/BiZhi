@@ -137,6 +137,45 @@ def _verify_artifacts(root, record):
             _artifact(root, artifact)
 
 
+def _failed_ingest_evidence(root, action, workflow, run, evidence, canonical):
+    """Bind a stopped acquisition to the exact ingested attempt-only document."""
+    from .cli import read_sources
+    from .model import stable_hash
+    from .policies import source_for_item
+    reference = evidence.get("ingest_ref")
+    if not isinstance(reference, dict) or set(reference) != {"path", "sha256"}:
+        raise ValidationError("A failed ingest receipt needs its private input path and SHA-256")
+    if not isinstance(reference["path"], str) or not reference["path"].startswith("data/workflow/"):
+        raise ValidationError("Failed ingest evidence must remain in the private workflow directory")
+    path = safe_path(root, reference["path"])
+    if not path.is_file() or _file_hash(path) != _sha(reference["sha256"], 64):
+        raise ValidationError("Failed ingest input digest changed")
+    document = load_json(path)
+    if not isinstance(document, dict) or stable_hash(document) != run.get("input_digest"):
+        raise ValidationError("Failed ingest input does not match the canonical run digest")
+    inputs = document.get("items")
+    if not isinstance(inputs, list):
+        raise ValidationError("Failed ingest input needs its actual item observations")
+    if run.get("counts", {}).get("new", 0) or run.get("counts", {}).get("edited", 0):
+        raise ValidationError("Stopped acquisition receipts cannot include newly acquired or edited content")
+    if workflow == "seek":
+        if len(inputs) != 1 or not isinstance(inputs[0], dict) or inputs[0].get("id") != action["target_id"]:
+            raise ValidationError("Failed acquisition item does not match its planned target")
+        item = canonical["items"].get(action["target_id"])
+        source = source_for_item(item, read_sources(root)) if item else {}
+        if not source or run["source_id"] != source["id"]:
+            raise ValidationError("Failed acquisition source does not match its planned item")
+    allowed = {"id", "platform", "kind", "source_id", "url", "author", "observed_at", "attempts"}
+    for item in inputs:
+        attempts = item.get("attempts") if isinstance(item, dict) else None
+        if (not isinstance(item, dict) or set(item) - allowed
+                or not isinstance(attempts, dict) or not attempts
+                or any(not isinstance(attempt, dict) or attempt.get("status") != run["status"]
+                       or not isinstance(attempt.get("error"), str) or not attempt["error"].strip()
+                       for attempt in attempts.values())):
+            raise ValidationError("Stopped acquisition receipts require failed or blocked attempts without content updates")
+
+
 def _summary(root, record, plan, checkpoint_sha, supplied):
     blockers = []
     superseded = []
@@ -157,6 +196,10 @@ def _summary(root, record, plan, checkpoint_sha, supplied):
             if run:
                 next_action["action"] = "record_existing_ingest"
                 next_action["existing_run_digest"] = run.get("input_digest")
+                next_action["existing_run_status"] = run["status"]
+                next_action["record_status"] = "skipped" if run["status"] == "failed" else run["status"]
+                if run["status"] in {"failed", "blocked"}:
+                    next_action["ingest_ref_required"] = True
     counts = {stage: {"total": sum(x["stage"] == stage for x in plan["actions"]),
                       "recorded": sum(x["stage"] == stage and x["id"] in record["receipts"] for x in plan["actions"]),
                       "outcomes": {status: sum(receipt["stage"] == stage and receipt["result"]["status"] == status
@@ -362,15 +405,21 @@ def record_result(root, remote, *, action_id, expected_checkpoint, evidence, sta
         allowed = {"note"}
         if stage == "acquisition":
             allowed.add("run_id")
-            if status in {"complete", "partial"}:
+            if status in {"complete", "partial"} or "run_id" in evidence:
                 if evidence.get("run_id") != action["ingest_run_id"]:
                     raise ValidationError("Acquisition receipt must reference its stable ingest run ID")
-                run = next((x for x in read_state(root)["runs"] if x["id"] == evidence["run_id"]), None)
-                if (not run or run.get("purpose") != action["purpose"] or run.get("status") != status
+                canonical = read_state(root)
+                run = next((x for x in canonical["runs"] if x["id"] == evidence["run_id"]), None)
+                # A failed source attempt is a processed skip, never successful acquisition.
+                expected_status = "failed" if status == "skipped" else status
+                if (not run or run.get("purpose") != action["purpose"] or run.get("status") != expected_status
                         or run.get("collection_id") != action["collection_id"]):
                     raise ValidationError("Acquisition result does not match the canonical ingest run")
                 if record["workflow"] == "feed" and run["source_id"] != action["target_id"]:
                     raise ValidationError("Acquisition source does not match its planned source")
+                if status in {"blocked", "skipped"}:
+                    allowed.add("ingest_ref")
+                    _failed_ingest_evidence(root, action, record["workflow"], run, evidence, canonical)
             elif current != record["fingerprint"]:
                 raise ValidationError("Changed acquisition state requires an actual ingest receipt")
         elif stage == "build" and status == "complete":

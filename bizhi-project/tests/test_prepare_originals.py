@@ -9,6 +9,84 @@ from tools.prepare_originals import convert
 
 
 class OriginalPermissionTests(unittest.TestCase):
+    def test_permitted_rendered_repost_keeps_quote_card_and_images_without_inventing_an_original(self):
+        author = {"id": "123", "name": "Permitted UP", "url": "https://space.bilibili.com/123"}
+        item = {"platform": "bilibili", "kind": "repost", "source_id": "101",
+                "url": "https://t.bilibili.com/101", "author": author,
+                "title": "Dynamic", "published_at": "2026-12-04T20:19:00+08:00"}
+        sources = [{"id": "bilibili:following", "platform": "bilibili", "url": "https://t.bilibili.com/?tab=all", "kinds": ["all"]}]
+        state, _ = ingest_document(new_state(), {"items": [item]}, now="2026-12-05T07:40:00+00:00", sources=sources)
+        registry = {
+            "schema_version": 1, "basis": "permission",
+            "scope": {"visibility": "public", "ownership": "creator_owned", "actions": ["copy"],
+                      "includes_third_party_reposts": True,
+                      "dynamic_repost_scope": {
+                          "platform": "bilibili", "kinds": ["text_post", "image_post", "repost"],
+                          "requires_resolved_posting_creator_grant": True,
+                          "overrides_creator_owned_baseline_for_this_scope": True,
+                          "includes_quoted_text": True, "includes_attached_images": True,
+                          "includes_visible_link_card_content": True,
+                          "includes_linked_destination_contents": False,
+                          "clarification_ref": "dynamic-content-20261206"}},
+            "grants": [{"id": "creator-test", "identity_status": "resolved", "author": {"platform": "bilibili", **author}}],
+            "clarifications": [{"id": "dynamic-content-20261206", "provenance": "user_report", "reported_on": "2026-12-06", "report": "All rendered content in permitted creator dynamics is licensed."}],
+        }
+        observation = {
+            "url": item["url"], "author_name": author["name"], "author_profile_observed": author["url"],
+            "observed_at": "2026-12-06T07:00:00+00:00", "body_complete": True, "body_scope": "rendered_dynamic",
+            "dynamic_content_evidence": {"source_url": "https://www.bilibili.com/opus/101", "posting_author_id": "123",
+                                         "content_observed_within_dynamic": True, "linked_destinations_acquired": False,
+                                         "quoted_author_names": ["Course Author"]},
+            "body": {"format": "html", "html": '<p>Own recommendation.</p><blockquote><p>Course Author</p><p>A quoted course announcement.</p><a href="https://m.bilibili.com/cheese/play/ss123">Course card: 2 of 22 lessons.</a></blockquote>'},
+            "images": [{"url": "https://i0.hdslb.com/course-cover.png", "source_url": item["url"], "alt": "Observed course card cover"}],
+            "references": [{"url": "https://m.bilibili.com/cheese/play/ss123", "label": "Observed course card"}],
+            "omitted": [],
+        }
+        batches, report = convert([observation], state, registry, sources)
+        patch = batches[0][1]["items"][0]
+        self.assertEqual(patch["author"], author)
+        self.assertEqual(patch["published_at"], item["published_at"])
+        self.assertEqual(patch["status"], {"body": "ready", "images": "ready"})
+        self.assertIn("Own recommendation.", patch["body"]["text"])
+        self.assertIn("Course Author", patch["body"]["text"])
+        self.assertIn("A quoted course announcement.", patch["body"]["text"])
+        self.assertIn("Course card: 2 of 22 lessons.", patch["body"]["text"])
+        self.assertEqual(patch["images"][0]["url"], observation["images"][0]["url"])
+        self.assertNotIn("related_item_id", patch)
+        self.assertEqual(patch["reuse"]["source"], "config/creator-permissions.json#creator-test")
+        self.assertTrue(report["tide_unchanged"])
+        self.assertEqual(report["counts"]["new"], 0)
+        self.assertNotIn("comments", patch)
+        for change in ({"body_complete": False}, {"omitted": ["A visible image has not loaded."]}):
+            partial_batches, _ = convert([{**observation, **change}], state, registry, sources)
+            self.assertEqual(partial_batches[0][1]["items"][0]["status"]["body"], "partial")
+        for scenario in ("no_exception", "no_provenance", "pending_creator", "wrong_creator", "wrong_dynamic", "foreign_host", "wrong_path", "no_context", "linked_contents", "no_attribution", "implicit_scope"):
+            raw, grants = deepcopy(observation), deepcopy(registry)
+            if scenario == "no_exception":
+                grants["scope"]["includes_third_party_reposts"] = False
+            elif scenario == "no_provenance":
+                grants["clarifications"] = []
+            elif scenario == "pending_creator":
+                grants["grants"][0]["identity_status"] = "pending"
+            elif scenario == "wrong_creator":
+                raw["dynamic_content_evidence"]["posting_author_id"] = "456"
+            elif scenario == "wrong_dynamic":
+                raw["dynamic_content_evidence"]["source_url"] = "https://t.bilibili.com/102"
+            elif scenario == "foreign_host":
+                raw["dynamic_content_evidence"]["source_url"] = "https://example.com/101"
+            elif scenario == "wrong_path":
+                raw["dynamic_content_evidence"]["source_url"] = "https://www.bilibili.com/video/101"
+            elif scenario == "no_context":
+                raw.pop("dynamic_content_evidence")
+            elif scenario == "linked_contents":
+                raw["dynamic_content_evidence"]["linked_destinations_acquired"] = True
+            elif scenario == "no_attribution":
+                raw["dynamic_content_evidence"]["quoted_author_names"] = []
+            else:
+                raw.pop("body_scope")
+            with self.subTest(scenario=scenario), self.assertRaises(ValidationError):
+                convert([raw], state, grants, sources)
+
     def test_mixed_original_observations_do_not_promote_an_old_snapshot_to_the_batch_end(self):
         times = ["2026-11-30T10:00:00+00:00", "2026-11-30T11:00:00+00:00", "2026-11-30T12:00:00+00:00"]
         author = {"id": "he-luo-wu", "name": "Example Creator", "url": "https://www.zhihu.com/people/he-luo-wu"}

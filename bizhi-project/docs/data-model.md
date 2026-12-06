@@ -642,6 +642,13 @@ is not silently applied to a new protected import with missing provenance.
 the user's November 30, 2026 report that the thirteen named creators permitted
 copying and downloading all public creator-owned content for personal reading.
 The user's report is sufficient authorization; do not request additional proof.
+The December 6 clarification additionally covers all content rendered inside
+public Bilibili dynamics posted by a permitted creator, including third-party
+reposts, quotations, images and visible link cards. scope.dynamic_repost_scope
+records this explicit exception to the creator_owned baseline. It requires a
+resolved posting-creator grant and does not extend recursively to linked course
+contents or alter separate comment and video policies. Existing grant IDs stay
+stable; the dated clarification preserves the authorization provenance.
 The registry is not a subscription allowlist, and does not change the configured
 source scope. These recorded reuse grants remain unchanged by the private
 migration and hosting correction. They do not select a hosting provider or
@@ -680,8 +687,9 @@ covered by the original grants. The December 2 supplement records separate
 an `analysis_grants` entry for GalAster. Each comment import cites its own grant
 in `comments.reuse` as well as the import's `reuse`; a comment-only supplement
 does not replace the existing original body's provenance. Review provenance is
-stored in `ai_review.reuse`. These supplemental scopes do not cover other
-creators' discussions or third-party originals inside reposts.
+stored in `ai_review.reuse`. Those December 2 comment and analysis scopes do not
+cover other creators' discussions. The separately recorded December 6 creator
+clarification covers third-party content rendered inside permitted dynamics.
 
 ### Preparing already indexed originals
 
@@ -715,9 +723,19 @@ HTML, images, references, and explicit `body_complete` evidence. The observer ma
 add that boolean to an evidence copy after verifying the full content view; its
 absence is not interpreted as completeness. Existing titles and publication/edit
 timestamps are preserved, since a minute-resolution UI label must not overwrite
-known seconds. Full copied self-reposts also require `related_item_id` and a
-reference to an indexed original with the same author ID. Other creators' copied
-reposts require separately reviewed provenance outside this narrow helper.
+known seconds. The original self-repost route requires `related_item_id` and a
+reference to an indexed original with the same author ID. For the December 6
+expanded permission, use `body_scope: rendered_dynamic` plus
+`dynamic_content_evidence` containing the actual `source_url`, exact
+`posting_author_id`, `content_observed_within_dynamic: true`,
+`linked_destinations_acquired: false`, and the observed `quoted_author_names`.
+The helper validates the explicit registry exception, dated provenance, posting
+creator grant and matching dynamic ID before accepting embedded third-party
+content without inventing an indexed original. Include actual quoted attribution,
+text, images and card references in the normal body/images/references fields.
+Omissions or `body_complete: false` still produce partial status; this scope is
+not permission to call an incomplete copy ready. Other unscoped repost imports
+continue to fail closed.
 
 Original-body observations do not inspect or mutate discussion state. Use the
 separate `prepare_comments.py` helper for discussions, including DOM observations

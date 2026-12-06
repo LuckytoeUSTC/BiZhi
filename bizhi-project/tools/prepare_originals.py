@@ -11,6 +11,7 @@ import json
 from pathlib import Path
 import re
 import sys
+from urllib.parse import urlsplit
 
 
 PROJECT_ROOT = Path(__file__).resolve().parents[1]
@@ -42,7 +43,53 @@ def video_description(value):
     return {"format": "html", "html": markup, "text": value}, references
 
 
-def normalize_observation(existing, observation, state):
+def rendered_dynamic_permission(existing, observation, registry):
+    """Check the explicit grant exception and its observed dynamic boundary."""
+    scope = registry.get("scope", {})
+    dynamic_scope = scope.get("dynamic_repost_scope", {})
+    if not isinstance(dynamic_scope, dict):
+        raise ValidationError("The rendered dynamic permission scope must be an object")
+    clarification_id = dynamic_scope.get("clarification_ref")
+    clarifications = [entry for entry in registry.get("clarifications", [])
+                      if entry.get("id") == clarification_id
+                      and entry.get("provenance") == "user_report"
+                      and entry.get("reported_on") and entry.get("report")]
+    if (scope.get("includes_third_party_reposts") is not True
+            or dynamic_scope.get("platform") != "bilibili"
+            or existing["platform"] != "bilibili"
+            or existing["kind"] not in dynamic_scope.get("kinds", [])
+            or dynamic_scope.get("requires_resolved_posting_creator_grant") is not True
+            or dynamic_scope.get("overrides_creator_owned_baseline_for_this_scope") is not True
+            or dynamic_scope.get("includes_quoted_text") is not True
+            or dynamic_scope.get("includes_attached_images") is not True
+            or dynamic_scope.get("includes_visible_link_card_content") is not True
+            or dynamic_scope.get("includes_linked_destination_contents") is not False
+            or not clarification_id or len(clarifications) != 1):
+        raise ValidationError("Rendered third-party dynamic content needs an explicit scoped creator grant clarification")
+    evidence = observation.get("dynamic_content_evidence")
+    if (not isinstance(evidence, dict)
+            or str(evidence.get("posting_author_id", "")) != existing["author"]["id"]
+            or evidence.get("content_observed_within_dynamic") is not True
+            or evidence.get("linked_destinations_acquired") is not False):
+        raise ValidationError("Rendered dynamic content needs observed posting-creator and in-dynamic scope evidence")
+
+    def dynamic_id(value):
+        safe_url(value, platform="bilibili")
+        parsed = urlsplit(value)
+        pattern = {"t.bilibili.com": r"/(\d+)/?", "www.bilibili.com": r"/opus/(\d+)/?"}.get(parsed.hostname)
+        match = re.fullmatch(pattern, parsed.path) if pattern else None
+        return match[1] if match else None
+
+    expected_id = dynamic_id(existing["url"])
+    if not expected_id or dynamic_id(evidence.get("source_url")) != expected_id:
+        raise ValidationError("Rendered dynamic evidence must identify the same observed dynamic")
+    names = evidence.get("quoted_author_names", [])
+    if (not isinstance(names, list) or any(not isinstance(name, str) or not name.strip() for name in names)
+            or (existing["kind"] == "repost" and not names)):
+        raise ValidationError("A rendered repost needs its observed quoted-creator attribution")
+
+
+def normalize_observation(existing, observation, state, registry):
     raw = deepcopy(observation)
     if existing["platform"] == "zhihu":
         return raw
@@ -86,7 +133,9 @@ def normalize_observation(existing, observation, state):
         raw["edited_at"] = existing["edited_at"]
         raw["collapsed"] = not raw["body_complete"]
         raw["omitted"] = raw.get("omitted", [])
-        if existing["kind"] == "repost":
+        if raw.get("body_scope") == "rendered_dynamic":
+            rendered_dynamic_permission(existing, raw, registry)
+        elif existing["kind"] == "repost":
             if raw.get("body_scope") == "own_caption":
                 caption = raw.get("own_repost_text")
                 if not isinstance(caption, str) or not caption.strip() or raw.get("images"):
@@ -246,7 +295,7 @@ def convert(observations, state, registry, sources, *, collection_id=None):
             raise ValidationError("Duplicate original observations are ambiguous: " + existing["id"])
         seen.add(existing["id"])
         source_id = configured_source(existing, sources)
-        prepared = normalize_observation(existing, observation, state)
+        prepared = normalize_observation(existing, observation, state, registry)
         patch, observed_at = prepare_patch(existing, prepared, registry)
         groups.setdefault(source_id, []).append(patch)
         observed_times.append(observed_at)

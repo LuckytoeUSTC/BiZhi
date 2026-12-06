@@ -24,17 +24,31 @@
 - Use user-provided or authorized full text and media for republication. Preserve
   original paragraphs, quotes, images, reference URLs, author identity, question
   title, and displayed publication/edit times. Leave unavailable fields missing.
-- Apply creator-body grants to their stated public creator-owned scope. The
-  separately recorded December 2 all-comment grants cover every commenter under
+- Apply creator-body grants by resolved platform and creator ID. The owner's
+  December 6 clarification covers all content rendered inside public Bilibili
+  dynamics posted by a permitted creator, including third-party reposts and
+  quotations, attached images, and visible link-card content. Cite that creator's
+  existing grant and retain the dynamic's own author, ID and publication time;
+  preserve the quoted creator attribution and actual observed reference links.
+  Do not omit these embedded parts solely because another creator authored them.
+  The clarification does not recursively acquire linked course pages or change
+  the official-player-only video policy. See scope.dynamic_repost_scope and
+  clarification dynamic-content-20261206 in config/creator-permissions.json.
+  The separately recorded December 2 all-comment grants cover every commenter under
   exactly five verified Bilibili creators. Follow `comment_policy` in sources:
   UIDs 27336544, 1625306005, and 44549995 use full discussions; UIDs 180947374 and
   2061331764 use selected meaningful uploader-participating floors. Every other
   creator's comments are not requested; do not inspect them. Match by UID.
   Each protected import cites its exact body, comment, or analysis grant in
-  `reuse.source` with `reuse.basis: permission`. Third-party reposts are not
-  automatically covered. Existing publication and video policies remain in force.
+  `reuse.source` with `reuse.basis: permission`. Other third-party imports outside
+  the explicit dynamic scope need their own applicable permission. Existing
+  publication and video policies remain in force.
 - Comment acquisition is best-effort under the owner's December 3 instruction.
   Fast discovery and publication take priority over discussion completeness.
+  Activate the comment region once and allow one bounded initial readiness wait
+  (at most ten seconds) for actual comment content or an explicit empty/error
+  state before taking the initial preview snapshot. A bare lazy-load host does
+  not establish readiness. This normal first-load wait is not a retry.
   Use visible expansion and pagination controls directly when they work normally.
   Do not require exhaustive reading, traversal to the end, count reconciliation,
   or a complete uploader-participation scan. At the first loading, identity,

@@ -1,6 +1,8 @@
 (function collectBilibiliComments(options) {
   const expected = new URL(options.url);
   const current = new URL(location.href);
+  const observedAt = new Date().toISOString();
+  const adapterVersion = 'bilibili-comments-dom-v4';
   const identity = (url) => {
     if (url.protocol !== 'https:' || url.username || url.password || url.port) return null;
     if (url.hostname === 'www.bilibili.com') {
@@ -15,16 +17,77 @@
     }
     return null;
   };
-  if (!identity(expected)
-      || identity(expected) !== identity(current)) {
-    throw new Error('The rendered page does not match the requested item.');
-  }
   const legacyIndices = Object.prototype.hasOwnProperty.call(options, 'expanded_root_indices');
   const previewPhase = !legacyIndices && ['initial', 'expanded'].includes(options.preview_phase)
     ? options.preview_phase : 'unknown';
+  const base = {adapter_version: adapterVersion, item_id: options.item_id || (identity(expected) && 'bilibili:' + identity(expected)),
+    url: options.url, observed_at: observedAt};
+  const failure = (code, message, readiness, status = 'failed') => ({...base,
+    capture_kind: 'failure', attempt_status: status, error_code: code, error: message,
+    diagnostics: {preview_phase: previewPhase, observed_url: current.origin + current.pathname, readiness}});
+  if (!identity(expected) || identity(expected) !== identity(current)) {
+    return failure('item_identity_mismatch', 'The rendered page does not match the requested item.', {state: 'identity_mismatch'});
+  }
+  const visible = (node) => !!node && node.getClientRects().length > 0
+    && getComputedStyle(node).display !== 'none'
+    && getComputedStyle(node).visibility !== 'hidden';
   const host = document.querySelector('bili-comments');
   const root = host?.shadowRoot;
-  if (!root) return {url: options.url, error: 'The comment component has not loaded.'};
+  const elements = [...(root?.querySelectorAll('bili-comment-thread-renderer') || [])];
+  const header = root?.querySelector('bili-comments-header-renderer')?.shadowRoot;
+  const countText = header?.querySelector('#count')?.innerText?.trim() || '';
+  const total = /^\d+$/.test(countText) ? Number(countText) : null;
+  const end = root?.querySelector('#end');
+  const endText = visible(end) ? end.innerText.trim() : '';
+  const terminalPattern = '\u6ca1\u6709\u66f4\u591a\u8bc4\u8bba';
+  const blockedPattern = /captcha|verification required|login required|access denied|\u9a8c\u8bc1\u7801|\u5b89\u5168\u9a8c\u8bc1|\u8bf7\u5148\u767b\u5f55|\u6682\u65f6\u65e0\u6cd5\u8bbf\u95ee/i;
+  const errorPattern = /load(?:ing)? failed|network error|try again|\u52a0\u8f7d\u5931\u8d25|\u7f51\u7edc\u9519\u8bef|\u8bf7\u7a0d\u540e\u91cd\u8bd5/i;
+  const terminal = endText.includes(terminalPattern);
+  const problemNodes = [end, root?.querySelector('#error'), ...(root?.querySelectorAll('[role="alert"]') || [])];
+  const pageBlock = [...document.querySelectorAll('[role="alert"]')].filter(visible)
+    .map((node) => node.innerText?.trim() || '').find((value) => blockedPattern.test(value)) || '';
+  const problemText = problemNodes.filter(visible).map((node) => node.innerText?.trim() || '')
+    .find((value) => blockedPattern.test(value) || errorPattern.test(value)) || pageBlock;
+  const mountedComments = elements.flatMap((element) => {
+    const shadow = element.shadowRoot;
+    return [shadow?.querySelector('bili-comment-renderer'),
+      ...(shadow?.querySelector('bili-comment-replies-renderer')?.shadowRoot?.querySelectorAll('bili-comment-reply-renderer') || [])];
+  });
+  const incompleteNodes = mountedComments.filter((element) => {
+    const shadow = element?.shadowRoot;
+    const name = shadow?.querySelector('bili-comment-user-info')?.shadowRoot?.querySelector('#user-name a');
+    const content = shadow?.querySelector('bili-rich-text')?.shadowRoot?.querySelector('#contents');
+    const pictures = shadow?.querySelector('bili-comment-pictures-renderer')?.shadowRoot?.querySelectorAll('#content img') || [];
+    const readableContent = content?.textContent?.trim() || content?.querySelectorAll('img').length;
+    return !name?.innerText?.trim() || (!readableContent && !pictures.length);
+  }).length;
+  const empty = total === 0 && terminal && !elements.length;
+  const state = problemText ? (blockedPattern.test(problemText) ? 'blocked' : 'error')
+    : !host ? 'missing_component' : !root ? 'missing_shadow_root'
+      : empty ? 'empty' : elements.length && !incompleteNodes ? 'ready' : 'loading';
+  const readiness = {state, host_present: !!host, shadow_root_present: !!root,
+    loaded_root_count: elements.length, incomplete_node_count: incompleteNodes,
+    total_display: countText, end_text: endText, problem_text: problemText};
+  const waitSelector = 'bili-comments bili-comment-renderer:has(bili-comment-user-info #user-name a:not(:empty))'
+    + ':has(bili-rich-text #contents:not(:empty), bili-comment-pictures-renderer #content img):visible, '
+    + 'bili-comments #end:text-matches("' + terminalPattern + '"):visible, '
+    + 'bili-comments #error:not(:empty):visible, bili-comments [role="alert"]:not(:empty):visible';
+  if (state === 'blocked' || state === 'error') {
+    return failure(state === 'blocked' ? 'comment_access_blocked' : 'comment_source_error', problemText,
+      readiness, state === 'blocked' ? 'blocked' : 'failed');
+  }
+  if (options.initial_readiness_error) {
+    const message = String(options.initial_readiness_error);
+    return failure(/timeout|timed out/i.test(message) ? 'initial_readiness_timeout' : 'initial_readiness_wait_failed', message, readiness);
+  }
+  if (options.readiness_only === true) {
+    return {...base, capture_kind: 'readiness', ready: state === 'ready' || state === 'empty', readiness,
+      wait_selector: waitSelector};
+  }
+  if (state !== 'ready' && state !== 'empty') {
+    return failure(state === 'loading' ? 'comment_content_loading' : 'comment_component_missing',
+      'The initial comment content is not ready; no comment snapshot was acquired.', readiness);
+  }
   const readText = (node) => {
     if (!node) return '';
     if (node.nodeType === Node.TEXT_NODE) return node.textContent;
@@ -33,9 +96,6 @@
     if (node.tagName === 'BR') return '\n';
     return [...node.childNodes].map(readText).join('');
   };
-  const visible = (node) => !!node && node.getClientRects().length > 0
-    && getComputedStyle(node).display !== 'none'
-    && getComputedStyle(node).visibility !== 'hidden';
   const omittedMedia = [];
   const decorativeLinkIcon = (img) => {
     const link = img.closest('a[data-type="link"]');
@@ -100,7 +160,6 @@
   }
   const threads = [];
   const pending = [];
-  const elements = [...root.querySelectorAll('bili-comment-thread-renderer')];
   for (const [index, element] of elements.entries()) {
     const shadow = element.shadowRoot;
     const top = comment(shadow?.querySelector('bili-comment-renderer'), false);
@@ -112,18 +171,10 @@
     threads.push(top);
     if (moreText) pending.push({root_index:index, text:moreText});
   }
-  const header = root.querySelector('bili-comments-header-renderer')?.shadowRoot;
-  const countText = header?.querySelector('#count')?.innerText?.trim() || '';
-  const total = /^\d+$/.test(countText) ? Number(countText) : null;
-  const end = root.querySelector('#end');
-  const endText = visible(end) ? end.innerText.trim() : '';
-  const terminal = /\u6ca1\u6709\u66f4\u591a\u8bc4\u8bba/.test(endText);
   const authorLink = document.querySelector('a.up-name');
   return {
-    adapter_version: 'bilibili-comments-dom-v3',
-    item_id: options.item_id,
-    url: options.url,
-    observed_at: new Date().toISOString(),
+    ...base,
+    capture_kind: 'snapshot',
     observed_author_id: authorLink?.href.match(/space\.bilibili\.com\/(\d+)/)?.[1] || null,
     threads,
     acquisition: {
@@ -139,6 +190,7 @@
         + 'Expanded reply pages require separate traversal evidence.'
     },
     diagnostics: {
+      readiness,
       preview_phase: previewPhase,
       warnings: legacyIndices ? ['Legacy root indices are ignored; capture an explicit initial preview before expansion.'] : [],
       loaded_root_count: threads.length,

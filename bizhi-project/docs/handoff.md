@@ -4,6 +4,47 @@ Canonical private repository: LuckytoeUSTC/BiZhi, ID 1482265102. Verify the
 current remote identity, visibility, head and complete recursive tree before
 continuing. Source/canonical data remain private; the reader is public.
 
+## Current repair: public verified, private persistence blocked
+
+The explicit December 6 repair is seek-20261206-feed-repair. It supplements the
+existing December 5 collection; no new Feed was run. Stream remains 192 items,
+and Tide retains the same 19 IDs. The owner clarified that permitted creators'
+public dynamics include permission to copy their rendered reposts, quotations,
+images and link cards. This scope and its provenance are now recorded in the
+prepared registry and original-content normalizer.
+
+Dai's dynamic 1277960629848637440 now contains the full creator caption, quoted
+course announcement and card, attribution, actual reference link and loaded
+cover image. Six of the seven initially missed comment sections were acquired
+using one bounded readiness pass. BV1cZk4zqEjk timed out after ten seconds and
+was immediately skipped; no retry or exhaustive reply traversal was performed.
+The prize-video uploader root and its default-preview reply are included.
+The strengthened acquisition code preserves the stop-on-first-problem rule and
+records failed attempts without inventing empty successful discussions.
+
+The repaired public reader is VERIFIED LIVE:
+
+- URL: https://luckytoeustc.github.io/bizhi/
+- Public commit: 458372bc5963c3cd75fcd9fd36e39d4f08f619b5
+- Public tree: 2acafc7bea7a3f58e5e67a579f43c39bcaa04487
+- Successful Pages workflow: 47621689715
+- Feed SHA-256: 2ec0c6950b1ff3330fbc3ed10e734b2e7afcf3dd25aa8d125634ad846035d293
+- Live evidence: data/workflow/evidence/seek-20261206-feed-repair-public-live.json
+- Pending receipt evidence: data/workflow/evidence/seek-20261206-feed-repair-public-delivery-pending.json
+
+Cloud browser verification matched the exact feed and all seven changed public
+item shards. It also confirmed Dai's full caption, quoted card and loaded cover,
+and the prize video's uploader root/default reply in the actual reader.
+
+PRIVATE PERSISTENCE IS BLOCKED by automatic approval review. The active workflow
+remains blocked at persist. Do not retry the rejected private operation or use
+another transport until the owner explicitly approves the blocked action.
+The prepared local code, registry, canonical supplements, build and live evidence
+must be preserved. No mark-published call or formal delivery receipt has yet
+been recorded for these repaired bytes; the verified public deployment is a
+separate fact from private durability and workflow completion. The prior
+deployment configuration and publication receipts remain historical evidence.
+
 ## Current hosting correction
 
 The owner explicitly requests restoring https://luckytoeustc.github.io/bizhi/
@@ -13,10 +54,11 @@ Private source storage remains LuckytoeUSTC/BiZhi, ID 1482265102. Use a fresh
 verified public snapshot independently of the private snapshot, preserve every
 personal-site path outside bizhi/, and publish only the validated reader closure.
 
-Pages restoration is COMPLETE. All 196 live assets match the prepared feed and
-body hashes; the eight personal-site files outside bizhi/ are unchanged.
-Source acquisition was not rerun. The original source check time remains
-2026-12-05T07:54:32Z; current Stream/Tide remain 192/19.
+The earlier Pages restoration is COMPLETE. At restoration, all 196 live assets
+matched the prepared feed and body hashes, and the eight personal-site files
+outside bizhi/ were unchanged. That hosting operation did not rerun source
+acquisition: its source check time was 2026-12-05T07:54:32Z and its Stream/Tide
+counts were 192/19. The targeted repair above is a later, separate supplement.
 
 The extra Site appgprj_6b133223e54c8191b54ce6161528544f STILL EXISTS and deletion
 is pending authentication. Native Sites tools expose no delete/unpublish action;
@@ -28,7 +70,7 @@ restart the completed Pages workflow or source acquisition to handle retirement.
 Earlier instructions authorized private migration and public access; the assistant
 chose Sites. The present instruction explicitly selects the original Pages host.
 
-## Latest verified public delivery
+## Verified Pages restoration before this repair
 
 Reader: https://luckytoeustc.github.io/bizhi/
 Public repository: LuckytoeUSTC/luckytoeustc.github.io, ID 1450026826
@@ -80,13 +122,17 @@ crossed the requested ten-day boundary. Latest actual source observation:
 Added 19 items: 12 Bilibili videos, 3 Bilibili dynamics and 4 Zhihu answers.
 Stream contains 192 items (164 Bilibili, 28 Zhihu); Tide contains these 19 new
 items. All available new original descriptions/bodies and the one Zhihu image
-were acquired. Four videos explicitly have no description. The third-party
-repost retains only its authorized creator caption, with honest partial status.
+were acquired. Four videos explicitly have no description. At that time the
+third-party repost retained only the creator caption and was marked partial.
+That permission interpretation was superseded by the owner's December 6
+clarification, and the complete rendered dynamic is in the live repair above.
 Three new GalAster AI Reviews are current and include checked primary references.
 
-Comments were best effort: 93 acquired nodes are preserved privately; the
-public selection retains 8 nodes. Seven comment components did not load and
-were skipped. Do not reopen comment-only gaps automatically. Failure evidence:
+At the original feed's completion, comments were best effort: 93 acquired nodes
+were saved and the public selection retained 8 nodes. Seven comment components
+did not load and were skipped. Six are supplemented by the current explicit
+repair; the remaining timeout was stopped. Do not reopen comment-only gaps
+automatically. Original failure evidence:
 data/workflow/evidence/feed-20261205T074011Z-a0b8ffe4-comment-errors.json.
 
 ## Latest verified public delivery before the hosting correction
@@ -114,12 +160,32 @@ the old receipt unchanged.
 
 ## Resumption
 
-The acquisition, coverage correction and Pages restoration are complete. The
-active checkpoint is the completed launch-20261206-pages-restore workflow. Earlier
-completed workflow checkpoints are retained under data/workflow/runs. The remaining
-user-requested action is deletion of the extra Sites project after authentication;
-read retiring_site even when the main workflow reports complete. No new source
-acquisition was performed by the hosting correction.
+The December 5 acquisition, coverage correction and Pages restoration are
+complete historical workflows. The active checkpoint is now
+seek-20261206-feed-repair, blocked at private persistence after the public repair
+was independently deployed and verified. Earlier completed checkpoints remain
+under data/workflow/runs. Preserve the current local work; do not replace it with
+the older private snapshot or start another Feed to recover this operation.
+
+After explicit owner approval resolves the automatic review block, obtain fresh
+verified private repository identity, head and complete recursive tree evidence.
+Compare concurrent remote changes without overwriting the prepared repair files.
+Regenerate the private transport against that snapshot, include the saved public
+verification evidence, and persist the actual prepared source/state/artifacts
+with an expected-head lease. Record the external resolution and private result
+through the existing checkpoint API; only use --unblock for the genuinely
+resolved approval blocker, never to create permission or evade review.
+
+Then register the already-verified public delivery through mark-published and
+the workflow delivery receipt, using the saved live evidence and exact feed
+digest. If the prepared and live bytes are still the verified repair bytes, no
+recollection or redeployment is needed. Save the final receipts privately and
+consume the completion-maintenance result once through the normal workflow.
+
+Deleting the extra Sites project remains separate outstanding work from the
+other conversation. Preserve retiring_site in config/deployment.json and its
+authentication-required status; do not attempt retirement as part of this repair.
+The public Pages reader and private repository must remain intact.
 
 A checkpoint can store the parent of the commit that saves it. After verifying
 the new head and unchanged logical state/configuration/plan/artifact bindings,

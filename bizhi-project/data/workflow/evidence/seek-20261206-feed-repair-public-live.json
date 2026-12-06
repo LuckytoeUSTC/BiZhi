@@ -1,0 +1,66 @@
+{
+  "changed_item_assets": [
+    {
+      "item_id": "bilibili:dynamic:1277960629848637440",
+      "matches": true,
+      "observed_header": "Browser tab: 13, Title: \"luckytoeustc.github.io/bizhi/data/items/09bcaecf02196165c33b8c4ca0b03f3f2b6a56f9518e3ace08731f5f1897b188.json\", URL: \"https://luckytoeustc.github.io/bizhi/data/items/09bcaecf02196165c33b8c4ca0b03f3f2b6a56f9518e3ace08731f5f1897b188.json\".",
+      "path": "data/items/09bcaecf02196165c33b8c4ca0b03f3f2b6a56f9518e3ace08731f5f1897b188.json",
+      "sha256": "09bcaecf02196165c33b8c4ca0b03f3f2b6a56f9518e3ace08731f5f1897b188"
+    },
+    {
+      "item_id": "bilibili:video:BV16Skaz7ETa",
+      "matches": true,
+      "observed_header": "Browser tab: 13, Title: \"luckytoeustc.github.io/bizhi/data/items/0ccff13757f1adb6dd0125f866e07d87a81ce5135ce35f62f9ca84670c7b724e.json\", URL: \"https://luckytoeustc.github.io/bizhi/data/items/0ccff13757f1adb6dd0125f866e07d87a81ce5135ce35f62f9ca84670c7b724e.json\".",
+      "path": "data/items/0ccff13757f1adb6dd0125f866e07d87a81ce5135ce35f62f9ca84670c7b724e.json",
+      "sha256": "0ccff13757f1adb6dd0125f866e07d87a81ce5135ce35f62f9ca84670c7b724e"
+    },
+    {
+      "item_id": "bilibili:video:BV12Rkkz9EhC",
+      "matches": true,
+      "observed_header": "Browser tab: 13, Title: \"luckytoeustc.github.io/bizhi/data/items/27f12f9c0222d7b56a024ec7628bfa8eda27d70f6e6ff35135f58a68fa2c221e.json\", URL: \"https://luckytoeustc.github.io/bizhi/data/items/27f12f9c0222d7b56a024ec7628bfa8eda27d70f6e6ff35135f58a68fa2c221e.json\".",
+      "path": "data/items/27f12f9c0222d7b56a024ec7628bfa8eda27d70f6e6ff35135f58a68fa2c221e.json",
+      "sha256": "27f12f9c0222d7b56a024ec7628bfa8eda27d70f6e6ff35135f58a68fa2c221e"
+    },
+    {
+      "item_id": "bilibili:video:BV1stkxzMEyX",
+      "matches": true,
+      "observed_header": "Browser tab: 13, Title: \"luckytoeustc.github.io/bizhi/data/items/2e4623300adf1b80e84bafef8b64b17c3b4a039e658ca2c7be46696bc0e52f1d.json\", URL: \"https://luckytoeustc.github.io/bizhi/data/items/2e4623300adf1b80e84bafef8b64b17c3b4a039e658ca2c7be46696bc0e52f1d.json\".",
+      "path": "data/items/2e4623300adf1b80e84bafef8b64b17c3b4a039e658ca2c7be46696bc0e52f1d.json",
+      "sha256": "2e4623300adf1b80e84bafef8b64b17c3b4a039e658ca2c7be46696bc0e52f1d"
+    },
+    {
+      "item_id": "bilibili:video:BV1sbkxzqEM7",
+      "matches": true,
+      "observed_header": "Browser tab: 13, Title: \"luckytoeustc.github.io/bizhi/data/items/32e1af039171b4099336a75e2ed80e213445e9b7497bf870adc45b20461edd45.json\", URL: \"https://luckytoeustc.github.io/bizhi/data/items/32e1af039171b4099336a75e2ed80e213445e9b7497bf870adc45b20461edd45.json\".",
+      "path": "data/items/32e1af039171b4099336a75e2ed80e213445e9b7497bf870adc45b20461edd45.json",
+      "sha256": "32e1af039171b4099336a75e2ed80e213445e9b7497bf870adc45b20461edd45"
+    },
+    {
+      "item_id": "bilibili:video:BV1TjkHzcEWa",
+      "matches": true,
+      "observed_header": "Browser tab: 13, Title: \"luckytoeustc.github.io/bizhi/data/items/3958168a69df9470d6e6f5dda39a5eb23916d35662f75e7c2e6c1cae386f7235.json\", URL: \"https://luckytoeustc.github.io/bizhi/data/items/3958168a69df9470d6e6f5dda39a5eb23916d35662f75e7c2e6c1cae386f7235.json\".",
+      "path": "data/items/3958168a69df9470d6e6f5dda39a5eb23916d35662f75e7c2e6c1cae386f7235.json",
+      "sha256": "3958168a69df9470d6e6f5dda39a5eb23916d35662f75e7c2e6c1cae386f7235"
+    },
+    {
+      "item_id": "bilibili:video:BV1CCkazHEuM",
+      "matches": true,
+      "observed_header": "Browser tab: 13, Title: \"luckytoeustc.github.io/bizhi/data/items/9d8215a815849e24979b2cc1a124bc907328e7dcc8cba5a2a51303f6d8ada800.json\", URL: \"https://luckytoeustc.github.io/bizhi/data/items/9d8215a815849e24979b2cc1a124bc907328e7dcc8cba5a2a51303f6d8ada800.json\".",
+      "path": "data/items/9d8215a815849e24979b2cc1a124bc907328e7dcc8cba5a2a51303f6d8ada800.json",
+      "sha256": "9d8215a815849e24979b2cc1a124bc907328e7dcc8cba5a2a51303f6d8ada800"
+    }
+  ],
+  "feed_matches": true,
+  "feed_sha256": "2ec0c6950b1ff3330fbc3ed10e734b2e7afcf3dd25aa8d125634ad846035d293",
+  "method": "Cloud browser rendered DOM; SHA256 of displayed JSON bytes",
+  "public_commit": "458372bc5963c3cd75fcd9fd36e39d4f08f619b5",
+  "public_repository": "LuckytoeUSTC/luckytoeustc.github.io",
+  "public_tree": "2acafc7bea7a3f58e5e67a579f43c39bcaa04487",
+  "reader_checks": {
+    "dai_cover_loaded": true,
+    "dai_full_caption_and_quoted_card": true,
+    "prize_selected_root_and_default_reply": true
+  },
+  "url": "https://luckytoeustc.github.io/bizhi/",
+  "verified_at": "2026-12-06T07:16:45.476Z"
+}

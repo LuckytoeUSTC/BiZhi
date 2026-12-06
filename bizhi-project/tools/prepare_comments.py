@@ -110,10 +110,46 @@ def prepare_patch(item, observation, rule, registry):
         raise ValidationError("Observed creator UID disagrees with the indexed author")
     observed_at = timestamp(observation.get("observed_at"), nullable=False)
     reuse = matching_grant(item, rule, registry)
-    threads = normalize_nodes(item, observation.get("threads", []))
+    if observation.get("capture_kind") == "readiness":
+        raise ValidationError("A readiness probe is not a comment snapshot or a failed attempt")
     acquisition = deepcopy(observation.get("acquisition", {}))
     if not isinstance(acquisition, dict):
         raise ValidationError("Comment acquisition evidence is required")
+    raw_threads = observation.get("threads", [])
+    if not isinstance(raw_threads, list):
+        raise ValidationError("Observed threads must be an array")
+    error = observation.get("error")
+    if error is not None and (not isinstance(error, str) or not error.strip()):
+        raise ValidationError("A failed comment observation needs its actual error message")
+    if (observation.get("capture_kind") == "failure" or observation.get("attempt_status") in {"failed", "blocked"}) and not error:
+        raise ValidationError("A declared failed comment observation needs its actual error message")
+    if error and raw_threads:
+        raise ValidationError("A failed initial load must not discard acquired comments; save the valid snapshot separately")
+    verified_empty = (acquisition.get("root_scan_complete") is True
+                      and type(acquisition.get("total_count")) is int
+                      and acquisition.get("total_count") == 0)
+    if error or (not raw_threads and not verified_empty):
+        attempt_status = observation.get("attempt_status", "failed")
+        if attempt_status not in {"failed", "blocked"}:
+            raise ValidationError("Failed comment attempts must be failed or blocked")
+        evidence = {key: deepcopy(observation[key]) for key in
+                    ("adapter_version", "error_code", "diagnostics") if key in observation}
+        evidence.update({"item_id": item["id"], "url": item["url"], "observed_at": observed_at,
+                         "capture_kind": "failure", "attempt_status": attempt_status,
+                         "error": error or "No comments were acquired and an empty discussion was not verified."})
+        evidence.setdefault("error_code", "comment_acquisition_error" if error else "unverified_empty_snapshot")
+        if acquisition:
+            evidence["acquisition"] = acquisition
+        patch = {key: deepcopy(item[key]) for key in ("id", "platform", "kind", "source_id", "url", "author")}
+        patch.update({"observed_at": observed_at, "attempts": {"comments": {
+            "at": observed_at, "status": attempt_status,
+            "error": json.dumps(evidence, ensure_ascii=True, sort_keys=True),
+        }}})
+        return patch, {"id": item["id"], "scope": rule["scope"], "coverage": item["comments"]["coverage"],
+                       "observed_comments": 0, "missing_times": [], "decisions_pending": [],
+                       "attempt_only": True, "attempt_status": attempt_status, "error_code": evidence["error_code"],
+                       "preserved_previous_complete": item["comments"]["coverage"] == "complete"}, observed_at
+    threads = normalize_nodes(item, observation.get("threads", []))
     nodes = list(walk_comments(threads))
     acquisition.update({"observed_at": observed_at, "observed_count": len(nodes)})
     missing_times = [node["id"] for node in nodes if not node.get("created_at") and not node.get("created_display")]
@@ -159,13 +195,9 @@ def prepare_patch(item, observation, rule, registry):
         "at": observed_at, "status": "ready" if complete else "partial",
         "error": "" if complete else "Comment scope remains partial: " + json.dumps({"missing_times": missing_times, "decisions_pending": decisions_pending, "traversal": acquisition}, ensure_ascii=True),
     }}})
-    preserve_previous = (item["comments"]["coverage"] == "complete" and not nodes
-                         and acquisition.get("root_scan_complete") is not True
-                         and acquisition.get("total_count") is None)
-    if preserve_previous:
-        patch.pop("comments")
     return patch, {"id": item["id"], "scope": rule["scope"], "coverage": comments["coverage"], "observed_comments": len(nodes), "missing_times": missing_times, "decisions_pending": decisions_pending,
-                   "preserved_previous_complete": preserve_previous}, observed_at
+                   "attempt_only": False, "attempt_status": "ready" if complete else "partial",
+                   "preserved_previous_complete": False}, observed_at
 
 
 def convert(observations, state, registry, sources, *, collection_id=None):
@@ -176,8 +208,10 @@ def convert(observations, state, registry, sources, *, collection_id=None):
     if not isinstance(observations, list) or not observations:
         raise ValidationError("Input must be a nonempty array of comment observations")
     policy_state = apply_source_policies(state, sources)
-    groups, reports, seen, times = {}, [], set(), []
+    groups, reports, seen = {}, [], set()
     for observation in observations:
+        if not isinstance(observation, dict):
+            raise ValidationError("Every comment observation must be an object")
         identity = observation.get("item_id")
         if identity is None:
             matches = [item["id"] for item in state["items"].values() if item["url"] == observation.get("url")]
@@ -191,21 +225,23 @@ def convert(observations, state, registry, sources, *, collection_id=None):
             raise ValidationError("Comment collection is not requested for this creator")
         patch, report, observed_at = prepare_patch(item, observation, rule, registry)
         source_id = source_for_item(item, sources)["id"]
-        groups.setdefault(source_id, []).append(patch)
+        run_status = report["attempt_status"] if report["attempt_only"] else "partial"
+        groups.setdefault((source_id, run_status), []).append(patch)
         reports.append(report)
-        times.append(observed_at)
     collection_id = collection_id or "comments-" + stable_hash(observations)[:20]
-    started, finished = min(times, key=time_value), max(times, key=time_value)
     batches, dry_state, counts = [], deepcopy(policy_state), Counter()
-    for source_id, items in sorted(groups.items()):
+    for (source_id, run_status), items in sorted(groups.items()):
+        times = [item["observed_at"] for item in items]
+        started, finished = min(times, key=time_value), max(times, key=time_value)
         document = {"schema_version": 1, "run": {
-            "id": "comments-" + stable_hash([collection_id, source_id, sorted(items, key=lambda item: item["id"])])[:20], "source_id": source_id,
+            "id": "comments-" + stable_hash([collection_id, source_id, run_status, sorted(items, key=lambda item: item["id"])])[:20], "source_id": source_id,
             "collection_id": collection_id, "purpose": "supplement", "started_at": started,
-            "finished_at": finished, "status": "partial", "coverage": {"window_start": None,
+            "finished_at": finished, "status": run_status, "coverage": {"window_start": None,
                 "window_end": None, "reached_boundary": False, "notes": "Selected discussion supplements only; no feed-window coverage is inferred."}}, "items": items}
         dry_state, changes = ingest_document(dry_state, document, now=finished, sources=sources)
         counts.update(changes)
-        batches.append((source_id.replace(":", "-"), document))
+        suffix = "" if run_status == "partial" else "-" + run_status
+        batches.append((source_id.replace(":", "-") + suffix, document))
     validate_state(dry_state)
     if set(dry_state["items"]) != set(state["items"]) or tide_view(dry_state, sources) != tide_view(state, sources):
         raise ValidationError("Discussion supplements must not create entries or change Tide")

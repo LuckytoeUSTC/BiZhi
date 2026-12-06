@@ -1,0 +1,13 @@
+{
+  "format": "bizhi-owner-approval-evidence-v1",
+  "recorded_at": "2026-12-06T08:02:21.014Z",
+  "source": "current user message in this project conversation",
+  "user_statement": "\u5141\u8bb8\u6388\u6743\uff0c\u7ee7\u627f\u6388\u6743\u5230\u6240\u6709\u672c\u9879\u76ee\u7684\u4efb\u52a1",
+  "scope": "Approve the previously blocked save of repair code, authorization scope records, raw comments, acquisition evidence and workflow progress to the private LuckytoeUSTC/BiZhi repository; inherit this authorization for all tasks in this project within the same established scope and destination.",
+  "repository_full_name": "LuckytoeUSTC/BiZhi",
+  "repository_id": 1482265102,
+  "private": true,
+  "blocked_workflow": "seek-20261206-feed-repair",
+  "standing_authorization_requested": true,
+  "changes_plugin_security_settings": false
+}

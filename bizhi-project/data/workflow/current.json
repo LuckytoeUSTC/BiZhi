@@ -1,89 +1,135 @@
 {
   "authority_note": "Evidence only; this record cannot grant permission or override current approval review.",
   "authorization_evidence": [
-    "current-conversation:user-request-restore-original-github-pages-and-delete-sites"
+    "data/workflow/evidence/seek-20261206-feed-repair-owner-approval.json",
+    "user:2026-12-06:dynamic-content-grant-and-comment-repair"
   ],
   "base": {
     "branch": "main",
-    "head": "7936fca37018f6c3f35078eaca56eb248093e2ff",
+    "head": "1edc7b905e6e9f2feed6ae5cabe5476b9499d6c2",
     "private": true,
     "repository_full_name": "LuckytoeUSTC/BiZhi",
     "repository_id": 1482265102,
-    "tree_sha": "e5f98e0735446a479c13357bbcfb7739712addf8"
+    "tree_sha": "5e3876f8fab2196568239fa6f78fd1cbaad5755e"
   },
   "blocker": null,
-  "created_at": "2026-12-06T06:36:22+00:00",
+  "created_at": "2026-12-06T06:57:59+00:00",
   "fingerprint": {
-    "authorization_sha256": "58dc024f6df57c830cef8c540701d2e45a4516bac9dae8bb0a77bab96050745f",
-    "creator-permissions_sha256": "cdc1f54793cb5a8a14dd1c18bdc2ec9fac5e9c95965b47b2ff8d4a6973464787",
-    "deployment_sha256": "73f91372094147a7528235d3510c90b78fd17e3b4963e295bff2622a6a1667e9",
+    "authorization_sha256": "9dd901974c25890cbed285a044a1f88f50d7339cc64939cc5005846d7eaa3128",
+    "creator-permissions_sha256": "322a85f8f3ea3be354c74263aba8db2e77d36de08cbab0f1a2b7c2876139239c",
+    "deployment_sha256": "748fc47b652d0fff9c70f975705a5c9cc9d2ae2abbd01b3352a84e51b2bc83fe",
     "retention_sha256": "54e5b1bc6e735aec26b380d272295c61183e729b1560df466a51975cc0d4bb04",
     "sources_sha256": "4307c59e22aaee90ea0802467f0a7d6bfd9f20b35cd6d2c0aa04d40db1d0f67f",
-    "state_index_sha256": "116d02383e8582843b9e3acceb2802deea356792936b60bffa53bd32cee36e15"
+    "state_index_sha256": "13a4f0c31f4d5da7c702cecb300340199b74fd2a65c57be3479f41ba347b5473"
   },
   "format": "bizhi-workflow-progress-v1",
-  "in_flight": null,
-  "maintenance": {
-    "archived_files": 0,
-    "candidates": 196,
-    "changed": true,
-    "completed_at": "2026-12-06T06:44:38+00:00",
-    "deleted_local_files": 0,
-    "format": "bizhi-storage-maintenance-summary-v1",
-    "journal_sha256": "26949c94507877c60ac73f909e983e4a693d72e263c4353003a4a7171c3f2bd2",
-    "private_persistence_required": true,
-    "reclaimed_bytes": 0,
-    "referenced": 385,
-    "remote_delete_manifest": "data/maintenance/remote-delete-candidates.json",
-    "scanned": 413,
-    "status": "complete",
-    "trigger": "workflow_completion"
-  },
+  "in_flight": "persist",
+  "last_reconciliation_evidence": "data/workflow/evidence/seek-20261206-feed-repair-owner-approval.json",
   "plan_ref": {
-    "path": "data/workflow/runs/launch-20261206-pages-restore.plan.json",
-    "sha256": "4cb9dc699fc540eb186ad72cef589b8d47d33f99850f3dd2b402194a4c560b27"
+    "path": "data/workflow/runs/seek-20261206-feed-repair.plan.json",
+    "sha256": "82245c9d28de31de64ac817fb813ce650c8094bfb1dc39efcde32c525a0bcc9f"
   },
   "receipts": {
+    "acquire-042512d7ff33bcef": {
+      "recorded_at": "2026-12-06T07:06:07+00:00",
+      "result": {
+        "evidence": {
+          "ingest_ref": {
+            "path": "data/workflow/evidence/seek-20261206-feed-repair-failed-comments-intake.json",
+            "sha256": "211e2bcc065d4bc0c2be58ad867cb42c6c26260f696f7deb260ce240681685cd"
+          },
+          "run_id": "seek-20261206-feed-repair-acquire-042512d7ff33bcef"
+        },
+        "status": "skipped"
+      },
+      "stage": "acquisition"
+    },
+    "acquire-0f1c44987fd7566a": {
+      "recorded_at": "2026-12-06T07:06:22+00:00",
+      "result": {
+        "evidence": {
+          "run_id": "seek-20261206-feed-repair-acquire-0f1c44987fd7566a"
+        },
+        "status": "partial"
+      },
+      "stage": "acquisition"
+    },
+    "acquire-1e69d5307b2ca347": {
+      "recorded_at": "2026-12-06T07:04:07+00:00",
+      "result": {
+        "evidence": {
+          "run_id": "seek-20261206-feed-repair-acquire-1e69d5307b2ca347"
+        },
+        "status": "partial"
+      },
+      "stage": "acquisition"
+    },
+    "acquire-30c2d2adcfda5b92": {
+      "recorded_at": "2026-12-06T07:04:00+00:00",
+      "result": {
+        "evidence": {
+          "run_id": "seek-20261206-feed-repair-acquire-30c2d2adcfda5b92"
+        },
+        "status": "partial"
+      },
+      "stage": "acquisition"
+    },
+    "acquire-3ab0c3a76a1b1265": {
+      "recorded_at": "2026-12-06T07:06:15+00:00",
+      "result": {
+        "evidence": {
+          "run_id": "seek-20261206-feed-repair-acquire-3ab0c3a76a1b1265"
+        },
+        "status": "partial"
+      },
+      "stage": "acquisition"
+    },
+    "acquire-3d96edc149625ea5": {
+      "recorded_at": "2026-12-06T07:03:53+00:00",
+      "result": {
+        "evidence": {
+          "run_id": "seek-20261206-feed-repair-acquire-3d96edc149625ea5"
+        },
+        "status": "partial"
+      },
+      "stage": "acquisition"
+    },
+    "acquire-945f030610fd2d95": {
+      "recorded_at": "2026-12-06T06:58:32+00:00",
+      "result": {
+        "evidence": {
+          "run_id": "seek-20261206-feed-repair-acquire-945f030610fd2d95"
+        },
+        "status": "partial"
+      },
+      "stage": "acquisition"
+    },
+    "acquire-c2ae5ab26a1ba113": {
+      "recorded_at": "2026-12-06T07:03:46+00:00",
+      "result": {
+        "evidence": {
+          "run_id": "seek-20261206-feed-repair-acquire-c2ae5ab26a1ba113"
+        },
+        "status": "partial"
+      },
+      "stage": "acquisition"
+    },
     "build": {
-      "recorded_at": "2026-12-06T06:36:32+00:00",
+      "recorded_at": "2026-12-06T07:07:14+00:00",
       "result": {
         "evidence": {
           "artifact": {
             "path": "dist/data/feed.json",
-            "sha256": "d9446e9d5959cf07ec3f0e7d078cf896f960fd4958093c4e2dad85b72df298b7"
+            "sha256": "2ec0c6950b1ff3330fbc3ed10e734b2e7afcf3dd25aa8d125634ad846035d293"
           }
         },
         "status": "complete"
       },
       "stage": "build"
-    },
-    "deliver": {
-      "recorded_at": "2026-12-06T06:44:38+00:00",
-      "result": {
-        "evidence": {
-          "receipt_id": "publication-d9446e9d5959cf07ec3f-841f762e472e59c632c7",
-          "url": "https://luckytoeustc.github.io/bizhi/",
-          "verification_ref": "data/workflow/evidence/launch-20261206-pages-restore-live.json"
-        },
-        "status": "complete"
-      },
-      "stage": "delivery"
-    },
-    "persist": {
-      "recorded_at": "2026-12-06T06:38:04+00:00",
-      "result": {
-        "evidence": {
-          "commit": "7936fca37018f6c3f35078eaca56eb248093e2ff",
-          "inventory_sha256": "6a3ccac61dbba39b60174cde22696a7130a0dceaf5b85112eff02ff7564d1817",
-          "tree_sha": "e5f98e0735446a479c13357bbcfb7739712addf8"
-        },
-        "status": "complete"
-      },
-      "stage": "private_persistence"
     }
   },
-  "run_id": "launch-20261206-pages-restore",
-  "status": "complete",
-  "updated_at": "2026-12-06T06:44:38+00:00",
-  "workflow": "launch"
+  "run_id": "seek-20261206-feed-repair",
+  "status": "active",
+  "updated_at": "2026-12-06T08:02:33+00:00",
+  "workflow": "seek"
 }

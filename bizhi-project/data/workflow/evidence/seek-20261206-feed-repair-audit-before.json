@@ -1,0 +1,497 @@
+{
+  "audit_scope": "All 19 new items in the completed December 5 feed, using the unchanged published feed and pre-repair canonical content.",
+  "collection_id": "feed-20261205T074011Z-a0b8ffe4",
+  "feed_sha256": "d9446e9d5959cf07ec3f0e7d078cf896f960fd4958093c4e2dad85b72df298b7",
+  "findings": [
+    "Seven videos share the exact unmounted-comment-component failure: six by UID2061331764 and one by UID27336544.",
+    "The Dai course repost is the only partial original/image entry and the only quoted-content permission omission among the19.",
+    "Four videos explicitly have no source description; those not_applicable bodies are not missing originals.",
+    "Four other discussions retain partial initial snapshots without claiming exhaustive traversal; two selected uploader floors are publicly retained, while the two dynamic snapshots contain no observed uploader participation.",
+    "All four source-list windows are complete; that discovery coverage does not assert complete bodies or discussions."
+  ],
+  "historical_failure_evidence": "data/workflow/evidence/feed-20261205T074011Z-a0b8ffe4-comment-errors.json",
+  "records": [
+    {
+      "author": {
+        "id": "2061331764",
+        "name": "\u94b0\u5b50\u4e00",
+        "url": "https://space.bilibili.com/2061331764"
+      },
+      "comment_coverage": "partial",
+      "comment_scope": "uploader_selected",
+      "id": "bilibili:dynamic:1277590309172150276",
+      "kind": "text_post",
+      "quoted_content_omission": false,
+      "same_unmounted_comment_failure": false,
+      "saved_comment_nodes": 20,
+      "selected_public_comment_nodes": 0,
+      "status": {
+        "body": "ready",
+        "comments": "partial",
+        "images": "not_applicable",
+        "metadata": "ready",
+        "video": "not_applicable"
+      },
+      "title": "\u56fe\u6587\u52a8\u6001",
+      "url": "https://t.bilibili.com/1277590309172150276"
+    },
+    {
+      "author": {
+        "id": "180947374",
+        "name": "PiKaChu345",
+        "url": "https://space.bilibili.com/180947374"
+      },
+      "comment_coverage": "partial",
+      "comment_scope": "uploader_selected",
+      "id": "bilibili:dynamic:1277772432930766888",
+      "kind": "text_post",
+      "quoted_content_omission": false,
+      "same_unmounted_comment_failure": false,
+      "saved_comment_nodes": 12,
+      "selected_public_comment_nodes": 0,
+      "status": {
+        "body": "ready",
+        "comments": "partial",
+        "images": "not_applicable",
+        "metadata": "ready",
+        "video": "not_applicable"
+      },
+      "title": "\u56fe\u6587\u52a8\u6001",
+      "url": "https://t.bilibili.com/1277772432930766888"
+    },
+    {
+      "author": {
+        "id": "1424556475",
+        "name": "\u6234\u9526\u534e\u8bb2\u7535\u5f71",
+        "url": "https://space.bilibili.com/1424556475"
+      },
+      "comment_coverage": "not_checked",
+      "comment_scope": "not_requested",
+      "id": "bilibili:dynamic:1277960629848637440",
+      "kind": "repost",
+      "quoted_content_omission": true,
+      "same_unmounted_comment_failure": false,
+      "saved_comment_nodes": 0,
+      "selected_public_comment_nodes": 0,
+      "status": {
+        "body": "partial",
+        "comments": "not_applicable",
+        "images": "partial",
+        "metadata": "ready",
+        "video": "not_applicable"
+      },
+      "title": "\u56fe\u6587\u52a8\u6001",
+      "url": "https://t.bilibili.com/1277960629848637440"
+    },
+    {
+      "author": {
+        "id": "2061331764",
+        "name": "\u94b0\u5b50\u4e00",
+        "url": "https://space.bilibili.com/2061331764"
+      },
+      "comment_coverage": "not_checked",
+      "comment_scope": "uploader_selected",
+      "id": "bilibili:video:BV12Rkkz9EhC",
+      "kind": "video",
+      "quoted_content_omission": false,
+      "same_unmounted_comment_failure": true,
+      "saved_comment_nodes": 0,
+      "selected_public_comment_nodes": 0,
+      "status": {
+        "body": "not_applicable",
+        "comments": "missing",
+        "images": "not_applicable",
+        "metadata": "ready",
+        "video": "ready"
+      },
+      "title": "\u7f8e\u56fd\u98de\u673a\u665a\u70b91\u5c0f\u65f6\uff0c\u5374\u5e78\u8fd0\u5730\u5750\u4e0a\u4e86\u201c\u5546\u52a1\u8231\u201d\uff01\u56de\u56fd\u7b2c\u4e8c\u7ad9\uff01",
+      "url": "https://www.bilibili.com/video/BV12Rkkz9EhC/"
+    },
+    {
+      "author": {
+        "id": "2061331764",
+        "name": "\u94b0\u5b50\u4e00",
+        "url": "https://space.bilibili.com/2061331764"
+      },
+      "comment_coverage": "not_checked",
+      "comment_scope": "uploader_selected",
+      "id": "bilibili:video:BV16Skaz7ETa",
+      "kind": "video",
+      "quoted_content_omission": false,
+      "same_unmounted_comment_failure": true,
+      "saved_comment_nodes": 0,
+      "selected_public_comment_nodes": 0,
+      "status": {
+        "body": "ready",
+        "comments": "missing",
+        "images": "not_applicable",
+        "metadata": "ready",
+        "video": "ready"
+      },
+      "title": "OpenAI\u771f\u7684\u8bc1\u660e\u4e86P=BQP\uff1f\u6bd4\u7279\u5e01\u66b4\u8dcc\uff01\u6700\u65b0\u8f9f\u8c23\uff01",
+      "url": "https://www.bilibili.com/video/BV16Skaz7ETa/"
+    },
+    {
+      "author": {
+        "id": "2061331764",
+        "name": "\u94b0\u5b50\u4e00",
+        "url": "https://space.bilibili.com/2061331764"
+      },
+      "comment_coverage": "not_checked",
+      "comment_scope": "uploader_selected",
+      "id": "bilibili:video:BV1CCkazHEuM",
+      "kind": "video",
+      "quoted_content_omission": false,
+      "same_unmounted_comment_failure": true,
+      "saved_comment_nodes": 0,
+      "selected_public_comment_nodes": 0,
+      "status": {
+        "body": "ready",
+        "comments": "missing",
+        "images": "not_applicable",
+        "metadata": "ready",
+        "video": "ready"
+      },
+      "title": "\u56db\u7ef4\u5149\u6ed1\u5e9e\u52a0\u83b1\u731c\u60f3\u88ab\u63a8\u7ffb\uff1fOpenAI\u5ba3\u79f0\u6784\u9020\u65e0\u7a77\u591a\u4e2a\u56db\u7ef4\u602a\u7403\uff01",
+      "url": "https://www.bilibili.com/video/BV1CCkazHEuM/"
+    },
+    {
+      "author": {
+        "id": "44549995",
+        "name": "\u8fdb\u51fb\u7684\u7279\u6559\u56e2",
+        "url": "https://space.bilibili.com/44549995"
+      },
+      "comment_coverage": "complete",
+      "comment_scope": "full",
+      "id": "bilibili:video:BV1CnkhzEEea",
+      "kind": "video",
+      "quoted_content_omission": false,
+      "same_unmounted_comment_failure": false,
+      "saved_comment_nodes": 4,
+      "selected_public_comment_nodes": 4,
+      "status": {
+        "body": "ready",
+        "comments": "ready",
+        "images": "not_applicable",
+        "metadata": "ready",
+        "video": "ready"
+      },
+      "title": "\u624b\u4e4b\u6240\u8bed\uff0c\u662f\u79d1\u5927\uff5c\u3010\u56fd\u9645\u5fd7\u613f\u8005\u65e5\u3011\u300a\u4e3a\u79d1\u5927\u800c\u5531\u300b\u624b\u8bedrap",
+      "url": "https://www.bilibili.com/video/BV1CnkhzEEea/"
+    },
+    {
+      "author": {
+        "id": "617908",
+        "name": "\u7b51\u6865\u8005Hagi",
+        "url": "https://space.bilibili.com/617908"
+      },
+      "comment_coverage": "not_checked",
+      "comment_scope": "not_requested",
+      "id": "bilibili:video:BV1Kmk4z5EcG",
+      "kind": "video",
+      "quoted_content_omission": false,
+      "same_unmounted_comment_failure": false,
+      "saved_comment_nodes": 0,
+      "selected_public_comment_nodes": 0,
+      "status": {
+        "body": "ready",
+        "comments": "not_applicable",
+        "images": "not_applicable",
+        "metadata": "ready",
+        "video": "ready"
+      },
+      "title": "Owen Lynch - \u8d85\u6709\u9650\u6781\u9650\u6559\u4e49\u7684\u7b26\u53f7\u7406\u8bba\u65b9\u6cd5\uff5c\ud83d\udcdd HoTTEST",
+      "url": "https://www.bilibili.com/video/BV1Kmk4z5EcG/"
+    },
+    {
+      "author": {
+        "id": "2061331764",
+        "name": "\u94b0\u5b50\u4e00",
+        "url": "https://space.bilibili.com/2061331764"
+      },
+      "comment_coverage": "partial",
+      "comment_scope": "uploader_selected",
+      "id": "bilibili:video:BV1NJkyz4Efi",
+      "kind": "video",
+      "quoted_content_omission": false,
+      "same_unmounted_comment_failure": false,
+      "saved_comment_nodes": 36,
+      "selected_public_comment_nodes": 2,
+      "status": {
+        "body": "ready",
+        "comments": "partial",
+        "images": "not_applicable",
+        "metadata": "ready",
+        "video": "ready"
+      },
+      "title": "AI\u5230\u5e95\u7a81\u7834\u4e86\u4ec0\u4e48\u5bc6\u7801\u5b66\u96be\u9898\uff1f\u7f8e\u56fd\u56fd\u5bb6\u5b89\u5168\u5c40\u7d27\u6025\u53d1\u58f0\uff01",
+      "url": "https://www.bilibili.com/video/BV1NJkyz4Efi/"
+    },
+    {
+      "author": {
+        "id": "2061331764",
+        "name": "\u94b0\u5b50\u4e00",
+        "url": "https://space.bilibili.com/2061331764"
+      },
+      "comment_coverage": "not_checked",
+      "comment_scope": "uploader_selected",
+      "id": "bilibili:video:BV1TjkHzcEWa",
+      "kind": "video",
+      "quoted_content_omission": false,
+      "same_unmounted_comment_failure": true,
+      "saved_comment_nodes": 0,
+      "selected_public_comment_nodes": 0,
+      "status": {
+        "body": "not_applicable",
+        "comments": "missing",
+        "images": "not_applicable",
+        "metadata": "ready",
+        "video": "ready"
+      },
+      "title": "\u56de\u56fd\u8def\u4e0a\u8fd8\u5728\u6539\u7f8e\u56fd\u5b66\u751f\u7684\u8bd5\u5377\uff01",
+      "url": "https://www.bilibili.com/video/BV1TjkHzcEWa/"
+    },
+    {
+      "author": {
+        "id": "27336544",
+        "name": "\u5317\u6781\u751c\u867e-\u5251\u5fc3\u72b9\u5728-",
+        "url": "https://space.bilibili.com/27336544"
+      },
+      "comment_coverage": "not_checked",
+      "comment_scope": "full",
+      "id": "bilibili:video:BV1cZk4zqEjk",
+      "kind": "video",
+      "quoted_content_omission": false,
+      "same_unmounted_comment_failure": true,
+      "saved_comment_nodes": 0,
+      "selected_public_comment_nodes": 0,
+      "status": {
+        "body": "ready",
+        "comments": "missing",
+        "images": "not_applicable",
+        "metadata": "ready",
+        "video": "ready"
+      },
+      "title": "\u3010\u540e\u91cf\u5b50\u5bc6\u7801\u3011AI \u627e\u5230\u4e86\u65b0\u7684\u91cf\u5b50\u7b97\u6cd5\uff0c\u6bd4\u7279\u5e01\u5374\u8dcc\u5728\u53e6\u4e00\u4ef6\u4e8b\u4e0a",
+      "url": "https://www.bilibili.com/video/BV1cZk4zqEjk/"
+    },
+    {
+      "author": {
+        "id": "2061331764",
+        "name": "\u94b0\u5b50\u4e00",
+        "url": "https://space.bilibili.com/2061331764"
+      },
+      "comment_coverage": "not_checked",
+      "comment_scope": "uploader_selected",
+      "id": "bilibili:video:BV1sbkxzqEM7",
+      "kind": "video",
+      "quoted_content_omission": false,
+      "same_unmounted_comment_failure": true,
+      "saved_comment_nodes": 0,
+      "selected_public_comment_nodes": 0,
+      "status": {
+        "body": "not_applicable",
+        "comments": "missing",
+        "images": "not_applicable",
+        "metadata": "ready",
+        "video": "ready"
+      },
+      "title": "\u9ece\u66fc\u731c\u60f3\u7684100\u4e07\u7f8e\u5143\u5956\u91d1\u600e\u4e48\u53d1\uff1f\u514b\u96f7\u6570\u5b66\u7814\u7a76\u6240\u5b98\u65b9\u53d1\u58f0\uff01",
+      "url": "https://www.bilibili.com/video/BV1sbkxzqEM7/"
+    },
+    {
+      "author": {
+        "id": "2061331764",
+        "name": "\u94b0\u5b50\u4e00",
+        "url": "https://space.bilibili.com/2061331764"
+      },
+      "comment_coverage": "not_checked",
+      "comment_scope": "uploader_selected",
+      "id": "bilibili:video:BV1stkxzMEyX",
+      "kind": "video",
+      "quoted_content_omission": false,
+      "same_unmounted_comment_failure": true,
+      "saved_comment_nodes": 0,
+      "selected_public_comment_nodes": 0,
+      "status": {
+        "body": "not_applicable",
+        "comments": "missing",
+        "images": "not_applicable",
+        "metadata": "ready",
+        "video": "ready"
+      },
+      "title": "\u5386\u7ecf\u5343\u8f9b\u4e07\u82e6\uff0c\u7ec8\u4e8e\u56de\u56fd\u89c1\u5230\u8001\u5a46\u4e86\uff01",
+      "url": "https://www.bilibili.com/video/BV1stkxzMEyX/"
+    },
+    {
+      "author": {
+        "id": "617908",
+        "name": "\u7b51\u6865\u8005Hagi",
+        "url": "https://space.bilibili.com/617908"
+      },
+      "comment_coverage": "not_checked",
+      "comment_scope": "not_requested",
+      "id": "bilibili:video:BV1tckmzKEjY",
+      "kind": "video",
+      "quoted_content_omission": false,
+      "same_unmounted_comment_failure": false,
+      "saved_comment_nodes": 0,
+      "selected_public_comment_nodes": 0,
+      "status": {
+        "body": "ready",
+        "comments": "not_applicable",
+        "images": "not_applicable",
+        "metadata": "ready",
+        "video": "ready"
+      },
+      "title": "\u552f\u4e00\u9009\u62e9\u771f\u7684\u662f\u9009\u62e9\u5417\uff1f\uff5c\ud83c\udf99\ufe0f aboutlogic\uff1a\u524d\u63d0 #10",
+      "url": "https://www.bilibili.com/video/BV1tckmzKEjY/"
+    },
+    {
+      "author": {
+        "id": "2061331764",
+        "name": "\u94b0\u5b50\u4e00",
+        "url": "https://space.bilibili.com/2061331764"
+      },
+      "comment_coverage": "partial",
+      "comment_scope": "uploader_selected",
+      "id": "bilibili:video:BV1zR1rz1EKv",
+      "kind": "video",
+      "quoted_content_omission": false,
+      "same_unmounted_comment_failure": false,
+      "saved_comment_nodes": 21,
+      "selected_public_comment_nodes": 2,
+      "status": {
+        "body": "ready",
+        "comments": "partial",
+        "images": "not_applicable",
+        "metadata": "ready",
+        "video": "ready"
+      },
+      "title": "\u6570\u5b66\u7684\u672a\u6765\u662f\u5149\u660e\u7684!\uff5c\u5bf9\u8bdd\u6c83\u5c14\u592b\u5956\u3001\u90b5\u9038\u592b\u5956\u5f97\u4e3b Noga Alon",
+      "url": "https://www.bilibili.com/video/BV1zR1rz1EKv/"
+    },
+    {
+      "author": {
+        "id": "he-luo-wu",
+        "name": "\u5c41\u5c41\u602a\u4ed6\u7238\u7238\u4e3b\u4eba",
+        "url": "https://www.zhihu.com/people/he-luo-wu"
+      },
+      "comment_coverage": "not_checked",
+      "comment_scope": "not_requested",
+      "id": "zhihu:answer:2111958334005957434",
+      "kind": "answer",
+      "quoted_content_omission": false,
+      "same_unmounted_comment_failure": false,
+      "saved_comment_nodes": 0,
+      "selected_public_comment_nodes": 0,
+      "status": {
+        "body": "ready",
+        "comments": "not_applicable",
+        "images": "not_applicable",
+        "metadata": "ready",
+        "video": "not_applicable"
+      },
+      "title": "\u600e\u4e48\u770b\u9999\u6e2f AI\u6cbb\u7406\u8bba\u575b\uff0c\u4e2d\u56fd AI \u4e13\u5bb6\u9ad8\u6587\u62d2\u7edd OpenAI \u548c Anthropic \u7684\u51cf\u901f\u547c\u5401\uff1f",
+      "url": "https://www.zhihu.com/question/2111818668174730937/answer/2111958334005957434"
+    },
+    {
+      "author": {
+        "id": "GalAster",
+        "name": "\u9171\u7d2b\u541b",
+        "url": "https://www.zhihu.com/people/GalAster"
+      },
+      "comment_coverage": "not_checked",
+      "comment_scope": "not_requested",
+      "id": "zhihu:answer:2111971307336345047",
+      "kind": "answer",
+      "quoted_content_omission": false,
+      "same_unmounted_comment_failure": false,
+      "saved_comment_nodes": 0,
+      "selected_public_comment_nodes": 0,
+      "status": {
+        "body": "ready",
+        "comments": "not_applicable",
+        "images": "ready",
+        "metadata": "ready",
+        "video": "not_applicable"
+      },
+      "title": "\u600e\u4e48\u770b OpenAI \u9996\u5e2d\u7814\u7a76\u5458\u9648\u4fe1\u7ff0\u8981\u6c42\u505c\u6b62\u7528 AI \u7814\u7a76\u53ef\u80fd\u7834\u89e3\u5bc6\u7801\u5b66\u7684\u6570\u5b66\u95ee\u9898\uff1f",
+      "url": "https://www.zhihu.com/question/2111031756090499525/answer/2111971307336345047"
+    },
+    {
+      "author": {
+        "id": "GalAster",
+        "name": "\u9171\u7d2b\u541b",
+        "url": "https://www.zhihu.com/people/GalAster"
+      },
+      "comment_coverage": "not_checked",
+      "comment_scope": "not_requested",
+      "id": "zhihu:answer:2112335245311743667",
+      "kind": "answer",
+      "quoted_content_omission": false,
+      "same_unmounted_comment_failure": false,
+      "saved_comment_nodes": 0,
+      "selected_public_comment_nodes": 0,
+      "status": {
+        "body": "ready",
+        "comments": "not_applicable",
+        "images": "not_applicable",
+        "metadata": "ready",
+        "video": "not_applicable"
+      },
+      "title": "\u5982\u4f55\u770b\u5f85\u4e00\u97e9\u56fd\u7528\u6237\u56e0\u4e0e Claude \u5bf9\u8bdd\u65f6\u626c\u8a00\u70b8Anthropic\u603b\u90e8\uff0c\u88abFBI \u901a\u77e5\u97e9\u56fd\u8b66\u65b9\u51fa\u52a8\uff1f",
+      "url": "https://www.zhihu.com/question/2111778680821358829/answer/2112335245311743667"
+    },
+    {
+      "author": {
+        "id": "GalAster",
+        "name": "\u9171\u7d2b\u541b",
+        "url": "https://www.zhihu.com/people/GalAster"
+      },
+      "comment_coverage": "not_checked",
+      "comment_scope": "not_requested",
+      "id": "zhihu:answer:2112537165607466405",
+      "kind": "answer",
+      "quoted_content_omission": false,
+      "same_unmounted_comment_failure": false,
+      "saved_comment_nodes": 0,
+      "selected_public_comment_nodes": 0,
+      "status": {
+        "body": "ready",
+        "comments": "not_applicable",
+        "images": "not_applicable",
+        "metadata": "ready",
+        "video": "not_applicable"
+      },
+      "title": "\u600e\u6837\u770b\u5f85\u817e\u8baf\u5411\u5458\u5de5\u81f4\u6b49\uff0c\u53d6\u6d88\u5bf9\u5916\u90e8\u6a21\u578b\u989d\u5ea6\u6bd4\u4f8b\u9650\u5236\uff0c\u627f\u8ba4\u524d\u671f\u8c03\u7814\u4e0d\u5145\u5206\uff1f",
+      "url": "https://www.zhihu.com/question/2112311755045070718/answer/2112537165607466405"
+    }
+  ],
+  "schema_version": 1,
+  "source_list_coverage_complete": true,
+  "source_snapshot_head": "1edc7b905e6e9f2feed6ae5cabe5476b9499d6c2",
+  "summary": {
+    "body_status_counts": {
+      "not_applicable": 4,
+      "partial": 1,
+      "ready": 14
+    },
+    "comment_loading_failures": 7,
+    "comment_status_counts": {
+      "missing": 7,
+      "not_applicable": 7,
+      "partial": 4,
+      "ready": 1
+    },
+    "image_status_counts": {
+      "not_applicable": 17,
+      "partial": 1,
+      "ready": 1
+    },
+    "item_count": 19,
+    "repost_permission_omissions": 1,
+    "saved_comment_nodes": 93,
+    "selected_public_comment_nodes": 8
+  }
+}

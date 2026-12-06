@@ -1,0 +1,20 @@
+{
+  "build_validated": true,
+  "dai_body_status": "ready",
+  "feed_sha256": "2ec0c6950b1ff3330fbc3ed10e734b2e7afcf3dd25aa8d125634ad846035d293",
+  "node_adapters": {
+    "command": "node --test tests/test_adapter_contracts.js tests/test_dynamic_original.js",
+    "passed": true,
+    "tests": 12
+  },
+  "public_comment_nodes_in_tide": 20,
+  "python_suite": {
+    "command": "python -m unittest discover -s tests",
+    "passed": true,
+    "tests": 227
+  },
+  "stream_items": 192,
+  "tide_collection_id": "feed-20261205T074011Z-a0b8ffe4",
+  "tide_coverage_complete": true,
+  "tide_items": 19
+}

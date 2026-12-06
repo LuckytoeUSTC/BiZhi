@@ -334,7 +334,7 @@
     "repository": "LuckytoeUSTC/luckytoeustc.github.io"
   },
   "project_policy": {
-    "publication": "The owner explicitly selects private LuckytoeUSTC/BiZhi (1482265102) for source, canonical state and workflow evidence, and the original public GitHub Pages reader at https://luckytoeustc.github.io/bizhi/. Publish only the validated reader closure to main:bizhi/ in public LuckytoeUSTC/luckytoeustc.github.io (1450026826), preserving every unrelated personal-site path. Creator grants and third-party restrictions retain their existing scope. Canonical state, operation journals, private archives and permission records are never public artifacts.",
+    "publication": "The owner explicitly selects private LuckytoeUSTC/BiZhi (1482265102) for source, canonical state and workflow evidence, and the original public GitHub Pages reader at https://luckytoeustc.github.io/bizhi/. Publish only the validated reader closure to main:bizhi/ in public LuckytoeUSTC/luckytoeustc.github.io (1450026826), preserving every unrelated personal-site path. Creator grants include the December 6 clarification for all content rendered inside permitted creators' public dynamics; other third-party content remains outside that exception. Canonical state, operation journals, private archives and permission records are never public artifacts.",
     "scope_note": "This is a permission registry, not a following allowlist. It does not narrow or expand collection scope.",
     "subscription_scope": "config/sources.json",
     "video": "official_external_player_only",
@@ -351,10 +351,40 @@
     ],
     "includes_creator_own_responses": true,
     "includes_other_commenters": false,
-    "includes_third_party_reposts": false,
+    "includes_third_party_reposts": true,
     "ownership": "creator_owned",
     "purpose": "personal_reading",
-    "visibility": "public"
+    "visibility": "public",
+    "dynamic_repost_scope": {
+      "platform": "bilibili",
+      "kinds": [
+        "text_post",
+        "image_post",
+        "repost"
+      ],
+      "requires_resolved_posting_creator_grant": true,
+      "coverage": "All content rendered within a public dynamic posted by a permitted creator, including third-party reposts and quotations, attached images and visible link-card content.",
+      "overrides_creator_owned_baseline_for_this_scope": true,
+      "includes_quoted_text": true,
+      "includes_attached_images": true,
+      "includes_visible_link_card_content": true,
+      "includes_linked_destination_contents": false,
+      "comment_policy_unchanged": true,
+      "video_policy": "official_external_player_only",
+      "clarification_ref": "dynamic-content-20261206"
+    }
   },
-  "supplemented_on": "2026-12-02"
+  "supplemented_on": "2026-12-06",
+  "clarifications": [
+    {
+      "id": "dynamic-content-20261206",
+      "provenance": "user_report",
+      "source": "Current conversation direct user clarification on December 6, 2026, after investigating the Dai repost and missing prize-video comment.",
+      "reported_on": "2026-12-06",
+      "report": "The user explicitly confirms that all content present in dynamics posted by the permitted creators is licensed to copy, including material reposted or quoted from other creators. This includes the Dai course repost and equivalent dynamics from the other permitted creators.",
+      "scope_ref": "scope.dynamic_repost_scope",
+      "relationship_to_prior_report": "Clarifies the scope of the existing resolved creator grants; preserve their IDs, identities and original provenance.",
+      "limits": "The dynamic itself and its rendered embedded content are covered. Links do not extend this permission to downloading complete linked course materials. Existing per-author comment selection and official-player-only video policy remain unchanged."
+    }
+  ]
 }

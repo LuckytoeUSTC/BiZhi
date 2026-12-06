@@ -10,7 +10,7 @@ from unittest.mock import patch
 
 from bizhiproof import handoff
 from bizhiproof.cli import build_site, initialize, mark_published, read_sources, read_state
-from bizhiproof.model import ingest_document
+from bizhiproof.model import ingest_document, public_feed
 from bizhiproof.safety import ValidationError
 from bizhiproof.storage import StateLock, atomic_json, load_json
 
@@ -149,6 +149,114 @@ class HandoffTests(unittest.TestCase):
         self.assertEqual(blocked["stages"]["acquisition"]["outcomes"]["blocked"], 1)
         self.assertNotEqual(blocked["next_action"]["id"], first["next_action"]["id"])
         self.assertFalse(blocked["comment_backlog_required"])
+
+    def _failed_seek_fixture(self, run_status="failed", mutate=None):
+        temporary = tempfile.TemporaryDirectory()
+        self.addCleanup(temporary.cleanup)
+        root = Path(temporary.name)
+        initialize(root)
+        author = {"id": "2061331764", "name": "Fixture", "url": "https://space.bilibili.com/2061331764"}
+        records = [{"platform": "bilibili", "kind": "text_post", "source_id": value,
+                    "url": "https://t.bilibili.com/" + value, "title": "Complete original",
+                    "published_at": "2026-12-04T21:00:00+00:00", "author": author,
+                    "body": {"text": "An authorized original."},
+                    "reuse": {"basis": "permission", "source": "Fixture grant"},
+                    "status": {"body": "ready", "images": "not_applicable"}}
+                   for value in ("100", "101")]
+        sources = read_sources(root)
+        state, _ = ingest_document(read_state(root), {
+            "run": {"id": "baseline", "source_id": "bilibili:following", "status": "partial",
+                    "finished_at": "2026-12-04T21:00:00+00:00"}, "items": records}, sources=sources)
+        atomic_json(root / "data/state.json", state)
+        before = public_feed(state, sources)
+        selected = handoff.start(root, REMOTE, run_id="failure-seek", mode="seek", item_ids=["bilibili:dynamic:100"])
+        begun = handoff.begin(root, REMOTE, action_id=selected["next_action"]["id"], expected_checkpoint=selected["checkpoint_sha256"])
+        action = begun["next_action"]
+        item = state["items"][action["target_id"]]
+        raw = {key: deepcopy(item[key]) for key in ("id", "platform", "kind", "source_id", "url", "author")}
+        raw.update({"observed_at": "2026-12-06T07:00:00+00:00",
+                    "attempts": {"comments": {"at": "2026-12-06T07:00:00+00:00", "status": run_status,
+                                              "error": "The bounded initial comment wait ended."}}})
+        document = {"schema_version": 1, "run": {
+            "id": action["ingest_run_id"], "source_id": "bilibili:following", "status": run_status,
+            "purpose": "supplement", "collection_id": action["collection_id"],
+            "started_at": raw["observed_at"], "finished_at": raw["observed_at"],
+            "coverage": {"window_start": None, "window_end": None, "reached_boundary": False}}, "items": [raw]}
+        if mutate:
+            mutate(document, state)
+        path = root / "data/workflow/evidence/failed-intake.json"
+        atomic_json(path, document)
+        updated, _ = ingest_document(state, document, sources=sources)
+        atomic_json(root / "data/state.json", updated)
+        evidence = {"run_id": action["ingest_run_id"], "ingest_ref": {
+            "path": "data/workflow/evidence/failed-intake.json", "sha256": hashlib.sha256(path.read_bytes()).hexdigest()}}
+        return root, begun, evidence, before
+
+    def test_failed_attempt_ingests_advance_without_successful_freshness_or_retry(self):
+        for canonical_status, outcome in (("failed", "skipped"), ("blocked", "blocked")):
+            with self.subTest(canonical_status=canonical_status):
+                root, begun, evidence, before = self._failed_seek_fixture(canonical_status)
+                original_bytes = (root / "data/state.json").read_bytes()
+                resumed = handoff.show(root, REMOTE)
+                self.assertEqual(resumed["next_action"]["action"], "record_existing_ingest")
+                self.assertEqual(resumed["next_action"]["existing_run_status"], canonical_status)
+                self.assertEqual(resumed["next_action"]["record_status"], outcome)
+                self.assertTrue(resumed["next_action"]["ingest_ref_required"])
+                for wrong_outcome in ("complete", "partial", "blocked" if outcome == "skipped" else "skipped"):
+                    with self.assertRaisesRegex(ValidationError, "canonical ingest run"):
+                        handoff.record_result(root, REMOTE, action_id=begun["next_action"]["id"],
+                                              expected_checkpoint=begun["checkpoint_sha256"], evidence=evidence, status=wrong_outcome)
+                done = handoff.record_result(root, REMOTE, action_id=begun["next_action"]["id"],
+                                             expected_checkpoint=begun["checkpoint_sha256"], evidence=evidence, status=outcome)
+                self.assertTrue(done["resumable"])
+                self.assertEqual(done["next_action"]["stage"], "build")
+                self.assertEqual(done["stages"]["acquisition"]["outcomes"][outcome], 1)
+                self.assertEqual(done["stages"]["acquisition"]["outcomes"]["complete"], 0)
+                self.assertFalse(done["comment_backlog_required"])
+                self.assertEqual((root / "data/state.json").read_bytes(), original_bytes)
+                after = public_feed(read_state(root), read_sources(root))
+                self.assertEqual(after["runs"], before["runs"])
+                self.assertEqual(after["tide"], before["tide"])
+                repeated = handoff.record_result(root, REMOTE, action_id=begun["next_action"]["id"],
+                                                 expected_checkpoint=begun["checkpoint_sha256"], evidence=evidence, status=outcome)
+                self.assertFalse(repeated["recorded"])
+                self.assertEqual(repeated["checkpoint_sha256"], done["checkpoint_sha256"])
+
+    def test_failed_ingest_receipts_reject_wrong_target_run_and_unbound_or_successful_content(self):
+        for scenario in ("wrong_target", "wrong_source", "wrong_collection", "wrong_purpose", "wrong_run", "missing_input", "input_hash", "input_digest", "successful_attempt", "content_update"):
+            def mutate(document, state):
+                if scenario == "wrong_target":
+                    other = state["items"]["bilibili:dynamic:101"]
+                    document["items"][0].update({key: deepcopy(other[key]) for key in ("id", "platform", "kind", "source_id", "url", "author")})
+                elif scenario == "wrong_source":
+                    document["run"]["source_id"] = "other-source"
+                elif scenario == "wrong_collection":
+                    document["run"]["collection_id"] = "other-collection"
+                elif scenario == "wrong_purpose":
+                    document["run"]["purpose"] = "discovery"
+                elif scenario == "successful_attempt":
+                    document["items"][0]["attempts"]["comments"]["status"] = "ready"
+                elif scenario == "content_update":
+                    document["items"][0]["status"] = {"comments": "missing"}
+            with self.subTest(scenario=scenario):
+                root, begun, evidence, _ = self._failed_seek_fixture(mutate=mutate)
+                if scenario == "wrong_run":
+                    evidence["run_id"] = "different-run"
+                elif scenario == "missing_input":
+                    evidence.pop("ingest_ref")
+                elif scenario == "input_hash":
+                    evidence["ingest_ref"]["sha256"] = "0" * 64
+                elif scenario == "input_digest":
+                    path = root / evidence["ingest_ref"]["path"]
+                    document = load_json(path)
+                    document["run"]["coverage"]["notes"] = "Changed after ingestion."
+                    atomic_json(path, document)
+                    evidence["ingest_ref"]["sha256"] = hashlib.sha256(path.read_bytes()).hexdigest()
+                before = (root / handoff.CURRENT).read_bytes()
+                with self.assertRaises(ValidationError):
+                    handoff.record_result(root, REMOTE, action_id=begun["next_action"]["id"],
+                                          expected_checkpoint=begun["checkpoint_sha256"], evidence=evidence, status="skipped")
+                self.assertEqual((root / handoff.CURRENT).read_bytes(), before)
 
     def test_progress_contains_references_not_canonical_content(self):
         view = self.start(evidence_refs=["user-message:current-explicit-request"])

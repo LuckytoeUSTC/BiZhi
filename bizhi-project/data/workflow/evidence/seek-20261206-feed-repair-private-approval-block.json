@@ -1,0 +1,13 @@
+{
+  "approved_upload_batch_000_tree_sha": "e3964b088d146fc1071a2da080b084f6cdac54d0",
+  "blocked_operation": "github.create_tree, frozen private transport batch 001",
+  "branch_updated": false,
+  "expected_head": "1edc7b905e6e9f2feed6ae5cabe5476b9499d6c2",
+  "prepared_feed_sha256": "2ec0c6950b1ff3330fbc3ed10e734b2e7afcf3dd25aa8d125634ad846035d293",
+  "private_staging": "/workspace/scratch/0e3112c5e40e/feed-repair-private-stage",
+  "public_staging": "/workspace/scratch/0e3112c5e40e/feed-repair-public-stage",
+  "reason": "Auto-review rejected private tree batch 001 to LuckytoeUSTC/BiZhi: this request did not explicitly authorize uploading workflow, permission and raw-comment data there. Preserve prepared work; do not retry this private upload without explicit owner approval.",
+  "rejected_upload_retried": false,
+  "repository_full_name": "LuckytoeUSTC/BiZhi",
+  "status": "blocked_by_auto_review"
+}

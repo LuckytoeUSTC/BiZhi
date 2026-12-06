@@ -150,10 +150,12 @@ class DiscussionPolicyTests(unittest.TestCase):
         updated, _ = ingest_document(state, batches[0][1], now=T3, sources=DEFAULT_SOURCES)
         self.assertEqual(updated["items"][identity]["comments"], saved)
         self.assertEqual(updated["items"][identity]["status"]["comments"], "ready")
-        self.assertEqual(updated["items"][identity]["attempts"]["comments"][-1]["status"], "partial")
+        self.assertEqual(updated["items"][identity]["attempts"]["comments"][-1]["status"], "failed")
         self.assertEqual(updated["items"][identity]["attempts"]["comments"][-1]["at"], T3)
         self.assertTrue(report["items"][0]["preserved_previous_complete"])
-        self.assertEqual(report["items"][0]["coverage"], "partial")
+        self.assertEqual(report["items"][0]["coverage"], "complete")
+        self.assertTrue(report["items"][0]["attempt_only"])
+        self.assertEqual(batches[0][1]["run"]["status"], "failed")
 
     def test_unrequested_authors_are_excluded_without_erasing_saved_evidence(self):
         record = original(uid="617908")

@@ -40,20 +40,22 @@ function commentNode(uid, name, value, display = "1 hour ago", media = null) {
   }) });
 }
 
-function sourceDocument({ expanded = false, pending = false, segmentedDescription = false, staffRoles = null, commentMedia = null } = {}) {
+function sourceDocument({ expanded = false, pending = false, segmentedDescription = false, staffRoles = null, commentMedia = null, commentState = "ready", pageAlert = "" } = {}) {
   const replies = [commentNode("123", expanded ? "Renamed reader" : "Reader", "Initially visible reply.", expanded ? "2 hours ago" : "1 hour ago", commentMedia)];
   if (expanded) replies.push(commentNode("456", "Another reader", "An unrelated expanded reply."));
   const repliesRoot = surface({}, { "#view-more": pending ? { innerText: "View more replies", getClientRects: () => [{}] } : null }, {
     "bili-comment-reply-renderer": replies
   });
   const thread = surface({ shadowRoot: surface({}, {
-    "bili-comment-renderer": commentNode("180947374", "Creator", "A substantive creator explanation."),
+    "bili-comment-renderer": commentNode("180947374", "Creator", commentState === "hydrating" ? "" : "A substantive creator explanation."),
     "bili-comment-replies-renderer": { shadowRoot: repliesRoot }
   }) });
+  const noThreads = ["loading", "empty", "terminal_without_count", "blocked", "error"].includes(commentState);
   const comments = surface({}, {
-    "bili-comments-header-renderer": { shadowRoot: surface({}, { "#count": { innerText: expanded || pending ? "3" : "2" } }) },
-    "#end": { innerText: "\u6ca1\u6709\u66f4\u591a\u8bc4\u8bba", getClientRects: () => [{}] }
-  }, { "bili-comment-thread-renderer": [thread] });
+    "bili-comments-header-renderer": { shadowRoot: surface({}, { "#count": { innerText: commentState === "terminal_without_count" ? "" : noThreads ? "0" : expanded || pending ? "3" : "2" } }) },
+    "#end": { innerText: commentState === "loading" ? "" : "\u6ca1\u6709\u66f4\u591a\u8bc4\u8bba", getClientRects: () => [{}] },
+    "#error": ["blocked", "error"].includes(commentState) ? surface({ innerText: commentState === "blocked" ? "Verification required" : "Loading failed" }) : null
+  }, { "bili-comment-thread-renderer": noThreads ? [] : [thread] });
   const body = { innerText: "Observed video description." };
   Object.defineProperty(body, "innerHTML", { get() { throw new Error("Unused video markup must not be read."); } });
   const fullDescription = segmentedDescription
@@ -65,13 +67,13 @@ function sourceDocument({ expanded = false, pending = false, segmentedDescriptio
     ".toggle-btn": { innerText: "Collapse" }
   });
   return surface({ readyState: "complete" }, {
-    "bili-comments": { shadowRoot: comments },
+    "bili-comments": commentState === "missing" ? null : { shadowRoot: commentState === "unmounted" ? null : comments },
     "a.up-name": staffRoles ? null : { innerText: "Creator", href: "https://space.bilibili.com/180947374" },
     "#viewbox_report h1": { innerText: "Video title" },
     "#viewbox_report": { innerText: "2026-12-01 08:30:00" },
     "#v_desc": description,
     ".opus-module-content": surface({ innerText: "Observed dynamic.", innerHTML: "<p>Observed dynamic.</p>" })
-  }, { ".staff-info": (staffRoles || []).map((role, index) => surface({}, {
+  }, { "[role=\"alert\"]": pageAlert ? [surface({ innerText: pageAlert })] : [], ".staff-info": (staffRoles || []).map((role, index) => surface({}, {
     ".info-tag": { innerText: role },
     "a.staff-name": { innerText: "Staff " + index, href: "https://space.bilibili.com/" + (800 + index) }
   })) });
@@ -103,6 +105,56 @@ test("discussion previews require explicit initial evidence and never use legacy
   assert.equal(legacy.threads[0].replies[0].is_default_preview, false);
   assert.equal(legacy.diagnostics.preview_phase, "unknown");
   assert.match(legacy.diagnostics.warnings[0], /indices are ignored/);
+});
+
+test("initial readiness distinguishes delayed mounts from a verified empty discussion", () => {
+  const options = { url: VIDEO, item_id: "bilibili:video:BV1Tg1SzUEvK", preview_phase: "initial" };
+  for (const [commentState, state] of [["missing", "missing_component"], ["unmounted", "missing_shadow_root"], ["loading", "loading"], ["hydrating", "loading"], ["terminal_without_count", "loading"]]) {
+    const probe = collect("bilibili-comments.js", { ...options, readiness_only: true }, VIDEO, { commentState });
+    assert.equal(probe.capture_kind, "readiness");
+    assert.equal(probe.ready, false);
+    assert.equal(probe.readiness.state, state);
+    assert.equal(Object.hasOwn(probe, "threads"), false);
+    assert.match(probe.wait_selector, /bili-comment-renderer:has/);
+    const failed = collect("bilibili-comments.js", options, VIDEO, { commentState });
+    assert.equal(failed.capture_kind, "failure");
+    assert.equal(failed.item_id, options.item_id);
+    assert.ok(Number.isFinite(Date.parse(failed.observed_at)));
+    assert.equal(Object.hasOwn(failed, "threads"), false);
+    assert.equal(Object.hasOwn(failed, "acquisition"), false);
+  }
+  const ready = collect("bilibili-comments.js", { ...options, readiness_only: true });
+  assert.equal(ready.ready, true);
+  const initial = collect("bilibili-comments.js", options);
+  assert.equal(initial.threads[0].replies[0].is_default_preview, true);
+  const empty = collect("bilibili-comments.js", options, VIDEO, { commentState: "empty" });
+  assert.equal(empty.capture_kind, "snapshot");
+  assert.equal(empty.diagnostics.readiness.state, "empty");
+  assert.equal(empty.threads.length, 0);
+  assert.equal(empty.acquisition.total_count, 0);
+  assert.equal(empty.acquisition.root_scan_complete, true);
+});
+
+test("source blocks and a bounded readiness failure stop without collecting late content", () => {
+  const options = { url: VIDEO, item_id: "bilibili:video:BV1Tg1SzUEvK", preview_phase: "initial" };
+  for (const [commentState, status] of [["blocked", "blocked"], ["error", "failed"]]) {
+    const result = collect("bilibili-comments.js", { ...options, readiness_only: true }, VIDEO, { commentState });
+    assert.equal(result.capture_kind, "failure");
+    assert.equal(result.attempt_status, status);
+    assert.ok(result.error);
+    assert.equal(Object.hasOwn(result, "wait_selector"), false);
+  }
+  const timeout = collect("bilibili-comments.js", { ...options, initial_readiness_error: "Timeout 10000ms exceeded" });
+  assert.equal(timeout.error_code, "initial_readiness_timeout");
+  assert.equal(timeout.diagnostics.readiness.state, "ready");
+  assert.equal(Object.hasOwn(timeout, "threads"), false);
+  assert.equal(Object.hasOwn(timeout, "acquisition"), false);
+  const otherError = collect("bilibili-comments.js", { ...options, initial_readiness_error: "Target closed" });
+  assert.equal(otherError.error_code, "initial_readiness_wait_failed");
+  const unrelated = collect("bilibili-comments.js", options, VIDEO, { pageAlert: "Video loading failed" });
+  assert.equal(unrelated.capture_kind, "snapshot");
+  const pageBlock = collect("bilibili-comments.js", options, VIDEO, { pageAlert: "Verification required" });
+  assert.equal(pageBlock.attempt_status, "blocked");
 });
 
 test("late inline search icons do not become attachments or change default-preview media identity", () => {
@@ -241,10 +293,13 @@ test("Bilibili original and discussion identity guards reject same IDs at unrela
   ];
   for (const current of badVideoPages) {
     assert.ok(collect("bilibili-original.js", VIDEO, current).error);
-    assert.throws(() => collect("bilibili-comments.js", { url: VIDEO }, current), /does not match/);
+    const failure = collect("bilibili-comments.js", { url: VIDEO }, current);
+    assert.equal(failure.error_code, "item_identity_mismatch");
+    assert.equal(failure.item_id, "bilibili:video:BV1Tg1SzUEvK");
+    assert.ok(failure.observed_at);
   }
   assert.ok(collect("bilibili-original.js", badVideoPages[0]).error);
-  assert.throws(() => collect("bilibili-comments.js", { url: badVideoPages[0] }), /does not match/);
+  assert.equal(collect("bilibili-comments.js", { url: badVideoPages[0] }).error_code, "item_identity_mismatch");
   const video = collect("bilibili-original.js", VIDEO, VIDEO + "?p=2");
   assert.equal(video.body_text, "Observed video description.");
   assert.equal(Object.hasOwn(video, "body_html"), false);
@@ -256,7 +311,7 @@ test("dynamic identities preserve the documented t-to-opus mapping with the same
   assert.equal(collect("bilibili-comments.js", { url: DYNAMIC }, OPUS).threads.length, 1);
   for (const current of [OPUS.replace("www.bilibili.com", "example.test"), OPUS.replace("https:", "http:"), OPUS.replace("/opus/", "/other/"), OPUS.replace("123456789", "987654321")]) {
     assert.throws(() => collect("bilibili-dynamic-original.js", DYNAMIC, current), /must match/);
-    assert.throws(() => collect("bilibili-comments.js", { url: DYNAMIC }, current), /does not match/);
+    assert.equal(collect("bilibili-comments.js", { url: DYNAMIC }, current).error_code, "item_identity_mismatch");
   }
 });
 

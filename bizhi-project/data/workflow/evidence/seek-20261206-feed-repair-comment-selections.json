@@ -1,0 +1,56 @@
+[
+  {
+    "default_reply_count": 1,
+    "item_id": "bilibili:video:BV12Rkkz9EhC",
+    "root_index": 0,
+    "selection": {
+      "include": true,
+      "reason": "The uploader adds first-hand details about the in-flight Wi-Fi and posting conditions that directly contextualize this travel video. Keep the default reply discussing onboard connectivity."
+    }
+  },
+  {
+    "default_reply_count": 1,
+    "item_id": "bilibili:video:BV16Skaz7ETa",
+    "root_index": 0,
+    "selection": {
+      "include": true,
+      "reason": "The uploader asks about cryptocurrency holdings and discloses a prior sale, directly framing the cryptocurrency topic discussed in this video. Preserve the default response as part of the observed discussion."
+    }
+  },
+  {
+    "default_reply_count": 1,
+    "item_id": "bilibili:video:BV1CCkazHEuM",
+    "root_index": 0,
+    "selection": {
+      "include": true,
+      "reason": "The uploader directs viewers to the source materials in the description for the central mathematical claim. Keep this source-location clarification and its observed default reply."
+    }
+  },
+  {
+    "default_reply_count": 1,
+    "item_id": "bilibili:video:BV1TjkHzcEWa",
+    "root_index": 0,
+    "selection": {
+      "include": true,
+      "reason": "The uploader gives the current location and circumstances of filming while returning home. The default reply adds a concrete recording limitation, so the floor supplies relevant context for the travel and teaching video."
+    }
+  },
+  {
+    "default_reply_count": 1,
+    "item_id": "bilibili:video:BV1sbkxzqEM7",
+    "root_index": 0,
+    "selection": {
+      "include": true,
+      "reason": "The pinned uploader question asks how to allocate the prize, which is the main subject of the video. Preserve the allocation response shown by default."
+    }
+  },
+  {
+    "default_reply_count": 1,
+    "item_id": "bilibili:video:BV1stkxzMEyX",
+    "root_index": 0,
+    "selection": {
+      "include": true,
+      "reason": "The uploader confirms the reunion described in the video, and the observed default response identifies a duplicated segment. Retain the floor as source-specific discussion with verified uploader participation."
+    }
+  }
+]
