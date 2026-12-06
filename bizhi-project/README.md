@@ -14,29 +14,36 @@ inventory totaling 20,293,227 bytes. The layout uses `bizhi-project/` for source
 configuration, and canonical state, and `bizhi/` for the generated reader bundle.
 Workflow and archival material are preserved alongside them.
 
-The private snapshot preserves 173 Stream items, 11 newly discovered Tide items,
-111 acquisition runs, and seven historical publication receipts. The owner has
-explicitly selected private GitHub source storage and a public web reader. These
-are separate destinations and access decisions; GitHub Pages remains unused.
+The initial private snapshot preserved 173 Stream items, 11 newly discovered Tide
+items, 111 acquisition runs, and seven historical publication receipts. The latest
+completed Feed contains 192 Stream items and 19 Tide items. Its prepared feed
+SHA-256 is `d9446e9d5959cf07ec3f0e7d078cf896f960fd4958093c4e2dad85b72df298b7`.
+Keep those source records and the existing delivery receipts unchanged during
+the hosting correction.
 
-The public Sites reader is deployed at
-<https://lucky-bizhi-reader.oddknoll4.chatgpt.site>. The deployment service reported
-success on December 5, 2026 at 05:50:28 Asia/Shanghai. Its prepared feed SHA-256 is
-`15f8b29ce04e0fa10abb51a81157808814d45b6fc1cc576948b6ae73b9fb2d7a`. Native
-deployment proof is verified. The cloud browser opened the public reader without
-login, rendered an original body, and verified both platforms and Tide/Stream
-counts (11 and 173). Canonical receipt
-`publication-15f8b29ce04e0fa10abb` records this 173-item delivery.
+The owner explicitly requests the original public reader URL,
+<https://luckytoeustc.github.io/bizhi/>, while keeping source and canonical data in
+private `LuckytoeUSTC/BiZhi`. Only the validated reader projection belongs under
+`bizhi/` in public `LuckytoeUSTC/luckytoeustc.github.io` (ID `1450026826`, branch
+`main`). Restoring that Pages reader and then deleting the extra Sites site are
+currently prepared, pending actual publication and deletion verification.
+`config/deployment.json` separates the target from historical deployment evidence.
+
+The earlier user instructions authorized private source storage and public reader
+access. Choosing Sites was the assistant's implementation decision; those
+instructions did not establish that the user chose that provider. Prior Sites
+delivery receipts remain historical facts, with their original URLs and hashes.
 
 Cleanup of the old personal website repository is complete at commit
 `49d1de62fdcff3d3e9ae619864bd700f17f3b086`, tree
 `107f6619c94fa240bb05fc24be941dc8eb22d558`: all 52 project files under
 `bizhi-project/` and `bizhi/` were removed, and all eight unrelated personal
 website files were preserved exactly. Existing Git history was retained.
-The former address `https://luckytoeustc.github.io/bizhi/` is a historical
-reference, not the current reader target. See `docs/repository-migration.md` for
-routing evidence and `docs/hardening-20261205.md` for the verified repairs,
-qualified local benchmarks, and continuation workflow.
+The new restoration request reuses only the public `bizhi/` reader prefix. It does
+not move private source back or undo the historical cleanup evidence. See
+`docs/repository-migration.md` for routing provenance and
+`docs/hardening-20261205.md` for the verified repairs, qualified local benchmarks,
+and continuation workflow.
 
 ## Reader
 
@@ -206,16 +213,22 @@ See `docs/data-model.md` for the intake format, permission usage, and merge beha
 
 ## Private synchronization and public reader deployment
 
-Read a single remote head and complete recursive tree first. Reuse local files
-whose Git blob SHAs match that snapshot, and fetch only missing or changed files.
-First confirm that the actual migration destination exists and is private.
-Build once, then update only `bizhi-project/` (source) and `bizhi/` (built output)
-in that verified private repository. Preserve the complete canonical history,
-permission registry, tests, and both current item-reference closures. Verify the
-destination inventory independently of the separately authorized Sites deployment.
-The historical personal-site cleanup is already verified. Keep the GitHub
-repository private and do not activate GitHub Pages. The public Sites reader
-requires its own deployment and live-byte verification before recording delivery.
+Verify each destination independently: private `LuckytoeUSTC/BiZhi`, ID
+`1482265102`, stores the complete project; public
+`LuckytoeUSTC/luckytoeustc.github.io`, ID `1450026826`, serves only `bizhi/` through
+its existing GitHub Pages setup. Read each actual branch head and complete
+recursive tree before its write. Reuse exact matching Git blobs and preserve
+unrelated paths with expected-head leases.
+
+Build once. Synchronize source, canonical history, grants, tests, workflow and
+archive evidence to the private repository using the existing manifest tool.
+Prepare the validated reader closure separately for public `main:bizhi/`, bound
+to the exact feed hash. No source, canonical state, permission registry, workflow
+or archive file belongs in that public payload. Preserve all personal-site files
+outside `bizhi/`; do not change repository visibility or move the project back.
+Verify the Pages build, served feed bytes and reader behavior before recording
+delivery. Delete only the extra Sites reader after Pages verification succeeds;
+retain its historical receipts and keep this transition separate from acquisition.
 Build refuses a complete, available GalAster original whose required AI Review
 is pending, stale, or blocked, and lists the item IDs plus the review preparation
 command. Incomplete originals do not block publication of other ready material.
@@ -262,6 +275,22 @@ maintenance pages are also selected against the verified current closure and
 exact base SHAs. Other deletions require explicit reviewed
 `--delete-path` arguments; unrelated paths and unproved candidates are preserved.
 
+Prepare the public Pages payload with its separate public snapshot:
+
+```bash
+python3 tools/prepare_pages.py --root "$PROJECT_ROOT" \
+  --snapshot /absolute/path/to/public-snapshot.json \
+  --base-tree /absolute/path/to/public-tree.json \
+  --staging /absolute/path/to/new-pages-stage \
+  --expect-feed-sha256 "$VERIFIED_PREPARED_FEED_SHA256"
+```
+
+The helper pins the public repository ID, `main` and `bizhi/`, freezes only the
+validated reader closure, and preserves the expected inventory outside that
+prefix. It writes bounded upload requests and a final SHA-based tree request.
+It does not upload, advance a branch, run Pages, or prove live delivery. Private
+transport continues to use `tools/prepare_transport.py` with the private snapshot.
+
 The default full-inline output and Python prepare API remain compatible. Add
 `--receipt-only` for the acknowledgement plan against a newly read remote tree.
 The helper does not contact GitHub, publish, or acknowledge delivery. See
@@ -277,9 +306,13 @@ python3 -m bizhiproof mark-published \
   --url "$VERIFIED_READER_URL"
 ```
 
-Set `VERIFIED_READER_URL` from that deployment's observed URL; the historical
-personal-site URL must not be reused by assumption. Persist any resulting receipt
+Set `VERIFIED_READER_URL` to the observed Pages URL after checking the intended
+`https://luckytoeustc.github.io/bizhi/` target and current served feed. A prepared
+target is not deployment evidence. Persist any resulting receipt
 in the private repository with an expected-head commit. Acknowledgement compares
 the complete public payload and writes delivery/publication evidence without
 changing state.updated_at, source-check times, or Tide. Keep authentication
 credentials and temporary browser captures out of both published directories.
+Identical feed bytes at a newly verified URL need their own delivery evidence.
+Keep the previous URL's receipt and use the returned receipt ID rather than
+deriving one from the feed hash alone.

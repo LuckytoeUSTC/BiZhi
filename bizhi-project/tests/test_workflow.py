@@ -42,6 +42,37 @@ def ingest(state, records, identity, at, purpose="discovery"):
 
 
 class WorkflowTests(unittest.TestCase):
+    def test_same_feed_at_new_url_gets_separate_stable_receipt_without_new_discovery(self):
+        state = ingest(new_state(), [original()], "first", T1)
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory)
+            initialize(root)
+            atomic_json(root / "data/state.json", state)
+            build_site(root)
+            feed = root / "dist/data/feed.json"
+            feed_bytes = feed.read_bytes()
+            old_url = "https://lucky-bizhi-reader.oddknoll4.chatgpt.site/"
+            pages_url = "https://luckytoeustc.github.io/bizhi/"
+            old = mark_published(root, feed, old_url)
+            old_receipt = deepcopy(load_json(root / "data/state.json")["publications"][0])
+            restored = mark_published(root, feed, pages_url)
+            self.assertTrue(restored["recorded"])
+            self.assertNotEqual(restored["id"], old["id"])
+            self.assertTrue(restored["id"].startswith(old["id"] + "-"))
+            final = load_json(root / "data/state.json")
+            self.assertEqual(final["publications"][0], old_receipt)
+            self.assertEqual(final["publications"][1]["url"], pages_url)
+            self.assertEqual(final["runs"], state["runs"])
+            self.assertEqual(final["updated_at"], state["updated_at"])
+            self.assertEqual(public_feed(final, DEFAULT_SOURCES), public_feed(state, DEFAULT_SOURCES))
+            checkpoint = (root / "data/state.json").read_bytes()
+            for url, expected in ((old_url, old), (pages_url, restored)):
+                repeated = mark_published(root, feed, url)
+                self.assertFalse(repeated["recorded"])
+                self.assertEqual(repeated["id"], expected["id"])
+            self.assertEqual((root / "data/state.json").read_bytes(), checkpoint)
+            self.assertEqual(feed.read_bytes(), feed_bytes)
+
     def test_receipts_keep_public_bytes_stable_including_an_old_receipt_time_baseline(self):
         state = ingest(new_state(), [original()], "first", T1)
         with tempfile.TemporaryDirectory() as directory:

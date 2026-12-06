@@ -21,7 +21,7 @@ or transcode anything. Every supported video is an original Bilibili player embe
 
 ### Private repository migration
 
-The latest December 3 owner instruction authorizes moving all project files to
+The December 3 owner instruction authorized moving all project files to
 a new private repository. The owner created `LuckytoeUSTC/BiZhi` (repository
 ID `1482265102`); the complete private copy is committed and verified at
 `13ed38d934e9712eb7dd851ee0b91c7b1b1bcc87`, actual tree
@@ -31,16 +31,16 @@ reader assets under `bizhi/`. Include the complete current reference closures,
 retaining all logical acquisition history, grants, and historical receipts.
 
 Private synchronization does not deploy a reader or create a delivery receipt.
-The owner subsequently authorized a public web reader while requiring the GitHub
-repository to remain private. Use the separately configured public Sites target;
-do not enable GitHub Pages or publish internal source, grants, or operational
-checkpoints as part of the reader artifact. The public reader is deployed at
-`https://lucky-bizhi-reader.oddknoll4.chatgpt.site`; the deployment service reported
-success on December 5, 2026 at 05:50:28 Asia/Shanghai. Native deployment proof
-and public cloud-browser rendering were verified; the browser showed 173 Stream
-items and 11 Tide items across both platforms. Receipt
-`publication-15f8b29ce04e0fa10abb` records the verified 173-item delivery. Source
-acquisition history and timestamps remain separate from that receipt.
+The owner requires private source storage and a public web reader, and now
+explicitly selects the original `https://luckytoeustc.github.io/bizhi/` URL.
+Public GitHub Pages uses `LuckytoeUSTC/luckytoeustc.github.io`, ID `1450026826`,
+branch `main`, prefix `bizhi/` only. It receives the exact validated reader closure,
+with no source, grants, canonical state or operational checkpoints. Verify its
+public identity and fresh tree independently of the private source destination.
+The earlier Sites choice was the assistant's implementation decision. Its actual
+receipts retain their original URLs, hashes and provenance. Pages restoration and
+subsequent deletion of that extra site require separate execution evidence;
+`config/deployment.json` records their current pending status.
 
 Cleanup of the historical `LuckytoeUSTC/luckytoeustc.github.io` repository is
 verified at commit `49d1de62fdcff3d3e9ae619864bd700f17f3b086`, tree
@@ -252,6 +252,9 @@ python -m bizhiproof mark-published --feed dist/data/feed.json --url https://exa
 
 The receipt updates canonical state and should be committed separately if the
 deployment already committed its input. Repeating the same receipt is idempotent.
+Serving identical feed bytes at a different verified reader URL is a separate
+delivery. Preserve the earlier URL's receipt and use the new acknowledgement's
+returned receipt ID; do not infer a new receipt ID from the feed hash alone.
 This command records the caller's verified observation; it does not check or
 perform a remote deployment itself.
 
@@ -347,7 +350,16 @@ exact content reads. It performs no network access, Git write, deployment, or
 delivery acknowledgement. Source files map to `bizhi-project/` and built files
 to `bizhi/` in the verified private destination. The tool name and generated
 bundle format do not authorize public exposure or activate Pages.
-All modes accept `--root`, `--output` (default `dist`), and
+`tools/prepare_pages.py` is the separate public-projection planner for the owner's
+explicit original Pages target. It requires the caller-verified public snapshot,
+complete recursive public tree and expected feed SHA-256, and limits writes to
+`bizhi/` in repository ID `1450026826`, branch `main`. Its frozen expected leaf
+inventory preserves all paths outside that prefix. Source, canonical data,
+configuration, workflows, grants and private archives are excluded. The helper
+prepares bounded requests without uploading, committing, deploying or claiming
+live verification. Private snapshots and public snapshots are not interchangeable.
+
+The `publication_manifest.py` modes accept `--root`, `--output` (default `dist`), and
 `--receipt-only`. Use the same output directory as build, including custom
 directories. Output must stay inside the project and outside its source
 directories; symlinks are rejected. Published file contents must be ASCII.
@@ -632,8 +644,8 @@ copying and downloading all public creator-owned content for personal reading.
 The user's report is sufficient authorization; do not request additional proof.
 The registry is not a subscription allowlist, and does not change the configured
 source scope. These recorded reuse grants remain unchanged by the private
-migration. They do not resolve the later automatic review rejection of public
-disclosure; public deployment still follows the current explicit authorization
+migration and hosting correction. They do not select a hosting provider or
+override platform review. Public deployment follows the current explicit target
 and exposure rules. Videos use the official external player rather than
 downloaded files.
 
@@ -878,11 +890,11 @@ only. No login credentials belong in config, batches, state, or public output.
 output directory into place. Internal retry/delivery history is not part of the
 reader projection. Source URLs and observed coverage remain in that projection
 for provenance. Canonical state, source code, permission evidence, and workflow
-checkpoints stay in the private GitHub repository. The owner separately authorized
-the public Sites reader; only its prepared reader artifact belongs in that
-deployment. A successful build or Git synchronization does not establish deployed
-bytes or reader delivery. GitHub Pages remains unused. Keep unneeded account
-information out of metadata.
+checkpoints stay in the private GitHub repository. The owner's selected public
+route is the existing GitHub Pages reader under public `main:bizhi/`; only the
+prepared reader artifact belongs there. A successful build or Git synchronization
+does not establish deployed bytes or reader delivery. Preserve unrelated
+personal-site files and keep unneeded account information out of metadata.
 
 Run the behavioral gate with:
 

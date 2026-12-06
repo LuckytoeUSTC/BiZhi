@@ -23,11 +23,19 @@
     "archive/migration/"
   ],
   "public_reader": {
-    "provider": "sites",
-    "project_id": "appgprj_6b133223e54c8191b54ce6161528544f",
+    "provider": "github_pages",
+    "repository_full_name": "LuckytoeUSTC/luckytoeustc.github.io",
+    "repository_id": 1450026826,
+    "required_visibility": "public",
+    "branch": "main",
+    "path_prefix": "bizhi/",
+    "url": "https://luckytoeustc.github.io/bizhi/",
     "audience": "public",
-    "only_artifact": "validated dist projection",
-    "retention": "latest_validated_publication_only"
+    "only_artifact": "validated dist reader closure",
+    "retention": "latest_validated_publication_only",
+    "preserve_paths_outside_prefix": true,
+    "canonical_data_public": false,
+    "selection_basis": "current_user_explicit_request"
   },
   "completed_one_time_cleanup": {
     "repository": "LuckytoeUSTC/luckytoeustc.github.io",
@@ -38,7 +46,7 @@
     "commit": "49d1de62fdcff3d3e9ae619864bd700f17f3b086"
   },
   "exclusions": [
-    "unrelated repositories or personal website changes",
+    "unrelated repositories and personal website paths outside the authorized public bizhi/ reader prefix",
     "force pushes and history rewriting",
     "canonical/workflow/session/permission data in public hosting",
     "permission-setting changes",
@@ -67,6 +75,10 @@
       "source": "current conversation direct user instruction",
       "at": "2026-12-05",
       "instruction": "Old browser tabs need no compatibility; use the latest reader. Complete the remaining proposed storage optimization, based on the Feed just completed in another conversation."
+    },
+    {
+      "source": "current conversation direct user instruction",
+      "instruction": "Restore the original GitHub Pages reader, then delete the extra Sites site. Keep canonical project storage private."
     }
   ],
   "approval_handling": "Use existing user authorization within this exact scope. This evidence does not guarantee or override automatic approval. Stop the rejected action and report the real blocker.",
@@ -78,5 +90,28 @@
     "allow_post_success_maintenance": true,
     "public_generation_compatibility_required": false,
     "independent_schedule_requested": false
+  },
+  "hosting_selection_history": [
+    {
+      "provider": "sites",
+      "project_id": "appgprj_6b133223e54c8191b54ce6161528544f",
+      "selected_by": "assistant",
+      "user_instructions_at_selection": [
+        "private_repository_storage",
+        "public_reader_access"
+      ],
+      "user_explicitly_selected_provider": false,
+      "correction": "The public-access clarification did not establish that the user chose an additional Sites host."
+    }
+  ],
+  "one_time_hosting_correction": {
+    "restore_original_github_pages": true,
+    "public_repository_id": 1450026826,
+    "public_path_prefix": "bizhi/",
+    "delete_extra_site": true,
+    "extra_site_project_id": "appgprj_6b133223e54c8191b54ce6161528544f",
+    "deletion_requires": "verified delivery at the original GitHub Pages URL",
+    "status": "prepared_pending_execution_proofs",
+    "preserve_private_source_and_all_historical_receipts": true
   }
 }

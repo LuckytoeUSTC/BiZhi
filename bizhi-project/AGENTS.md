@@ -7,17 +7,27 @@ Verify exact identity, private visibility, current default-branch head and actua
 recursive tree before writing. Reuse local bytes only when their Git hashes match
 that snapshot. Preserve unrelated files; use expected-head leases, never force.
 
-Migration and old-directory cleanup are complete. The old personal website
-repository is a historical source only. Cleanup commit
+Private migration and the earlier old-directory cleanup are complete. Cleanup commit
 49d1de62fdcff3d3e9ae619864bd700f17f3b086 removed only bizhi-project/ and bizhi/,
-preserving eight personal-site files and all Git history. Never route new work
-back to that repository.
+preserving eight personal-site files and all Git history. That cleanup remains
+historical evidence; it does not prohibit the owner's newly requested reader-only
+restoration under bizhi/ in the original public repository.
 
 Source and canonical state live under bizhi-project/; prepared reader assets under
-bizhi/. config/deployment.json identifies the separately hosted PUBLIC reader.
-The owner clarified that the GitHub repository is private and the reader URL is
-public. Deploy only the validated reader projection; never publish canonical
-state, workflow journals, permission records, browser sessions or credentials.
+bizhi/ in private LuckytoeUSTC/BiZhi. The public reader target is now explicitly
+https://luckytoeustc.github.io/bizhi/, from public repository
+LuckytoeUSTC/luckytoeustc.github.io, ID 1450026826, branch main, prefix bizhi/ only.
+Verify that public identity, visibility and fresh head/tree separately. Preserve
+every path outside bizhi/; never return source or canonical data to this public
+repository. Deploy only the validated reader projection, excluding source,
+workflow journals, permission records, browser sessions and credentials.
+
+The owner authorized private storage and public reader access; the assistant
+selected Sites as an implementation choice. The owner now explicitly requests
+restoring the original GitHub Pages reader and then deleting the extra Sites
+site. config/deployment.json tracks the pending transition and historical Sites
+evidence. Verify Pages and its exact served feed before deleting that specific
+extra site. Do not describe either action as complete without its actual proof.
 
 ## Continue with bounded context
 
@@ -64,8 +74,10 @@ references. Use tools/publication_manifest.py for the exact same output director
 only changed unique blobs are uploaded. Preserve current items and all logical
 history; use verified archives and SHA-bound maintenance proofs for obsolete
 storage deletions. Source/configuration/workflow files stay in
-private Git. tools/prepare_site.py copies only the exact validated reader closure
-to the registered Site, bound to Site ID and feed digest.
+private Git. tools/prepare_pages.py prepares the public reader closure against a
+separately verified public repository snapshot, bound to the expected feed digest.
+Publish only that closure under bizhi/ and preserve unrelated personal-site files.
+The earlier Sites preparation path is historical and is not the active target.
 
 Acquisition, build, private persistence and reader delivery have separate receipts.
 A private commit is not deployment; successful deployment is not a source check.

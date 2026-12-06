@@ -2,7 +2,23 @@
 
 Canonical private repository: LuckytoeUSTC/BiZhi, ID 1482265102. Verify the
 current remote identity, visibility, head and complete recursive tree before
-continuing. Source/canonical data remain private; the reader is publicly hosted.
+continuing. Source/canonical data remain private; the reader is public.
+
+## Current hosting correction
+
+The owner explicitly requests restoring https://luckytoeustc.github.io/bizhi/
+and then deleting the extra Sites reader. The target public repository is
+LuckytoeUSTC/luckytoeustc.github.io, ID 1450026826, branch main, prefix bizhi/ only.
+Private source storage remains LuckytoeUSTC/BiZhi, ID 1482265102. Use a fresh
+verified public snapshot independently of the private snapshot, preserve every
+personal-site path outside bizhi/, and publish only the validated reader closure.
+
+Routing is prepared; Pages restoration and deletion of the extra site remain
+pending actual execution proofs. Verify Pages with the current 192-item/19-Tide
+feed before deleting Site appgprj_6b133223e54c8191b54ce6161528544f. Do not restart
+source acquisition or rewrite old receipts. Earlier instructions authorized
+private migration and public access; the assistant chose Sites. The present
+instruction explicitly selects the original GitHub Pages host.
 
 ## Storage maintenance enabled on December 5
 
@@ -45,7 +61,7 @@ public selection retains 8 nodes. Seven comment components did not load and
 were skipped. Do not reopen comment-only gaps automatically. Failure evidence:
 data/workflow/evidence/feed-20261205T074011Z-a0b8ffe4-comment-errors.json.
 
-## Latest verified public delivery
+## Latest verified public delivery before the hosting correction
 
 Reader: https://lucky-bizhi-reader.oddknoll4.chatgpt.site/
 Site: appgprj_6b133223e54c8191b54ce6161528544f
@@ -61,9 +77,12 @@ against their hashes; the correction preserved every one of the 192 shard refs.
 Live UI verified Stream 164+28, Tide 15+4, full body loading and AI Review sections.
 Tide coverage is complete. Last update retains the real source observation time.
 
-config/deployment.json continues to define routing and audience. Its older
-provider receipt fields describe the prior baseline; the latest delivery above
-and canonical publication receipts take precedence for delivery freshness.
+The preceding delivery remains historical Sites evidence.
+config/deployment.json now defines the pending GitHub Pages target and retains
+the older provider configuration under historical_deployments. Neither the new
+configuration nor the historical Sites receipt proves restored Pages delivery or
+site deletion. Record each new result only after its actual verification; keep
+the old receipt unchanged.
 
 ## Resumption
 
@@ -95,6 +114,7 @@ Use config/authorization.json within its existing owner-authorized scope. Actual
 platform review remains binding. Only the cloud browser is allowed. Keep manual
 operation, official player embeds and the existing English reader controls.
 Old personal-site cleanup is complete at
-49d1de62fdcff3d3e9ae619864bd700f17f3b086; do not restart migration or route new work
-to that repository. The earlier hardening evidence remains in
+49d1de62fdcff3d3e9ae619864bd700f17f3b086; do not restart migration or move source
+back to that repository. The current instruction permits only reader projection
+updates under its public bizhi/ prefix. The earlier hardening evidence remains in
 docs/hardening-20261205.md.

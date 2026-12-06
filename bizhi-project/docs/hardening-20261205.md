@@ -1,12 +1,16 @@
 # Hardening and continuation verification: December 5, 2026
 
-## Verified outcome and access model
+## Historical verified outcome and access model
 
 The project source and canonical archive remain in the private GitHub repository
-`LuckytoeUSTC/BiZhi`, repository ID `1482265102`. The owner separately authorized
-a public web reader. Repository visibility and reader access are distinct.
+`LuckytoeUSTC/BiZhi`, repository ID `1482265102`. The owner required a public web
+reader; choosing Sites was the assistant's implementation decision. Repository
+visibility and reader access are distinct. This report records the earlier
+verified checkpoint. The owner's later explicit choice of the original GitHub
+Pages reader is tracked in `config/deployment.json` and `docs/handoff.md`; it does
+not rewrite the historical measurements or delivery receipts below.
 
-The public reader is deployed at
+At this historical checkpoint, the reader was deployed at
 <https://lucky-bizhi-reader.oddknoll4.chatgpt.site>. Sites reported successful
 deployment at `2026-12-04T21:50:28Z` (December 5, 05:50:28 Asia/Shanghai), with
 deployment ID `appgdep_6b13359badd08191aeea5e9413b8506a`. Native deployment proof

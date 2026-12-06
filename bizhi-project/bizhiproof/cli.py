@@ -266,8 +266,15 @@ def mark_published(root, feed_path, site_url):
         if ({key: value for key, value in feed.items() if key != "updated_at"}
                 != {key: value for key, value in current.items() if key != "updated_at"}):
             raise ValidationError("Published feed does not match current state; retain the older receipt separately")
-        if any(entry["id"] == publication_id for entry in state.get("publications", [])):
-            return {"id": publication_id, "recorded": False, "reason": "already_recorded"}
+        publications = state.get("publications", [])
+        matching = next((entry for entry in publications
+                         if entry.get("feed_sha256") == feed_digest and entry.get("url") == site_url), None)
+        if matching:
+            return {"id": matching["id"], "recorded": False, "reason": "already_recorded"}
+        if any(entry["id"] == publication_id for entry in publications):
+            publication_id += "-" + hashlib.sha256(site_url.encode("utf-8")).hexdigest()[:20]
+        if any(entry["id"] == publication_id for entry in publications):
+            raise ValidationError("Publication receipt ID collision; preserve existing delivery evidence")
         now = utc_now()
         for exported in feed["items"]:
             item = state["items"][exported["id"]]

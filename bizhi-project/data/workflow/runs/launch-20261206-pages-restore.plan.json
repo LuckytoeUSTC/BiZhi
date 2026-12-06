@@ -1,0 +1,43 @@
+{
+  "actions": [
+    {
+      "id": "build",
+      "stage": "build"
+    },
+    {
+      "id": "persist",
+      "stage": "private_persistence"
+    },
+    {
+      "id": "deliver",
+      "stage": "delivery"
+    }
+  ],
+  "base": {
+    "branch": "main",
+    "head": "6c0c7b1303db1ef0aa277c6cf6e77b3272134128",
+    "private": true,
+    "repository_full_name": "LuckytoeUSTC/BiZhi",
+    "repository_id": 1482265102,
+    "tree_sha": "24ddb2123c08d6475ebd9cfd8db80ddcd68e0338"
+  },
+  "fingerprint": {
+    "authorization_sha256": "58dc024f6df57c830cef8c540701d2e45a4516bac9dae8bb0a77bab96050745f",
+    "creator-permissions_sha256": "cdc1f54793cb5a8a14dd1c18bdc2ec9fac5e9c95965b47b2ff8d4a6973464787",
+    "deployment_sha256": "73f91372094147a7528235d3510c90b78fd17e3b4963e295bff2622a6a1667e9",
+    "retention_sha256": "54e5b1bc6e735aec26b380d272295c61183e729b1560df466a51975cc0d4bb04",
+    "sources_sha256": "4307c59e22aaee90ea0802467f0a7d6bfd9f20b35cd6d2c0aa04d40db1d0f67f",
+    "state_index_sha256": "fdf23c82e9964f119757569f1685d8db059e7352ad78f3a390a60a6e5f423eb9"
+  },
+  "options": {
+    "days": 10,
+    "delivery_requested": true,
+    "item_ids": []
+  },
+  "plan": {
+    "workflow": "launch"
+  },
+  "run_id": "launch-20261206-pages-restore",
+  "schema_version": 1,
+  "workflow": "launch"
+}

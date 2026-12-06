@@ -44,6 +44,29 @@ def prepare_transport(root, base_tree, snapshot, staging, output="dist",
     destination = output_directory(root, output)
     generation = publication._generation(root, destination)
     plan = publication.prepare_plan(root, base_tree, output=output, delete_paths=delete_paths)
+
+    def read_blob(blob):
+        target, offset, chunks = blob["paths"][0], 0, []
+        while True:
+            part = publication.read_content(root, target, blob["sha"], output=output, offset=offset)
+            chunks.append(part["content"])
+            offset = part["next_offset"]
+            if part["eof"]:
+                return "".join(chunks)
+
+    def verify_generation():
+        if generation != publication._generation(root, destination):
+            raise ValueError("Project generation changed while preparing transport; retry a fresh snapshot")
+
+    return _freeze_transport(plan, snapshot, staging, max_request_bytes, read_blob, verify_generation)
+
+
+def _freeze_transport(plan, snapshot, staging, max_request_bytes, read_blob, verify_generation,
+                      extra_artifacts=None, transport_format="bizhi-frozen-transport-v1"):
+    """Freeze an already validated plan; each entry point owns destination checks."""
+    staging = _safe_path(staging)
+    if staging.exists():
+        raise ValueError("Existing transport checkpoints are preserved")
     repository = snapshot["repository_full_name"]
     final = {"repository_full_name": repository, "base_tree_sha": snapshot["tree"],
              "tree_elements": plan["tree_elements"]}
@@ -65,14 +88,8 @@ def prepare_transport(root, base_tree, snapshot, staging, output="dist",
     try:
         pending = []
         for blob in plan["blobs"]:
-            target, offset, chunks = blob["paths"][0], 0, []
-            while True:
-                part = publication.read_content(root, target, blob["sha"], output=output, offset=offset)
-                chunks.append(part["content"])
-                offset = part["next_offset"]
-                if part["eof"]:
-                    break
-            content = "".join(chunks)
+            target = blob["paths"][0]
+            content = read_blob(blob)
             if publication.git_blob_sha(content.encode("ascii")) != blob["sha"] or len(content) != blob["bytes"]:
                 raise ValueError("Source bytes changed while freezing transport content")
             entry = {"path": target, "mode": "100644", "type": "blob", "content": content}
@@ -88,21 +105,28 @@ def prepare_transport(root, base_tree, snapshot, staging, output="dist",
         if pending:
             batches.append(save(f"batches/{len(batches):03d}.json",
                                 {"repository_full_name": repository, "tree_elements": pending}))
-        if generation != publication._generation(root, destination):
-            raise ValueError("Project generation changed while preparing transport; retry a fresh snapshot")
+        verify_generation()
         save("final-tree.json", final)
         save("plan.json", plan)
+        for relative, value in (extra_artifacts or {}).items():
+            if relative not in {"expected-files.json"}:
+                raise ValueError("Unexpected frozen transport artifact")
+            save(relative, value)
         proof = {key: snapshot[key] for key in ("repository_full_name", "repository_id", "private", "head", "tree")}
-        summary = {"format": "bizhi-frozen-transport-v1", "snapshot": proof,
+        if "branch" in snapshot:
+            proof["branch"] = snapshot["branch"]
+        summary = {"format": transport_format, "snapshot": proof,
                    "snapshot_verification": "caller_verified", "network_actions": False,
                    "staging": str(staging), "batch_count": len(batches),
                    "upload_blobs": len(plan["blobs"]), "max_request_bytes": max_request_bytes,
                    "noop": plan["summary"]["noop"], "expected_head": snapshot["head"],
-                   "maintenance_deleted_files": plan["summary"]["maintenance_deleted_files"],
-                   "missing_restore_candidates": plan["summary"]["missing_restore_candidates"],
+                   "maintenance_deleted_files": plan["summary"].get("maintenance_deleted_files", 0),
+                   "missing_restore_candidates": plan["summary"].get("missing_restore_candidates", 0),
                    "plan_summary": plan["summary"], "inventory": inventory}
         summary["inventory_sha256"] = hashlib.sha256(encoded(inventory)).hexdigest()
         (temporary / "checkpoint.json").write_bytes(encoded(summary))
+        if staging.exists():
+            raise ValueError("Existing transport checkpoints are preserved")
         os.rename(temporary, staging)
         return {key: value for key, value in summary.items() if key != "inventory"}
     finally:

@@ -31,6 +31,41 @@ RUN_FIELDS = {"id", "source_id", "activity", "purpose", "collection_id",
 SOURCE_FIELDS = {"id", "enabled", "platform", "author"}
 
 
+def validated_reader(source, expected_feed_sha256):
+    """Return the exact public closure; caller must hold the project state lock."""
+    feed_path = source / "data/feed.json"
+    feed_bytes = _safe_path(feed_path).read_bytes()
+    digest = hashlib.sha256(feed_bytes).hexdigest()
+    if digest != expected_feed_sha256:
+        raise ValidationError("Prepared feed SHA-256 differs from the expected build")
+    index = json.loads(feed_bytes)
+    if index.get("storage_format") != "bizhi-public-bundle-v1":
+        raise ValidationError("Reader preparation requires the current sharded public projection")
+    full_feed = read_public_bundle(feed_path)
+    validate_feed(full_feed)
+    if (set(full_feed) - {"schema_version", "updated_at", "items", "runs", "sources", "tide", "authors"}
+            or len(full_feed["runs"]) > 2
+            or any(set(run) - RUN_FIELDS for run in full_feed["runs"])
+            or any(set(source) - SOURCE_FIELDS for source in full_feed["sources"])
+            or any(set(source.get("author", {})) - {"id", "name", "url"}
+                   for source in full_feed["sources"])):
+        raise ValidationError("Reader build contains internal acquisition metadata")
+    allowed = set(ASSETS)
+    allowed.update("data/" + item["content_ref"]["path"] for item in index["items"])
+    actual = set()
+    for path in source.rglob("*"):
+        _safe_path(path)
+        if path.is_file():
+            actual.add(path.relative_to(source).as_posix())
+        elif not path.is_dir():
+            raise ValidationError("Non-file entry in the reader build")
+    if actual != allowed:
+        raise ValidationError("Reader build differs from the public allowlist: "
+                              + json.dumps({"unexpected": sorted(actual - allowed),
+                                            "missing": sorted(allowed - actual)}))
+    return feed_bytes, full_feed, allowed
+
+
 def _exchange(staged, destination):
     if not destination.exists():
         os.replace(staged, destination)
@@ -62,35 +97,8 @@ def prepare_site(root, site_root, expected_feed_sha256, expected_site_id, output
     if json.loads(manifest.read_bytes()).get("project_id") != expected_site_id:
         raise ValidationError("Site project ID does not match the requested destination")
     with StateLock(root):
-        feed_path = source / "data/feed.json"
-        feed_bytes = _safe_path(feed_path).read_bytes()
+        feed_bytes, full_feed, allowed = validated_reader(source, expected_feed_sha256)
         digest = hashlib.sha256(feed_bytes).hexdigest()
-        if digest != expected_feed_sha256:
-            raise ValidationError("Prepared feed SHA-256 differs from the expected build")
-        index = json.loads(feed_bytes)
-        if index.get("storage_format") != "bizhi-public-bundle-v1":
-            raise ValidationError("Site preparation requires the current sharded public projection")
-        full_feed = read_public_bundle(feed_path)
-        validate_feed(full_feed)
-        if (len(full_feed["runs"]) > 2
-                or any(set(run) - RUN_FIELDS for run in full_feed["runs"])
-                or any(set(source) - SOURCE_FIELDS for source in full_feed["sources"])
-                or any(set(source.get("author", {})) - {"id", "name", "url"}
-                       for source in full_feed["sources"])):
-            raise ValidationError("Reader build contains internal acquisition metadata")
-        allowed = set(ASSETS)
-        allowed.update("data/" + item["content_ref"]["path"] for item in index["items"])
-        actual = set()
-        for path in source.rglob("*"):
-            _safe_path(path)
-            if path.is_file():
-                actual.add(path.relative_to(source).as_posix())
-            elif not path.is_dir():
-                raise ValidationError("Non-file entry in the reader build")
-        if actual != allowed:
-            raise ValidationError("Reader build differs from the public allowlist: "
-                                  + json.dumps({"unexpected": sorted(actual - allowed),
-                                                "missing": sorted(allowed - actual)}))
         staged = Path(tempfile.mkdtemp(prefix=".bizhi-site-", dir=site_root))
         rows = []
         try:

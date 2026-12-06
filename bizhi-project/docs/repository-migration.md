@@ -5,8 +5,11 @@
 The owner authorized moving all BiZhi project files to a new private repository
 before investigating the earlier use of the personal website repository. The owner
 created `LuckytoeUSTC/BiZhi`, repository ID `1482265102`. Source persistence is
-private; the owner subsequently authorized a separately deployed public web
-reader. Verify the exact repository identity and private visibility before writes.
+private; the owner subsequently clarified that the reader URL must be public.
+That clarification did not establish a choice of hosting provider. The assistant
+selected Sites. The current user instruction explicitly restores the original
+GitHub Pages reader and removes the extra Sites site after successful restoration.
+Verify the exact canonical repository identity and private visibility before writes.
 
 The complete private copy is committed and verified at
 `13ed38d934e9712eb7dd851ee0b91c7b1b1bcc87`, actual tree
@@ -15,13 +18,19 @@ initial inventory and both current item-reference closures. Cleanup of the old
 project directories is also complete and verified at commit
 `49d1de62fdcff3d3e9ae619864bd700f17f3b086`, as detailed below.
 
-The separately authorized public Sites reader is deployed at
-`https://lucky-bizhi-reader.oddknoll4.chatgpt.site`. The service reported success
-on December 5, 2026 at 05:50:28 Asia/Shanghai, and native deployment proof is
-verified. The cloud browser opened the public reader without login, loaded an
-original body, and verified both platforms and Tide/Stream counts. New canonical
-receipt `publication-15f8b29ce04e0fa10abb` records delivery of 173 items. Private
-Git persistence remains distinct from deployment, and GitHub Pages stays unused.
+The active public target is `https://luckytoeustc.github.io/bizhi/`, served from
+public `LuckytoeUSTC/luckytoeustc.github.io`, ID `1450026826`, branch `main`,
+prefix `bizhi/`. Only the validated reader projection may be restored there.
+Source, canonical state, grants, workflow records and archives stay private;
+all unrelated personal-site paths remain unchanged. Pages restoration and the
+following deletion of the extra Sites reader are pending verified execution.
+
+Previous Sites delivery is retained as historical evidence, including the initial
+173-item receipt `publication-15f8b29ce04e0fa10abb` and the later 192-item receipt
+listed in `docs/handoff.md`. Historical success does not establish that the owner
+selected Sites, and it does not prove that Pages restoration or site deletion has
+already occurred. `config/deployment.json` separates pending routing from those
+old provider receipts.
 
 ## What the Git history establishes
 
@@ -86,8 +95,10 @@ the fresh cleanup check.
 
 Historical repository names in identity evidence, grants, acquisition records,
 and publication receipts remain provenance. They must not be globally replaced
-with the new destination. Active routing uses only `LuckytoeUSTC/BiZhi`; never
-fall back to the personal website repository for a project update.
+with the new destination. Canonical project updates use only `LuckytoeUSTC/BiZhi`.
+The newly authorized public delivery route uses only the validated `bizhi/`
+projection in the original public Pages repository. It must never receive
+`bizhi-project/`, workflow evidence, permission records or private archives.
 
 ## Verified private copy and completed old-directory cleanup
 
@@ -131,12 +142,12 @@ another action; an actual new rejection must be reported on its own terms.
 - Old-repository cleanup commit and branch readback: verified.
 - Cleanup preservation check: 52 project files removed; eight unrelated files
   unchanged; personal-site Git history retained.
-- Public Sites deployment: succeeded at `2026-12-04T21:50:28Z`, deployment ID
+- Historical public Sites deployment: succeeded at `2026-12-04T21:50:28Z`, deployment ID
   `appgdep_6b13359badd08191aeea5e9413b8506a`; native deployment proof verified.
 - Prepared reader feed SHA-256:
   `15f8b29ce04e0fa10abb51a81157808814d45b6fc1cc576948b6ae73b9fb2d7a`.
 - Cloud-browser rendering: verified without login, with the dark interface, an
   original body, both platforms, 173 Stream items, and 11 Tide items.
-- New canonical delivery receipt: `publication-15f8b29ce04e0fa10abb`, 173 items.
+- Historical canonical delivery receipt: `publication-15f8b29ce04e0fa10abb`, 173 items.
 - Live Clean was not invoked; automated regressions cover its state effects.
   Actual embedded playback was not exercised in this deployment check.
