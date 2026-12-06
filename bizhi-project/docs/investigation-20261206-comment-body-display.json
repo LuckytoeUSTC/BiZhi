@@ -1,0 +1,89 @@
+{
+  "continuation": "The user requested investigation. Do not treat this report as approval to change the established full-only body presentation. A targeted comment supplement can reuse the saved initial snapshot through the existing normalizer, preserving partial discussion coverage.",
+  "dai_dynamic": {
+    "cause": "renderReaderItem only renders non-stale ready bodies. The saved partial creator caption is intentionally suppressed by the existing full-only body display policy.",
+    "code_reference": "web/app.js:renderReaderItem",
+    "creator_caption": "\u5317\u5927\u54f2\u5b66\u7cfb\u7a0b\u4e50\u677e\u8001\u5e08\u7684\u8bfe\u7a0b\uff0c\u63a8\u8350\u7ed9\u5bf9\u4e2d\u56fd\u6587\u5316\u3001\u4f20\u7edf\u4e0e\u73b0\u4ee3\u7684\u5173\u7cfb\uff0c\u4ee5\u53ca\u54f2\u5b66\u4e0e\u751f\u547d\u95ee\u9898\u611f\u5174\u8da3\u7684\u540c\u5b66\u4eec",
+    "item_id": "bilibili:dynamic:1277960629848637440",
+    "omission": "The quoted third-party course content was not copied under the creator-only body grant.",
+    "policy_reference": "docs/reader-contract.md; docs/maintenance.md, 2026-11-30 minimal dark reader",
+    "possible_policy_adjustment": "Display authorized non-stale partial creator text while keeping the missing portion unavailable and preserving partial status. Do not relabel partial content as ready.",
+    "source_access": "The original dynamic and creator caption loaded successfully.",
+    "stored_body_status": "partial",
+    "stored_image_status": "partial",
+    "url": "https://t.bilibili.com/1277960629848637440"
+  },
+  "kind": "targeted_reader_investigation",
+  "observed_at": "2026-12-06T06:46:02.180Z",
+  "prize_video": {
+    "author_id": "2061331764",
+    "cause": "The initial capture saw no mounted comment shadow root. No comment snapshot was ingested, so selection and rendering never received this comment. This evidence does not prove a persistent source failure.",
+    "current_observation": {
+      "loaded_nodes": 27,
+      "loaded_roots": 20,
+      "pinned_root": {
+        "author": {
+          "id": "2061331764",
+          "name": "\u94b0\u5b50\u4e00"
+        },
+        "created_at": null,
+        "created_display": "2026-12-05 01:30",
+        "images": [],
+        "is_default_preview": false,
+        "likes_display": "251",
+        "platform_comment_id": null,
+        "replies": [
+          {
+            "author": {
+              "id": "3546748005911160",
+              "name": "\u9e70\u4e4b\u773c\u7684\u7c73\u970d\u514b"
+            },
+            "created_at": null,
+            "created_display": "2026-12-05 01:31",
+            "images": [],
+            "is_default_preview": true,
+            "likes_display": "266",
+            "platform_comment_id": null,
+            "replies": [],
+            "reply_to_author_id": "",
+            "reply_to_name": "",
+            "text": "\u8981\u662f\u613f\u610f\u7ed9 Anthropic \u6216\u83b1\u6587\u7279\u5c31\u7ed9\u5457[\u5403\u74dc]"
+          }
+        ],
+        "reply_to_author_id": "",
+        "reply_to_name": "",
+        "text": "\u5927\u5bb6\u89c9\u5f97\u8fd9100w\u7f8e\u5143\u600e\u4e48\u53d1\u5462\uff1f"
+      },
+      "raw_evidence": "data/workflow/evidence/investigation-20261206-prize-comments-initial.json",
+      "rendered_reply_continuation": "40 replies"
+    },
+    "item_id": "bilibili:video:BV1sbkxzqEM7",
+    "prior_error": "The comment component has not loaded.",
+    "prior_evidence": "data/workflow/evidence/feed-20261205T074011Z-a0b8ffe4-comment-errors.json",
+    "readiness_recommendation": "Scroll the comment region into view and perform one bounded normal readiness wait before taking the initial snapshot. Stop at the first genuine loading, identity or paging failure. Do not reopen other comment gaps automatically.",
+    "selection_assessment": "The uploader root asks about prize allocation, directly matches the video topic and should qualify as a substantive selected floor. Preserve its initial default-preview reply if supplemented.",
+    "url": "https://www.bilibili.com/video/BV1sbkxzqEM7/"
+  },
+  "reader_observation": {
+    "hosting_note": "This investigation observed the existing reader tab; GitHub Pages restoration is a separate concurrent task.",
+    "target_dai_body": "Unaccessible",
+    "url": "https://lucky-bizhi-reader.oddknoll4.chatgpt.site/"
+  },
+  "schema_version": 1,
+  "scope": {
+    "canonical_items_changed": false,
+    "other_comment_gaps_revisited": false,
+    "reader_code_changed": false,
+    "reader_republished": false,
+    "source_snapshot_saved_for_explicit_followup": true,
+    "tide_changed": false
+  },
+  "status": "complete",
+  "verified_source_snapshot": {
+    "head": "7936fca37018f6c3f35078eaca56eb248093e2ff",
+    "private": true,
+    "repository": "LuckytoeUSTC/BiZhi",
+    "repository_id": 1482265102,
+    "tree_sha": "e5f98e0735446a479c13357bbcfb7739712addf8"
+  }
+}
