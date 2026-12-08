@@ -4,6 +4,61 @@ Canonical private repository: LuckytoeUSTC/BiZhi, ID 1482265102. Verify the
 current remote identity, visibility, head and complete recursive tree before
 continuing. Source/canonical data remain private; the reader is public.
 
+## Completed December 9 feed
+
+The latest manual run is feed-20261208T162644Z and is COMPLETE. It discovered
+41 new items: 17 Bilibili videos, 17 Bilibili dynamics and 7 Zhihu answers.
+Stream has 233 items and Tide has 41. All four acquisition actions reached an
+observed older-item boundary. The actual final source check was
+2026-12-08T16:56:31+00:00 (December 9, 00:56 Beijing time).
+
+This pass retained 21 original images and 32 selected discussion roots,
+67 comments including 35 default-preview replies. Six GalAster answers have
+ready AI Reviews bound to their exact current original fingerprints. A full
+article dynamic contains its complete observed text and 53 reference links.
+
+Retained source limitations: PiKaChu345 dynamic 1278598630036471811 has a
+charging-membership access mask; Hagi video BV1D4CbzbEZN did not expand its
+full description. Initial comment waits failed for dynamic
+1279106325241921540 and 1278598630036471811 and were skipped without retry.
+No historical comment-only backlog was reopened. Repost permissions remain
+inherited from the owner's existing creator grants.
+
+Verified public delivery:
+
+- URL: https://luckytoeustc.github.io/bizhi/
+- Public commit: c691250ca8d0c4b71358c50ecae9cf8ca7c9caa3
+- Public tree: 06d9e2d28cc18eecf82b8e1a9bdfff0868c6ac9d
+- Successful Pages workflow: 48115373360
+- Feed SHA-256: cea1c09c54c37c6c85e914e7a3256e2bcd963d91346e6647a4ec250f94e237be
+- Publication receipt: publication-cea1c09c54c37c6c85e9
+- Live evidence: data/workflow/evidence/feed-20261208T162644Z-public-live.json
+- Source commit before completion: 718657921c1e316ebf10da9e5957115af52f7195
+- Source tree before completion: 7725bdf93508e34e94843210bf8693f6e4912469
+
+All 237 served reader files matched the prepared bytes, and the full captured
+public bundle passed validation. The eight personal-site files outside bizhi/
+were preserved. Cloud browser checks confirmed new Tide entries, an authorized
+repost with its cover, selected roots and uploader replies, and a Zhihu original
+with its AI Review. The complete workflow's maintenance hook ran once, deleted
+zero local files and reclaimed zero bytes. Completion records, live evidence and
+maintenance changes belong in the final normal private sync; do not restart the
+finished collection or rebuild to persist them.
+
+The growing feed exposed a transport capacity bug: 334968 source bytes expand
+past 350000 when serialized in a tree request. prepare_pages.py now permits an
+explicit --max-request-bytes 500000; its default remains 350000. A targeted
+regression verifies exact serialized boundaries and overflow rejection. Public
+identity, prefix, projection, feed hash and expected-head checks are unchanged.
+The existing build was reused. This was local size validation, not a platform
+approval rejection. Evidence: data/workflow/evidence/feed-20261208T162644Z-transport-budget.json.
+
+No originals were acquired or changed after the verified source save; all six
+AI Reviews were already included. A narrow build-checkpoint fingerprint reconciliation is
+recorded with exact before/after proof under this run's evidence directory.
+Keep that audit evidence private. The completed workflow's saved base may be
+the parent of the commit that persists completion; do not chase self-reference.
+
 ## Completed December 6 repair
 
 The explicit December 6 repair is seek-20261206-feed-repair. It supplements the

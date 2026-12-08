@@ -5,11 +5,11 @@
   ],
   "base": {
     "branch": "main",
-    "head": "92d9921d4852cdcee6a64477a0d8e44a1a5af396",
+    "head": "718657921c1e316ebf10da9e5957115af52f7195",
     "private": true,
     "repository_full_name": "LuckytoeUSTC/BiZhi",
     "repository_id": 1482265102,
-    "tree_sha": "dfaee176c09075995ad618352141b1b42fe9d2b0"
+    "tree_sha": "7725bdf93508e34e94843210bf8693f6e4912469"
   },
   "blocker": null,
   "created_at": "2026-12-08T16:26:46+00:00",
@@ -19,10 +19,26 @@
     "deployment_sha256": "568e46a55710d6b519ead7980252dad4c1d826e90fc3d2fa74e54dbc1e94839e",
     "retention_sha256": "54e5b1bc6e735aec26b380d272295c61183e729b1560df466a51975cc0d4bb04",
     "sources_sha256": "4307c59e22aaee90ea0802467f0a7d6bfd9f20b35cd6d2c0aa04d40db1d0f67f",
-    "state_index_sha256": "e3bdf0d76890efe84e5d24a6407fe9547bebd1400239140c1489dd5498cf2490"
+    "state_index_sha256": "e4d10676032f49c7151a93f1ac6f0c1be34806f591c78331c26a261e25e2b75c"
   },
   "format": "bizhi-workflow-progress-v1",
-  "in_flight": "persist",
+  "in_flight": null,
+  "maintenance": {
+    "archived_files": 0,
+    "candidates": 196,
+    "changed": true,
+    "completed_at": "2026-12-08T17:14:43+00:00",
+    "deleted_local_files": 0,
+    "format": "bizhi-storage-maintenance-summary-v1",
+    "journal_sha256": "0e26f57d1e277a94ea384915f982060b158aec1c2f1b40ae4c1d119348604d77",
+    "private_persistence_required": true,
+    "reclaimed_bytes": 0,
+    "referenced": 467,
+    "remote_delete_manifest": "data/maintenance/remote-delete-candidates.json",
+    "scanned": 579,
+    "status": "complete",
+    "trigger": "workflow_completion"
+  },
   "plan_ref": {
     "path": "data/workflow/runs/feed-20261208T162644Z.plan.json",
     "sha256": "57e0da177b24e03595089ce5d0c5c42d5af7ef12fe2826743670bb465bb466af"
@@ -80,10 +96,34 @@
         "status": "complete"
       },
       "stage": "build"
+    },
+    "deliver": {
+      "recorded_at": "2026-12-08T17:14:43+00:00",
+      "result": {
+        "evidence": {
+          "receipt_id": "publication-cea1c09c54c37c6c85e9",
+          "url": "https://luckytoeustc.github.io/bizhi/",
+          "verification_ref": "data/workflow/evidence/feed-20261208T162644Z-public-live.json"
+        },
+        "status": "complete"
+      },
+      "stage": "delivery"
+    },
+    "persist": {
+      "recorded_at": "2026-12-08T17:06:27+00:00",
+      "result": {
+        "evidence": {
+          "commit": "718657921c1e316ebf10da9e5957115af52f7195",
+          "inventory_sha256": "f86af3b858254aa002808af88c5e82d29810229efa25194715b8585b6d7141d1",
+          "tree_sha": "7725bdf93508e34e94843210bf8693f6e4912469"
+        },
+        "status": "complete"
+      },
+      "stage": "private_persistence"
     }
   },
   "run_id": "feed-20261208T162644Z",
-  "status": "active",
-  "updated_at": "2026-12-08T17:04:21+00:00",
+  "status": "complete",
+  "updated_at": "2026-12-08T17:14:43+00:00",
   "workflow": "feed"
 }

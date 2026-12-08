@@ -97,10 +97,10 @@ def prepare_pages(root, base_tree, snapshot, staging, expected_feed_sha256,
     root, staging = _safe_path(root), _safe_path(staging)
     if staging.is_relative_to(root) or root.is_relative_to(staging) or staging.exists():
         raise ValueError("Use a new staging directory outside the project; existing checkpoints are preserved")
-    if (type(max_request_bytes) is not int or not 512 <= max_request_bytes <= 350000
+    if (type(max_request_bytes) is not int or not 512 <= max_request_bytes <= 500000
             or not isinstance(expected_feed_sha256, str)
             or not re.fullmatch(r"[0-9a-f]{64}", expected_feed_sha256)):
-        raise ValueError("Require an exact feed SHA-256 and a serialized request limit between 512 and 350000 bytes")
+        raise ValueError("Require an exact feed SHA-256 and a serialized request limit between 512 and 500000 bytes")
     tree_sha, remote = publication._base_tree(base_tree)
     supplied = _snapshot(snapshot, base_tree)
     source = output_directory(root, output)

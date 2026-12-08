@@ -149,6 +149,39 @@ class PreparePagesTests(unittest.TestCase):
             self.prepare()
         self.assertFalse(self.stage.exists())
 
+    def test_explicit_request_limit_accepts_exact_500000_bytes_and_rejects_overflow(self):
+        request = {"repository_full_name": pages.REPOSITORY, "tree_elements": [
+            {"path": "bizhi/app.js", "mode": "100644", "type": "blob", "content": ""}]}
+        overhead = len((json.dumps(request, ensure_ascii=True, sort_keys=True,
+                                   separators=(",", ":")) + "\n").encode("ascii"))
+        content = "\\" * ((500000 - overhead) // 2) + "x" * ((500000 - overhead) % 2)
+        asset = self.root / "dist/app.js"
+        asset.write_text(content, encoding="ascii")
+        self.assertLess(asset.stat().st_size, 350000)
+        with self.assertRaisesRegex(ValueError, "request byte limit"):
+            self.prepare()
+        self.assertFalse(self.stage.exists())
+        result = self.prepare(max_request_bytes=500000)
+        self.assertEqual(result["max_request_bytes"], 500000)
+        self.assertEqual(result["expected_head"], self.snapshot["head"])
+        matching = []
+        for path in (self.stage / "batches").glob("*.json"):
+            self.assertLessEqual(path.stat().st_size, 500000)
+            batch = json.loads(path.read_bytes())
+            for entry in batch["tree_elements"]:
+                if entry["path"] == "bizhi/app.js":
+                    matching.append((path.stat().st_size, entry["content"]))
+        self.assertEqual(matching, [(500000, content)])
+        self.stage = self.parent / "rejected"
+        for limit in (499999, 500001, True):
+            with self.subTest(limit=limit), self.assertRaises(ValueError):
+                self.prepare(max_request_bytes=limit)
+            self.assertFalse(self.stage.exists())
+        asset.write_text(content + "x", encoding="ascii")
+        with self.assertRaisesRegex(ValueError, "request byte limit"):
+            self.prepare(max_request_bytes=500000)
+        self.assertFalse(self.stage.exists())
+
     def test_asset_change_during_freeze_fails_and_does_not_overwrite_previous_stage(self):
         original = pages._plan
         def changed(*args):

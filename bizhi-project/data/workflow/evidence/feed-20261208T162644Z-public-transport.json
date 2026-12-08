@@ -1,0 +1,19 @@
+{
+  "format": "bizhi-pages-transport-proof-v1",
+  "snapshot": {
+    "repository_full_name": "LuckytoeUSTC/luckytoeustc.github.io",
+    "repository_id": 1450026826,
+    "private": false,
+    "branch": "main",
+    "head": "c691250ca8d0c4b71358c50ecae9cf8ca7c9caa3",
+    "tree": "06d9e2d28cc18eecf82b8e1a9bdfff0868c6ac9d",
+    "tree_sha": "06d9e2d28cc18eecf82b8e1a9bdfff0868c6ac9d"
+  },
+  "expected_prior_head": "458372bc5963c3cd75fcd9fd36e39d4f08f619b5",
+  "inventory_sha256": "5735d442d7bc0ad54bc1b15476e5db6f070426603f58ee3938cb2390a31daec5",
+  "full_tree_verified": true,
+  "verified_total_files": 245,
+  "validated_reader_files": 237,
+  "preserved_personal_files": 8,
+  "feed_sha256": "cea1c09c54c37c6c85e914e7a3256e2bcd963d91346e6647a4ec250f94e237be"
+}
