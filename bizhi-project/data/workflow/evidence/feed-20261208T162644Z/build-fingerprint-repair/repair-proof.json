@@ -1,0 +1,187 @@
+{
+  "schema_version": 1,
+  "workflow_run_id": "feed-20261208T162644Z",
+  "action_id": "build",
+  "checkpoint_sha256": "8efaea916f3e79e87750e8dd875370846ca3a353b9b15715496fce7f55a7c3da",
+  "prior_state_index_sha256": "f25eb32ccf4a84ef5d30cd1a0a0014c6d8abb46dbf1a1549058fcdb8ef00068f",
+  "current_state_index_sha256": "e3bdf0d76890efe84e5d24a6407fe9547bebd1400239140c1489dd5498cf2490",
+  "prior_updated_at": "2026-12-08T16:56:56+00:00",
+  "current_updated_at": "2026-12-08T17:00:12+00:00",
+  "exact_prior_index_reconstructed": true,
+  "replayed_ai_batch_matches_current_index_exactly": true,
+  "only_new_run": "ai-review-fc5ba984bd8c455d80e0",
+  "ai_batch_path": "/workspace/shared/bizhi-feed-20261209/prepared-ai-reviews/zhihu-GalAster-answers.json",
+  "ai_batch_sha256": "664e2e844a90bd213b870a8316c51482770e3d5ccf792d9f957152a0efe8045e",
+  "ai_batch_input_digest": "b1ba909cbb5487f6b467830ea92f9a2ce85d713c0c834171d4d2dd50d89491a9",
+  "ai_batch_purpose": "supplement",
+  "ai_batch_activity": "ai_review",
+  "dry_run_counts": {
+    "new": 0,
+    "edited": 0,
+    "supplement": 6,
+    "unchanged": 0
+  },
+  "item_count": 233,
+  "item_reference_changes": [
+    {
+      "id": "zhihu:answer:2105286730517571414",
+      "before": {
+        "path": "items/693606dde321027f5b515693a71509f2ccb3c246dca280b4462609fd589b3f3b.json",
+        "sha256": "693606dde321027f5b515693a71509f2ccb3c246dca280b4462609fd589b3f3b"
+      },
+      "after": {
+        "path": "items/783605f3f775e7c5c13be5e0664b74a5ec35b59eea8a0c2d098b32cfab88aefc.json",
+        "sha256": "783605f3f775e7c5c13be5e0664b74a5ec35b59eea8a0c2d098b32cfab88aefc"
+      },
+      "source_body_hash": "96a3351d27fa1651f406a0747719c3bc5ee0814d2227249500892a97bec950b5"
+    },
+    {
+      "id": "zhihu:answer:2112690440843563825",
+      "before": {
+        "path": "items/8b9a73f2d93fa3735dfa303059823a914f6fd8cdc0fd9eed762f3f08ec204ea3.json",
+        "sha256": "8b9a73f2d93fa3735dfa303059823a914f6fd8cdc0fd9eed762f3f08ec204ea3"
+      },
+      "after": {
+        "path": "items/b077d1ed3d2af31bcd987e260d5257a6239f6c08c3b8d910ac859bcffa876030.json",
+        "sha256": "b077d1ed3d2af31bcd987e260d5257a6239f6c08c3b8d910ac859bcffa876030"
+      },
+      "source_body_hash": "3398f71bd096fa9ed2810725430412538e74102cdd6283c3d590bdfbcb2e166d"
+    },
+    {
+      "id": "zhihu:answer:2112994561589040585",
+      "before": {
+        "path": "items/559f2e2e046da17dbb9700a3823d22768d8f0fc35a60cef7857d661bb3ae6980.json",
+        "sha256": "559f2e2e046da17dbb9700a3823d22768d8f0fc35a60cef7857d661bb3ae6980"
+      },
+      "after": {
+        "path": "items/51f48a33db42979b85fb3949dc3bd5e9b80cee22d6fc1afd1ce11b470bf58463.json",
+        "sha256": "51f48a33db42979b85fb3949dc3bd5e9b80cee22d6fc1afd1ce11b470bf58463"
+      },
+      "source_body_hash": "37aac7aae84f05c97c83875b0b8d7360d7eedece5c51881d87bd8124b0ba12c2"
+    },
+    {
+      "id": "zhihu:answer:2113093025463387436",
+      "before": {
+        "path": "items/cdf77d02b3fbd0b1e4fd23e76001a3234bd06ef09aaf59b55ee31f77787ab165.json",
+        "sha256": "cdf77d02b3fbd0b1e4fd23e76001a3234bd06ef09aaf59b55ee31f77787ab165"
+      },
+      "after": {
+        "path": "items/6bd89ac6f0f41a54f8f8f64676c0f1f35c1c8c7299f0498ea37dc53343cc5ab0.json",
+        "sha256": "6bd89ac6f0f41a54f8f8f64676c0f1f35c1c8c7299f0498ea37dc53343cc5ab0"
+      },
+      "source_body_hash": "bd178343c786fb4079cb38a5d754800ba623119bc4969f9a34e938e50d149cb7"
+    },
+    {
+      "id": "zhihu:answer:2113699780060778527",
+      "before": {
+        "path": "items/6f5c0936e9705b587dde7bd4f541b978704a827f8a12e8ea874e0816b0827206.json",
+        "sha256": "6f5c0936e9705b587dde7bd4f541b978704a827f8a12e8ea874e0816b0827206"
+      },
+      "after": {
+        "path": "items/1d91c147f059a5069d23f81e048595eeadb15fef0c1b0bfd3743fb7f5c758444.json",
+        "sha256": "1d91c147f059a5069d23f81e048595eeadb15fef0c1b0bfd3743fb7f5c758444"
+      },
+      "source_body_hash": "41311c5892dfa14eecc8850d35256af53fb65dfb33e5476f14bf08c07f92e6d6"
+    },
+    {
+      "id": "zhihu:answer:2113784461955540659",
+      "before": {
+        "path": "items/ab1c1896b1e53cda3b739e5197317d768bc17b2ac7684f93d5f680e09392fd26.json",
+        "sha256": "ab1c1896b1e53cda3b739e5197317d768bc17b2ac7684f93d5f680e09392fd26"
+      },
+      "after": {
+        "path": "items/23ee32eef0a9c349e18c48112ca35318e48c377d0d5b129f2002e7bb7676911f.json",
+        "sha256": "23ee32eef0a9c349e18c48112ca35318e48c377d0d5b129f2002e7bb7676911f"
+      },
+      "source_body_hash": "3b8245dd212e207f531a552e7d4be0dda16e82379850228e819926a7f6897373"
+    }
+  ],
+  "item_logical_changes": [
+    {
+      "id": "zhihu:answer:2105286730517571414",
+      "changed_fields": [
+        "ai_review",
+        "version"
+      ],
+      "before_version": 2,
+      "after_version": 3,
+      "source_body_hash": "96a3351d27fa1651f406a0747719c3bc5ee0814d2227249500892a97bec950b5",
+      "source_observation_unchanged": true
+    },
+    {
+      "id": "zhihu:answer:2112690440843563825",
+      "changed_fields": [
+        "ai_review",
+        "version"
+      ],
+      "before_version": 2,
+      "after_version": 3,
+      "source_body_hash": "3398f71bd096fa9ed2810725430412538e74102cdd6283c3d590bdfbcb2e166d",
+      "source_observation_unchanged": true
+    },
+    {
+      "id": "zhihu:answer:2112994561589040585",
+      "changed_fields": [
+        "ai_review",
+        "version"
+      ],
+      "before_version": 2,
+      "after_version": 3,
+      "source_body_hash": "37aac7aae84f05c97c83875b0b8d7360d7eedece5c51881d87bd8124b0ba12c2",
+      "source_observation_unchanged": true
+    },
+    {
+      "id": "zhihu:answer:2113093025463387436",
+      "changed_fields": [
+        "ai_review",
+        "version"
+      ],
+      "before_version": 2,
+      "after_version": 3,
+      "source_body_hash": "bd178343c786fb4079cb38a5d754800ba623119bc4969f9a34e938e50d149cb7",
+      "source_observation_unchanged": true
+    },
+    {
+      "id": "zhihu:answer:2113699780060778527",
+      "changed_fields": [
+        "ai_review",
+        "version"
+      ],
+      "before_version": 2,
+      "after_version": 3,
+      "source_body_hash": "41311c5892dfa14eecc8850d35256af53fb65dfb33e5476f14bf08c07f92e6d6",
+      "source_observation_unchanged": true
+    },
+    {
+      "id": "zhihu:answer:2113784461955540659",
+      "changed_fields": [
+        "ai_review",
+        "version"
+      ],
+      "before_version": 2,
+      "after_version": 3,
+      "source_body_hash": "3b8245dd212e207f531a552e7d4be0dda16e82379850228e819926a7f6897373",
+      "source_observation_unchanged": true
+    }
+  ],
+  "config_fingerprints_unchanged": {
+    "sources_sha256": "4307c59e22aaee90ea0802467f0a7d6bfd9f20b35cd6d2c0aa04d40db1d0f67f",
+    "creator-permissions_sha256": "322a85f8f3ea3be354c74263aba8db2e77d36de08cbab0f1a2b7c2876139239c",
+    "authorization_sha256": "7cf7713546835d1d9ddcd9386da5eaf4cb5cb1bfef8f7a86e3eda8237a50fb89",
+    "deployment_sha256": "568e46a55710d6b519ead7980252dad4c1d826e90fc3d2fa74e54dbc1e94839e",
+    "retention_sha256": "54e5b1bc6e735aec26b380d272295c61183e729b1560df466a51975cc0d4bb04"
+  },
+  "authorization_changed": false,
+  "source_observation_changed": false,
+  "acquisition_repeated": false,
+  "build_repeated": false,
+  "built_feed_sha256": "cea1c09c54c37c6c85e914e7a3256e2bcd963d91346e6647a4ec250f94e237be",
+  "built_feed_matches_current_public_projection": true,
+  "proposed_checkpoint_change": {
+    "field": "fingerprint.state_index_sha256",
+    "before": "f25eb32ccf4a84ef5d30cd1a0a0014c6d8abb46dbf1a1549058fcdb8ef00068f",
+    "after": "e3bdf0d76890efe84e5d24a6407fe9547bebd1400239140c1489dd5498cf2490"
+  },
+  "canonical_mutated": false,
+  "checkpoint_mutated": false
+}

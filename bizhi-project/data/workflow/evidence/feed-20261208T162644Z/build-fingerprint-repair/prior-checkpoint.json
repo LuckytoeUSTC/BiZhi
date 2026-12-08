@@ -1,0 +1,76 @@
+{
+  "authority_note": "Evidence only; this record cannot grant permission or override current approval review.",
+  "authorization_evidence": [
+    "owner-approval-20261206-project-inheritance"
+  ],
+  "base": {
+    "branch": "main",
+    "head": "92d9921d4852cdcee6a64477a0d8e44a1a5af396",
+    "private": true,
+    "repository_full_name": "LuckytoeUSTC/BiZhi",
+    "repository_id": 1482265102,
+    "tree_sha": "dfaee176c09075995ad618352141b1b42fe9d2b0"
+  },
+  "blocker": null,
+  "created_at": "2026-12-08T16:26:46+00:00",
+  "fingerprint": {
+    "authorization_sha256": "7cf7713546835d1d9ddcd9386da5eaf4cb5cb1bfef8f7a86e3eda8237a50fb89",
+    "creator-permissions_sha256": "322a85f8f3ea3be354c74263aba8db2e77d36de08cbab0f1a2b7c2876139239c",
+    "deployment_sha256": "568e46a55710d6b519ead7980252dad4c1d826e90fc3d2fa74e54dbc1e94839e",
+    "retention_sha256": "54e5b1bc6e735aec26b380d272295c61183e729b1560df466a51975cc0d4bb04",
+    "sources_sha256": "4307c59e22aaee90ea0802467f0a7d6bfd9f20b35cd6d2c0aa04d40db1d0f67f",
+    "state_index_sha256": "f25eb32ccf4a84ef5d30cd1a0a0014c6d8abb46dbf1a1549058fcdb8ef00068f"
+  },
+  "format": "bizhi-workflow-progress-v1",
+  "in_flight": "build",
+  "plan_ref": {
+    "path": "data/workflow/runs/feed-20261208T162644Z.plan.json",
+    "sha256": "57e0da177b24e03595089ce5d0c5c42d5af7ef12fe2826743670bb465bb466af"
+  },
+  "receipts": {
+    "acquire-22b751e20045f2ee": {
+      "recorded_at": "2026-12-08T16:56:59+00:00",
+      "result": {
+        "evidence": {
+          "run_id": "feed-20261208T162644Z-acquire-22b751e20045f2ee"
+        },
+        "status": "complete"
+      },
+      "stage": "acquisition"
+    },
+    "acquire-59c37a5220e94b39": {
+      "recorded_at": "2026-12-08T16:56:05+00:00",
+      "result": {
+        "evidence": {
+          "run_id": "feed-20261208T162644Z-acquire-59c37a5220e94b39"
+        },
+        "status": "complete"
+      },
+      "stage": "acquisition"
+    },
+    "acquire-c041478246c141f3": {
+      "recorded_at": "2026-12-08T16:50:17+00:00",
+      "result": {
+        "evidence": {
+          "run_id": "feed-20261208T162644Z-acquire-c041478246c141f3"
+        },
+        "status": "complete"
+      },
+      "stage": "acquisition"
+    },
+    "acquire-eff3150682b3de4b": {
+      "recorded_at": "2026-12-08T16:55:04+00:00",
+      "result": {
+        "evidence": {
+          "run_id": "feed-20261208T162644Z-acquire-eff3150682b3de4b"
+        },
+        "status": "complete"
+      },
+      "stage": "acquisition"
+    }
+  },
+  "run_id": "feed-20261208T162644Z",
+  "status": "active",
+  "updated_at": "2026-12-08T16:59:39+00:00",
+  "workflow": "feed"
+}

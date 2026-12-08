@@ -1,0 +1,15 @@
+{
+  "started_at": "2026-12-08T16:50:31.254Z",
+  "top_observed_at": "2026-12-08T16:50:44.569Z",
+  "finished_at": "2026-12-08T16:51:43.343Z",
+  "status": "complete",
+  "reached_boundary": true,
+  "notes": "Correct GalAster answers tab, time ordering observed, 40 mounted source cards through November 10. Included observed older publication with a recent edit. All six new or changed targets opened in full.",
+  "boundary": {
+    "kind": "older_item",
+    "url": "https://www.zhihu.com/question/2109042588002907107/answer/2109102471180306011",
+    "published_at": "2026-11-25T17:53:34.000Z",
+    "edited_at": "2026-11-25T17:53:34.000Z",
+    "observed_at": "2026-12-08T16:50:44.569Z"
+  }
+}

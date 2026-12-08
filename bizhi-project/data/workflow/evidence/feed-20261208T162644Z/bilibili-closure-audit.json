@@ -1,0 +1,398 @@
+{
+  "audited_at": "2026-12-08T16:58:11+00:00",
+  "body_statuses": {
+    "blocked": 1,
+    "not_applicable": 10,
+    "partial": 1,
+    "ready": 22
+  },
+  "canonical_items": 233,
+  "comment_runs": {
+    "failed": 2,
+    "partial": 25
+  },
+  "decision_evidence_files": [
+    "bilibili-original-review.json",
+    "comments-review.json"
+  ],
+  "errors": [],
+  "evidence_hashes": [
+    {
+      "file": "bilibili-listing.json",
+      "sha256": "5ca091c1fda7a7ab724d864d5522ca5e6c87e746c3f3a277aced7c89dfec42e4"
+    },
+    {
+      "file": "bilibili-listing-snapshots.json",
+      "sha256": "8f175f8ef2fa29fce74305c0ae1f3f2c76792c9e0df600a219080ee97ecc61b3"
+    },
+    {
+      "file": "bilibili-dynamics-raw.json",
+      "sha256": "fad9dd80d5ebe530be65c8d6f4a821ede5c0384dc8c577379378d735bd35e262"
+    },
+    {
+      "file": "bilibili-videos-raw.json",
+      "sha256": "de8209a96c04f30061ac069605ec4b19b9533765dc72e0e1ed36e92e08a02add"
+    },
+    {
+      "file": "bilibili-comments-raw.json",
+      "sha256": "63cc2269d802cc67c63c6a878a52c3d6349502e8e8e80a7a7635119e041c7d40"
+    },
+    {
+      "file": "bilibili-video-comments-raw.json",
+      "sha256": "ab4e5a39db78a79dd54529241a5be81a4d2f6a40c391d3a96f151f4ab2dbbc7f"
+    },
+    {
+      "file": "bilibili-image-reviews.json",
+      "sha256": "64aef378db10b15b8ec8ef7a8d7660321354a271e11c63b6489009b814771c76"
+    },
+    {
+      "file": "bilibili-observed-profiles.json",
+      "sha256": "3eb8629367dd62c28f9d50a5c299ceeeeb4e83e29b23f54f4611e31f1902258c"
+    },
+    {
+      "file": "bilibili-original-review.json",
+      "sha256": "049a49b838c66b84969db04fa73cc7731a563fcf64bb6ac5786357b83f88685c"
+    },
+    {
+      "file": "comments-review.json",
+      "sha256": "29c6f4752c6cba29e31474a1e48ccdeea8b5f6e6275407c7984c4ce0df82a284"
+    }
+  ],
+  "ingest_receipt_count": 61,
+  "ingest_results": "/workspace/shared/bizhi-feed-20261209/bilibili-ingest-results.json",
+  "items": [
+    {
+      "body_status": "ready",
+      "default_previews": 3,
+      "id": "bilibili:dynamic:1278379797157773349",
+      "images": 0,
+      "public_comments": 5,
+      "public_roots": 2
+    },
+    {
+      "body_status": "ready",
+      "default_previews": 0,
+      "id": "bilibili:dynamic:1278548799846875139",
+      "images": 1,
+      "public_comments": 0,
+      "public_roots": 0
+    },
+    {
+      "body_status": "ready",
+      "default_previews": 2,
+      "id": "bilibili:dynamic:1278571468648611865",
+      "images": 0,
+      "public_comments": 4,
+      "public_roots": 2
+    },
+    {
+      "body_status": "blocked",
+      "default_previews": 0,
+      "id": "bilibili:dynamic:1278598630036471811",
+      "images": 0,
+      "public_comments": 0,
+      "public_roots": 0
+    },
+    {
+      "body_status": "ready",
+      "default_previews": 0,
+      "id": "bilibili:dynamic:1278699445818490912",
+      "images": 6,
+      "public_comments": 0,
+      "public_roots": 0
+    },
+    {
+      "body_status": "ready",
+      "default_previews": 0,
+      "id": "bilibili:dynamic:1279018278421790728",
+      "images": 0,
+      "public_comments": 0,
+      "public_roots": 0
+    },
+    {
+      "body_status": "ready",
+      "default_previews": 0,
+      "id": "bilibili:dynamic:1279106325241921540",
+      "images": 0,
+      "public_comments": 0,
+      "public_roots": 0
+    },
+    {
+      "body_status": "ready",
+      "default_previews": 0,
+      "id": "bilibili:dynamic:1279113905851858947",
+      "images": 0,
+      "public_comments": 0,
+      "public_roots": 0
+    },
+    {
+      "body_status": "ready",
+      "default_previews": 0,
+      "id": "bilibili:dynamic:1279134087935688708",
+      "images": 2,
+      "public_comments": 0,
+      "public_roots": 0
+    },
+    {
+      "body_status": "ready",
+      "default_previews": 2,
+      "id": "bilibili:dynamic:1279140676383014915",
+      "images": 2,
+      "public_comments": 4,
+      "public_roots": 2
+    },
+    {
+      "body_status": "ready",
+      "default_previews": 2,
+      "id": "bilibili:dynamic:1279295162069024775",
+      "images": 1,
+      "public_comments": 4,
+      "public_roots": 2
+    },
+    {
+      "body_status": "ready",
+      "default_previews": 0,
+      "id": "bilibili:dynamic:1279331574770302982",
+      "images": 0,
+      "public_comments": 0,
+      "public_roots": 0
+    },
+    {
+      "body_status": "ready",
+      "default_previews": 0,
+      "id": "bilibili:dynamic:1279332996467392515",
+      "images": 0,
+      "public_comments": 0,
+      "public_roots": 0
+    },
+    {
+      "body_status": "ready",
+      "default_previews": 0,
+      "id": "bilibili:dynamic:1279335122443698182",
+      "images": 0,
+      "public_comments": 0,
+      "public_roots": 0
+    },
+    {
+      "body_status": "ready",
+      "default_previews": 0,
+      "id": "bilibili:dynamic:1279386739342835745",
+      "images": 1,
+      "public_comments": 0,
+      "public_roots": 0
+    },
+    {
+      "body_status": "ready",
+      "default_previews": 4,
+      "id": "bilibili:dynamic:1279463464639660036",
+      "images": 0,
+      "public_comments": 8,
+      "public_roots": 4
+    },
+    {
+      "body_status": "ready",
+      "default_previews": 0,
+      "id": "bilibili:dynamic:1279468408188960776",
+      "images": 0,
+      "public_comments": 0,
+      "public_roots": 0
+    },
+    {
+      "body_status": "not_applicable",
+      "default_previews": 1,
+      "id": "bilibili:video:BV18JC3z3EzD",
+      "images": 0,
+      "public_comments": 2,
+      "public_roots": 1
+    },
+    {
+      "body_status": "partial",
+      "default_previews": 0,
+      "id": "bilibili:video:BV1D4CbzbEZN",
+      "images": 0,
+      "public_comments": 0,
+      "public_roots": 0
+    },
+    {
+      "body_status": "not_applicable",
+      "default_previews": 3,
+      "id": "bilibili:video:BV1H7kSzAEhX",
+      "images": 0,
+      "public_comments": 5,
+      "public_roots": 2
+    },
+    {
+      "body_status": "ready",
+      "default_previews": 0,
+      "id": "bilibili:video:BV1Q2CNztEPi",
+      "images": 0,
+      "public_comments": 0,
+      "public_roots": 0
+    },
+    {
+      "body_status": "not_applicable",
+      "default_previews": 1,
+      "id": "bilibili:video:BV1Rskoz6EMB",
+      "images": 0,
+      "public_comments": 2,
+      "public_roots": 1
+    },
+    {
+      "body_status": "not_applicable",
+      "default_previews": 0,
+      "id": "bilibili:video:BV1UFkfziE5m",
+      "images": 0,
+      "public_comments": 0,
+      "public_roots": 0
+    },
+    {
+      "body_status": "not_applicable",
+      "default_previews": 2,
+      "id": "bilibili:video:BV1UqkozaEPs",
+      "images": 0,
+      "public_comments": 3,
+      "public_roots": 1
+    },
+    {
+      "body_status": "ready",
+      "default_previews": 0,
+      "id": "bilibili:video:BV1WtkZztE8q",
+      "images": 0,
+      "public_comments": 0,
+      "public_roots": 0
+    },
+    {
+      "body_status": "ready",
+      "default_previews": 0,
+      "id": "bilibili:video:BV1ZVkRzgEnN",
+      "images": 0,
+      "public_comments": 0,
+      "public_roots": 0
+    },
+    {
+      "body_status": "ready",
+      "default_previews": 1,
+      "id": "bilibili:video:BV1bwkSzVEon",
+      "images": 0,
+      "public_comments": 2,
+      "public_roots": 1
+    },
+    {
+      "body_status": "ready",
+      "default_previews": 0,
+      "id": "bilibili:video:BV1daCAzFEmb",
+      "images": 0,
+      "public_comments": 0,
+      "public_roots": 0
+    },
+    {
+      "body_status": "ready",
+      "default_previews": 0,
+      "id": "bilibili:video:BV1iaC5zfEF9",
+      "images": 0,
+      "public_comments": 0,
+      "public_roots": 0
+    },
+    {
+      "body_status": "not_applicable",
+      "default_previews": 11,
+      "id": "bilibili:video:BV1pjkQzrES5",
+      "images": 0,
+      "public_comments": 22,
+      "public_roots": 11
+    },
+    {
+      "body_status": "not_applicable",
+      "default_previews": 1,
+      "id": "bilibili:video:BV1ufkZzTEMY",
+      "images": 0,
+      "public_comments": 2,
+      "public_roots": 1
+    },
+    {
+      "body_status": "not_applicable",
+      "default_previews": 1,
+      "id": "bilibili:video:BV1unC3z6EH8",
+      "images": 0,
+      "public_comments": 2,
+      "public_roots": 1
+    },
+    {
+      "body_status": "not_applicable",
+      "default_previews": 0,
+      "id": "bilibili:video:BV1uuCNz9EhD",
+      "images": 0,
+      "public_comments": 0,
+      "public_roots": 0
+    },
+    {
+      "body_status": "not_applicable",
+      "default_previews": 1,
+      "id": "bilibili:video:BV1wZCczvEbu",
+      "images": 0,
+      "public_comments": 2,
+      "public_roots": 1
+    }
+  ],
+  "kinds": {
+    "dynamic": 17,
+    "video": 17
+  },
+  "material_hashes": {
+    "bilibili:dynamic:1278379797157773349": "1468544de54f4f412355ff8079c521f1df7f944918c915e3d689f20ce9729930",
+    "bilibili:dynamic:1278548799846875139": "470b5d53a9ef79d90da8f2cbad951190eccb948bad8f5834572adee278baadd9",
+    "bilibili:dynamic:1278571468648611865": "bbbc0173f32950cea5d4816cf8a21d8a3b4827d1f5d8fc5d1702004ea873cf16",
+    "bilibili:dynamic:1278598630036471811": "30983dd346c66cdcf02622244199a5acc1e008a68a16f621f1215e47a028a392",
+    "bilibili:dynamic:1278699445818490912": "17471ae7ad70a8d56906088511bfd666a21908ecdb25367362b39be757285fc5",
+    "bilibili:dynamic:1279018278421790728": "1d434772020aad2be4651c9ffb5fb896c390bd1e54969892543df56e41a1364c",
+    "bilibili:dynamic:1279106325241921540": "d3267b420a71564f4e439d4fd954a656839f5b6f5ea5a23b533149a89bc545f6",
+    "bilibili:dynamic:1279113905851858947": "98c6dff8e56473c85aebf66545d624e9acc2054b3ba2d0e9befb3bd1d8c619f1",
+    "bilibili:dynamic:1279134087935688708": "a8f2f90f0e5a4e28fa897f0b1f50bfba3cb8978d5444a4f57e6025b830c0ecb6",
+    "bilibili:dynamic:1279140676383014915": "6637d1f8a3e35fc94b1a34a82d6abb01dcb2a24e1a01ba96677475779e7b74cd",
+    "bilibili:dynamic:1279295162069024775": "8919439ea06fb055d759d0e4741c5a68130142ca38bea7350da2fad34a018a53",
+    "bilibili:dynamic:1279331574770302982": "efe5ebdd34ce1bf9088fa20bba7297be99ff98659ce653fd06f5728e2d324b49",
+    "bilibili:dynamic:1279332996467392515": "04de663dccd4da13349ac647a8278a8a1de0ba9f1e2a7985e0d8ff08f9a9ff79",
+    "bilibili:dynamic:1279335122443698182": "bd9f2c2dc7db1066b540e542face9c3d11248cad97f898b11dfebaf0dca76118",
+    "bilibili:dynamic:1279386739342835745": "038f951faea20286dd14f43cab344506fe0ba3958b911ae96a7323a64cf5bdcc",
+    "bilibili:dynamic:1279463464639660036": "cd64cfc3ba159909945b7ccaddfe33ffbb7d8ed30815accd030b97ca2ae9e7fd",
+    "bilibili:dynamic:1279468408188960776": "a777134150949d23072e681059baabd35fefded8299338f2548ba78f905ad220",
+    "bilibili:video:BV18JC3z3EzD": "30983dd346c66cdcf02622244199a5acc1e008a68a16f621f1215e47a028a392",
+    "bilibili:video:BV1D4CbzbEZN": "d1b40741f186d12a38c0151008b9bd4b916b4fba8e71a044f310cb74447ac3e8",
+    "bilibili:video:BV1H7kSzAEhX": "30983dd346c66cdcf02622244199a5acc1e008a68a16f621f1215e47a028a392",
+    "bilibili:video:BV1Q2CNztEPi": "5ae2423b6ad31e33d6b6b701a502a9bbf8624d8b8f281d6c8c495e76709c8afa",
+    "bilibili:video:BV1Rskoz6EMB": "30983dd346c66cdcf02622244199a5acc1e008a68a16f621f1215e47a028a392",
+    "bilibili:video:BV1UFkfziE5m": "30983dd346c66cdcf02622244199a5acc1e008a68a16f621f1215e47a028a392",
+    "bilibili:video:BV1UqkozaEPs": "30983dd346c66cdcf02622244199a5acc1e008a68a16f621f1215e47a028a392",
+    "bilibili:video:BV1WtkZztE8q": "c2df4104f67f3e90c46231741b7c7a24fea25007cd741144ce439de8d6809513",
+    "bilibili:video:BV1ZVkRzgEnN": "985da0bec2f450ccc6eb753fd59191d3e04eb3a69266fc1efbaae98cbf26cd9d",
+    "bilibili:video:BV1bwkSzVEon": "9c0f6aecd5a35c93a9577d7171cba4c62486e2dc39fb908999172460df5dd42c",
+    "bilibili:video:BV1daCAzFEmb": "cc3f2424f6e9804305ac296da0ad30f7a75f5395f6d6aa42555eaaeb6e1a6bb2",
+    "bilibili:video:BV1iaC5zfEF9": "40ac023a49e8f782f88924c25becc63398ac2eaa18e7dce2047e80a3e1ab6f38",
+    "bilibili:video:BV1pjkQzrES5": "30983dd346c66cdcf02622244199a5acc1e008a68a16f621f1215e47a028a392",
+    "bilibili:video:BV1ufkZzTEMY": "30983dd346c66cdcf02622244199a5acc1e008a68a16f621f1215e47a028a392",
+    "bilibili:video:BV1unC3z6EH8": "30983dd346c66cdcf02622244199a5acc1e008a68a16f621f1215e47a028a392",
+    "bilibili:video:BV1uuCNz9EhD": "30983dd346c66cdcf02622244199a5acc1e008a68a16f621f1215e47a028a392",
+    "bilibili:video:BV1wZCczvEbu": "30983dd346c66cdcf02622244199a5acc1e008a68a16f621f1215e47a028a392"
+  },
+  "minimal_raw_evidence_files": [
+    "bilibili-listing.json",
+    "bilibili-listing-snapshots.json",
+    "bilibili-dynamics-raw.json",
+    "bilibili-videos-raw.json",
+    "bilibili-comments-raw.json",
+    "bilibili-video-comments-raw.json",
+    "bilibili-image-reviews.json",
+    "bilibili-observed-profiles.json"
+  ],
+  "new_bilibili_items": 34,
+  "other_new_item_count": 7,
+  "public_default_previews": 35,
+  "public_projection_only": true,
+  "public_retained_comments": 67,
+  "public_retained_roots": 32,
+  "run_id": "feed-20261208T162644Z",
+  "schema_version": 1,
+  "source_image_records": 13,
+  "state_written": false,
+  "status": "passed"
+}
