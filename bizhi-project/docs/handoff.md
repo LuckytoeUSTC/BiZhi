@@ -4,6 +4,25 @@ Canonical private repository: LuckytoeUSTC/BiZhi, ID 1482265102. Verify the
 current remote identity, visibility, head and complete recursive tree before
 continuing. Source/canonical data remain private; the reader is public.
 
+## December 9 video playback investigation
+
+The owner reported playback failures and supplied a Tampermonkey V15.1 cleanup
+script for player.bilibili.com. At 2026-12-08T19:53Z, the cloud browser played
+BV1D4CbzbEZN on the existing Pages reader: media time advanced from 0.23 to
+13.94 seconds, readyState was 4, and media error was null. Playback was then
+paused. The latest public app.js, index.html, and styles.css are byte-identical
+to the previous public commit. No reader or feed change was required.
+
+The script's broad capture-phase event cancellation is a concrete compatibility
+risk, but no causal diagnosis or platform risk-control block is established.
+The current native play control is inside control-wrap, so do not claim an
+observed recursive-click failure. The actual failing video/error and the same
+video after disabling the script and reloading are still needed from the owner.
+The cloud result does not establish the behavior of the owner's local session.
+Evidence: data/workflow/evidence/video-playback-investigation-20261209.json.
+Do not start a new Feed, change hosting, or resume owner-managed Sites deletion
+to continue this investigation.
+
 ## Completed December 9 feed
 
 The latest manual run is feed-20261208T162644Z and is COMPLETE. It discovered
