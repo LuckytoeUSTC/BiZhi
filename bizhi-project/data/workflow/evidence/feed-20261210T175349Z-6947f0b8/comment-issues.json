@@ -1,0 +1,12 @@
+{
+  "affected": [
+    "bilibili:dynamic:1280002483078299654",
+    "bilibili:dynamic:1279939733574647828",
+    "bilibili:dynamic:1279882468790370325",
+    "bilibili:dynamic:1279879981967605764",
+    "bilibili:dynamic:1279834025824878610",
+    "bilibili:dynamic:1279828283498692617"
+  ],
+  "detail": "Six dynamic comment attempts passed a builder function to the adapter instead of the per-item options. No URL reached the adapter. A preflight check of the URL and stable ID was added before the remaining video requests. Failed comments were skipped without retry.",
+  "next_pass": "Construct options with entry(index) for each item before the first attempt. Check options.url and options.item_id before entering the acquisition loop. Do not reopen comment-only gaps automatically."
+}

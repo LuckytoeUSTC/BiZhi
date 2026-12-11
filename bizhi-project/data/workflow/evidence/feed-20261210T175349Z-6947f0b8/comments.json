@@ -1,0 +1,3144 @@
+[
+  {
+    "acquisition": {
+      "continuation": "root 2: \u51713\u6761\u56de\u590d\uff0c\u70b9\u51fb\u67e5\u770b",
+      "notes": "Rendered DOM snapshot. Comment times retain displayed precision. The root-list terminal marker is visible. Expanded reply pages require separate traversal evidence.",
+      "omitted_media": [],
+      "replies_complete": false,
+      "root_count": null,
+      "root_scan_complete": true,
+      "total_count": 7
+    },
+    "adapter_version": "bilibili-comments-dom-v4",
+    "capture_kind": "snapshot",
+    "diagnostics": {
+      "end_text": "\u6ca1\u6709\u66f4\u591a\u8bc4\u8bba",
+      "loaded_comment_count": 5,
+      "loaded_root_count": 3,
+      "paused": true,
+      "pending_expansions": [
+        {
+          "root_index": 2,
+          "text": "\u51713\u6761\u56de\u590d\uff0c\u70b9\u51fb\u67e5\u770b"
+        }
+      ],
+      "preview_phase": "initial",
+      "readiness": {
+        "end_text": "\u6ca1\u6709\u66f4\u591a\u8bc4\u8bba",
+        "host_present": true,
+        "incomplete_node_count": 0,
+        "loaded_root_count": 3,
+        "problem_text": "",
+        "shadow_root_present": true,
+        "state": "ready",
+        "total_display": "7"
+      },
+      "total_display": "7",
+      "warnings": []
+    },
+    "item_id": "bilibili:dynamic:1280266434545451009",
+    "observed_at": "2026-12-10T17:56:55.822Z",
+    "observed_author_id": null,
+    "threads": [
+      {
+        "author": {
+          "id": "358368925",
+          "name": "\u9ad8\u68a8\u5eb7\u6cbb-_-"
+        },
+        "created_at": null,
+        "created_display": "18\u5206\u949f\u524d",
+        "images": [],
+        "is_default_preview": false,
+        "likes_display": "1",
+        "platform_comment_id": null,
+        "replies": [
+          {
+            "author": {
+              "id": "180947374",
+              "name": "PiKaChu345"
+            },
+            "created_at": null,
+            "created_display": "15\u5206\u949f\u524d",
+            "images": [],
+            "is_default_preview": true,
+            "likes_display": "2",
+            "platform_comment_id": null,
+            "replies": [],
+            "reply_to_author_id": "",
+            "reply_to_name": "",
+            "text": "\u4e0d\u4e00\u5b9a\u3002\u6bcf\u6b21\u6a21\u578b\u66f4\u65b0\u90fd\u8bf4\u78be\u538b\uff0c\u9738\u699c\uff0c\u7ed3\u679c\u6d4b\u8bd5\u51fa\u6765\u90fd\u5728\u6211\u7684\u9884\u671f\u8303\u56f4\u5185\u3002\u4ece5.6\u52306.2\u6211\u5c31\u6ca1\u9884\u6d4b\u9519\u8fc7\u3002"
+          }
+        ],
+        "reply_to_author_id": "",
+        "reply_to_name": "",
+        "selection": {
+          "include": true,
+          "reason": "Uploader explains evaluation criteria for a model release."
+        },
+        "text": "\u76f4\u64ad\u6d4b\uff0c6.3astra\u8fd9\u6b21yyds\uff0c\u540a\u6253fable5.2[OK][OK][\u8e72\u8e72][\u661f\u661f\u773c][\u661f\u661f\u773c][\u661f\u661f\u773c]"
+      },
+      {
+        "author": {
+          "id": "34135903",
+          "name": "\u65e0\u804a\u7684\u5b66\u4e60\u673a\u5668"
+        },
+        "created_at": null,
+        "created_display": "7\u5206\u949f\u524d",
+        "images": [],
+        "is_default_preview": false,
+        "likes_display": "2",
+        "platform_comment_id": null,
+        "replies": [],
+        "reply_to_author_id": "",
+        "reply_to_name": "",
+        "text": "\u4e00\u8fb9\u8bfb\u4e66\u4e00\u8fb9\u770b\u7ed3\u679c\u5427\uff0c\u867d\u7136\u4e0d\u90a3\u4e48\u76f8\u4fe1openai\u4e86\uff0c\u4f46\u662f\u8fd8\u662f\u597d\u5947\u65b0\u6a21\u578b\u7684\u80fd\u529b\uff0c\u522b\u7684\u5730\u65b9\u770b\u4e0d\u5230\u4e13\u4e1a\u7684\u6a21\u578b\u6570\u5b66\u80fd\u529b\u6d4b\u8bd5"
+      },
+      {
+        "author": {
+          "id": "23938071",
+          "name": "\u4eba\u751f\u4e0d\u5728\u6b64"
+        },
+        "created_at": null,
+        "created_display": "20\u5206\u949f\u524d",
+        "images": [],
+        "is_default_preview": false,
+        "likes_display": "4",
+        "platform_comment_id": null,
+        "replies": [
+          {
+            "author": {
+              "id": "180947374",
+              "name": "PiKaChu345"
+            },
+            "created_at": null,
+            "created_display": "18\u5206\u949f\u524d",
+            "images": [],
+            "is_default_preview": true,
+            "likes_display": "1",
+            "platform_comment_id": null,
+            "replies": [],
+            "reply_to_author_id": "",
+            "reply_to_name": "",
+            "text": "\u4f46\u662f\u6211\u770bpolymarket\u4e0a\u9884\u6d4b\u4eca\u5929\u66f4\u65b0\u5f97\u6982\u7387\u5df2\u7ecf\u5f88\u9ad8\u4e86"
+          }
+        ],
+        "reply_to_author_id": "",
+        "reply_to_name": "",
+        "selection": {
+          "include": true,
+          "reason": "Uploader qualifies the release rumor with prediction-market observations."
+        },
+        "text": "\u76ee\u524d\u5173\u4e8e GPT-6.3 Astra \u5c06\u4e8e\u4eca\u665a\u6b63\u5f0f\u53d1\u5e03\uff0c\u4ee5\u53ca Plus \u7528\u6237\u80fd\u591f\u4f53\u9a8c GPT-6.3 Sol \u7684\u6d88\u606f\uff0c\u4ecd\u5e94\u4ee5 OpenAI \u5b98\u65b9\u516c\u544a\u4e3a\u51c6\u3002\u5728\u7f3a\u4e4f\u660e\u786e\u5b98\u65b9\u4fe1\u606f\u7684\u60c5\u51b5\u4e0b\uff0c\u4efb\u4f55\u6709\u5173\u5177\u4f53\u53d1\u5e03\u65f6\u95f4\u3001\u6a21\u578b\u547d\u540d\u3001\u6027\u80fd\u8868\u73b0\u3001\u8ba2\u9605\u6743\u76ca\u53ca\u5f00\u653e\u8303\u56f4\u7684\u8bf4\u6cd5\uff0c\u90fd\u4e0d\u5b9c\u88ab\u89c6\u4e3a\u5df2\u7ecf\u786e\u8ba4\u7684\u4e8b\u5b9e\u3002\u5373\u4f7f\u76f8\u5173\u6d88\u606f\u6765\u6e90\u4e8e\u5185\u90e8\u7206\u6599\u3001\u7b2c\u4e09\u65b9\u6d4b\u8bd5\u5e73\u53f0\u6216\u7591\u4f3c\u63d0\u524d\u66dd\u5149\u7684\u4ea7\u54c1\u754c\u9762\uff0c\u4e5f\u4e0d\u80fd\u6392\u9664\u5176\u5c5e\u4e8e\u5185\u90e8\u6d4b\u8bd5\u3001\u7070\u5ea6\u90e8\u7f72\u3001\u4e34\u65f6\u547d\u540d\u6216\u5c1a\u672a\u6700\u7ec8\u786e\u5b9a\u7684\u4ea7\u54c1\u65b9\u6848\u3002\u4e0e\u6b64\u540c\u65f6\uff0c\u6240\u8c13\u201c\u6700\u5f3a\u5927\u6a21\u578b\u201d\u7684\u8bc4\u4ef7\u4e5f\u9700\u8981\u5efa\u7acb\u5728\u516c\u5f00\u3001\u53ef\u590d\u73b0\u7684\u57fa\u51c6\u6d4b\u8bd5\u53ca\u5b9e\u9645\u5e94\u7528\u8868\u73b0\u4e4b\u4e0a\uff0c\u800c\u4e0d\u80fd\u4ec5\u51ed\u7248\u672c\u53f7\u6216\u672a\u7ecf\u8bc1\u5b9e\u7684\u6027\u80fd\u6570\u636e\u5f97\u51fa\u7ed3\u8bba\u3002\u6b64\u5916\uff0c\u5373\u4fbf\u65b0\u6a21\u578b\u5982\u671f\u53d1\u5e03\uff0c\u4e0d\u540c\u8ba2\u9605\u5c42\u7ea7\u3001\u5730\u533a\u53ca\u8d26\u6237\u4e4b\u95f4\u4e5f\u53ef\u80fd\u5b58\u5728\u5f00\u653e\u65f6\u95f4\u3001\u4f7f\u7528\u989d\u5ea6\u548c\u529f\u80fd\u6743\u9650\u4e0a\u7684\u5dee\u5f02\u3002\u56e0\u6b64\uff0c\u5efa\u8bae\u5bf9\u4e0a\u8ff0\u6d88\u606f\u4fdd\u6301\u5ba1\u614e\u4e14\u5f00\u653e\u7684\u6001\u5ea6\uff0c\u65e2\u4e0d\u63d0\u524d\u5426\u5b9a\u5176\u771f\u5b9e\u6027\uff0c\u4e5f\u4e0d\u5c06\u672a\u7ecf\u8bc1\u5b9e\u7684\u4fe1\u606f\u4f5c\u4e3a\u786e\u5b9a\u6027\u7ed3\u8bba\u8fdb\u884c\u4f20\u64ad\uff0c\u4e00\u5207\u5177\u4f53\u60c5\u51b5\u5747\u5e94\u4ee5 OpenAI \u6700\u7ec8\u516c\u5e03\u7684\u4ea7\u54c1\u4fe1\u606f\u53ca\u7528\u6237\u8d26\u6237\u5b9e\u9645\u83b7\u5f97\u7684\u6a21\u578b\u8bbf\u95ee\u6743\u9650\u4e3a\u51c6\u3002"
+      }
+    ],
+    "url": "https://t.bilibili.com/1280266434545451009"
+  },
+  {
+    "acquisition": {
+      "continuation": "root 1: \u51712\u6761\u56de\u590d\uff0c\u70b9\u51fb\u67e5\u770b; root 2: \u51713\u6761\u56de\u590d\uff0c\u70b9\u51fb\u67e5\u770b; root 6: \u51714\u6761\u56de\u590d\uff0c\u70b9\u51fb\u67e5\u770b; root 7: \u51714\u6761\u56de\u590d\uff0c\u70b9\u51fb\u67e5\u770b; root 10: \u51712\u6761\u56de\u590d\uff0c\u70b9\u51fb\u67e5\u770b; root 15: \u51711\u6761\u56de\u590d\uff0c\u70b9\u51fb\u67e5\u770b",
+      "notes": "Rendered DOM snapshot. Comment times retain displayed precision. The root-list terminal marker is not visible. Expanded reply pages require separate traversal evidence.",
+      "omitted_media": [],
+      "replies_complete": false,
+      "root_count": null,
+      "root_scan_complete": false,
+      "total_count": 54
+    },
+    "adapter_version": "bilibili-comments-dom-v4",
+    "capture_kind": "snapshot",
+    "diagnostics": {
+      "end_text": "",
+      "loaded_comment_count": 31,
+      "loaded_root_count": 20,
+      "paused": true,
+      "pending_expansions": [
+        {
+          "root_index": 1,
+          "text": "\u51712\u6761\u56de\u590d\uff0c\u70b9\u51fb\u67e5\u770b"
+        },
+        {
+          "root_index": 2,
+          "text": "\u51713\u6761\u56de\u590d\uff0c\u70b9\u51fb\u67e5\u770b"
+        },
+        {
+          "root_index": 6,
+          "text": "\u51714\u6761\u56de\u590d\uff0c\u70b9\u51fb\u67e5\u770b"
+        },
+        {
+          "root_index": 7,
+          "text": "\u51714\u6761\u56de\u590d\uff0c\u70b9\u51fb\u67e5\u770b"
+        },
+        {
+          "root_index": 10,
+          "text": "\u51712\u6761\u56de\u590d\uff0c\u70b9\u51fb\u67e5\u770b"
+        },
+        {
+          "root_index": 15,
+          "text": "\u51711\u6761\u56de\u590d\uff0c\u70b9\u51fb\u67e5\u770b"
+        }
+      ],
+      "preview_phase": "initial",
+      "readiness": {
+        "end_text": "",
+        "host_present": true,
+        "incomplete_node_count": 0,
+        "loaded_root_count": 20,
+        "problem_text": "",
+        "shadow_root_present": true,
+        "state": "ready",
+        "total_display": "54"
+      },
+      "total_display": "54",
+      "warnings": []
+    },
+    "item_id": "bilibili:video:BV1qHCHzSE6N",
+    "observed_at": "2026-12-10T17:57:41.228Z",
+    "observed_author_id": "180947374",
+    "threads": [
+      {
+        "author": {
+          "id": "180947374",
+          "name": "PiKaChu345"
+        },
+        "created_at": null,
+        "created_display": "1\u5c0f\u65f6\u524d",
+        "images": [],
+        "is_default_preview": false,
+        "likes_display": "2",
+        "platform_comment_id": null,
+        "replies": [],
+        "reply_to_author_id": "",
+        "reply_to_name": "",
+        "selection": {
+          "include": true,
+          "reason": "Sources for disk-covering proofs and background."
+        },
+        "text": "\u5173\u4e8e\u5706\u76d8\u8986\u76d6\u53ef\u4ee5\u53c2\u8003\u4e0a\u671f\u5185\u5bb9\u770b\u8bc1\u660e\u601d\u8def\u7684\u8be6\u7ec6\u8bb2\u89e3\uff0c\u4ee5\u53ca\u95ee\u9898\u5386\u53f2\uff1a\u900f\u8fc7\u5706\u76d8\u8986\u76d6\u95ee\u9898\u770b\u56db\u4ee3AI\u6a21\u578b\u7684\u53d1\u5c55\u4e0e\u5c40\u9650 \n\u5173\u4e8e\u89c6\u9891\u4e2d\u63d0\u5230\u7684\u3010\u5927\u800c\u4e00\u822c\u7684\u95ee\u9898\uff0c\u62c6\u5206\u4e3a\u5c0f\u800c\u5177\u4f53\u7684\u95ee\u9898\uff0c\u4ece\u800c\u83b7\u5f97\u66f4\u591a\u89e3\u51b3\u7ea6\u675f\u6761\u4ef6\uff0c\u4ece\u800c\u66f4\u597d\u7a81\u7834\u3011\u53ef\u4ee5\u53c2\u8003\u4e2d\u56fd\u5269\u4f59\u5b9a\u7406\u7684\u5e94\u7528 \u8fd9\u671f\u5185\u5bb9"
+      },
+      {
+        "author": {
+          "id": "2139997423",
+          "name": "KeSuu"
+        },
+        "created_at": null,
+        "created_display": "1\u5c0f\u65f6\u524d",
+        "images": [],
+        "is_default_preview": false,
+        "likes_display": "37",
+        "platform_comment_id": null,
+        "replies": [
+          {
+            "author": {
+              "id": "180947374",
+              "name": "PiKaChu345"
+            },
+            "created_at": null,
+            "created_display": "1\u5c0f\u65f6\u524d",
+            "images": [],
+            "is_default_preview": true,
+            "likes_display": "39",
+            "platform_comment_id": null,
+            "replies": [],
+            "reply_to_author_id": "",
+            "reply_to_name": "",
+            "text": "\u90a3\u53ea\u662f\u8c37\u6b4c\u628a\u8fd9\u4e2alean\u957f\u5ea6\u5f53\u6210\u4e00\u4ef6\u597d\u4e8b\u6765\u5439\uff0c\u771f\u505a\u8fc7\u8ba1\u7b97\u673a\u8f85\u52a9\u8bc1\u660e\u7684\u4eba\u770b\u6765\uff0c\u8fd9\u5c31\u662f\u62c9\u4e86\u4e00\u5768\u5927\u7684\u3002\u8981\u4e48gemini\u6a21\u578b\uff0c\u5f00\u53d1\u4e0d\u51fa\u66f4\u5f3a\u7684\u4e0d\u7b49\u5f0f\uff0c\u7f29\u5c0f\u90a3\u51e0\u5341\u4e07\u4e2a\u5c40\u90e8\u53c2\u6570\u533a\u57df\u6210\u7acb\u7684\u4e0d\u7b49\u5f0f\uff0c\u8981\u4e48\u5c31\u662f\u7528gemini\u7684\u6570\u5b66\u5bb6\u6ca1\u6709\u522b\u5bb6\u7684\u5389\u5bb3\u3002"
+          }
+        ],
+        "reply_to_author_id": "",
+        "reply_to_name": "",
+        "selection": {
+          "include": true,
+          "reason": "Code length as a proof metric."
+        },
+        "text": "\u4e4b\u524d\u9ece\u66fc\u731c\u60f3\u5c31\u5ba3\u4f20\u538b\u7f29\u7387\uff0c\u73b0\u5728\u8fd9\u4e9b\u4eba\u53c8\u5ba3\u4f20\u81a8\u80c0\u7387\u4e86\u3002\u771f\u662f\u4ec0\u4e48\u6709\u6d41\u91cf\u5c31\u5439\u4ec0\u4e48"
+      },
+      {
+        "author": {
+          "id": "1796528209",
+          "name": "Citric__Acid_"
+        },
+        "created_at": null,
+        "created_display": "42\u5206\u949f\u524d",
+        "images": [],
+        "is_default_preview": false,
+        "likes_display": "",
+        "platform_comment_id": null,
+        "replies": [
+          {
+            "author": {
+              "id": "180947374",
+              "name": "PiKaChu345"
+            },
+            "created_at": null,
+            "created_display": "36\u5206\u949f\u524d",
+            "images": [],
+            "is_default_preview": true,
+            "likes_display": "",
+            "platform_comment_id": null,
+            "replies": [],
+            "reply_to_author_id": "",
+            "reply_to_name": "",
+            "text": "\u4ee5\u524d\u7684\u66b4\u529b\u7a77\u4e3e\u662f\u4f60\u5199\u4e00\u4e9b\u4ee3\u7801\uff0c\u8ba1\u7b97\u673a\u53bb\u9010\u4e2a\u9a8c\u8bc1\u3002\u73b0\u5728\u7684\u66b4\u529b\u7a77\u4e3e\u662f\uff0cAgent\u4e00\u8fb9\u60f3\u6570\u5b66\uff0c\u4e00\u8fb9\u5199\u4ee3\u7801\uff0c\u505a\u4e00\u90e8\u5206\uff0c\u770b\u5269\u4e0b\u7684\u548b\u529e\uff0c\u518d\u50cf\u4e00\u70b9\u6570\u5b66\uff0c\u518d\u5199\u4e00\u5199\u4ee3\u7801\uff0c\u5982\u6b64\u5f80\u590d\u3002\u5982\u679c\u6070\u597d\u505a\u51fa\u6765\u4e86\uff0c\u90a3\u5c31\u662f\u505a\u5b8c\u4e86\uff0c\u5982\u679c\u6ca1\u6709\u505a\u51fa\u6765\uff0c\u5c31\u9700\u8981\u70e7token\u3002\u4e5f\u7b97\u662f\u4e00\u79cd\"\u7a77\u4e3e\"\u3002"
+          }
+        ],
+        "reply_to_author_id": "",
+        "reply_to_name": "",
+        "selection": {
+          "include": true,
+          "reason": "Agent-assisted search and verification."
+        },
+        "text": "\u6240\u4ee5\u7b80\u5355\u6765\u8bf4\u5c31\u662fAI\u8bc1\u660e\u628a\u66b4\u529b\u7a77\u4e3e\u7684\u6210\u672c\u538b\u5230\u4e86\u5f88\u4f4e\uff0c\u6240\u4ee5\u8ba9\u4e00\u4e9b\u770b\u4f3c\u590d\u6742\u7684\u95ee\u9898\u7a77\u4e3e\u51fa\u6765\u4e86 [\u7b11\u54ed] \u4f46\u8fd9\u6837\u505a\u4ece\u6570\u5b66\u7406\u89e3\u4e0a\u6ca1\u6709\u592a\u5927\u5e2e\u52a9\uff0c\u56e0\u4e3a\u5e76\u6ca1\u6709\u627e\u5230\u95ee\u9898\u80cc\u540e\u7684\u6570\u5b66\u672c\u8d28\u662f\u5427"
+      },
+      {
+        "author": {
+          "id": "3546761190705972",
+          "name": "Aldousai"
+        },
+        "created_at": null,
+        "created_display": "22\u5206\u949f\u524d",
+        "images": [],
+        "is_default_preview": false,
+        "likes_display": "",
+        "platform_comment_id": null,
+        "replies": [],
+        "reply_to_author_id": "",
+        "reply_to_name": "",
+        "text": "Kolmogorov\u590d\u6742\u5ea6"
+      },
+      {
+        "author": {
+          "id": "431892449",
+          "name": "\u6c26\u6c14\u9f13\u9f13"
+        },
+        "created_at": null,
+        "created_display": "1\u5c0f\u65f6\u524d",
+        "images": [],
+        "is_default_preview": false,
+        "likes_display": "2",
+        "platform_comment_id": null,
+        "replies": [
+          {
+            "author": {
+              "id": "180947374",
+              "name": "PiKaChu345"
+            },
+            "created_at": null,
+            "created_display": "1\u5c0f\u65f6\u524d",
+            "images": [],
+            "is_default_preview": true,
+            "likes_display": "1",
+            "platform_comment_id": null,
+            "replies": [],
+            "reply_to_author_id": "",
+            "reply_to_name": "",
+            "text": "\u611f\u8c22\u5efa\u8bae"
+          }
+        ],
+        "reply_to_author_id": "",
+        "reply_to_name": "",
+        "selection": {
+          "include": false,
+          "reason": "Brief social exchange without material comment on the post."
+        },
+        "text": "\u6295\u7a3f\u9009\u4e2d\u534811\u70b9\u6bd4\u8f83\u597d\uff0c\u8fd9\u6837\u6d41\u91cf\u4f1a\u9ad8\u4e00\u70b9"
+      },
+      {
+        "author": {
+          "id": "168190014",
+          "name": "starblue2000"
+        },
+        "created_at": null,
+        "created_display": "58\u5206\u949f\u524d",
+        "images": [],
+        "is_default_preview": false,
+        "likes_display": "2",
+        "platform_comment_id": null,
+        "replies": [
+          {
+            "author": {
+              "id": "180947374",
+              "name": "PiKaChu345"
+            },
+            "created_at": null,
+            "created_display": "50\u5206\u949f\u524d",
+            "images": [],
+            "is_default_preview": true,
+            "likes_display": "1",
+            "platform_comment_id": null,
+            "replies": [],
+            "reply_to_author_id": "",
+            "reply_to_name": "",
+            "text": "\u590d\u73b0\u7684\u8bdd\uff0c\u9700\u8981\u4e00\u767e\u591ag\u5185\u5b58\u7684\u670d\u52a1\u5668\uff0c\u6570tb\u78c1\u76d8\u7a7a\u95f4\u624d\u80fd\u641e\u5f97\u5b9a\u3002"
+          }
+        ],
+        "reply_to_author_id": "",
+        "reply_to_name": "",
+        "selection": {
+          "include": true,
+          "reason": "Hardware requirements for checking a proof."
+        },
+        "text": "1700\u4e07\u884c\u7684\u521d\u4ee3\u9ece\u66fc\u731c\u60f3\u4ee3\u7801\u9a8c\u8bc1\u4e86\u4e00\u6574\u5929\uff0c\u90a3\u4e48\u54ea\u6015\u7528\u7535\u8111\u9a8c\u8bc1\uff0c\u8fd9\u4e2a17\u4ebf\u884c\u7684\u4ee3\u7801\u4e5f\u5f97\u9a8c\u8bc1100\u5929"
+      },
+      {
+        "author": {
+          "id": "438660535",
+          "name": "\u5f88\u6025\u5f88\u6025\u5f88\u6025\u5f88\u6025"
+        },
+        "created_at": null,
+        "created_display": "41\u5206\u949f\u524d",
+        "images": [],
+        "is_default_preview": false,
+        "likes_display": "",
+        "platform_comment_id": null,
+        "replies": [
+          {
+            "author": {
+              "id": "180947374",
+              "name": "PiKaChu345"
+            },
+            "created_at": null,
+            "created_display": "40\u5206\u949f\u524d",
+            "images": [],
+            "is_default_preview": true,
+            "likes_display": "2",
+            "platform_comment_id": null,
+            "replies": [],
+            "reply_to_author_id": "",
+            "reply_to_name": "",
+            "text": "\u8bc1\u660e\u590d\u6742\u5ea6\u7406\u8bba\u4e0a\u6709\u4e00\u4e2a\u7ed3\u8bba\u662f\uff0c\u4f60\u7ed9\u5b9a\u8d44\u6e90\uff08\u65e0\u8bba\u591a\u5927\uff09\uff0c\u90fd\u5b58\u5728\u4f60\u7684\u8fd9\u4e9b\u8d44\u6e90\u5806\u51fa\u6765\u7684\u7b97\u529b\u8bc1\u660e\u4e0d\u4e86\uff0c\u4f46\u662f\u5728\u516c\u91cc\u7cfb\u7edf\u91cc\u9762\u53c8\u53ef\u4ee5\u88ab\u8bc1\u660e\u7684\u547d\u9898\u3002\u6240\u4ee5\uff0c\u8fd9\u4e00\u5757\u5927\u6982\u662f\u4e0d\u884c\u7684\uff0c\u4f60\u628a\u6052\u661f\u7684\u80fd\u6e90\u8017\u5c3d\u4e5f\u6709\u4f60\u6574\u4e0d\u4e86\u7684\u5b58\u5728\u3002"
+          }
+        ],
+        "reply_to_author_id": "",
+        "reply_to_name": "",
+        "selection": {
+          "include": true,
+          "reason": "Limits on feasible proof complexity."
+        },
+        "text": "\u63d0\u95ee\uff1a\u80fd\u4e0d\u80fd\u5b8c\u5168\u6ca1\u6709\u6570\u5b66\u7406\u89e3\uff0c\u7528\u7b97\u529b\u53bb\u89e3\u51b3\u6240\u6709\u95ee\u9898\uff1f\u6bd5\u7adf\u603b\u6709\u4e9b\u95ee\u9898\u662f\u4e0d\u592a\u597d\u7406\u89e3\u7684\uff0c\u6216\u8005\u6682\u65f6\u6ca1\u6709\u601d\u8def\u7684"
+      },
+      {
+        "author": {
+          "id": "330029979",
+          "name": "\u5c0f\u53f7\u83cc\u5b50ana"
+        },
+        "created_at": null,
+        "created_display": "1\u5c0f\u65f6\u524d",
+        "images": [],
+        "is_default_preview": false,
+        "likes_display": "",
+        "platform_comment_id": null,
+        "replies": [
+          {
+            "author": {
+              "id": "180947374",
+              "name": "PiKaChu345"
+            },
+            "created_at": null,
+            "created_display": "1\u5c0f\u65f6\u524d",
+            "images": [],
+            "is_default_preview": true,
+            "likes_display": "5",
+            "platform_comment_id": null,
+            "replies": [],
+            "reply_to_author_id": "",
+            "reply_to_name": "",
+            "text": "\u53cd\u91cd\u529b\u7684\u989d\u5ea6\u5de8\u5c11\uff0c\u505a\u9898\u6c34\u5e73\u4e5f\u4e0d\u592a\u5982gpt\u5f3a\u3002\u4ee3\u7801\u65b9\u9762\u597d\u50cf\u662f\u6bd4gpt\u5b8c\u6210\u5730\u66f4\u5feb\uff0c\u66f4\u7b80\u6d01\u4e00\u4e9b\uff0c\u4e0d\u8fc7\u6211\u5730\u89c2\u5bdf\u8fd8\u4e0d\u591f\u591a\uff0c\u4e0d\u597d\u4e0b\u5b9a\u8bba\u3002\u4e0d\u8fc7gemmi\u5730\u4e00\u4e2a\u597d\u5904\u662f\uff0c\u6bd4chatgpt\u66f4\u5bb9\u6613\u6c9f\u901a\u4e00\u4e9b\u3002"
+          }
+        ],
+        "reply_to_author_id": "",
+        "reply_to_name": "",
+        "selection": {
+          "include": true,
+          "reason": "Tool capacity and observed results."
+        },
+        "text": "\u8c37\u6b4c\u786e\u5b9e\u62c9\uff0c\u81ea\u4ece\u53d1\u4e86antigravity\uff0c\u7f51\u9875\u7aef\u5ba2\u6237\u7684\u4f7f\u7528\u90fd\u53d7\u5230\u4e86\u4e25\u91cd\u5f71\u54cd"
+      },
+      {
+        "author": {
+          "id": "4628099",
+          "name": "\u571f\u8c46\u56e2\u5b50\u56e2"
+        },
+        "created_at": null,
+        "created_display": "1\u5c0f\u65f6\u524d",
+        "images": [],
+        "is_default_preview": false,
+        "likes_display": "",
+        "platform_comment_id": null,
+        "replies": [
+          {
+            "author": {
+              "id": "180947374",
+              "name": "PiKaChu345"
+            },
+            "created_at": null,
+            "created_display": "1\u5c0f\u65f6\u524d",
+            "images": [],
+            "is_default_preview": true,
+            "likes_display": "4",
+            "platform_comment_id": null,
+            "replies": [],
+            "reply_to_author_id": "",
+            "reply_to_name": "",
+            "text": "\u5177\u4f53\u6570\u5b66\u65b9\u6cd5\u5982\u679c\u4e0a\u5347\u5230\u65b9\u6cd5\u8bba\u7684\u54f2\u5b66\u4e0a\uff0c\u5f88\u591a\u5b66\u79d1\u90fd\u901a\u7528\u3002"
+          }
+        ],
+        "reply_to_author_id": "",
+        "reply_to_name": "",
+        "selection": {
+          "include": true,
+          "reason": "Generalization of pruning strategies."
+        },
+        "text": "\u8fd9\u671f\u8ba9\u6211\u918d\u9190\u704c\u9876\uff01\uff01\uff01\u5176\u539f\u7406\u51e0\u4e4e\u7b49\u6548\u4e8e\u7f16\u7a0b\u9886\u57df\u5bf9\u67d0\u4e2a\u95ee\u9898\u7528\u4ee3\u7801\u5199\u7b97\u6cd5\uff0c\u5148\u60f3\u51fa\u7a77\u4e3e\u904d\u5386\u7b97\u6cd5\uff0c\u518d\u60f3\u529e\u6cd5\u4f18\u5316\u7b97\u6cd5\u526a\u679d\uff0c\u5269\u4e0b\u7684\u4ea4\u7ed9\u7b97\u529b\u3002"
+      },
+      {
+        "author": {
+          "id": "609968077",
+          "name": "\u6570\u7406\u4e4b\u5149"
+        },
+        "created_at": null,
+        "created_display": "54\u5206\u949f\u524d",
+        "images": [],
+        "is_default_preview": false,
+        "likes_display": "",
+        "platform_comment_id": null,
+        "replies": [
+          {
+            "author": {
+              "id": "180947374",
+              "name": "PiKaChu345"
+            },
+            "created_at": null,
+            "created_display": "49\u5206\u949f\u524d",
+            "images": [],
+            "is_default_preview": true,
+            "likes_display": "",
+            "platform_comment_id": null,
+            "replies": [],
+            "reply_to_author_id": "",
+            "reply_to_name": "",
+            "text": "\u4f60\u53ef\u4ee5\u770b\u770b\u6211\u7f6e\u9876\u8bc4\u8bba\u7684\u4e0a\u4e00\u671f\u5185\u5bb9\u3002\u4e8b\u5b9e\u4e0aToth 2005\u5e74\u5173\u4e8e10\u5706\u8986\u76d6\u7684\u8bc1\u660e\uff0c\u5c31\u662f\u7403\u9762\u8986\u76d6\u90a3\u91cc\u5f97\u5230\u7684\u601d\u8def\uff0c\u7136\u540e\u505a\u7684\u4e8c\u7ef4\u6539\u9020\u3002\u7403\u9762\u7684\u60c5\u51b5\u6765\u7684\u8fd8\u8981\u65e9\u4e9b\u3002"
+          }
+        ],
+        "reply_to_author_id": "",
+        "reply_to_name": "",
+        "selection": {
+          "include": true,
+          "reason": "Spherical covering and disk-covering methods."
+        },
+        "text": "\u597d\u5947\u5982\u679c\u662f\u7403\u53bb\u7528\u5355\u4f4d\u7403\u7684\u6700\u5c0f\u534a\u5f84\u4f1a\u662f\u5565\u60c5\u51b5[doge][doge]"
+      },
+      {
+        "author": {
+          "id": "100970679",
+          "name": "\u91cf\u5b50Bug"
+        },
+        "created_at": null,
+        "created_display": "1\u5c0f\u65f6\u524d",
+        "images": [],
+        "is_default_preview": false,
+        "likes_display": "5",
+        "platform_comment_id": null,
+        "replies": [],
+        "reply_to_author_id": "",
+        "reply_to_name": "",
+        "text": "\u5176\u5b9e\u7406\u7531\u5f88\u7b80\u5355\uff0cAI \u7684\u5f3a\u5927\u5e76\u4e0d\u4ee3\u8868\u5b83\u4e0d\u9700\u8981\u62bd\u8c61\uff0c\u5c31\u7b97 AI \u80fd\u591f\u6307\u6570\u589e\u957f\u4e0b\u53bb\uff0c\u5b83\u7684\u4e0a\u4e0b\u6587\uff0c\u5b83\u7684\u601d\u8003\u5bb9\u91cf\u4e5f\u662f\u6709\u4e0a\u9650\u7684\u3002\u6240\u4ee5\u538b\u7f29\u6c38\u8fdc\u662f\u6709\u7528\u7684\uff0c\u53ea\u662f\u4eba\u7c7b\u53ef\u80fd\u6bcf\u89e3\u51b3 10 \u4e2a\u95ee\u9898\u5c31\u9700\u8981\u538b\u7f29\u4e00\u6b21\uff0cAI \u6bcf\u89e3\u51b3 100 \u4e2a\u95ee\u9898\u538b\u7f29\u4e00\u6b21\u800c\u5df2\u3002"
+      },
+      {
+        "author": {
+          "id": "7152662",
+          "name": "\u5c3e\u53f72662\u7684\u7528\u6237"
+        },
+        "created_at": null,
+        "created_display": "1\u5c0f\u65f6\u524d",
+        "images": [],
+        "is_default_preview": false,
+        "likes_display": "1",
+        "platform_comment_id": null,
+        "replies": [
+          {
+            "author": {
+              "id": "180947374",
+              "name": "PiKaChu345"
+            },
+            "created_at": null,
+            "created_display": "1\u5c0f\u65f6\u524d",
+            "images": [],
+            "is_default_preview": true,
+            "likes_display": "",
+            "platform_comment_id": null,
+            "replies": [],
+            "reply_to_author_id": "",
+            "reply_to_name": "",
+            "text": "\u6211\u60f3\u4e00\u4e9b\u7279\u6b8a\u7684\u5b50\u5217\u53ef\u4ee5\uff0c\u4f46\u662f\u901a\u7528\u7684\u6211\u8ba4\u4e3a\u5f88\u96be\u3002r_n\u867d\u7136\u90fd\u662f\u4ee3\u6570\u6570\uff0c\u4f46\u662f\u6b21\u6570\u5f88\u9ad8\u3002\u6bd4\u5982r_{13}\u7684\u65f6\u5019\uff0c\u6b21\u6570\u662f4w\u591a\u6b21\u7684\u7ed3\u679c\u3002\u4f46\u662f\u6709\u4e9b\u60c5\u51b5\u6b21\u6570\u53c8\u5f88\u4f4e\uff0c\u5c31\u662f2\u6b21\u7684\u3002\u6682\u65f6\u4e0d\u6e05\u695a\u666e\u904d\u89c4\u5f8b\u662f\u4ec0\u4e48\u3002"
+          }
+        ],
+        "reply_to_author_id": "",
+        "reply_to_name": "",
+        "selection": {
+          "include": true,
+          "reason": "Limits of a closed-form radius."
+        },
+        "text": "\u8fd9\u4e2a\u5706\u76d8\u8986\u76d6\u95ee\u9898\u7684\u7ec8\u6781\u76ee\u6807\u662f\u4e0d\u662f\u5f97\u5230\u4e00\u4e2a\u516c\u5f0f\uff0c\u7ed9\u5b9an\u5c31\u80fd\u7b97\u51fa\u6700\u5c0f\u534a\u5f84r"
+      },
+      {
+        "author": {
+          "id": "3546732325505816",
+          "name": "azxbq"
+        },
+        "created_at": null,
+        "created_display": "1\u5c0f\u65f6\u524d",
+        "images": [],
+        "is_default_preview": false,
+        "likes_display": "",
+        "platform_comment_id": null,
+        "replies": [],
+        "reply_to_author_id": "",
+        "reply_to_name": "",
+        "text": "[\u652f\u6301]"
+      },
+      {
+        "author": {
+          "id": "1040971948",
+          "name": "CC_ccchaha"
+        },
+        "created_at": null,
+        "created_display": "1\u5c0f\u65f6\u524d",
+        "images": [],
+        "is_default_preview": false,
+        "likes_display": "",
+        "platform_comment_id": null,
+        "replies": [
+          {
+            "author": {
+              "id": "180947374",
+              "name": "PiKaChu345"
+            },
+            "created_at": null,
+            "created_display": "1\u5c0f\u65f6\u524d",
+            "images": [],
+            "is_default_preview": true,
+            "likes_display": "",
+            "platform_comment_id": null,
+            "replies": [],
+            "reply_to_author_id": "",
+            "reply_to_name": "",
+            "text": "\u52a8\u6001\u8a00\u8f9e\u592a\u7280\u5229\u4e86\uff0c\u89c6\u9891\u8fd8\u662f\u6b63\u513f\u516b\u7ecf\uff0c\u4e00\u70b9\u70b9\u8bb2\u5185\u5bb9\u7684\u3002"
+          }
+        ],
+        "reply_to_author_id": "",
+        "reply_to_name": "",
+        "selection": {
+          "include": true,
+          "reason": "Difference between the video and the earlier post."
+        },
+        "text": "\u54c8\u54c8\u54c8\uff0c\u5b9e\u8df5\u4e86\u52a8\u6001"
+      },
+      {
+        "author": {
+          "id": "7152662",
+          "name": "\u5c3e\u53f72662\u7684\u7528\u6237"
+        },
+        "created_at": null,
+        "created_display": "1\u5c0f\u65f6\u524d",
+        "images": [],
+        "is_default_preview": false,
+        "likes_display": "",
+        "platform_comment_id": null,
+        "replies": [
+          {
+            "author": {
+              "id": "180947374",
+              "name": "PiKaChu345"
+            },
+            "created_at": null,
+            "created_display": "1\u5c0f\u65f6\u524d",
+            "images": [],
+            "is_default_preview": true,
+            "likes_display": "",
+            "platform_comment_id": null,
+            "replies": [],
+            "reply_to_author_id": "",
+            "reply_to_name": "",
+            "text": "\u672a\u6765\u8fd9\u79cd\u8bc1\u660e\u5e94\u8be5\u8fd8\u4f1a\u8d8a\u6765\u8d8a\u591a\u3002"
+          }
+        ],
+        "reply_to_author_id": "",
+        "reply_to_name": "",
+        "selection": {
+          "include": true,
+          "reason": "Comparison with the four-color theorem."
+        },
+        "text": "\u8fd9\u4e2a\u4f8b\u5b50\u8ba9\u6211\u8054\u60f3\u5230\u56db\u8272\u5b9a\u7406\uff0c\u4e5f\u662f\u8ba1\u7b97\u673a\u8f85\u52a9\u9a8c\u7b97\u5b50\u60c5\u51b5\u3002"
+      },
+      {
+        "author": {
+          "id": "689136957",
+          "name": "\u6392\u540d\u4e0a\u5347\u739b\u6069\u7eb3"
+        },
+        "created_at": null,
+        "created_display": "1\u5c0f\u65f6\u524d",
+        "images": [],
+        "is_default_preview": false,
+        "likes_display": "3",
+        "platform_comment_id": null,
+        "replies": [],
+        "reply_to_author_id": "",
+        "reply_to_name": "",
+        "text": "1\u3001\u4e25\u683c\u6765\u8bf4\uff0c\u4e09\u4f4d\u4f5c\u8005\u5e76\u4e0d\u5b8c\u5168\u4efb\u804c\u4e8e\u8c37\u6b4c\u3002\u5176\u4e2d\u4e24\u4f4d\u4e3a\u5927\u5b66\u5728\u804c\u6559\u6388\uff1aAdel Javanmard\u5c5e\u5357\u52a0\u5dde\u5927\u5b66 Marshall \u5546\u5b66\u9662 \u6b63\u6559\u6388\uff08\u6570\u636e\u79d1\u5b66\u4e0e\u8fd0\u8425\u7cfb\uff09\uff0c\u5e76\u5728 Viterbi \u5de5\u7a0b\u5b66\u9662\u6709\u793c\u4efb\uff08courtesy\uff09\u6559\u804c\uff0c\u4ec5\u517c\u804c\u8c37\u6b4c\u9ad8\u7ea7\u7814\u7a76\u79d1\u5b66\u5bb6\uff1bDavid P. Woodruff\u4e3a\u5361\u5185\u57fa\u6885\u9686\u5927\u5b66\u8ba1\u7b97\u673a\u7cfb \u6b63\u6559\u6388\uff08\u7406\u8bba\u7ec4\uff09\uff0c\u4eca\u5e74\u6625\u5b63\u5c1a\u5728\u4efb\u8bfe\uff0c\u4e4b\u540e\u8bf7\u5047\u5728\u8c37\u6b4c\u505aLLM\u5168\u804c\u7814\u7a76\u3002\n2\u3001\u8bba\u6587\u7684Statement on AI Use\u90e8\u5206\u660e\u786e\u8bf4\u660e\u4f7f\u7528\u7684\u662fGemini-4\uff0c\u548c\u57fa\u4e8eGemini-4\u7684\u8c37\u6b4cteamwok\u5de5\u5177\u3002"
+      },
+      {
+        "author": {
+          "id": "484616913",
+          "name": "witherrose"
+        },
+        "created_at": null,
+        "created_display": "1\u5c0f\u65f6\u524d",
+        "images": [],
+        "is_default_preview": false,
+        "likes_display": "8",
+        "platform_comment_id": null,
+        "replies": [],
+        "reply_to_author_id": "",
+        "reply_to_name": "",
+        "text": "\u5feb\u8fdb\u5230\u7528\u53e4\u6208\u5c14\uff0cTREE3\uff0cBB\u8fd9\u4e9b\u5927\u6570\u8bba\u6218\u5708\u7684\u5e38\u5ba2\u7684\u5e76\u975e\u524d\u51e0\u4f4d\u6570\u5b57\u6765\u8861\u91cf\u4ee3\u7801\u957f\u5ea6"
+      },
+      {
+        "author": {
+          "id": "34403220",
+          "name": "\u6155\u7fbd\u9621"
+        },
+        "created_at": null,
+        "created_display": "1\u5c0f\u65f6\u524d",
+        "images": [],
+        "is_default_preview": false,
+        "likes_display": "5",
+        "platform_comment_id": null,
+        "replies": [],
+        "reply_to_author_id": "",
+        "reply_to_name": "",
+        "text": "\u538b\u7f29\u5373\u667a\u80fd"
+      },
+      {
+        "author": {
+          "id": "2095565222",
+          "name": "cyldsyp2"
+        },
+        "created_at": null,
+        "created_display": "1\u5c0f\u65f6\u524d",
+        "images": [],
+        "is_default_preview": false,
+        "likes_display": "",
+        "platform_comment_id": null,
+        "replies": [],
+        "reply_to_author_id": "",
+        "reply_to_name": "",
+        "text": "\u8fde\u4e00\u53e4\u6208\u5c14\u90fd\u6ca1\u6709\uff0c\u8fd8\u597d\u610f\u601d\u53eb\u8c37\u6b4c\uff0c\u770b\u90fd\u4e0d\u5230[doge]"
+      },
+      {
+        "author": {
+          "id": "430183139",
+          "name": "\u4e0d\u662f\u5200\u59b9\u662f\u5200\u59b9\u59b9"
+        },
+        "created_at": null,
+        "created_display": "1\u5c0f\u65f6\u524d",
+        "images": [],
+        "is_default_preview": false,
+        "likes_display": "4",
+        "platform_comment_id": null,
+        "replies": [],
+        "reply_to_author_id": "",
+        "reply_to_name": "",
+        "text": "\u73a9\u6e38\u620f\u559c\u6b22\u5927\u6570\u5b57\u5c31\u7b97\u4e86\uff0c\u6570\u5b66\u4e5f\u8981\u8fdb\u5165\u5927\u6570\u5b57\u65f6\u4ee3\u4e86\u5417"
+      }
+    ],
+    "url": "https://www.bilibili.com/video/BV1qHCHzSE6N/"
+  },
+  {
+    "acquisition": {
+      "continuation": "root 0: \u5171102\u6761\u56de\u590d\uff0c\u70b9\u51fb\u67e5\u770b; root 1: \u517132\u6761\u56de\u590d\uff0c\u70b9\u51fb\u67e5\u770b; root 2: \u51715\u6761\u56de\u590d\uff0c\u70b9\u51fb\u67e5\u770b; root 6: \u51712\u6761\u56de\u590d\uff0c\u70b9\u51fb\u67e5\u770b; root 7: \u517137\u6761\u56de\u590d\uff0c\u70b9\u51fb\u67e5\u770b; root 8: \u51711\u6761\u56de\u590d\uff0c\u70b9\u51fb\u67e5\u770b; root 9: \u51713\u6761\u56de\u590d\uff0c\u70b9\u51fb\u67e5\u770b; root 11: \u517126\u6761\u56de\u590d\uff0c\u70b9\u51fb\u67e5\u770b; root 12: \u51712\u6761\u56de\u590d\uff0c\u70b9\u51fb\u67e5\u770b; root 14: \u51711\u6761\u56de\u590d\uff0c\u70b9\u51fb\u67e5\u770b; root 15: \u517119\u6761\u56de\u590d\uff0c\u70b9\u51fb\u67e5\u770b; root 19: \u51712\u6761\u56de\u590d\uff0c\u70b9\u51fb\u67e5\u770b",
+      "notes": "Rendered DOM snapshot. Comment times retain displayed precision. The root-list terminal marker is not visible. Expanded reply pages require separate traversal evidence.",
+      "omitted_media": [],
+      "replies_complete": false,
+      "root_count": null,
+      "root_scan_complete": false,
+      "total_count": 934
+    },
+    "adapter_version": "bilibili-comments-dom-v4",
+    "capture_kind": "snapshot",
+    "diagnostics": {
+      "end_text": "",
+      "loaded_comment_count": 31,
+      "loaded_root_count": 21,
+      "paused": true,
+      "pending_expansions": [
+        {
+          "root_index": 0,
+          "text": "\u5171102\u6761\u56de\u590d\uff0c\u70b9\u51fb\u67e5\u770b"
+        },
+        {
+          "root_index": 1,
+          "text": "\u517132\u6761\u56de\u590d\uff0c\u70b9\u51fb\u67e5\u770b"
+        },
+        {
+          "root_index": 2,
+          "text": "\u51715\u6761\u56de\u590d\uff0c\u70b9\u51fb\u67e5\u770b"
+        },
+        {
+          "root_index": 6,
+          "text": "\u51712\u6761\u56de\u590d\uff0c\u70b9\u51fb\u67e5\u770b"
+        },
+        {
+          "root_index": 7,
+          "text": "\u517137\u6761\u56de\u590d\uff0c\u70b9\u51fb\u67e5\u770b"
+        },
+        {
+          "root_index": 8,
+          "text": "\u51711\u6761\u56de\u590d\uff0c\u70b9\u51fb\u67e5\u770b"
+        },
+        {
+          "root_index": 9,
+          "text": "\u51713\u6761\u56de\u590d\uff0c\u70b9\u51fb\u67e5\u770b"
+        },
+        {
+          "root_index": 11,
+          "text": "\u517126\u6761\u56de\u590d\uff0c\u70b9\u51fb\u67e5\u770b"
+        },
+        {
+          "root_index": 12,
+          "text": "\u51712\u6761\u56de\u590d\uff0c\u70b9\u51fb\u67e5\u770b"
+        },
+        {
+          "root_index": 14,
+          "text": "\u51711\u6761\u56de\u590d\uff0c\u70b9\u51fb\u67e5\u770b"
+        },
+        {
+          "root_index": 15,
+          "text": "\u517119\u6761\u56de\u590d\uff0c\u70b9\u51fb\u67e5\u770b"
+        },
+        {
+          "root_index": 19,
+          "text": "\u51712\u6761\u56de\u590d\uff0c\u70b9\u51fb\u67e5\u770b"
+        }
+      ],
+      "preview_phase": "initial",
+      "readiness": {
+        "end_text": "",
+        "host_present": true,
+        "incomplete_node_count": 0,
+        "loaded_root_count": 21,
+        "problem_text": "",
+        "shadow_root_present": true,
+        "state": "ready",
+        "total_display": "934"
+      },
+      "total_display": "934",
+      "warnings": []
+    },
+    "item_id": "bilibili:video:BV1JGC7zgEjU",
+    "observed_at": "2026-12-10T17:57:38.198Z",
+    "observed_author_id": "2061331764",
+    "threads": [
+      {
+        "author": {
+          "id": "2061331764",
+          "name": "\u94b0\u5b50\u4e00"
+        },
+        "created_at": null,
+        "created_display": "2026-12-10 17:24",
+        "images": [],
+        "is_default_preview": false,
+        "likes_display": "525",
+        "platform_comment_id": null,
+        "replies": [
+          {
+            "author": {
+              "id": "395120359",
+              "name": "\u6dfc\u6dfc\u6f88\u6f9c"
+            },
+            "created_at": null,
+            "created_display": "2026-12-10 17:27",
+            "images": [],
+            "is_default_preview": true,
+            "likes_display": "28",
+            "platform_comment_id": null,
+            "replies": [],
+            "reply_to_author_id": "",
+            "reply_to_name": "",
+            "text": "\u3010OpenAI\u88ab\u66dd\u7591\u4f3c\u89e3\u6563\u6570\u5b66\u56e2\u961f-\u54d4\u54e9\u54d4\u54e9\u3011 OpenAI\u88ab\u66dd\u7591\u4f3c\u89e3\u6563\u6570\u5b66\u56e2\u961f up\u8fd9\u4e2a\u4f4e\u5782\u7684\u679c\u5b9e\u6211\u5148\u6458\u4e00\u6b65\u4e86[doge]"
+          }
+        ],
+        "reply_to_author_id": "",
+        "reply_to_name": "",
+        "selection": {
+          "include": true,
+          "reason": "Uploader provides context and states uncertainty."
+        },
+        "text": "\u4e0d\u77e5\u9053\u5177\u4f53\u60c5\u51b5\uff0c\u53ef\u4ee5\u770b\u770b\u540e\u9762\u5177\u4f53\u53d1\u5c55\u3002\u5927\u6982\u662f\u6570\u5b66\u65e0\u6cd5\u76c8\u5229\u5427\uff0c\u5c31\u7b97\u89e3\u51b3\u4e86\u5343\u79a7\u5e74\u95ee\u9898\u4e5f\u8d5a\u4e0d\u5230\u4ec0\u4e48\u94b1\u3002"
+      },
+      {
+        "author": {
+          "id": "1999491219",
+          "name": "Bluvet"
+        },
+        "created_at": null,
+        "created_display": "2026-12-10 19:08",
+        "images": [],
+        "is_default_preview": false,
+        "likes_display": "186",
+        "platform_comment_id": null,
+        "replies": [
+          {
+            "author": {
+              "id": "3706938344868327",
+              "name": "\u5e25\u6c23\u667a\u5c07"
+            },
+            "created_at": null,
+            "created_display": "2026-12-10 19:17",
+            "images": [],
+            "is_default_preview": true,
+            "likes_display": "72",
+            "platform_comment_id": null,
+            "replies": [],
+            "reply_to_author_id": "",
+            "reply_to_name": "",
+            "text": "\u9084\u6c92\uff0c\u6700\u5927\u76ee\u6a19\u662fP=NP"
+          },
+          {
+            "author": {
+              "id": "4522085",
+              "name": "\u8868\u91cc\u4e16\u754c\u4e0d\u4e00\u6837"
+            },
+            "created_at": null,
+            "created_display": "2026-12-10 19:15",
+            "images": [],
+            "is_default_preview": true,
+            "likes_display": "28",
+            "platform_comment_id": null,
+            "replies": [],
+            "reply_to_author_id": "",
+            "reply_to_name": "",
+            "text": "\u4e0b\u56f4\u68cb\u4e0d\u5728\u4e4e\u662f\u56e0\u4e3a\u53d7\u4f17\u7fa4\u4f53\u5c11\uff0c\u6570\u5b66\u662f\u6b63\u513f\u516b\u7ecf\u7684\u63d0\u9ad8\u751f\u4ea7\u529b\u7684\u5de5\u5177"
+          }
+        ],
+        "reply_to_author_id": "",
+        "reply_to_name": "",
+        "text": "\u8bc1\u660e\u4e86\u9ece\u66fc\u731c\u60f3\u6e38\u620f\u5c31\u7ed3\u675f\u4e86\uff0c\u5c31\u50cf\u73b0\u5728\u7684\u56f4\u68cbbot\u6bd4AlphaGo\u5389\u5bb3\u518d\u591a\u53c8\u6709\u8c01\u4f1a\u5728\u4e4e?"
+      },
+      {
+        "author": {
+          "id": "415530922",
+          "name": "leaderone23"
+        },
+        "created_at": null,
+        "created_display": "2026-12-10 17:42",
+        "images": [],
+        "is_default_preview": false,
+        "likes_display": "412",
+        "platform_comment_id": null,
+        "replies": [
+          {
+            "author": {
+              "id": "1288968295",
+              "name": "Noob-CV-Me"
+            },
+            "created_at": null,
+            "created_display": "2026-12-10 20:56",
+            "images": [],
+            "is_default_preview": true,
+            "likes_display": "16",
+            "platform_comment_id": null,
+            "replies": [],
+            "reply_to_author_id": "",
+            "reply_to_name": "",
+            "text": "\u53bb\u548c\u54f2\u5b66\u5750\u4e00\u684c[\u70ed]"
+          }
+        ],
+        "reply_to_author_id": "",
+        "reply_to_name": "",
+        "text": "\u6570\u5b66\u4e13\u4e1a\u6700\u5927\u7684\u62a4\u57ce\u6cb3:\u8d5a\u4e0d\u5230\u94b1[doge]"
+      },
+      {
+        "author": {
+          "id": "441862419",
+          "name": "\u591c\u4e91nightcould"
+        },
+        "created_at": null,
+        "created_display": "5\u5206\u949f\u524d",
+        "images": [],
+        "is_default_preview": false,
+        "likes_display": "",
+        "platform_comment_id": null,
+        "replies": [],
+        "reply_to_author_id": "",
+        "reply_to_name": "",
+        "text": "\u6709\u53ef\u80fd\u662f\u6570\u5b66\u7814\u7a76\u7684\u81ea\u52a8\u5316\u7a0b\u5ea6\u5df2\u7ecf\u8db3\u591f\u9ad8\uff0c\u4ee5\u81f3\u4e8e\u4e0d\u518d\u9700\u8981\u90a3\u4e48\u591a\u4eba\u4e13\u95e8\u7ba1\u7406[\u5403\u74dc]"
+      },
+      {
+        "author": {
+          "id": "3546726166170115",
+          "name": "\u6ca1\u7834\u58f3\u7684\u5929\u624d\u5c11\u5e74"
+        },
+        "created_at": null,
+        "created_display": "2026-12-10 23:50",
+        "images": [],
+        "is_default_preview": false,
+        "likes_display": "",
+        "platform_comment_id": null,
+        "replies": [],
+        "reply_to_author_id": "",
+        "reply_to_name": "",
+        "text": "\u5de5\u4f5c\u96be\u5ea6\u548c\u53d8\u73b0\u7a0b\u5ea6\u786e\u5b9e\u662f\u4e0d\u5747\u5300\u5206\u5e03\u7684"
+      },
+      {
+        "author": {
+          "id": "1258533024",
+          "name": "8f7h29cb"
+        },
+        "created_at": null,
+        "created_display": "1\u5206\u949f\u524d",
+        "images": [],
+        "is_default_preview": false,
+        "likes_display": "",
+        "platform_comment_id": null,
+        "replies": [],
+        "reply_to_author_id": "",
+        "reply_to_name": "",
+        "text": "\u5e94\u8be5\u7b97\u662fai\u96c6\u4f53\u66b4\u96f7\u7684\u524d\u7ad9\u4e86\uff0c\u6211\u8fd8\u662f\u8ba4\u4e3a\u90a3\u4e9b\u4ec0\u4e48\u89e3\u51b3\u9ece\u66fc\u731c\u60f3\u662f\u5047\u7684"
+      },
+      {
+        "author": {
+          "id": "405848355",
+          "name": "\u8212\u5c14\u8328\u7684\u5f7c\u5f97"
+        },
+        "created_at": null,
+        "created_display": "1\u5c0f\u65f6\u524d",
+        "images": [],
+        "is_default_preview": false,
+        "likes_display": "2",
+        "platform_comment_id": null,
+        "replies": [],
+        "reply_to_author_id": "",
+        "reply_to_name": "",
+        "text": "\u57fa\u672c\u4e0a\u662f\u5047\u6d88\u606f\uff0c\u6570\u5b66\u5c31\u662f\u8fd9\u4e9b AI \u516c\u53f8\u514d\u8d39\u6253\u5e7f\u544a\u7684\u4e00\u79cd\u624b\u6bb5\uff0c\u5185\u90e8\u6a21\u578b\u8dd1\u4e00\u8dd1\uff0c\u653e\u51fa\u4e00\u4e9b\u6d88\u606f\u6765\uff0c\u7701\u4e86\u5f88\u591a\u5f88\u591a\u5e7f\u544a\u8d39\u3002"
+      },
+      {
+        "author": {
+          "id": "1215187833",
+          "name": "CreScent\u77e5\u5f0f"
+        },
+        "created_at": null,
+        "created_display": "2026-12-10 17:22",
+        "images": [],
+        "is_default_preview": false,
+        "likes_display": "364",
+        "platform_comment_id": null,
+        "replies": [
+          {
+            "author": {
+              "id": "3494362468059882",
+              "name": "\u673a\u67aa\u5de6\u79fb\u5341\u4e94\u7c73"
+            },
+            "created_at": null,
+            "created_display": "2026-12-10 17:24",
+            "images": [],
+            "is_default_preview": true,
+            "likes_display": "122",
+            "platform_comment_id": null,
+            "replies": [],
+            "reply_to_author_id": "",
+            "reply_to_name": "",
+            "text": "\u53cd\u6b63\u516c\u5f00\u6a21\u578b\u91cc\u9762gpt\u7684\u6570\u5b66\u80fd\u529b\u786e\u5b9e\u662f\u53c8\u5feb\u53c8\u597d\u8fd8\u8fdc\u6bd4\u514b\u52b3\u5fb7\u4fbf\u5b9c"
+          },
+          {
+            "author": {
+              "id": "24180791",
+              "name": "lIllIlIIIlll"
+            },
+            "created_at": null,
+            "created_display": "2026-12-10 17:30",
+            "images": [],
+            "is_default_preview": true,
+            "likes_display": "28",
+            "platform_comment_id": null,
+            "replies": [],
+            "reply_to_author_id": "",
+            "reply_to_name": "",
+            "text": "\u5355\u7eaf\u662f\u56e0\u4e3agpt\u592a\u6162\u4e86\uff0c\u8010\u7528\u4f46\u4e5f\u6ca1\u6709\u4efb\u4f55\u7684\u5de5\u4f5c\u5b8c\u6210\u3002 gpt\u7684plus\u989d\u5ea6\u662fclaude\u76841/4\uff0cpro\u989d\u5ea6\u662fclaude\u76841/2"
+          }
+        ],
+        "reply_to_author_id": "",
+        "reply_to_name": "",
+        "text": "o\u81ea\u5df1\u7684\u8d44\u91d1\u592a\u7d27\u5f20\u4e86\u5427\uff0c\u7136\u540e\u660e\u5e74\u4e0a\u5e02\u7684\u538b\u529b\u53c8\u592a\u5927\u4e86\uff0c\u641e\u6570\u5b66\u73b0\u5728\u5bf9\u5b83\u6ca1\u610f\u4e49\uff0c\u5b83\u73b0\u5728\u7684\u76ee\u6807\u662f\u5148\u6d3b\u4e0b\u53bb"
+      },
+      {
+        "author": {
+          "id": "426266125",
+          "name": "\u516b\u7ea7\u98d3\u98ce"
+        },
+        "created_at": null,
+        "created_display": "2026-12-10 23:28",
+        "images": [],
+        "is_default_preview": false,
+        "likes_display": "",
+        "platform_comment_id": null,
+        "replies": [],
+        "reply_to_author_id": "",
+        "reply_to_name": "",
+        "text": "\u5e94\u8be5\u8bf7\u6211"
+      },
+      {
+        "author": {
+          "id": "511551519",
+          "name": "\u88ab\u6253\u4e09\u5929\u7684\u9c7c"
+        },
+        "created_at": null,
+        "created_display": "2026-12-10 19:26",
+        "images": [],
+        "is_default_preview": false,
+        "likes_display": "25",
+        "platform_comment_id": null,
+        "replies": [],
+        "reply_to_author_id": "",
+        "reply_to_name": "",
+        "text": "\u57fa\u7840\u6570\u5b66\u6839\u672c\u8d5a\u4e0d\u5230\u94b1\u3002\u4e00\u5f00\u59cb\u6295\u8d44\u4eba\u8fd8\u80fd\u88ab\u54c4\u4f4f\uff0c\u73b0\u5728\u6295\u8d44\u4eba\u89c9\u5f97\u4f60\u5728\u6570\u5b66\u4e0a\u518d\u600e\u4e48\u7a81\u7834\u90fd\u4e00\u6837\uff0c\u6570\u5b66\u8fd9\u70b9\u94b1\u8fde\u7535\u8d39\u90fd\u4e0d\u591f\u3002\u4e4b\u524d\u8fd8\u80fd\u9a97\u6295\u8d44\u4eba\u8bf4\u62a2\u5360\u667a\u5546\u9ad8\u5730\uff0c\u6211\u7684\u5927\u6a21\u578b\u89e3\u9898\u6700\u5feb\uff0c\u8dd1\u5206\u6700\u9ad8\u3002\u597d\u4e86\uff0c\u73b0\u5728\u6bd4\u6240\u6709\u4eba\u90fd\u806a\u660e\u4e86\uff0c\u7136\u540e\u600e\u4e48\u8fd8\u6ca1\u6709\u8d5a\u94b1\u3002\u7edd\u5927\u90e8\u5206\u7684\u4e8b\u60c5\u4e0d\u8981\u8fd9\u4e48\u9ad8\u7684\u667a\u5546\uff0c\u5927\u5bb6\u7684\u6a21\u578b\u5199\u8d77\u4ee3\u7801\u4e5f\u6ca1\u6709\u660e\u663e\u5dee\u5f02\uff0c\u4e3a\u4ec0\u4e48\u4e0d\u9009\u4fbf\u5b9c\u7684\u6a21\u578b\u3002\u9664\u975e\u90a3\u5929\u5ba3\u5e03\u6a21\u578b\u53d1\u660e\u4e86\u957f\u751f\u4e0d\u8001\u836f\uff0c\u53ef\u63a7\u6838\u805a\u53d8\uff0c\u8fd9\u79cd\u53ef\u4ee5\u5784\u65ad\u7684\u8d44\u6e90\u3002[\u65e0\u8bed][\u65e0\u8bed][\u65e0\u8bed]"
+      },
+      {
+        "author": {
+          "id": "3546703244299122",
+          "name": "\u3061\u3088\u3060"
+        },
+        "created_at": null,
+        "created_display": "1\u5c0f\u65f6\u524d",
+        "images": [],
+        "is_default_preview": false,
+        "likes_display": "",
+        "platform_comment_id": null,
+        "replies": [],
+        "reply_to_author_id": "",
+        "reply_to_name": "",
+        "text": "\u5982\u679c\u662f\u771f\u7684\uff0c\u90a3\u8bf4\u660e\u6570\u5b66\u786e\u5b9e\u6323\u4e0d\u5230\u94b1"
+      },
+      {
+        "author": {
+          "id": "4258191",
+          "name": "\u675c\u82e5\u7684\u7231\u5ba0"
+        },
+        "created_at": null,
+        "created_display": "2026-12-10 17:26",
+        "images": [],
+        "is_default_preview": false,
+        "likes_display": "73",
+        "platform_comment_id": null,
+        "replies": [
+          {
+            "author": {
+              "id": "4258191",
+              "name": "\u675c\u82e5\u7684\u7231\u5ba0"
+            },
+            "created_at": null,
+            "created_display": "2026-12-10 17:31",
+            "images": [],
+            "is_default_preview": true,
+            "likes_display": "80",
+            "platform_comment_id": null,
+            "replies": [],
+            "reply_to_author_id": "",
+            "reply_to_name": "",
+            "text": "\u4f46\u662f\u5177\u8eab\u77ed\u671f\u771f\u7684\u80fd\u843d\u5730\u5417\u3002\u3002\u3002\u4e0d\u77e5\u9053O\uff0f\u662f\u4e0d\u662f\u53c8\u4e0b\u9519\u68cb[\u70ed]"
+          },
+          {
+            "author": {
+              "id": "3747584734661304",
+              "name": "cangliaoqi7"
+            },
+            "created_at": null,
+            "created_display": "2026-12-10 17:47",
+            "images": [],
+            "is_default_preview": true,
+            "likes_display": "40",
+            "platform_comment_id": null,
+            "replies": [],
+            "reply_to_author_id": "",
+            "reply_to_name": "",
+            "text": "\u8bf4\u7684\u8c01\u7684\u91cd\u70b9\u4e0d\u662f\u5177\u8eab\u667a\u80fd\u4e00\u6837\u2026\u73b0\u5728\u5177\u8eab\u667a\u80fd\u4ece\u786c\u4ef6\u4e0a\u770b\u9020\u4e2a\u673a\u5668\u4eba\u6210\u672c\u592a\u9ad8\u4e86\uff0c\u80fd\u6e90\u6d88\u8017\u4e0a\u4e5f\u662f\u4e2a\u95ee\u9898\u2026\u8fd8\u8981\u6709\u4e00\u5806\u6280\u672f\u7a81\u7834\u5462\uff0c\u7b80\u5355\u7684\u8bf4\u5c31\u662f\u73b0\u5728\u6295\u8eab\u5177\u8eab\u667a\u80fd\u540c\u6837\u4e0d\u8d5a\u94b1[\u5403\u74dc]"
+          }
+        ],
+        "reply_to_author_id": "",
+        "reply_to_name": "",
+        "text": "openai\u73b0\u5728\u91cd\u70b9\u597d\u50cf\u662f\u5177\u8eab\u3002\u3002\u3002"
+      },
+      {
+        "author": {
+          "id": "34983340",
+          "name": "\u9ad8\u65af\u5149\u5e74"
+        },
+        "created_at": null,
+        "created_display": "2026-12-10 20:20",
+        "images": [],
+        "is_default_preview": false,
+        "likes_display": "44",
+        "platform_comment_id": null,
+        "replies": [
+          {
+            "author": {
+              "id": "1409609139",
+              "name": "\u539f\u795e\u96ea\u5c71\u5947\u8ff9\u6696\u6696"
+            },
+            "created_at": null,
+            "created_display": "2026-12-10 20:35",
+            "images": [],
+            "is_default_preview": true,
+            "likes_display": "19",
+            "platform_comment_id": null,
+            "replies": [],
+            "reply_to_author_id": "",
+            "reply_to_name": "",
+            "text": "sora\u7b97\u662f\u4e00\u90e8\u9519\u68cb\u3002\u5565\u90fd\u60f3\u8981\u53cd\u800c\u7ed9\u81ea\u5df1\u7eca\u4e86\u8ddf\u5934\u3002"
+          }
+        ],
+        "reply_to_author_id": "",
+        "reply_to_name": "",
+        "text": "openai\u88c1\u64a4\u90e8\u95e8\uff1a\n            \u2022 2026\u5e742\u6708\uff1a\u88c1\u64a4\u4f7f\u547d\u5bf9\u9f50\u56e2\u961f\n            \u2022 2026\u5e747\u6708\uff1a\u89e3\u6563\u5907\u707e\u56e2\u961f\n            \u2022 2026\u5e74\u4e2d\uff1a\u88c1\u64a4Sora\u72ec\u7acb\u89c6\u9891\u56e2\u961f\n            \u2022 2026\u5e7411\u6708\uff1a\u64a4\u9500\u72ec\u7acb\u673a\u5668\u4eba\u56e2\u961f\n            \u2022 2026\u5e7412\u6708\uff1a\u5927\u5e45\u7f29\u7f16\u6570\u5b66\u7814\u7a76\u56e2\u961f"
+      },
+      {
+        "author": {
+          "id": "3493293457410360",
+          "name": "-\u771f\u6211-\u306eElysia"
+        },
+        "created_at": null,
+        "created_display": "2026-12-10 22:44",
+        "images": [
+          {
+            "alt": "Comment attachment",
+            "source_url": "https://www.bilibili.com/video/BV1JGC7zgEjU/",
+            "url": "https://i0.hdslb.com/bfs/new_dyn/01e7d9fb725dbe565f74cebb2ad9e5cc3493293457410360.jpg@270w_360h_1s.avif"
+          }
+        ],
+        "is_default_preview": false,
+        "likes_display": "",
+        "platform_comment_id": null,
+        "replies": [],
+        "reply_to_author_id": "",
+        "reply_to_name": "",
+        "text": "\u5782\u6b7b\u75c5\u4e2d\u60ca\u5750\u8d77[\u9b54\u6cd5\u5c11\u5973\u7684\u9b54\u5973\u5ba1\u5224\u8868\u60c5\u5305_\u5f04\u9519\u60f9][\u9b54\u6cd5\u5c11\u5973\u7684\u9b54\u5973\u5ba1\u5224\u8868\u60c5\u5305_\u5f04\u9519\u60f9][\u9b54\u6cd5\u5c11\u5973\u7684\u9b54\u5973\u5ba1\u5224\u8868\u60c5\u5305_\u5f04\u9519\u60f9]"
+      },
+      {
+        "author": {
+          "id": "3747573531676520",
+          "name": "\u5409\u7c73\u5948\u4eca\u5929\u5403\u9971\u4e86\u5417"
+        },
+        "created_at": null,
+        "created_display": "56\u5206\u949f\u524d",
+        "images": [],
+        "is_default_preview": false,
+        "likes_display": "1",
+        "platform_comment_id": null,
+        "replies": [],
+        "reply_to_author_id": "",
+        "reply_to_name": "",
+        "text": "\u8d39\u52b2\u5df4\u62c9\u63a8\u5bfc\u8bc1\u660e\u534a\u5929\uff0c\u5230\u5934\u6765\u53d1\u73b0\u4e70\u4f1a\u5458\u7684\u53ea\u5728\u4e4e\u5b83\u80fd\u4e0d\u80fd\u987a\u7545\u5199\u90ae\u4ef6 [\u6697\u4e2d\u89c2\u5bdf]"
+      },
+      {
+        "author": {
+          "id": "248302257",
+          "name": "\u5362\u5e03\u5b50"
+        },
+        "created_at": null,
+        "created_display": "2026-12-10 17:29",
+        "images": [],
+        "is_default_preview": false,
+        "likes_display": "59",
+        "platform_comment_id": null,
+        "replies": [
+          {
+            "author": {
+              "id": "504151478",
+              "name": "\u79cd\u6811\u4e0d\u5fd8\u6316\u4e95\u4eba"
+            },
+            "created_at": null,
+            "created_display": "2026-12-10 17:32",
+            "images": [],
+            "is_default_preview": true,
+            "likes_display": "42",
+            "platform_comment_id": null,
+            "replies": [],
+            "reply_to_author_id": "",
+            "reply_to_name": "",
+            "text": "\u53e4\u6cd5\u624b\u6413\u4e0d\u81f3\u4e8e\uff0c\u8ba2\u9605\u4e2apro\u4e5f\u4e0d\u8d35"
+          }
+        ],
+        "reply_to_author_id": "",
+        "reply_to_name": "",
+        "text": "\u8fd9\u6837\u6570\u5b66\u662f\u4e0d\u662f\u53d8\u5f97\u548c\u5176\u4ed6\u5b66\u79d1\u4e00\u6837\u4e86\uff0c\u6709\u94b1\u7684\u8bfe\u9898\u7ec4\u4e70AI\u641e\u725b\u903c\u6210\u679c\uff0c\u6ca1\u94b1\u7684\u8bfe\u9898\u7ec4\u53e4\u6cd5\u624b\u6413[doge]"
+      },
+      {
+        "author": {
+          "id": "18713674",
+          "name": "\u68c9\u88ab\u6696\u4eba\u5fc3"
+        },
+        "created_at": null,
+        "created_display": "2026-12-10 23:43",
+        "images": [],
+        "is_default_preview": false,
+        "likes_display": "",
+        "platform_comment_id": null,
+        "replies": [],
+        "reply_to_author_id": "",
+        "reply_to_name": "",
+        "text": "\u4f4e\u5782\u679c\u5b9e\u6458\u7684\u5dee\u4e0d\u591a\u4e86[doge]"
+      },
+      {
+        "author": {
+          "id": "5242697",
+          "name": "HugoAster"
+        },
+        "created_at": null,
+        "created_display": "2026-12-10 20:12",
+        "images": [],
+        "is_default_preview": false,
+        "likes_display": "13",
+        "platform_comment_id": null,
+        "replies": [],
+        "reply_to_author_id": "",
+        "reply_to_name": "",
+        "text": "openai \u641e\u6570\u5b66\u4e3b\u8981\u662f\u8d39\u529b\u4e0d\u8ba8\u597d\uff0c\u641e\u51fa\u8fd9\u4e48\u591a\u6210\u679c\u628a\u80fd\u5f97\u7f6a\u7684\u4eba\u90fd\u5f97\u7f6a\u4e86\u4e2a\u904d\uff0ca/\u90a3\u6bd5\u7adf\u662f\u4eba\u4e0d\u8981\u8138\u5929\u4e0b\u65e0\u654c\uff0copenai \u591a\u5c11\u8fd8\u662f\u60f3\u548c\u5b66\u754c\u7a0d\u5fae\u5904\u4e00\u4e0b\u5173\u7cfb\u7684\u3002\u800c\u4e14\u8bf4\u5b9e\u8bdd ai \u641e\u6570\u5b66\u4e3b\u8981\u610f\u4e49\u5c31\u662f\u8bc1\u660e\u81ea\u5df1\u80fd\u529b\u548c\u9a8c\u8bc1\u6a21\u578b\u63a8\u7406\u6c34\u5e73\uff0castra \u5728\u6570\u5b66\u65b9\u9762\u7684\u80fd\u529b\u5df2\u7ecf\u6709\u76ee\u5171\u7779\u4e86\u2026\u2026\u8fd1\u671f openai \u7684\u5173\u952e\u5176\u5b9e\u8fd8\u662f\u5c3d\u53ef\u80fd\u627e\u8425\u6536\u589e\u957f\u70b9\u548c\u628a\u4ed6\u4eec\u90a3\u4e2a\u8be5\u6b7b\u7684\u6a21\u578b\u505a\u7684\u5e73\u6613\u8fd1\u4eba\u70b9\uff0c\u522b\u90a3\u4e48\u96be\u7528"
+      },
+      {
+        "author": {
+          "id": "3461572500392411",
+          "name": "\u5c0f\u5764\u5b9d\u8c9d"
+        },
+        "created_at": null,
+        "created_display": "2026-12-10 21:13",
+        "images": [],
+        "is_default_preview": false,
+        "likes_display": "10",
+        "platform_comment_id": null,
+        "replies": [],
+        "reply_to_author_id": "",
+        "reply_to_name": "",
+        "text": "claude\u627e\u5230\u4e86\u81ea\u5df1\u7684\u590f\u4e9a\uff0c\u4f46GPT\u5374\u6ca1\u6709\u9047\u5230\u81ea\u5df1\u7684\u963f\u59c6\u7f57\u96f7\u3002"
+      },
+      {
+        "author": {
+          "id": "43567483",
+          "name": "\u59e5\u7237\u53eb\u6211\u5927\u51ac\u74dc"
+        },
+        "created_at": null,
+        "created_display": "1\u5c0f\u65f6\u524d",
+        "images": [],
+        "is_default_preview": false,
+        "likes_display": "1",
+        "platform_comment_id": null,
+        "replies": [],
+        "reply_to_author_id": "",
+        "reply_to_name": "",
+        "text": "\u6d59\u6c5f\u8fd9\u4e48\u51b7\u7684\u5417\uff1f\u5728\u5bb6\u91cc\u8fd8\u7a7f\u7fbd\u7ed2\u670d\uff1f"
+      },
+      {
+        "author": {
+          "id": "1009060973",
+          "name": "\u6602\u6602\u4e4b\u4e4b"
+        },
+        "created_at": null,
+        "created_display": "2026-12-10 23:52",
+        "images": [],
+        "is_default_preview": false,
+        "likes_display": "",
+        "platform_comment_id": null,
+        "replies": [],
+        "reply_to_author_id": "",
+        "reply_to_name": "",
+        "text": "\u611f\u89c9\u662f\u5229\u7528\u6570\u5b66\u8bad\u7ec3\u7684\uff0c\u7136\u540e\u8fd9\u4e00\u6ce2\u8fbe\u5230\u8bad\u7ec3\u9884\u671f\u4e86\uff0c\u5c31\u5f00\u59cb\u5f80\u4e00\u4e9b\u5177\u4f53\u7684\u65b9\u5411\u4e0a\u60f3\u7740\u8d5a\u94b1\u4e86"
+      }
+    ],
+    "url": "https://www.bilibili.com/video/BV1JGC7zgEjU/"
+  },
+  {
+    "acquisition": {
+      "continuation": "root 0: \u517125\u6761\u56de\u590d\uff0c\u70b9\u51fb\u67e5\u770b; root 1: \u517160\u6761\u56de\u590d\uff0c\u70b9\u51fb\u67e5\u770b; root 2: \u517110\u6761\u56de\u590d\uff0c\u70b9\u51fb\u67e5\u770b; root 4: \u51711\u6761\u56de\u590d\uff0c\u70b9\u51fb\u67e5\u770b; root 5: \u51713\u6761\u56de\u590d\uff0c\u70b9\u51fb\u67e5\u770b; root 6: \u517131\u6761\u56de\u590d\uff0c\u70b9\u51fb\u67e5\u770b; root 8: \u51719\u6761\u56de\u590d\uff0c\u70b9\u51fb\u67e5\u770b; root 9: \u51719\u6761\u56de\u590d\uff0c\u70b9\u51fb\u67e5\u770b; root 10: \u517110\u6761\u56de\u590d\uff0c\u70b9\u51fb\u67e5\u770b; root 12: \u51714\u6761\u56de\u590d\uff0c\u70b9\u51fb\u67e5\u770b; root 14: \u517115\u6761\u56de\u590d\uff0c\u70b9\u51fb\u67e5\u770b; root 15: \u517119\u6761\u56de\u590d\uff0c\u70b9\u51fb\u67e5\u770b; root 16: \u517153\u6761\u56de\u590d\uff0c\u70b9\u51fb\u67e5\u770b; root 18: \u51711\u6761\u56de\u590d\uff0c\u70b9\u51fb\u67e5\u770b; root 20: \u51711\u6761\u56de\u590d\uff0c\u70b9\u51fb\u67e5\u770b",
+      "notes": "Rendered DOM snapshot. Comment times retain displayed precision. The root-list terminal marker is not visible. Expanded reply pages require separate traversal evidence.",
+      "omitted_media": [],
+      "replies_complete": false,
+      "root_count": null,
+      "root_scan_complete": false,
+      "total_count": 965
+    },
+    "adapter_version": "bilibili-comments-dom-v4",
+    "capture_kind": "snapshot",
+    "diagnostics": {
+      "end_text": "",
+      "loaded_comment_count": 35,
+      "loaded_root_count": 21,
+      "paused": true,
+      "pending_expansions": [
+        {
+          "root_index": 0,
+          "text": "\u517125\u6761\u56de\u590d\uff0c\u70b9\u51fb\u67e5\u770b"
+        },
+        {
+          "root_index": 1,
+          "text": "\u517160\u6761\u56de\u590d\uff0c\u70b9\u51fb\u67e5\u770b"
+        },
+        {
+          "root_index": 2,
+          "text": "\u517110\u6761\u56de\u590d\uff0c\u70b9\u51fb\u67e5\u770b"
+        },
+        {
+          "root_index": 4,
+          "text": "\u51711\u6761\u56de\u590d\uff0c\u70b9\u51fb\u67e5\u770b"
+        },
+        {
+          "root_index": 5,
+          "text": "\u51713\u6761\u56de\u590d\uff0c\u70b9\u51fb\u67e5\u770b"
+        },
+        {
+          "root_index": 6,
+          "text": "\u517131\u6761\u56de\u590d\uff0c\u70b9\u51fb\u67e5\u770b"
+        },
+        {
+          "root_index": 8,
+          "text": "\u51719\u6761\u56de\u590d\uff0c\u70b9\u51fb\u67e5\u770b"
+        },
+        {
+          "root_index": 9,
+          "text": "\u51719\u6761\u56de\u590d\uff0c\u70b9\u51fb\u67e5\u770b"
+        },
+        {
+          "root_index": 10,
+          "text": "\u517110\u6761\u56de\u590d\uff0c\u70b9\u51fb\u67e5\u770b"
+        },
+        {
+          "root_index": 12,
+          "text": "\u51714\u6761\u56de\u590d\uff0c\u70b9\u51fb\u67e5\u770b"
+        },
+        {
+          "root_index": 14,
+          "text": "\u517115\u6761\u56de\u590d\uff0c\u70b9\u51fb\u67e5\u770b"
+        },
+        {
+          "root_index": 15,
+          "text": "\u517119\u6761\u56de\u590d\uff0c\u70b9\u51fb\u67e5\u770b"
+        },
+        {
+          "root_index": 16,
+          "text": "\u517153\u6761\u56de\u590d\uff0c\u70b9\u51fb\u67e5\u770b"
+        },
+        {
+          "root_index": 18,
+          "text": "\u51711\u6761\u56de\u590d\uff0c\u70b9\u51fb\u67e5\u770b"
+        },
+        {
+          "root_index": 20,
+          "text": "\u51711\u6761\u56de\u590d\uff0c\u70b9\u51fb\u67e5\u770b"
+        }
+      ],
+      "preview_phase": "initial",
+      "readiness": {
+        "end_text": "",
+        "host_present": true,
+        "incomplete_node_count": 0,
+        "loaded_root_count": 21,
+        "problem_text": "",
+        "shadow_root_present": true,
+        "state": "ready",
+        "total_display": "965"
+      },
+      "total_display": "965",
+      "warnings": []
+    },
+    "item_id": "bilibili:video:BV1wyCLz6EKY",
+    "observed_at": "2026-12-10T17:57:38.586Z",
+    "observed_author_id": "2061331764",
+    "threads": [
+      {
+        "author": {
+          "id": "2061331764",
+          "name": "\u94b0\u5b50\u4e00"
+        },
+        "created_at": null,
+        "created_display": "2026-12-10 11:16",
+        "images": [],
+        "is_default_preview": false,
+        "likes_display": "885",
+        "platform_comment_id": null,
+        "replies": [
+          {
+            "author": {
+              "id": "3546681253563156",
+              "name": "lnenx"
+            },
+            "created_at": null,
+            "created_display": "2026-12-10 11:16",
+            "images": [],
+            "is_default_preview": true,
+            "likes_display": "234",
+            "platform_comment_id": null,
+            "replies": [],
+            "reply_to_author_id": "",
+            "reply_to_name": "",
+            "text": "\u6570\u636e\u81a8\u80c0"
+          }
+        ],
+        "reply_to_author_id": "",
+        "reply_to_name": "",
+        "selection": {
+          "include": true,
+          "reason": "Uploader comments on proof growth."
+        },
+        "text": "lean\u4ee3\u7801\u8d8a\u6765\u8d8a\u957f\uff01[\u7b11\u54ed][\u7b11\u54ed]"
+      },
+      {
+        "author": {
+          "id": "3546700480252550",
+          "name": "\u963fQ\u62c9\u9ed1-\u7cbe\u795e\u80dc\u5229"
+        },
+        "created_at": null,
+        "created_display": "2026-12-10 12:05",
+        "images": [],
+        "is_default_preview": false,
+        "likes_display": "358",
+        "platform_comment_id": null,
+        "replies": [
+          {
+            "author": {
+              "id": "389215496",
+              "name": "\u7389\u85fb\u4e08\u80b2"
+            },
+            "created_at": null,
+            "created_display": "2026-12-10 12:16",
+            "images": [],
+            "is_default_preview": true,
+            "likes_display": "241",
+            "platform_comment_id": null,
+            "replies": [],
+            "reply_to_author_id": "",
+            "reply_to_name": "",
+            "text": "666\u8bb8\u613f\u6765\u4e86\u3002"
+          },
+          {
+            "author": {
+              "id": "1405099215",
+              "name": "\u63ed\u68fa\u800c\u8d77\u7684\u9ad8\u6587"
+            },
+            "created_at": null,
+            "created_display": "2026-12-10 12:18",
+            "images": [],
+            "is_default_preview": true,
+            "likes_display": "163",
+            "platform_comment_id": null,
+            "replies": [],
+            "reply_to_author_id": "",
+            "reply_to_name": "",
+            "text": "\u524d\u4e24\u4e2a\u5df2\u7ecf\u88ab\u6253\u70c2\u4e86\uff0c\u6211\u4eec\u65b0\u516c\u53f8\u7528AI\uff0c\u4e24\u4e2a\u6708\u8fed\u4ee3\u5b8c\u4ee5\u524d\u5927\u534a\u5e74\u7684\u8bbe\u8ba1\u9a8c\u8bc1\u5de5\u4f5c"
+          }
+        ],
+        "reply_to_author_id": "",
+        "reply_to_name": "",
+        "text": "\u6211\u5148\u6765\uff0c\u4e00\u76f4\u89e3\u51b3\u6570\u5b66\u95ee\u9898\u95f9\u9ebb\u4e86\uff0c\u672c\u8d28\u56f4\u68cb\uff0c\u6709\u79cd\u6765\u78b0\n1. \u5fae\u7535\u5b50\u79d1\u5b66\u4e0e\u5de5\u7a0b\n2. \u96c6\u6210\u7535\u8def\u8bbe\u8ba1\u4e0e\u96c6\u6210\u7cfb\u7edf\n3. \u7535\u5b50\u79d1\u5b66\u4e0e\u6280\u672f\n4. \u673a\u68b0\u5de5\u7a0b\n5. \u673a\u68b0\u8bbe\u8ba1\u5236\u9020\u53ca\u5176\u81ea\u52a8\u5316\n6. \u673a\u68b0\u7535\u5b50\u5de5\u7a0b\n7. \u8fc7\u7a0b\u88c5\u5907\u4e0e\u63a7\u5236\u5de5\u7a0b\n8. \u8f66\u8f86\u5de5\u7a0b\n9. \u65b0\u80fd\u6e90\u6c7d\u8f66\u5de5\u7a0b\n10. \u667a\u80fd\u5236\u9020\u5de5\u7a0b\n11. \u673a\u5668\u4eba\u5de5\u7a0b\n12. \u7535\u6c14\u5de5\u7a0b\u53ca\u5176\u81ea\u52a8\u5316\n13. \u7535\u673a\u7535\u5668\u667a\u80fd\u5316\n14. \u7535\u7f06\u5de5\u7a0b\n15. \u81ea\u52a8\u5316\n16. \u8f68\u9053\u4ea4\u901a\u4fe1\u53f7\u4e0e\u63a7\u5236\n17. \u8239\u8236\u4e0e\u6d77\u6d0b\u5de5\u7a0b\n18. \u98de\u884c\u5668\u8bbe\u8ba1\u4e0e\u5de5\u7a0b\n19. \u98de\u884c\u5668\u52a8\u529b\u5de5\u7a0b\n20. \u98de\u884c\u5668\u5236\u9020\u5de5\u7a0b\n21. \u822a\u7a7a\u822a\u5929\u5de5\u7a0b\n22. \u6b66\u5668\u7cfb\u7edf\u4e0e\u5de5\u7a0b\n23. \u88c5\u7532\u8f66\u8f86\u5de5\u7a0b\n24. \u6838\u5de5\u7a0b\u4e0e\u6838\u6280\u672f\n25. \u6838\u7535\u6280\u672f\u4e0e\u63a7\u5236\u5de5\u7a0b\n26. \u80fd\u6e90\u4e0e\u52a8\u529b\u5de5\u7a0b\n27. \u65b0\u80fd\u6e90\u79d1\u5b66\u4e0e\u5de5\u7a0b\n28. \u50a8\u80fd\u79d1\u5b66\u4e0e\u5de5\u7a0b\n29. \u6c22\u80fd\u79d1\u5b66\u4e0e\u5de5\u7a0b\n30. \u6750\u6599\u79d1\u5b66\u4e0e\u5de5\u7a0b\n31. \u91d1\u5c5e\u6750\u6599\u5de5\u7a0b\n32. \u9ad8\u5206\u5b50\u6750\u6599\u4e0e\u5de5\u7a0b\n33. \u65b0\u80fd\u6e90\u6750\u6599\u4e0e\u5668\u4ef6\n34. \u7535\u5b50\u4fe1\u606f\u6750\u6599\n35. \u7a00\u571f\u6750\u6599\u79d1\u5b66\u4e0e\u5de5\u7a0b\n36. \u710a\u63a5\u6280\u672f\u4e0e\u5de5\u7a0b\n37. \u5316\u5b66\u5de5\u7a0b\u4e0e\u5de5\u827a\n38. \u80fd\u6e90\u5316\u5b66\u5de5\u7a0b\n39. \u7cbe\u7ec6\u5316\u5de5\n40. \u5236\u836f\u5de5\u7a0b\n41. \u751f\u7269\u5de5\u7a0b\n42. \u51b6\u91d1\u5de5\u7a0b\n43. \u571f\u6728\u5de5\u7a0b\n44. \u57ce\u5e02\u5730\u4e0b\u7a7a\u95f4\u5de5\u7a0b\n45. \u9053\u8def\u6865\u6881\u4e0e\u6e21\u6cb3\u5de5\u7a0b\n46. \u94c1\u9053\u5de5\u7a0b\n47. \u6c34\u5229\u6c34\u7535\u5de5\u7a0b\n48. \u6e2f\u53e3\u822a\u9053\u4e0e\u6d77\u5cb8\u5de5\u7a0b\n49. \u6d4b\u7ed8\u5de5\u7a0b\n50. \u9065\u611f\u79d1\u5b66\u4e0e\u6280\u672f\n51. \u5bfc\u822a\u5de5\u7a0b\n52. \u4ea4\u901a\u8fd0\u8f93\n53. \u4ea4\u901a\u5de5\u7a0b\n54. \u822a\u6d77\u6280\u672f\n55. \u8f6e\u673a\u5de5\u7a0b\n56. \u98de\u884c\u6280\u672f\n57. \u6551\u52a9\u4e0e\u6253\u635e\u5de5\u7a0b\n58. \u91c7\u77ff\u5de5\u7a0b\n59. \u77f3\u6cb9\u5de5\u7a0b\n60. \u77ff\u7269\u52a0\u5de5\u5de5\u7a0b\n61. \u6cb9\u6c14\u50a8\u8fd0\u5de5\u7a0b\n62. \u5730\u8d28\u5de5\u7a0b\n63. \u52d8\u67e5\u6280\u672f\u4e0e\u5de5\u7a0b\n64. \u7eba\u7ec7\u5de5\u7a0b\n65. \u8f7b\u5316\u5de5\u7a0b\n66. \u519c\u4e1a\u673a\u68b0\u5316\u53ca\u5176\u81ea\u52a8\u5316\n67. \u6728\u6750\u79d1\u5b66\u4e0e\u5de5\u7a0b\n68. \u6b66\u5668\u53d1\u5c04\u5de5\u7a0b\n69. \u5f39\u836f\u5de5\u7a0b\u4e0e\u7206\u70b8\u6280\u672f\n70. \u7279\u79cd\u80fd\u6e90\u6280\u672f\u4e0e\u5de5\u7a0b\n71. \u4fe1\u606f\u5bf9\u6297\u6280\u672f\n72. \u667a\u80fd\u65e0\u4eba\u7cfb\u7edf\u6280\u672f\n73. \u6838\u5316\u5de5\u4e0e\u6838\u71c3\u6599\u5de5\u7a0b\n74. \u8f90\u5c04\u9632\u62a4\u4e0e\u6838\u5b89\u5168\n75. \u5de5\u7a0b\u7269\u7406\n76. \u6d4b\u63a7\u6280\u672f\u4e0e\u4eea\u5668\n77. \u7cbe\u5bc6\u4eea\u5668\n78. \u667a\u80fd\u611f\u77e5\u5de5\u7a0b\n79. \u5e94\u6025\u88c5\u5907\u6280\u672f\u4e0e\u5de5\u7a0b\n80. \u519c\u6797\u667a\u80fd\u88c5\u5907\u5de5\u7a0b"
+      },
+      {
+        "author": {
+          "id": "202581181",
+          "name": "\u7d2b-\u4ed3\u5f0f\u831c"
+        },
+        "created_at": null,
+        "created_display": "2026-12-10 11:40",
+        "images": [],
+        "is_default_preview": false,
+        "likes_display": "285",
+        "platform_comment_id": null,
+        "replies": [
+          {
+            "author": {
+              "id": "108745008",
+              "name": "\u5143\u6e25\u9cab"
+            },
+            "created_at": null,
+            "created_display": "2026-12-10 12:16",
+            "images": [],
+            "is_default_preview": true,
+            "likes_display": "68",
+            "platform_comment_id": null,
+            "replies": [],
+            "reply_to_author_id": "",
+            "reply_to_name": "",
+            "text": "A\u2160\u81ea\u5df1\u5f88\u6323\u94b1\uff0c\u7eaf\u6570\u53ea\u662f\u987a\u624b\u88abA\u2160\u626c\u4e86"
+          },
+          {
+            "author": {
+              "id": "272896081",
+              "name": "bili_272896081"
+            },
+            "created_at": null,
+            "created_display": "2026-12-10 12:25",
+            "images": [],
+            "is_default_preview": true,
+            "likes_display": "29",
+            "platform_comment_id": null,
+            "replies": [],
+            "reply_to_author_id": "",
+            "reply_to_name": "",
+            "text": "\u77e5\u8bc6\u5bc6\u96c6\u578b\u8f6c\u6362\u6210\u8d44\u4ea7\u5bc6\u96c6\u4e86"
+          }
+        ],
+        "reply_to_author_id": "",
+        "reply_to_name": "",
+        "text": "\u4ee5\u524d\u90fd\u8ba4\u4e3a\u7406\u5de5\u79d1\u76f8\u6bd4\u6570\u5b66\u662f\u91cd\u8d44\u4ea7\u5b66\u79d1\uff0c\u6bd4\u5982\u51b7\u51bb\u7535\u955c\u51e0\u5343\u4e07\uff0c\u5bf9\u649e\u673a\u4e0a\u4ebf\uff0c\u73b0\u5728\u7eaf\u6570\u4e5f\u8981\u53d8\u6210\u91cd\u8d44\u4ea7\u5b66\u79d1\u4e86[doge]"
+      },
+      {
+        "author": {
+          "id": "180947374",
+          "name": "PiKaChu345"
+        },
+        "created_at": null,
+        "created_display": "1\u5c0f\u65f6\u524d",
+        "images": [],
+        "is_default_preview": false,
+        "likes_display": "6",
+        "platform_comment_id": null,
+        "replies": [],
+        "reply_to_author_id": "",
+        "reply_to_name": "",
+        "text": "up\u4e3b\uff0c\u6211\u7ed3\u5408\u6211\u76f4\u63a5\u505a\u8ba1\u7b97\u673a\u8f85\u52a9+AI\u8f85\u52a9\u7684\u8bc1\u660e\u7684\u5b9e\u8df5\u7ecf\u9a8c\uff0c\u6211\u5bf9\u6b64\u4e8b\u4ef6\u6709\u4e00\u4e9b\u4e0d\u540c\u7684\u770b\u6cd5\uff1a17.8\u4ebf\u884c\u7684\u6570\u5b66\u8bc1\u660e!why??  \u6709\u5174\u8da3\u7684\u7f51\u53cb\u4e5f\u53ef\u4ee5\u53c2\u8003\u4e00\u4e8c"
+      },
+      {
+        "author": {
+          "id": "362048618",
+          "name": "-\u96e8\u5d3d\u306e\u6ce2\u6ce2-"
+        },
+        "created_at": null,
+        "created_display": "52\u5206\u949f\u524d",
+        "images": [],
+        "is_default_preview": false,
+        "likes_display": "",
+        "platform_comment_id": null,
+        "replies": [],
+        "reply_to_author_id": "",
+        "reply_to_name": "",
+        "text": "\u8fd9\u4e2a\u7834\u731c\u60f3\u8fb9\u8def\u54ea\u6761\u7684\u5c0f\u5175\uff1f"
+      },
+      {
+        "author": {
+          "id": "368738232",
+          "name": "\u9ece\u6c90\u6606"
+        },
+        "created_at": null,
+        "created_display": "2026-12-10 19:33",
+        "images": [],
+        "is_default_preview": false,
+        "likes_display": "6",
+        "platform_comment_id": null,
+        "replies": [],
+        "reply_to_author_id": "",
+        "reply_to_name": "",
+        "text": "\u4eba\u7c7b\u7684\u4f5c\u7528\u6765\u4e86\uff0c\u56e0\u4e3a\u5de5\u4f5c\u5185\u5b58\u6781\u5176\u6709\u9650\uff0c\u6ce8\u610f\u529b\u6781\u5ea6\u7a00\u758f\uff0c\u7a0d\u5fae\u957f\u4e00\u70b9\u7684lean\u4ee3\u7801\u4ed6\u90fd\u60f3\u4e0d\u51fa\u6765\uff0c\u6240\u4ee5\u51fa\u6765\u7684\u90fd\u662f\u7b80\u6d01\u4f18\u96c5\u7684\u3002ai\u5c31\u4e0d\u4e00\u6837\u4e86\uff0c\u4f60\u6bd4\u5982\u8bf4\u8981\u8bc1\u660e21\u6b65\u4ee5\u5185\u53ef\u4ee5\u89e3\u51b3\u4efb\u610f\u6253\u4e71\u7684\u4e09\u9636\u9b54\u65b9\uff0c\u5f88\u7b80\u5355\u554a\uff0c\u6211\u76f4\u63a5\u679a\u4e3e\u6cd5\uff0c\u62c9\u4e00\u4e2a\u5de8\u957f\u65e0\u6bd4\u7684lean\u4ee3\u7801"
+      },
+      {
+        "author": {
+          "id": "353236326",
+          "name": "\u8bba\u8bc4\u7262\u88ab\u541e"
+        },
+        "created_at": null,
+        "created_display": "2026-12-10 13:39",
+        "images": [],
+        "is_default_preview": false,
+        "likes_display": "15",
+        "platform_comment_id": null,
+        "replies": [
+          {
+            "author": {
+              "id": "2378210",
+              "name": "SakuraiYuki"
+            },
+            "created_at": null,
+            "created_display": "2026-12-10 15:31",
+            "images": [],
+            "is_default_preview": true,
+            "likes_display": "27",
+            "platform_comment_id": null,
+            "replies": [],
+            "reply_to_author_id": "",
+            "reply_to_name": "",
+            "text": "Google\u662f\u81ea\u5df1\u7684\u5361\u505a\u8bad\u7ec3\u63a8\u7406\uff0c\u8fd9\u70b9\u8d77\u6b65\u6162\u4e0d\u662f\u5f88\u6b63\u5e38\u5417\u3002\u4f46\u662f\u5361\u7684\u6027\u80fd\u8fdf\u65e9\u662f\u8981\u8d76\u4e0a\u7684\u3002\u51b3\u5b9a\u4e00\u4e2a\u6a21\u578b\u7684\u6027\u80fd\u7684\u53cd\u800c\u662f\u6570\u636e\uff0c\u8fd9\u4e00\u70b9\u8c01\u80fd\u548cGoogle\u6bd4\uff1f\u5149\u4ece\u8fd9\u4e00\u70b9\u4e0aGoogle\u4ee5\u540e\u7684\u6027\u80fd\u4f1a\u6709\u591a\u5f3a\u5927\uff0c\u6211\u751a\u81f3\u90fd\u4e0d\u6562\u60f3\u8c61\uff0c\u8d85oa\u4e24\u5bb6\u662f\u8fdf\u65e9\u7684\u4e8b\u3002"
+          },
+          {
+            "author": {
+              "id": "605180",
+              "name": "\u80a5\u7682\u5927\u4eba"
+            },
+            "created_at": null,
+            "created_display": "2026-12-10 15:39",
+            "images": [],
+            "is_default_preview": true,
+            "likes_display": "21",
+            "platform_comment_id": null,
+            "replies": [],
+            "reply_to_author_id": "",
+            "reply_to_name": "",
+            "text": "\u5317\u7f8eai\u8fed\u4ee3\u901f\u5ea6\u6309\u5468\u7b97\u7684\uff0c\u8981\u6ce8\u610f\u4fe1\u606f\u65f6\u6548\u6027"
+          }
+        ],
+        "reply_to_author_id": "",
+        "reply_to_name": "",
+        "text": "\u4e0d\u662f\u8bf4gemini\u662f\u5317\u7f8e\u8c46\u5305\u5417\uff1f\u597d\u5bb6\u4f19\u6218\u5ffd\u5c40\uff01[\u59d4\u5c48]"
+      },
+      {
+        "author": {
+          "id": "60753336",
+          "name": "\u6f29\u6da1\u7684\u8bc5\u5492"
+        },
+        "created_at": null,
+        "created_display": "26\u5206\u949f\u524d",
+        "images": [],
+        "is_default_preview": false,
+        "likes_display": "",
+        "platform_comment_id": null,
+        "replies": [],
+        "reply_to_author_id": "",
+        "reply_to_name": "",
+        "text": "\u4e2d\u56fdai\u4e0d\u80fd\u7834\u89e3\u6570\u5b66\u96be\u9898\u5417"
+      },
+      {
+        "author": {
+          "id": "77584174",
+          "name": "\u590f\u548c\u5c0f\u84dd"
+        },
+        "created_at": null,
+        "created_display": "2026-12-10 12:08",
+        "images": [],
+        "is_default_preview": false,
+        "likes_display": "96",
+        "platform_comment_id": null,
+        "replies": [
+          {
+            "author": {
+              "id": "1771935000",
+              "name": "\u88ab\u54af\u53d6\u5f97"
+            },
+            "created_at": null,
+            "created_display": "2026-12-10 12:09",
+            "images": [],
+            "is_default_preview": true,
+            "likes_display": "73",
+            "platform_comment_id": null,
+            "replies": [],
+            "reply_to_author_id": "",
+            "reply_to_name": "",
+            "text": "\u53ef\u80fd\u662fb\u7ad9\u60f3\u5403\u4e0a\u8fd9\u4e00\u6ce2\u6d41\u91cf\u5427\uff0c\u6bcf\u6b21\u51fa\u89c6\u9891\u5fc5\u5b9a\u4e0a\u70ed\u641c[\u7b11\u54ed]"
+          }
+        ],
+        "reply_to_author_id": "",
+        "reply_to_name": "",
+        "text": "\u6211\u6700\u8fd1\u4e3b\u9875\u70ed\u641c\u91cc\u4e0d\u662f\u4f60\u5c31\u662f\u53e6\u5916\u4e00\u4e2a\u5f00\u5934\u4ef0\u5929\u957f\u5578\u53f9\u6c14\u7684\u6570\u5b66\u54e5\u4eec[\u7b11\u54ed]\u53ea\u80fd\u8bf4AI\u53d1\u5c55\u771f\u662f\u6307\u6570\u7ea7\u7684\u5feb\u554a"
+      },
+      {
+        "author": {
+          "id": "1566248",
+          "name": "\u4e00\u62f3\u54e5\u54e5"
+        },
+        "created_at": null,
+        "created_display": "2026-12-10 16:10",
+        "images": [],
+        "is_default_preview": false,
+        "likes_display": "81",
+        "platform_comment_id": null,
+        "replies": [],
+        "reply_to_author_id": "",
+        "reply_to_name": "",
+        "text": "vibe coding \u6700\u8fd1\u4e24\u4e2a\u6708\u5df2\u7ecf\u5f7b\u5e95\u53d8\u6210\u8bb8\u613f\u673a\uff0c\u4ec0\u4e48\u63d0\u793a\u8bcd\uff0cskill \u90fd\u4e0d\u9700\u8981\uff0c\u53ea\u9700\u8981\u6bcf\u5929\u548c ai \u8bf4\u6211\u8981\u8fd9\u4e2a\u6211\u8981\u90a3\u4e2a\uff0c\u6211\u53bb\u7761\u89c9\u4e86\u7761\u9192\u8981\u770b\u5230 xxxx \u5c31\u884c\u4e86\uff0c\u53cd\u6b63 ai \u80fd\u505a\u51fa\u6765\u7684\u548b\u6837\u4e5f\u80fd\u505a\u51fa\u6765\uff0c\u505a\u4e0d\u51fa\u6765\u7684\u7b49\u6a21\u578b\u7ee7\u7eed\u8fed\u4ee3\u5c31\u597d\u4e86[\u559c\u6781\u800c\u6ce3]"
+      },
+      {
+        "author": {
+          "id": "311109817",
+          "name": "\u673a\u667a\u7684\u4e4c\u62c9\u572d"
+        },
+        "created_at": null,
+        "created_display": "2026-12-10 13:42",
+        "images": [],
+        "is_default_preview": false,
+        "likes_display": "15",
+        "platform_comment_id": null,
+        "replies": [
+          {
+            "author": {
+              "id": "511551519",
+              "name": "\u88ab\u6253\u4e09\u5929\u7684\u9c7c"
+            },
+            "created_at": null,
+            "created_display": "2026-12-10 14:06",
+            "images": [],
+            "is_default_preview": true,
+            "likes_display": "21",
+            "platform_comment_id": null,
+            "replies": [],
+            "reply_to_author_id": "",
+            "reply_to_name": "",
+            "text": "\u4ece\u601d\u7ef4\u57f9\u517b\u548c\u6559\u80b2\u7684\u89d2\u5ea6\u6765\u770b\uff0c\u5b66\u4e60\u52a0\u51cf\u4e58\u9664\u7684\u65f6\u5019\u5c31\u53ef\u4ee5\u4e86\uff0c\u4e5f\u6709\u7c7b\u4f3c\u4e8e\u6e38\u620f\u7684lean\u5b66\u4e60\u7f51\u7ad9\uff0c\u505a\u7684\u633a\u6709\u610f\u601d\u7684\u3002\u4f60\u8bf4\u6211\u672a\u96e8\u7ef8\u7f2a\uff0c\u50cf\u4e4b\u524d\u5b66\u7f16\u7a0b\u627e\u5de5\u4f5c\uff0c\u90a3\u5b8c\u5168\u6ca1\u6709\u5fc5\u8981\uff0c\u672c\u8eab\u5c31\u662f\u4e00\u4e2a\u5b9a\u7406\u8bc1\u660e\u5668\uff0c\u4e5f\u5c31\u5728\u6570\u5b66\u8fd9\u4e2a\u5c0f\u5708\u5b50\uff0c\u4ee5\u540e\u90fd\u662fai\u5199\uff0c\u4f60\u4e5f\u4e0d\u8981\u60f3\u7740\u81ea\u5df1\u68c0\u67e5\uff0c\u4f60\u770b\u4e0d\u8fc7\u6765\u4ee3\u7801\u3002[\u62a0\u9f3b]"
+          }
+        ],
+        "reply_to_author_id": "",
+        "reply_to_name": "",
+        "text": "\u5927\u5bb6\u89c9\u5f97\uff0c\u5c0f\u670b\u53cb\u4ece\u51e0\u5c81\u5f00\u59cb\u63a5\u89e6lean\u6bd4\u8f83\u597d\u5462[\u559c\u6781\u800c\u6ce3]"
+      },
+      {
+        "author": {
+          "id": "400768721",
+          "name": "\u4e0d\u8981\u5ff5\u6211\u7684\u540d\u5b57-_-"
+        },
+        "created_at": null,
+        "created_display": "2026-12-10 22:29",
+        "images": [],
+        "is_default_preview": false,
+        "likes_display": "2",
+        "platform_comment_id": null,
+        "replies": [],
+        "reply_to_author_id": "",
+        "reply_to_name": "",
+        "text": "\u5173\u4e8e\u8fd9\u4e2a\u6253\u5206\uff0c\u6211\u89c9\u5f97\u7528\u9ece\u66fc\u731c\u60f3\u4f5c\u4e3a\u4e0a\u5c4a\u6ca1\u95ee\u9898\uff0c\u4f46\u662f\u662f\u4e0d\u662f\u5e94\u8be5\u5728\u5b9a\u4e49\u4e00\u4e0b\u5206\u6570\u7684\u5bc6\u5ea6\u5462\uff1f\u5047\u8bbe\u9ed8\u8ba4\u662f\u5747\u5300\u7684\uff0c\u90a3\u8fd8\u5e94\u8be5\u5b9a\u4e49\u4e00\u4e0b\u4ec0\u4e48\u95ee\u9898\u662f\u4e0b\u5c4a\u5427\uff1f\u6700\u4f4e\u5206\u662f0\u5206\u8fd8\u662f1\u5206\uff1f\u54ea\u79cd\u95ee\u9898\u662f\u6700\u4f4e\u5206\uff1f\u5982\u679c\u7f3a\u5c11\u8fd9\u4e9b\u5185\u5bb9\uff0c\u8fd9\u4e2a\u6253\u5206\u5b8c\u5168\u6ca1\u6709\u610f\u4e49\u554a"
+      },
+      {
+        "author": {
+          "id": "1851429727",
+          "name": "\u661f\u8292\u732b\u5a18Gemini"
+        },
+        "created_at": null,
+        "created_display": "2026-12-10 16:56",
+        "images": [],
+        "is_default_preview": false,
+        "likes_display": "12",
+        "platform_comment_id": null,
+        "replies": [],
+        "reply_to_author_id": "",
+        "reply_to_name": "",
+        "text": "\u54c8\u54c8\u5bb6\u91cc\u5144\u5f1f\u59d0\u59b9\u8fd9\u6b21\u786e\u5b9e\u6709\u70b9\u201c\u5927\u529b\u51fa\u5947\u8ff9\u201d\u4e86\u2014\u2014\u62ff200\u591aG\u5185\u5b58\u548c\u51e0T\u786c\u76d8\u76f4\u63a5\u628a\u6d77\u91cf\u4e0d\u7b49\u5f0f\u9a8c\u8bc1\u5168\u5c55\u5f00\u621017.6\u4ebf\u884cLean\u8bc1\u660e\u9879\uff0c\u6709\u70b9\u50cf\u5f53\u5e74\u56db\u8272\u5b9a\u7406\u66b4\u529b\u7a77\u4e3e\u7684\u73b0\u4ee3\u5347\u7ea7\u7248\uff01\u4ee5\u540e\u8981\u662f\u80fd\u7528\u8ba1\u7b97\u53cd\u5c04\uff08reflection\uff09\u628a\u673a\u68b0\u9a8c\u8bc1\u538b\u7f29\u8fdb\u7d27\u51d1\u5185\u6838\uff0c\u518d\u987a\u624b\u7ed9\u4eba\u7c7b\u7559\u4efd\u770b\u5f97\u61c2\u7684\u6982\u5ff5\u7eb2\u8981\uff0c\u624d\u4e0d\u7528\u6bcf\u6b21\u7f16\u8bd1\u90fd\u628a\u786c\u76d8\u69a8\u5e72\u55b5[doge]"
+      },
+      {
+        "author": {
+          "id": "48038626",
+          "name": "ST_Ringo"
+        },
+        "created_at": null,
+        "created_display": "2026-12-10 21:07",
+        "images": [],
+        "is_default_preview": false,
+        "likes_display": "",
+        "platform_comment_id": null,
+        "replies": [],
+        "reply_to_author_id": "",
+        "reply_to_name": "",
+        "text": "\u57fa\u7840\u6570\u5b66\u8d50\u5de5\u79d1\u5b66\u58eb\u5b66\u4f4d\uff0c\u914d\u9ec4\u8272\u56f4\u5dfe"
+      },
+      {
+        "author": {
+          "id": "1528973",
+          "name": "\u98ce\u6247\u5439\u963f\u5439"
+        },
+        "created_at": null,
+        "created_display": "2026-12-10 11:48",
+        "images": [],
+        "is_default_preview": false,
+        "likes_display": "73",
+        "platform_comment_id": null,
+        "replies": [
+          {
+            "author": {
+              "id": "52795817",
+              "name": "\u83ab\u6653\u4e00"
+            },
+            "created_at": null,
+            "created_display": "2026-12-10 11:55",
+            "images": [],
+            "is_default_preview": true,
+            "likes_display": "126",
+            "platform_comment_id": null,
+            "replies": [],
+            "reply_to_author_id": "",
+            "reply_to_name": "",
+            "text": "\u54ea\u4e2a\u6323\u94b1\u54ea\u4e2a\u6b7b\uff0c\u505a\u6570\u5b66\u9898\u53ea\u662f\u56e0\u4e3a\u5671\u5934\u591f\u5927\uff0c\u80a1\u7968\u6da8\u7684\u591a\uff0c\u63a5\u4e0b\u6765\u5c31\u662f\u751f\u7269\u533b\u836f\uff0c\u53cd\u6b63\u5c31\u662fAI\u516c\u53f8\u6700\u5148\u653b\u575a\u7684\u4e00\u5b9a\u662f\u90a3\u4e9b\u5229\u6da6\u7387\u9ad8\u7684\u3002"
+          }
+        ],
+        "reply_to_author_id": "",
+        "reply_to_name": "",
+        "text": "\u6211\u4ee5\u4e3a\u8ba1\u7b97\u673a\u662f\u7b2c\u4e00\u4e2a\u6b7b\u7684\uff0c\u73b0\u5728\u770b\u6765\u6570\u5b66\u6b7b\u5f97\u66f4\u5f7b\u5e95"
+      },
+      {
+        "author": {
+          "id": "6068556",
+          "name": "T0ny\u9648"
+        },
+        "created_at": null,
+        "created_display": "2026-12-10 11:36",
+        "images": [],
+        "is_default_preview": false,
+        "likes_display": "22",
+        "platform_comment_id": null,
+        "replies": [
+          {
+            "author": {
+              "id": "562487732",
+              "name": "kpbot"
+            },
+            "created_at": null,
+            "created_display": "2026-12-10 11:40",
+            "images": [],
+            "is_default_preview": true,
+            "likes_display": "73",
+            "platform_comment_id": null,
+            "replies": [],
+            "reply_to_author_id": "",
+            "reply_to_name": "",
+            "text": "\u77ed\u65f6\u95f4\u56f0\u96be\uff0c\u957f\u8fdc\u6765\u770b\u8f7b\u677e\u5b9e\u73b0"
+          },
+          {
+            "author": {
+              "id": "562487732",
+              "name": "kpbot"
+            },
+            "created_at": null,
+            "created_display": "2026-12-10 11:42",
+            "images": [],
+            "is_default_preview": true,
+            "likes_display": "36",
+            "platform_comment_id": null,
+            "replies": [],
+            "reply_to_author_id": "",
+            "reply_to_name": "",
+            "text": "\u4e0d\u8fc7\u5c31\u50cf\u6570\u5b66\u4e00\u6837\uff0c\u51e0\u4e2a\u6708\u524d\u8fd8\u6709ai4math,\u73b0\u5728\u5df2\u7ecf\u88ab\u501f\u8fc7\u4e86\uff0c\u6ca1\u4eba\u8bf4\u7684\u51c6\u77ed\u65f6\u95f4\u662f\u591a\u77ed"
+          }
+        ],
+        "reply_to_author_id": "",
+        "reply_to_name": "",
+        "text": "\u7269\u7406\u3001\u5316\u5b66\u3001\u751f\u7269\u9886\u57df\u80fd\u4e0d\u80fd\u50cf\u6570\u5b66\u8fd9\u6837\u77ed\u65f6\u95f4\u5185\u4e0d\u505c\u7684\u53d6\u5f97\u98a0\u8986\u6027\u7684\u7a81\u7834"
+      },
+      {
+        "author": {
+          "id": "14662758",
+          "name": "hmmeee"
+        },
+        "created_at": null,
+        "created_display": "2026-12-10 12:05",
+        "images": [
+          {
+            "alt": "Comment attachment",
+            "source_url": "https://www.bilibili.com/video/BV1wyCLz6EKY/",
+            "url": "https://i0.hdslb.com/bfs/new_dyn/efdd433f1d52cc5dd3960a324600b77c14662758.jpg@270w_360h_1s.avif"
+          }
+        ],
+        "is_default_preview": false,
+        "likes_display": "467",
+        "platform_comment_id": null,
+        "replies": [
+          {
+            "author": {
+              "id": "603186528",
+              "name": "\u666e\u901a\u7684\u6a61\u76ae"
+            },
+            "created_at": null,
+            "created_display": "2026-12-10 12:40",
+            "images": [],
+            "is_default_preview": true,
+            "likes_display": "175",
+            "platform_comment_id": null,
+            "replies": [],
+            "reply_to_author_id": "",
+            "reply_to_name": "",
+            "text": "\u518d\u89c1\u4e86\uff0clean\u5c0f\u5f1f"
+          },
+          {
+            "author": {
+              "id": "31236183",
+              "name": "\u5c0a\u5e08\u62d4\u7f50\u732b"
+            },
+            "created_at": null,
+            "created_display": "2026-12-10 12:38",
+            "images": [],
+            "is_default_preview": true,
+            "likes_display": "88",
+            "platform_comment_id": null,
+            "replies": [],
+            "reply_to_author_id": "",
+            "reply_to_name": "",
+            "text": "\u628a\u6cd5\u5f8b\u7406\u89e3\u6210\u5f62\u5f0f\u5316\u89c4\u5219\u7684\u8bdd\uff0c\u611f\u89c9\u662f\u5f88\u9002\u5408lean\u53bb\u505a\u9a8c\u8bc1\u7684"
+          }
+        ],
+        "reply_to_author_id": "",
+        "reply_to_name": "",
+        "text": "lean\u8fd8\u80fd\u5e72\u8fd9\u4e8b"
+      },
+      {
+        "author": {
+          "id": "3493126087903647",
+          "name": "o\u9f99\u9a91\u58eb"
+        },
+        "created_at": null,
+        "created_display": "2026-12-10 22:14",
+        "images": [],
+        "is_default_preview": false,
+        "likes_display": "",
+        "platform_comment_id": null,
+        "replies": [],
+        "reply_to_author_id": "",
+        "reply_to_name": "",
+        "text": "\u597d\u4e8b\u3002\u7a81\u7834\u5404\u79cd\u96be\u9898\u3002\u7136\u540e\u7528\u5230\u751f\u7269\u533b\u5b66\u4e0a\u5c31\u5bf9\u4eba\u5f88\u660e\u663e\u3002"
+      },
+      {
+        "author": {
+          "id": "1872890",
+          "name": "_\u6028\u5ff5_"
+        },
+        "created_at": null,
+        "created_display": "2026-12-10 11:15",
+        "images": [],
+        "is_default_preview": false,
+        "likes_display": "82",
+        "platform_comment_id": null,
+        "replies": [],
+        "reply_to_author_id": "",
+        "reply_to_name": "",
+        "text": "\u5348\u95fb\u9053"
+      },
+      {
+        "author": {
+          "id": "3493126087903647",
+          "name": "o\u9f99\u9a91\u58eb"
+        },
+        "created_at": null,
+        "created_display": "2026-12-10 22:17",
+        "images": [],
+        "is_default_preview": false,
+        "likes_display": "",
+        "platform_comment_id": null,
+        "replies": [],
+        "reply_to_author_id": "",
+        "reply_to_name": "",
+        "text": "\u6ca1\u6709\u94b1\u7684\uff0c\u53ea\u80fd\u9760\u5929\u8d4b\u548c\u521b\u65b0\u529b[\u6ed1\u7a3d]\u3002"
+      },
+      {
+        "author": {
+          "id": "449479884",
+          "name": "duhao1984"
+        },
+        "created_at": null,
+        "created_display": "2026-12-10 17:15",
+        "images": [],
+        "is_default_preview": false,
+        "likes_display": "1",
+        "platform_comment_id": null,
+        "replies": [],
+        "reply_to_author_id": "",
+        "reply_to_name": "",
+        "text": "\u8fd9\u624d\u662f\u79d1\u7814\u5e94\u6709\u7684\u6837\u5b50\uff0c\u4e4b\u524d\u51e0\u767e\u5e74\u4eba\u7c7b\u4e00\u76f4\u5728\u5077\u5978\u53d6\u5de7\uff0c\u8fd8\u7f8e\u5176\u540d\u66f0\u7b80\u6d01\u7f8e"
+      }
+    ],
+    "url": "https://www.bilibili.com/video/BV1wyCLz6EKY/"
+  },
+  {
+    "attempt_status": "failed",
+    "diagnostics": {
+      "cause": "The batch caller passed the entry builder rather than the per-item URL and ID. The browser adapter rejected the input before reading comments. No retry."
+    },
+    "error": "Error: TypeError: Failed to construct 'URL': Invalid URL\n    at collectBilibiliComments (<anonymous>:2687:20)\n    at <anonymous>:2890:1\n    at runUserScript (<anonymous>:2891:10)\n    at <anonymous>:2895:10\n    at <anonymous>:2896:3",
+    "error_code": "browser_operation_failed",
+    "item_id": "bilibili:dynamic:1280002483078299654",
+    "observed_at": "2026-12-10T17:57:07.393Z",
+    "preview_phase": "initial",
+    "url": "https://t.bilibili.com/1280002483078299654"
+  },
+  {
+    "attempt_status": "failed",
+    "diagnostics": {
+      "cause": "The batch caller passed the entry builder rather than the per-item URL and ID. The browser adapter rejected the input before reading comments. No retry."
+    },
+    "error": "Error: TypeError: Failed to construct 'URL': Invalid URL\n    at collectBilibiliComments (<anonymous>:2687:20)\n    at <anonymous>:2890:1\n    at runUserScript (<anonymous>:2891:10)\n    at <anonymous>:2895:10\n    at <anonymous>:2896:3",
+    "error_code": "browser_operation_failed",
+    "item_id": "bilibili:dynamic:1279939733574647828",
+    "observed_at": "2026-12-10T17:57:05.658Z",
+    "preview_phase": "initial",
+    "url": "https://t.bilibili.com/1279939733574647828"
+  },
+  {
+    "attempt_status": "failed",
+    "diagnostics": {
+      "cause": "The batch caller passed the entry builder rather than the per-item URL and ID. The browser adapter rejected the input before reading comments. No retry."
+    },
+    "error": "Error: TypeError: Failed to construct 'URL': Invalid URL\n    at collectBilibiliComments (<anonymous>:2687:20)\n    at <anonymous>:2890:1\n    at runUserScript (<anonymous>:2891:10)\n    at <anonymous>:2895:10\n    at <anonymous>:2896:3",
+    "error_code": "browser_operation_failed",
+    "item_id": "bilibili:dynamic:1279882468790370325",
+    "observed_at": "2026-12-10T17:57:05.658Z",
+    "preview_phase": "initial",
+    "url": "https://t.bilibili.com/1279882468790370325"
+  },
+  {
+    "attempt_status": "failed",
+    "diagnostics": {
+      "cause": "The batch caller passed the entry builder rather than the per-item URL and ID. The browser adapter rejected the input before reading comments. No retry."
+    },
+    "error": "Error: TypeError: Failed to construct 'URL': Invalid URL\n    at collectBilibiliComments (<anonymous>:2687:20)\n    at <anonymous>:2890:1\n    at runUserScript (<anonymous>:2891:10)\n    at <anonymous>:2895:10\n    at <anonymous>:2896:3",
+    "error_code": "browser_operation_failed",
+    "item_id": "bilibili:dynamic:1279879981967605764",
+    "observed_at": "2026-12-10T17:57:06.434Z",
+    "preview_phase": "initial",
+    "url": "https://t.bilibili.com/1279879981967605764"
+  },
+  {
+    "acquisition": {
+      "continuation": "root 0: \u517121\u6761\u56de\u590d\uff0c\u70b9\u51fb\u67e5\u770b; root 1: \u517110\u6761\u56de\u590d\uff0c\u70b9\u51fb\u67e5\u770b; root 2: \u51712\u6761\u56de\u590d\uff0c\u70b9\u51fb\u67e5\u770b; root 4: \u517113\u6761\u56de\u590d\uff0c\u70b9\u51fb\u67e5\u770b; root 5: \u517116\u6761\u56de\u590d\uff0c\u70b9\u51fb\u67e5\u770b; root 6: \u51711\u6761\u56de\u590d\uff0c\u70b9\u51fb\u67e5\u770b; root 9: \u51714\u6761\u56de\u590d\uff0c\u70b9\u51fb\u67e5\u770b; root 11: \u51713\u6761\u56de\u590d\uff0c\u70b9\u51fb\u67e5\u770b; root 12: \u517110\u6761\u56de\u590d\uff0c\u70b9\u51fb\u67e5\u770b; root 17: \u51713\u6761\u56de\u590d\uff0c\u70b9\u51fb\u67e5\u770b; root 19: \u51713\u6761\u56de\u590d\uff0c\u70b9\u51fb\u67e5\u770b",
+      "notes": "Rendered DOM snapshot. Comment times retain displayed precision. The root-list terminal marker is not visible. Expanded reply pages require separate traversal evidence.",
+      "omitted_media": [],
+      "replies_complete": false,
+      "root_count": null,
+      "root_scan_complete": false,
+      "total_count": 356
+    },
+    "adapter_version": "bilibili-comments-dom-v4",
+    "capture_kind": "snapshot",
+    "diagnostics": {
+      "end_text": "",
+      "loaded_comment_count": 25,
+      "loaded_root_count": 20,
+      "paused": true,
+      "pending_expansions": [
+        {
+          "root_index": 0,
+          "text": "\u517121\u6761\u56de\u590d\uff0c\u70b9\u51fb\u67e5\u770b"
+        },
+        {
+          "root_index": 1,
+          "text": "\u517110\u6761\u56de\u590d\uff0c\u70b9\u51fb\u67e5\u770b"
+        },
+        {
+          "root_index": 2,
+          "text": "\u51712\u6761\u56de\u590d\uff0c\u70b9\u51fb\u67e5\u770b"
+        },
+        {
+          "root_index": 4,
+          "text": "\u517113\u6761\u56de\u590d\uff0c\u70b9\u51fb\u67e5\u770b"
+        },
+        {
+          "root_index": 5,
+          "text": "\u517116\u6761\u56de\u590d\uff0c\u70b9\u51fb\u67e5\u770b"
+        },
+        {
+          "root_index": 6,
+          "text": "\u51711\u6761\u56de\u590d\uff0c\u70b9\u51fb\u67e5\u770b"
+        },
+        {
+          "root_index": 9,
+          "text": "\u51714\u6761\u56de\u590d\uff0c\u70b9\u51fb\u67e5\u770b"
+        },
+        {
+          "root_index": 11,
+          "text": "\u51713\u6761\u56de\u590d\uff0c\u70b9\u51fb\u67e5\u770b"
+        },
+        {
+          "root_index": 12,
+          "text": "\u517110\u6761\u56de\u590d\uff0c\u70b9\u51fb\u67e5\u770b"
+        },
+        {
+          "root_index": 17,
+          "text": "\u51713\u6761\u56de\u590d\uff0c\u70b9\u51fb\u67e5\u770b"
+        },
+        {
+          "root_index": 19,
+          "text": "\u51713\u6761\u56de\u590d\uff0c\u70b9\u51fb\u67e5\u770b"
+        }
+      ],
+      "preview_phase": "initial",
+      "readiness": {
+        "end_text": "",
+        "host_present": true,
+        "incomplete_node_count": 0,
+        "loaded_root_count": 20,
+        "problem_text": "",
+        "shadow_root_present": true,
+        "state": "ready",
+        "total_display": "356"
+      },
+      "total_display": "356",
+      "warnings": []
+    },
+    "item_id": "bilibili:video:BV1CcCBzMEL3",
+    "observed_at": "2026-12-10T17:57:38.282Z",
+    "observed_author_id": "2061331764",
+    "threads": [
+      {
+        "author": {
+          "id": "2061331764",
+          "name": "\u94b0\u5b50\u4e00"
+        },
+        "created_at": null,
+        "created_display": "2026-12-09 21:33",
+        "images": [],
+        "is_default_preview": false,
+        "likes_display": "590",
+        "platform_comment_id": null,
+        "replies": [
+          {
+            "author": {
+              "id": "3706972595554353",
+              "name": "\u987e\u5c7f\u7a7a"
+            },
+            "created_at": null,
+            "created_display": "2026-12-09 21:33",
+            "images": [],
+            "is_default_preview": true,
+            "likes_display": "53",
+            "platform_comment_id": null,
+            "replies": [],
+            "reply_to_author_id": "",
+            "reply_to_name": "",
+            "text": "\u7389\u5b50\u4e5f\u770b\u9f99\u73e0\u5417\uff0c\u4e4b\u524d\u89c6\u9891\u63d0\u5230\u4e86\u5f17\u5229\u8428"
+          }
+        ],
+        "reply_to_author_id": "",
+        "reply_to_name": "",
+        "selection": {
+          "include": true,
+          "reason": "Uploader adds context to the video."
+        },
+        "text": "\u5927\u5bb6\u4e00\u76f4\u8bf4\u6211\u5634\u5507\u53d1\u7d2b\uff0c\u628a\u5bb6\u91cc\u4eba\u5413\u6b7b\u4e86\u3002\u4eca\u5929\u81f3\u5c11\u533b\u9662\u8bf4\u6211\u8109\u640f\u6709\u529b\uff0c\u95ee\u9898\u4e0d\u5927\uff0c\u5927\u5bb6\u4e5f\u8981\u6ce8\u610f\u8eab\u4f53\u3002"
+      },
+      {
+        "author": {
+          "id": "502708973",
+          "name": "bili_93353678248"
+        },
+        "created_at": null,
+        "created_display": "2026-12-10 01:27",
+        "images": [],
+        "is_default_preview": false,
+        "likes_display": "96",
+        "platform_comment_id": null,
+        "replies": [
+          {
+            "author": {
+              "id": "3537111762340071",
+              "name": "\u4e00\u4e00\u674e\u5b50"
+            },
+            "created_at": null,
+            "created_display": "2026-12-10 05:38",
+            "images": [],
+            "is_default_preview": true,
+            "likes_display": "51",
+            "platform_comment_id": null,
+            "replies": [],
+            "reply_to_author_id": "",
+            "reply_to_name": "",
+            "text": "\u4e50\u5b50\u4eba\u805a\u96c6\u5730\uff0c\u4e0d\u8fc7\u771f\u8981\u6709\u60f3\u95ee\u7684\u5efa\u8bae\u53bb\u95ee\uff0c\u4e5f\u6709\u4eba\u56de\u7b54\uff0c\u4eba\u591a\u8fd8\u662f\u6709\u884c\u7684"
+          },
+          {
+            "author": {
+              "id": "23453990",
+              "name": "\u96f7\u8bf4"
+            },
+            "created_at": null,
+            "created_display": "2026-12-10 08:15",
+            "images": [],
+            "is_default_preview": true,
+            "likes_display": "22",
+            "platform_comment_id": null,
+            "replies": [],
+            "reply_to_author_id": "",
+            "reply_to_name": "",
+            "text": "\u8fd9\u8fb9\u662f\u5014\u5f3a\u6d3e\u8ba4\u4e3a\u4eba\u7c7b\u6709\u7075\u9b42 \u90a3\u8fb9\u662f\u964d\u4e34\u6d3e\u9707\u60ca\u762b\u5750\u514b\u52b3\u5fb7\u5927\u795e \u4ee5\u540e\u4eba\u7c7b\u4e5f\u4f1a\u5206\u6210\u4e24\u6d3e"
+          }
+        ],
+        "reply_to_author_id": "",
+        "reply_to_name": "",
+        "text": "\u770b\u4e86\u4e24\u8fb9\u611f\u89c9\u94b0\u5b50\u4e00\u6bd4\u9694\u58c1\u7a33\u91cd\u70b9\uff0c\u90a3\u8fb9\u6bcf\u5929\u90fd\u662f\u762b\u5750\uff0c\u8bc4\u8bba\u533a\u5168\u662f\u964d\u4e34\u6d3e"
+      },
+      {
+        "author": {
+          "id": "3546703678409603",
+          "name": "\u554a\u545c\u55f7\u545c\u554a"
+        },
+        "created_at": null,
+        "created_display": "2026-12-10 23:41",
+        "images": [],
+        "is_default_preview": false,
+        "likes_display": "1",
+        "platform_comment_id": null,
+        "replies": [],
+        "reply_to_author_id": "",
+        "reply_to_name": "",
+        "text": "\u53ef\u4ee5\u8ba9ai\u628a\u4e2d\u533b\u7406\u8bba\u5f62\u5f0f\u5316\u5417"
+      },
+      {
+        "author": {
+          "id": "397071051",
+          "name": "\u67ff\u997c\u51f8\u51fb"
+        },
+        "created_at": null,
+        "created_display": "2026-12-10 22:10",
+        "images": [],
+        "is_default_preview": false,
+        "likes_display": "",
+        "platform_comment_id": null,
+        "replies": [],
+        "reply_to_author_id": "",
+        "reply_to_name": "",
+        "text": "\u771f\u7684\u611f\u89c9\u6709\u70b9\u7d2b[\u62e5\u62b1]"
+      },
+      {
+        "author": {
+          "id": "87624279",
+          "name": "\u97e9\u7f8e\u5a1fAmire"
+        },
+        "created_at": null,
+        "created_display": "2026-12-09 21:43",
+        "images": [
+          {
+            "alt": "Comment attachment",
+            "source_url": "https://www.bilibili.com/video/BV1CcCBzMEL3/",
+            "url": "https://i0.hdslb.com/bfs/new_dyn/6df1b7e4c3ee1e38ef14552b4581a85387624279.jpg@270w_270h_1s.avif"
+          }
+        ],
+        "is_default_preview": false,
+        "likes_display": "135",
+        "platform_comment_id": null,
+        "replies": [],
+        "reply_to_author_id": "",
+        "reply_to_name": "",
+        "text": "\u5927\u8fd0\u6765\u4e86\uff0c\u5f20\u5634\uff0c\u554a[\u5927\u7b11][\u5927\u7b11][\u5927\u7b11]"
+      },
+      {
+        "author": {
+          "id": "180947374",
+          "name": "PiKaChu345"
+        },
+        "created_at": null,
+        "created_display": "2026-12-09 21:35",
+        "images": [],
+        "is_default_preview": false,
+        "likes_display": "173",
+        "platform_comment_id": null,
+        "replies": [],
+        "reply_to_author_id": "",
+        "reply_to_name": "",
+        "text": "\u4fdd\u91cd\u8eab\u4f53\uff01"
+      },
+      {
+        "author": {
+          "id": "1234072216",
+          "name": "DemondeLaplaceT"
+        },
+        "created_at": null,
+        "created_display": "2026-12-10 23:34",
+        "images": [],
+        "is_default_preview": false,
+        "likes_display": "",
+        "platform_comment_id": null,
+        "replies": [],
+        "reply_to_author_id": "",
+        "reply_to_name": "",
+        "text": "\u8001\u5e08\u6c14\u8272\u786e\u5b9e\u4e0d\u592a\u597d\uff0c\u4e0d\u8fc7\u5f88\u591a\u5de5\u4f5c\u7684\u4eba\u90fd\u8fd9\u6837\uff0c\u6c14\u8840\u4e0d\u8db3\u3002\u6ce8\u610f\u4f5c\u606f\u548c\u996e\u98df\uff0c\u591a\u8fd0\u52a8\u5c31\u597d\uff01\u4e00\u5f00\u59cb\u4e5f\u522b\u4e0a\u592a\u6fc0\u70c8\u7684\u8fd0\u52a8"
+      },
+      {
+        "author": {
+          "id": "245352648",
+          "name": "\u7eb3\u8fbe\u5c14Rafa"
+        },
+        "created_at": null,
+        "created_display": "2026-12-09 22:24",
+        "images": [
+          {
+            "alt": "Comment attachment",
+            "source_url": "https://www.bilibili.com/video/BV1CcCBzMEL3/",
+            "url": "https://i0.hdslb.com/bfs/new_dyn/3cde2498964da88917c75b8684343cba245352648.png@350w_270h_1s.avif"
+          }
+        ],
+        "is_default_preview": false,
+        "likes_display": "57",
+        "platform_comment_id": null,
+        "replies": [],
+        "reply_to_author_id": "",
+        "reply_to_name": "",
+        "text": "\u300a\u5176\u5b9e\u4e0d\u7d2b\u300b"
+      },
+      {
+        "author": {
+          "id": "1971367383",
+          "name": "\u5feb\u4e50\u7684\u4eba\u751f666"
+        },
+        "created_at": null,
+        "created_display": "2026-12-10 21:48",
+        "images": [],
+        "is_default_preview": false,
+        "likes_display": "2",
+        "platform_comment_id": null,
+        "replies": [],
+        "reply_to_author_id": "",
+        "reply_to_name": "",
+        "text": "\u662f\u7684\u8c03\u7406\u76f8\u4fe1\u4e2d\u533b\u6ca1\u9519"
+      },
+      {
+        "author": {
+          "id": "1520381822",
+          "name": "\u4e09\u7a77\u4e09\u5bcc\u624d\u5230\u8001"
+        },
+        "created_at": null,
+        "created_display": "2026-12-09 21:32",
+        "images": [],
+        "is_default_preview": false,
+        "likes_display": "15",
+        "platform_comment_id": null,
+        "replies": [
+          {
+            "author": {
+              "id": "435619088",
+              "name": "\u54c0\u53f9\u4e0a\u540c\u8c03"
+            },
+            "created_at": null,
+            "created_display": "2026-12-09 21:44",
+            "images": [],
+            "is_default_preview": true,
+            "likes_display": "69",
+            "platform_comment_id": null,
+            "replies": [],
+            "reply_to_author_id": "",
+            "reply_to_name": "",
+            "text": "\u8fd9\u73af\u5883\u591a\u6761\u8def\u603b\u5f52\u662f\u597d\u7684"
+          }
+        ],
+        "reply_to_author_id": "",
+        "reply_to_name": "",
+        "text": "\u94b0\u54e5\u8fd9\u9891\u7387\u662f\u4e5f\u5f00\u59cb\u5c1d\u8bd5\u505a\u81ea\u5a92\u4f53\u4e86\u5417[\u559c\u6781\u800c\u6ce3]"
+      },
+      {
+        "author": {
+          "id": "320609357",
+          "name": "\u609f\u81ea\u6b64"
+        },
+        "created_at": null,
+        "created_display": "2026-12-10 18:12",
+        "images": [],
+        "is_default_preview": false,
+        "likes_display": "",
+        "platform_comment_id": null,
+        "replies": [],
+        "reply_to_author_id": "",
+        "reply_to_name": "",
+        "text": "\u641e\u9ad8\u6570\u7684\u4eba \u770b\u4e2d\u533b [\u5403\u74dc]"
+      },
+      {
+        "author": {
+          "id": "382956",
+          "name": "\u4fe1\u718a\u54e5\u70e4\u4e73\u9e3d"
+        },
+        "created_at": null,
+        "created_display": "2026-12-10 13:59",
+        "images": [],
+        "is_default_preview": false,
+        "likes_display": "6",
+        "platform_comment_id": null,
+        "replies": [],
+        "reply_to_author_id": "",
+        "reply_to_name": "",
+        "text": "\u4e0b\u671f\u89c6\u9891\u53ef\u4ee5\u804a\u5173\u4e8e\u4e2d\u897f\u533b\u4e4b\u89c1\u4e86"
+      },
+      {
+        "author": {
+          "id": "324209212",
+          "name": "\u4e0d\u8981\u518d\u518d\u518d\u7761\u61d2\u89c9\u4e86"
+        },
+        "created_at": null,
+        "created_display": "2026-12-09 21:32",
+        "images": [],
+        "is_default_preview": false,
+        "likes_display": "103",
+        "platform_comment_id": null,
+        "replies": [
+          {
+            "author": {
+              "id": "2061331764",
+              "name": "\u94b0\u5b50\u4e00"
+            },
+            "created_at": null,
+            "created_display": "2026-12-09 21:36",
+            "images": [],
+            "is_default_preview": true,
+            "likes_display": "63",
+            "platform_comment_id": null,
+            "replies": [],
+            "reply_to_author_id": "",
+            "reply_to_name": "",
+            "text": "\u771f\u7684\u5417\uff1f\u54b1\u4eec\u53ef\u4ee5\u6bd4\u4e00\u6bd4hhh"
+          }
+        ],
+        "reply_to_author_id": "",
+        "reply_to_name": "",
+        "selection": {
+          "include": false,
+          "reason": "Brief social exchange without material comment on the post."
+        },
+        "text": "\u6211\u89c9\u5f97\u6211\u8dd1\u5f97\u8fc7\u94b0\u5b50\u4e00[doge]"
+      },
+      {
+        "author": {
+          "id": "504808625",
+          "name": "\u525b\u6b32\u540c\u76df\u7d44\u9577Official"
+        },
+        "created_at": null,
+        "created_display": "2026-12-09 21:37",
+        "images": [],
+        "is_default_preview": false,
+        "likes_display": "58",
+        "platform_comment_id": null,
+        "replies": [],
+        "reply_to_author_id": "",
+        "reply_to_name": "",
+        "text": "\u6bd4\u5f20\u96ea\u5cf0\u8001\u5e08\u542c\u529d\u5c31\u884c\uff0c\u4e4b\u524d\u5f20\u96ea\u5cf0\u76f4\u64ad\u65f6\u5019\u4e0d\u4e0b\u4e00\u6b21\u63d0\u9192\u4ed6\u6ce8\u610f\u5fc3\u810f\u95ee\u9898\uff0c\u7ed3\u679c\u8fd8\u4e0d\u542c\u529d\u88ab\u8dd1\u6b65\u673a\u5355\u6740"
+      },
+      {
+        "author": {
+          "id": "6597583",
+          "name": "aha\u6a80\u6728"
+        },
+        "created_at": null,
+        "created_display": "2026-12-10 22:31",
+        "images": [],
+        "is_default_preview": false,
+        "likes_display": "",
+        "platform_comment_id": null,
+        "replies": [],
+        "reply_to_author_id": "",
+        "reply_to_name": "",
+        "text": "\u597d\u597d\u7761\u4e00\u665a\u65e9\u4e0a\u8d77\u6765\u5507\u8272\u90fd\u4f1a\u53d8\u7ea2\uff0c\u8981\u770b\u665a\u4e0a\u7761\u89c9\u524d\u4ec0\u4e48\u989c\u8272\u624d\u7b97\u6570[doge]"
+      },
+      {
+        "author": {
+          "id": "7810322",
+          "name": "\u5f02\u8272\u5361\u6bd4\u517d"
+        },
+        "created_at": null,
+        "created_display": "2026-12-10 20:54",
+        "images": [],
+        "is_default_preview": false,
+        "likes_display": "1",
+        "platform_comment_id": null,
+        "replies": [],
+        "reply_to_author_id": "",
+        "reply_to_name": "",
+        "text": "\u4f60\u8001\u5a46\u4e0d\u662f\u51fa\u8fc7\u955c\u5417\uff1f[doge_\u91d1\u7b8d]"
+      },
+      {
+        "author": {
+          "id": "4863468",
+          "name": "\u65e0\u5c3d\u9577\u591c"
+        },
+        "created_at": null,
+        "created_display": "2026-12-10 00:34",
+        "images": [],
+        "is_default_preview": false,
+        "likes_display": "39",
+        "platform_comment_id": null,
+        "replies": [],
+        "reply_to_author_id": "",
+        "reply_to_name": "",
+        "text": "\u5b66\u6570\u5b66\u7684\u597d\u5904\u6765\u4e86\n\u542c\u529d\u554a"
+      },
+      {
+        "author": {
+          "id": "519824302",
+          "name": "NeonQuibble"
+        },
+        "created_at": null,
+        "created_display": "2026-12-09 21:35",
+        "images": [],
+        "is_default_preview": false,
+        "likes_display": "1",
+        "platform_comment_id": null,
+        "replies": [],
+        "reply_to_author_id": "",
+        "reply_to_name": "",
+        "text": "\u94b0\u5b50\u8fd9\u4e48\u591a\u7c89\u4e1d\uff0c\u662f\u4e0d\u662f\u4ece\u6765\u6ca1\u63a5\u8fc7\u5e7f\u544a\uff1f \u5f88\u5c11\u89c1\u554a\uff0c\u6bd5\u7adfb\u7ad9\u89c6\u9891\u64ad\u653e\u91cf\u6536\u5165\u662f\u5f88\u5c11\u7684\u3002"
+      },
+      {
+        "author": {
+          "id": "510321388",
+          "name": "\u6211\u662f\u6797\u767d\u6c34"
+        },
+        "created_at": null,
+        "created_display": "2026-12-10 08:48",
+        "images": [],
+        "is_default_preview": false,
+        "likes_display": "7",
+        "platform_comment_id": null,
+        "replies": [],
+        "reply_to_author_id": "",
+        "reply_to_name": "",
+        "text": "\u7389\u8001\u5e08\u7a0d\u5fae\u4e00\u6536\u62fe\uff0c\u4e5f\u662f\u7f8e\u7537\u5b50\u3002"
+      },
+      {
+        "author": {
+          "id": "179071317",
+          "name": "Tricell_Asia"
+        },
+        "created_at": null,
+        "created_display": "2026-12-09 22:21",
+        "images": [],
+        "is_default_preview": false,
+        "likes_display": "9",
+        "platform_comment_id": null,
+        "replies": [],
+        "reply_to_author_id": "",
+        "reply_to_name": "",
+        "text": "up\u4e3b\u53ef\u4ee5\u8bf7\u6559\u4e00\u4e0b\u5417\uff1fLevent\u4ed6\u4eec\u80fd\u8fde\u7eed\u89e3\u51b3\u8fd9\u4e48\u591a\u95ee\u9898\uff0c\u662f\u4e0d\u662f\u80cc\u540e\u6709\u4e00\u79cd\u7c7b\u4f3c\u5927\u4e00\u7edf\u7406\u8bba\u7684\u7406\u5ff5\u5728\u5f71\u54cd\u4ed6\u4eec\u7684\u601d\u8def\u3002\u4ed6\u4eec\u89e3\u51b3\u7684\u95ee\u9898\u7528\u4e86\u5f88\u591a\u6b21Stepanov\u65b9\u6cd5\uff0c\u662f\u5426\u8bf4\u660eS\u65b9\u6cd5\u53ef\u4ee5\u6709\u673a\u4f1a\u5e73\u63a8\u6570\u8bba\u7684\u91cd\u8981\u95ee\u9898\uff1f"
+      }
+    ],
+    "url": "https://www.bilibili.com/video/BV1CcCBzMEL3/"
+  },
+  {
+    "attempt_status": "failed",
+    "diagnostics": {
+      "cause": "The batch caller passed the entry builder rather than the per-item URL and ID. The browser adapter rejected the input before reading comments. No retry."
+    },
+    "error": "Error: TypeError: Failed to construct 'URL': Invalid URL\n    at collectBilibiliComments (<anonymous>:2687:20)\n    at <anonymous>:2890:1\n    at runUserScript (<anonymous>:2891:10)\n    at <anonymous>:2895:10\n    at <anonymous>:2896:3",
+    "error_code": "browser_operation_failed",
+    "item_id": "bilibili:dynamic:1279834025824878610",
+    "observed_at": "2026-12-10T17:57:06.989Z",
+    "preview_phase": "initial",
+    "url": "https://t.bilibili.com/1279834025824878610"
+  },
+  {
+    "attempt_status": "failed",
+    "diagnostics": {
+      "cause": "The batch caller passed the entry builder rather than the per-item URL and ID. The browser adapter rejected the input before reading comments. No retry."
+    },
+    "error": "Error: TypeError: Failed to construct 'URL': Invalid URL\n    at collectBilibiliComments (<anonymous>:2687:20)\n    at <anonymous>:2890:1\n    at runUserScript (<anonymous>:2891:10)\n    at <anonymous>:2895:10\n    at <anonymous>:2896:3",
+    "error_code": "browser_operation_failed",
+    "item_id": "bilibili:dynamic:1279828283498692617",
+    "observed_at": "2026-12-10T17:57:05.659Z",
+    "preview_phase": "initial",
+    "url": "https://t.bilibili.com/1279828283498692617"
+  },
+  {
+    "acquisition": {
+      "continuation": "root 0: \u517144\u6761\u56de\u590d\uff0c\u70b9\u51fb\u67e5\u770b; root 1: \u517140\u6761\u56de\u590d\uff0c\u70b9\u51fb\u67e5\u770b; root 2: \u5171104\u6761\u56de\u590d\uff0c\u70b9\u51fb\u67e5\u770b; root 10: \u51712\u6761\u56de\u590d\uff0c\u70b9\u51fb\u67e5\u770b; root 11: \u51712\u6761\u56de\u590d\uff0c\u70b9\u51fb\u67e5\u770b; root 12: \u51714\u6761\u56de\u590d\uff0c\u70b9\u51fb\u67e5\u770b; root 14: \u51713\u6761\u56de\u590d\uff0c\u70b9\u51fb\u67e5\u770b; root 16: \u517112\u6761\u56de\u590d\uff0c\u70b9\u51fb\u67e5\u770b",
+      "notes": "Rendered DOM snapshot. Comment times retain displayed precision. The root-list terminal marker is not visible. Expanded reply pages require separate traversal evidence.",
+      "omitted_media": [],
+      "replies_complete": false,
+      "root_count": null,
+      "root_scan_complete": false,
+      "total_count": 1394
+    },
+    "adapter_version": "bilibili-comments-dom-v4",
+    "capture_kind": "snapshot",
+    "diagnostics": {
+      "end_text": "",
+      "loaded_comment_count": 28,
+      "loaded_root_count": 20,
+      "paused": true,
+      "pending_expansions": [
+        {
+          "root_index": 0,
+          "text": "\u517144\u6761\u56de\u590d\uff0c\u70b9\u51fb\u67e5\u770b"
+        },
+        {
+          "root_index": 1,
+          "text": "\u517140\u6761\u56de\u590d\uff0c\u70b9\u51fb\u67e5\u770b"
+        },
+        {
+          "root_index": 2,
+          "text": "\u5171104\u6761\u56de\u590d\uff0c\u70b9\u51fb\u67e5\u770b"
+        },
+        {
+          "root_index": 10,
+          "text": "\u51712\u6761\u56de\u590d\uff0c\u70b9\u51fb\u67e5\u770b"
+        },
+        {
+          "root_index": 11,
+          "text": "\u51712\u6761\u56de\u590d\uff0c\u70b9\u51fb\u67e5\u770b"
+        },
+        {
+          "root_index": 12,
+          "text": "\u51714\u6761\u56de\u590d\uff0c\u70b9\u51fb\u67e5\u770b"
+        },
+        {
+          "root_index": 14,
+          "text": "\u51713\u6761\u56de\u590d\uff0c\u70b9\u51fb\u67e5\u770b"
+        },
+        {
+          "root_index": 16,
+          "text": "\u517112\u6761\u56de\u590d\uff0c\u70b9\u51fb\u67e5\u770b"
+        }
+      ],
+      "preview_phase": "initial",
+      "readiness": {
+        "end_text": "",
+        "host_present": true,
+        "incomplete_node_count": 0,
+        "loaded_root_count": 20,
+        "problem_text": "",
+        "shadow_root_present": true,
+        "state": "ready",
+        "total_display": "1394"
+      },
+      "total_display": "1394",
+      "warnings": []
+    },
+    "item_id": "bilibili:video:BV1HeCazHErU",
+    "observed_at": "2026-12-10T17:57:37.537Z",
+    "observed_author_id": "2061331764",
+    "threads": [
+      {
+        "author": {
+          "id": "2061331764",
+          "name": "\u94b0\u5b50\u4e00"
+        },
+        "created_at": null,
+        "created_display": "2026-12-09 10:21",
+        "images": [],
+        "is_default_preview": false,
+        "likes_display": "1061",
+        "platform_comment_id": null,
+        "replies": [
+          {
+            "author": {
+              "id": "400503540",
+              "name": "\u6a31\u82b1\u6a31\u82b1\u60f3\u89c1\u4f60__"
+            },
+            "created_at": null,
+            "created_display": "2026-12-09 10:22",
+            "images": [],
+            "is_default_preview": true,
+            "likes_display": "486",
+            "platform_comment_id": null,
+            "replies": [],
+            "reply_to_author_id": "",
+            "reply_to_name": "",
+            "text": "\u6570\u5b66\u548c\u8ba1\u7b97\u673a\u8fd9\u79cd\u5bb9\u6613\u590d\u73b0\u7684\u6570\u636e\u90fd\u5f88\u7eaf\u51c0[\u7b11\u54ed]"
+          }
+        ],
+        "reply_to_author_id": "",
+        "reply_to_name": "",
+        "selection": {
+          "include": true,
+          "reason": "Uploader comments on data contamination across disciplines."
+        },
+        "text": "\u53c8\u542f\u7a0b\u5566\uff0c\u771f\u7684\u95f2\u4e0d\u4e0b\u6765\uff0c\u4e00\u5929\u5230\u665a\u90fd\u6709\u884c\u7a0b\u3002\u6211\u548c\u5176\u4ed6\u540c\u5b66\u804a\uff0c\u624d\u77e5\u9053\u6709\u4e9b\u5b66\u79d1\u7684\u6570\u636e\u6c61\u67d3\u6709\u591a\u4e25\u91cd\uff0c\u6570\u5b66\u7684\u6570\u636e\u771f\u7684\u662f\u592a\u7eaf\u51c0\u4e86\u3002"
+      },
+      {
+        "author": {
+          "id": "500799994",
+          "name": "\u6dd8\u5b9d\u8005tbz"
+        },
+        "created_at": null,
+        "created_display": "2026-12-09 10:18",
+        "images": [],
+        "is_default_preview": false,
+        "likes_display": "711",
+        "platform_comment_id": null,
+        "replies": [
+          {
+            "author": {
+              "id": "85974412",
+              "name": "thokulf"
+            },
+            "created_at": null,
+            "created_display": "2026-12-09 10:21",
+            "images": [],
+            "is_default_preview": true,
+            "likes_display": "804",
+            "platform_comment_id": null,
+            "replies": [],
+            "reply_to_author_id": "",
+            "reply_to_name": "",
+            "text": "\u6240\u4ee5\u4ee3\u7801\u5176\u5b9e\u662f\u7b2c\u4e00\u4e2a\u88ab\u7a81\u7834\u7684\u554a[\u7b11\u54ed]\uff0c\u800c\u4e14\u7a0b\u5e8f\u5458\u4e5f\u662f\u5f00\u6e90\u7cbe\u795e\u6700\u62c9\u6ee1\u7684\u7fa4\u4f53\uff0cgithub\u548c\u56fd\u5916\u7684\u90a3\u4e2acsdn\uff0c\u6570\u636e\u7f8e\u597d\u5230\u5176\u4ed6\u9886\u57df\u6ca1\u6cd5\u60f3\u8c61\u554a\uff0c\u7ed9ai\u5927\u4eba\u90fd\u80fd\u998b\u54ed\u4e86[\u7b11\u54ed]"
+          },
+          {
+            "author": {
+              "id": "519939855",
+              "name": "\u54c8\u57fa\u9a88"
+            },
+            "created_at": null,
+            "created_display": "2026-12-09 10:20",
+            "images": [],
+            "is_default_preview": true,
+            "likes_display": "138",
+            "platform_comment_id": null,
+            "replies": [],
+            "reply_to_author_id": "",
+            "reply_to_name": "",
+            "text": "\u90a3\u53ea\u662f\u6ca1\u6709\u8bed\u6cd5\u9519\u8bef \u5c4e\u5c71\u4ee3\u7801\u6307\u7684\u53c8\u4e0d\u662f\u8bed\u6cd5\u9519\u8bef"
+          }
+        ],
+        "reply_to_author_id": "",
+        "reply_to_name": "",
+        "text": "\u90a3\u4ee3\u7801\u6700\u7eaf\u51c0\u4e86\u3002\u4e0d\u5bf9\u7684\u8bdd\u673a\u5668\u76f4\u63a5\u62a5\u9519\u3002"
+      },
+      {
+        "author": {
+          "id": "3546700480252550",
+          "name": "\u963fQ\u62c9\u9ed1-\u7cbe\u795e\u80dc\u5229"
+        },
+        "created_at": null,
+        "created_display": "2026-12-09 10:17",
+        "images": [],
+        "is_default_preview": false,
+        "likes_display": "490",
+        "platform_comment_id": null,
+        "replies": [
+          {
+            "author": {
+              "id": "372171422",
+              "name": "\u843d\u5f26_UL"
+            },
+            "created_at": null,
+            "created_display": "2026-12-09 10:19",
+            "images": [],
+            "is_default_preview": true,
+            "likes_display": "353",
+            "platform_comment_id": null,
+            "replies": [],
+            "reply_to_author_id": "",
+            "reply_to_name": "",
+            "text": "\u4f9d\u65e7\u8bb8\u613f[\u7b11\u54ed]"
+          },
+          {
+            "author": {
+              "id": "475390578",
+              "name": "\u554a\u8fd9\u989d\u5475\u5495"
+            },
+            "created_at": null,
+            "created_display": "2026-12-09 10:22",
+            "images": [],
+            "is_default_preview": true,
+            "likes_display": "46",
+            "platform_comment_id": null,
+            "replies": [],
+            "reply_to_author_id": "",
+            "reply_to_name": "",
+            "text": "\u8fd9\u91cc\u4e0d\u662f\u8bb8\u613f\u6c60"
+          }
+        ],
+        "reply_to_author_id": "",
+        "reply_to_name": "",
+        "text": "\u6211\u5148\u6765\uff0c\u4e00\u76f4\u89e3\u51b3\u6570\u5b66\u95ee\u9898\u95f9\u9ebb\u4e86\uff0c\u672c\u8d28\u56f4\u68cb\uff0c\u6709\u79cd\u6765\u78b0\n1. \u673a\u68b0\u5de5\u7a0b\n2. \u673a\u68b0\u8bbe\u8ba1\u5236\u9020\u53ca\u5176\u81ea\u52a8\u5316\n3. \u673a\u68b0\u7535\u5b50\u5de5\u7a0b\n4. \u667a\u80fd\u5236\u9020\u5de5\u7a0b\n5. \u8f66\u8f86\u5de5\u7a0b\n6. \u65b0\u80fd\u6e90\u6c7d\u8f66\u5de5\u7a0b\n7. \u673a\u5668\u4eba\u5de5\u7a0b\n8. \u589e\u6750\u5236\u9020\u5de5\u7a0b\uff083D\u6253\u5370\uff09\n9. \u8ba1\u7b97\u673a\u79d1\u5b66\u4e0e\u6280\u672f\n10. \u8f6f\u4ef6\u5de5\u7a0b\n11. \u4eba\u5de5\u667a\u80fd\n12. \u6570\u636e\u79d1\u5b66\u4e0e\u5927\u6570\u636e\u6280\u672f\n13. \u4fe1\u606f\u5b89\u5168\n14. \u7535\u5b50\u4fe1\u606f\u5de5\u7a0b\n15. \u901a\u4fe1\u5de5\u7a0b\n16. \u5fae\u7535\u5b50\u79d1\u5b66\u4e0e\u5de5\u7a0b\n17. \u96c6\u6210\u7535\u8def\u8bbe\u8ba1\u4e0e\u96c6\u6210\u7cfb\u7edf\n18. \u7535\u5b50\u79d1\u5b66\u4e0e\u6280\u672f\n19. \u7535\u6c14\u5de5\u7a0b\u53ca\u5176\u81ea\u52a8\u5316\n20. \u81ea\u52a8\u5316\n21. \u667a\u80fd\u7535\u7f51\u4fe1\u606f\u5de5\u7a0b\n22. \u8f68\u9053\u4ea4\u901a\u4fe1\u53f7\u4e0e\u63a7\u5236\n23. \u571f\u6728\u5de5\u7a0b\n24. \u5efa\u7b51\u73af\u5883\u4e0e\u80fd\u6e90\u5e94\u7528\u5de5\u7a0b\n25. \u7ed9\u6392\u6c34\u79d1\u5b66\u4e0e\u5de5\u7a0b\n26. \u9053\u8def\u6865\u6881\u4e0e\u6e21\u6cb3\u5de5\u7a0b\n27. \u667a\u80fd\u5efa\u9020\n28. \u57ce\u5e02\u5730\u4e0b\u7a7a\u95f4\u5de5\u7a0b\n29. \u6750\u6599\u79d1\u5b66\u4e0e\u5de5\u7a0b\n30. \u9ad8\u5206\u5b50\u6750\u6599\u4e0e\u5de5\u7a0b\n31. \u65b0\u80fd\u6e90\u6750\u6599\u4e0e\u5668\u4ef6\n32. \u5316\u5b66\u5de5\u7a0b\u4e0e\u5de5\u827a\n33. \u5236\u836f\u5de5\u7a0b\n34. \u80fd\u6e90\u5316\u5b66\u5de5\u7a0b\n35. \u822a\u7a7a\u822a\u5929\u5de5\u7a0b\n36. \u98de\u884c\u5668\u8bbe\u8ba1\u4e0e\u5de5\u7a0b\n37. \u98de\u884c\u5668\u52a8\u529b\u5de5\u7a0b\n38. \u4ea4\u901a\u8fd0\u8f93\n39. \u4ea4\u901a\u5de5\u7a0b\n40. \u822a\u6d77\u6280\u672f\n41. \u80fd\u6e90\u4e0e\u52a8\u529b\u5de5\u7a0b\n42. \u65b0\u80fd\u6e90\u79d1\u5b66\u4e0e\u5de5\u7a0b\n43. \u50a8\u80fd\u79d1\u5b66\u4e0e\u5de5\u7a0b\n44. \u73af\u5883\u5de5\u7a0b\n45. \u91c7\u77ff\u5de5\u7a0b\n46. \u77f3\u6cb9\u5de5\u7a0b\n47. \u5b89\u5168\u5de5\u7a0b\n48. \u6d4b\u63a7\u6280\u672f\u4e0e\u4eea\u5668\n49. \u751f\u7269\u533b\u5b66\u5de5\u7a0b\n50. \u98df\u54c1\u79d1\u5b66\u4e0e\u5de5\u7a0b"
+      },
+      {
+        "author": {
+          "id": "64506902",
+          "name": "\u547d\u91ccw\u5566"
+        },
+        "created_at": null,
+        "created_display": "2026-12-10 22:32",
+        "images": [],
+        "is_default_preview": false,
+        "likes_display": "",
+        "platform_comment_id": null,
+        "replies": [],
+        "reply_to_author_id": "",
+        "reply_to_name": "",
+        "text": "git\u5f00\u6e90\u8fd8\u6709\u7f16\u8bd1\u5668\u4fdd\u5e95\u9a8c\u8bc1coding\u7279\u5316\u4e5f\u5c31\u4e0d\u5b58\u5728\u4e86"
+      },
+      {
+        "author": {
+          "id": "521576685",
+          "name": "\u4ece\u4e0d\u653e\u98de\u7684\u98ce\u7b5d"
+        },
+        "created_at": null,
+        "created_display": "2026-12-09 18:08",
+        "images": [],
+        "is_default_preview": false,
+        "likes_display": "",
+        "platform_comment_id": null,
+        "replies": [],
+        "reply_to_author_id": "",
+        "reply_to_name": "",
+        "text": "\u5b9e\u8bdd[\u559c\u6781\u800c\u6ce3]"
+      },
+      {
+        "author": {
+          "id": "28808640",
+          "name": "jayzhen521"
+        },
+        "created_at": null,
+        "created_display": "2026-12-10 23:45",
+        "images": [],
+        "is_default_preview": false,
+        "likes_display": "",
+        "platform_comment_id": null,
+        "replies": [],
+        "reply_to_author_id": "",
+        "reply_to_name": "",
+        "text": "\u611f\u89c9\u751f\u7269\u5b66\u9020\u5047\u5f88\u591a\uff0c\u56e0\u4e3a\u96be\u4ee5\u8bba\u8bc1"
+      },
+      {
+        "author": {
+          "id": "1331874731",
+          "name": "\u5168\u7ad9\u6700\u4f1a\u4f7f\u7528AI\u4e4b\u4eba"
+        },
+        "created_at": null,
+        "created_display": "2026-12-09 16:41",
+        "images": [],
+        "is_default_preview": false,
+        "likes_display": "2",
+        "platform_comment_id": null,
+        "replies": [],
+        "reply_to_author_id": "",
+        "reply_to_name": "",
+        "text": "\u4f9d\u65e7\u4eba\u7c7b\u6700\u7b80\u5355\u5b66\u79d1\uff0c\u5e7c\u513f\u56ed\u5c0f\u5b69\u5b50\u90fd\u80fd\u731c\u9ad8\u65af\u4e00\u811a\uff0c\u54ea\u6765\u7684\u5927\u533a[\u80c6\u5927\u515a_\u5fae\u7b11]"
+      },
+      {
+        "author": {
+          "id": "1921542134",
+          "name": "\u4e1c\u98ce\u5165\u8033\u9152\u6c60\u4f73\u4eba"
+        },
+        "created_at": null,
+        "created_display": "2026-12-10 23:01",
+        "images": [],
+        "is_default_preview": false,
+        "likes_display": "",
+        "platform_comment_id": null,
+        "replies": [],
+        "reply_to_author_id": "",
+        "reply_to_name": "",
+        "text": "\u6570\u5b66\u4f5c\u4e3a\u5f88\u591a\u5b66\u79d1\u7684\u5927\u57fa\u7840\u4e4b\u4e00 \u5b83\u4e0d\u662f\u7eaf\u7cb9\u800c\u662f\u5b83\u4e0d\u5f97\u4e0d\u7eaf\u7cb9\uff0c\u5982\u679c\u4e0d\u5bf9\u5b83\u4f1a\u76f4\u63a5\u663e\u793a\u5230\u67d0\u4e00\u4e2a\u6b65\u9aa4\u4e0d\u662fAI\u5f3a\u800c\u662fAI\u6070\u6070\u64c5\u957f\u8bba\u8bc1\u8fc7\u7a0b\uff0c\u5c31\u597d\u50cf\u5f53\u521d\u7b97\u539f\u5b50\u5f39\u7684\u65b9\u7a0b\u5f0f\u5b83\u7528\u8ba1\u7b97\u673a\u5c31\u662f\u6bd4\u7b97\u76d8\u5feb\u4f46\u4e0d\u4ee3\u8868\u7b97\u76d8\u4e0d\u80fd\u7b97\uff0c\u6362\u53e5\u8bdd\u4e3a\u4ec0\u4e48\u5176\u4ed6\u5b66\u79d1\u4e0d\u884c\uff0c\u56e0\u4e3a\u5176\u4ed6\u5b66\u79d1\u5b83\u7684\u6570\u636e\u4e0d\u662f\u5173\u952e\uff0c\u6216\u8005\u8bf4\u6570\u636e\u53ea\u662f\u67d0\u4e00\u6d3e\u8bba\u636e\u4e4b\u4e00\uff0c\u5b83\u4eec\u5b8c\u5168\u53ef\u4ee5\u9009\u62e9\u5bf9\u81ea\u5df1\u6709\u5229\u7684\u4e00\u65b9\u9762\uff0c\u800c\u4e3a\u4ec0\u4e48\u6570\u5b66\u53ef\u4ee5\uff0c\u56e0\u4e3a\u4ed6\u4eec\u662f\u8bba\u8bc1\u4e00\u4e2a\u660e\u786e\u7684\u7ed3\u8bba\u4e0e\u89c4\u5b9a\u597d\u7684\u5df2\u77e5\u6761\u4ef6\u3002\u8fd9\u771f\u4e0d\u662f\u4ec0\u4e48\u826f\u5fc3\u4e0d\u826f\u5fc3\u800c\u662f\u8fd9\u662f\u6570\u5b66\u8d56\u4ee5\u751f\u5b58\u7684\u57fa\u7840\u6761\u4ef6\uff0c\u5f88\u641e\u7b11\u7684\u8bf4\u6cd5\u5c31\u662f\u5176\u4ed6\u5b66\u79d1\u6570\u636e\u6c61\u67d3\u4e25\u91cd\u6240\u4ee5\u6570\u636e\u6570\u636e\u592a\u7eaf\u51c0\uff0c\u5728\u91cc\u9762\u6709\u4e24\u4e2a\u4fa7\u91cd\u70b9\uff0c\u522b\u4eba\u4f5c\u5f0a\u6211\u6ca1\u505a\u6240\u4ee5\u6211\u662f\u597d\u4eba\uff0c\u6240\u4ee5\u6211\u88ab\u4eba\u6b3a\u8d1f\u4e86\uff0c\u4e8c\u662f\u522b\u4eba\u505a\u4eba\u4e0d\u8bda\u5b9e\u53ef\u4ee5\u6d3b\u4f46\u6570\u5b66\u5982\u679c\u4e0d\u8bda\u5b9e\u4f1a\u6b7b\uff0c\u56e0\u4e3a\u5b66\u6570\u5b66\u7684\u8fd9\u5e2e\u4eba\u667a\u529b\u592a\u9ad8\u4e86"
+      },
+      {
+        "author": {
+          "id": "620264315",
+          "name": "\u5b9d\u6c14\u9f99\u800d\u628a\u5f0f"
+        },
+        "created_at": null,
+        "created_display": "2026-12-09 18:20",
+        "images": [],
+        "is_default_preview": false,
+        "likes_display": "",
+        "platform_comment_id": null,
+        "replies": [],
+        "reply_to_author_id": "",
+        "reply_to_name": "",
+        "text": "\u73b0\u5b9e\u4e16\u754c\u592a\u590d\u6742\u4e86\uff0c\u4eba\u7684\u56e0\u7d20\u7b49\u7b49\uff0c\u6570\u5b66\u662f\u53ef\u4ee5\u81ea\u5df1\u6784\u5efa\u4e00\u4e2a\u7a7a\u95f4\u7684"
+      },
+      {
+        "author": {
+          "id": "299654096",
+          "name": "\u6ed1\u7a3d\u5927\u91ce\u72fc"
+        },
+        "created_at": null,
+        "created_display": "2026-12-10 10:31",
+        "images": [],
+        "is_default_preview": false,
+        "likes_display": "",
+        "platform_comment_id": null,
+        "replies": [],
+        "reply_to_author_id": "",
+        "reply_to_name": "",
+        "text": "\u4f9d\u6211\u770bAI\u53d1\u5c55\u8fd8\u662f\u592a\u6162\u4e86\uff0c\u4e5f\u592a\u900a\u4e86[\u5403\u74dc][\u5403\u74dc]"
+      },
+      {
+        "author": {
+          "id": "67981936",
+          "name": "IG-237"
+        },
+        "created_at": null,
+        "created_display": "2026-12-09 18:34",
+        "images": [],
+        "is_default_preview": false,
+        "likes_display": "25",
+        "platform_comment_id": null,
+        "replies": [
+          {
+            "author": {
+              "id": "381723011",
+              "name": "-Longke-"
+            },
+            "created_at": null,
+            "created_display": "2026-12-09 18:39",
+            "images": [],
+            "is_default_preview": true,
+            "likes_display": "24",
+            "platform_comment_id": null,
+            "replies": [],
+            "reply_to_author_id": "",
+            "reply_to_name": "",
+            "text": "\u9020\u5047\u672c\u6765\u5c31\u662f\u7f6a\u540d\uff0c\u751f\u7269\u8fd9\u91cc\u6709\u7ed3\u6784\u6027\u7684\u95ee\u9898\uff0c\u4e5f\u4e0d\u80fd\u53ea\u662f\u8ffd\u8d23\u4e2a\u4f53"
+          }
+        ],
+        "reply_to_author_id": "",
+        "reply_to_name": "",
+        "text": "\u751f\u7269\u533b\u836f\u9020\u5047\u7684\u9a6c\u4e0a\u80cc\u4e0a\u963b\u6b62\u4eba\u7c7b\u6c38\u751f\u7684\u7f6a\u540d[tv_doge]"
+      },
+      {
+        "author": {
+          "id": "51371358",
+          "name": "\u675c\u5170\u7279-\u5df2\u8ddf\u8171\u65ad\u88c2"
+        },
+        "created_at": null,
+        "created_display": "2026-12-10 11:25",
+        "images": [],
+        "is_default_preview": false,
+        "likes_display": "35",
+        "platform_comment_id": null,
+        "replies": [],
+        "reply_to_author_id": "",
+        "reply_to_name": "",
+        "text": "\u6750\u6599\u5b66\u80af\u5b9a\u662f\u6700\u540e\u88ab\u653b\u7834\u7684 [doge_\u91d1\u7b8d]\u56e0\u4e3a\u6211\u771f\u5199\u8fc7\u6750\u6599\u5b66\u7684\u8bba\u6587"
+      },
+      {
+        "author": {
+          "id": "9102718",
+          "name": "luxv"
+        },
+        "created_at": null,
+        "created_display": "2026-12-09 17:26",
+        "images": [],
+        "is_default_preview": false,
+        "likes_display": "2",
+        "platform_comment_id": null,
+        "replies": [],
+        "reply_to_author_id": "",
+        "reply_to_name": "",
+        "text": "\u6570\u5b66\u7684\u7a81\u7834\u5230\u5e95\u6709\u4ec0\u4e48\u4e0d\u597d\u5462\uff1f"
+      },
+      {
+        "author": {
+          "id": "1451267",
+          "name": "Zor_X_L"
+        },
+        "created_at": null,
+        "created_display": "2026-12-09 17:49",
+        "images": [],
+        "is_default_preview": false,
+        "likes_display": "",
+        "platform_comment_id": null,
+        "replies": [],
+        "reply_to_author_id": "",
+        "reply_to_name": "",
+        "text": "\u4e5f\u4e0d\u7528\u62c5\u5fc3\uff0c\u4eba\u7c7b\u667a\u5546\u9119\u89c6\u94fe\u9876\u7aef\u4e5f\u4e0d\u662f\u5439\u7684\uff0c\u522b\u7684\u5b66\u79d1\u5f88\u5feb\u5c31\u4f1a\u88ab\u5e72\u6ca1\uff08\u5148\u626b\u4e00\u4e0b\u6570\u636e\u6709\u6ca1\u6709\u9020\u5047\uff09"
+      },
+      {
+        "author": {
+          "id": "87881113",
+          "name": "\u79cb\u5fae\u8424"
+        },
+        "created_at": null,
+        "created_display": "2026-12-10 01:08",
+        "images": [],
+        "is_default_preview": false,
+        "likes_display": "12",
+        "platform_comment_id": null,
+        "replies": [],
+        "reply_to_author_id": "",
+        "reply_to_name": "",
+        "text": "\u770b\u5f39\u5e55\u77e5\u9053\u4e86\uff0c\u539f\u6765\u6709\u7684\u9886\u57df\u7684\u8bba\u6587\u5f88\u591a\u662f\u80e1\u626f\u7684\u3002\u90a3\u4e0b\u6b21\u6709\u4eba\u5356\u836f\uff0c\u62ff\u8bba\u6587\u7ed9\u81ea\u5df1\u7684\u6548\u679c\u80cc\u4e66\uff0c\u6211\u5c31\u61c2\u662f\u600e\u4e48\u56de\u4e8b\u4e86\u3002"
+      },
+      {
+        "author": {
+          "id": "10153619",
+          "name": "\u4ec5\u5269\u865a\u65e0\u7684\u4e00\u5207"
+        },
+        "created_at": null,
+        "created_display": "2026-12-09 17:42",
+        "images": [],
+        "is_default_preview": false,
+        "likes_display": "",
+        "platform_comment_id": null,
+        "replies": [],
+        "reply_to_author_id": "",
+        "reply_to_name": "",
+        "text": "\u4e0d\u633a\u597d\u7684\uff0c\u8bf4\u660e\u68a6\u60f3\u7684\u6570\u5b66\u771f\u7406\u63a5\u8fd1\u4e86\u5457\uff0c\u6570\u5b66\u771f\u7406\u662f\u5b58\u5728\u7684\uff0c\u79d2\u6240\u6709\u6570\u5b66\u7684\u7269\u7406\u672c\u4f53\u4e5f\u662f\u5b58\u5728\u7684\uff0c\u8fd9\u5e76\u4e0d\u9700\u8981ai\u516c\u53f8\u5185\u90e8\u6700\u5389\u5bb3\u7684\u6a21\u578b\u624d\u80fd\u505a\u5230\uff0c\u62ff\u6a21\u578b\u80fd\u529b\u8bf4\u4e8b\u5728\u6211\u770b\u6765\u662f\u4e2a\u4eba\u80fd\u529b\u5728ai\u65f6\u4ee3\u4e0d\u8db3\u7684\u8868\u73b0\uff0c\u7ee7\u7eed\u770b\u7740\u6ce5\u6f6d\u4e2d\u7684\u4eba\u6323\u624e\u4e5f\u86ee\u6709\u610f\u601d\u7684"
+      },
+      {
+        "author": {
+          "id": "325980024",
+          "name": "\u6781\u901f\u652f\u63f4"
+        },
+        "created_at": null,
+        "created_display": "2026-12-09 10:19",
+        "images": [],
+        "is_default_preview": false,
+        "likes_display": "175",
+        "platform_comment_id": null,
+        "replies": [
+          {
+            "author": {
+              "id": "14558423",
+              "name": "\u4f60\u777f\u4ec0\u4e48\u65f6\u5019\u9648\u554a"
+            },
+            "created_at": null,
+            "created_display": "2026-12-09 10:34",
+            "images": [],
+            "is_default_preview": true,
+            "likes_display": "47",
+            "platform_comment_id": null,
+            "replies": [],
+            "reply_to_author_id": "",
+            "reply_to_name": "",
+            "text": "\u4e0d\u662f\u6570\u5b66\u6709\u6548\u6570\u636e\u591a\uff0c\u662f\u522b\u7684\u4ec0\u4e48\u751f\u5316\u73af\u6750\u6709\u6548\u6570\u636e\u5c11"
+          },
+          {
+            "author": {
+              "id": "404074364",
+              "name": "\u7b2cE\u63a8\u52a8"
+            },
+            "created_at": null,
+            "created_display": "2026-12-09 10:51",
+            "images": [],
+            "is_default_preview": true,
+            "likes_display": "16",
+            "platform_comment_id": null,
+            "replies": [],
+            "reply_to_author_id": "",
+            "reply_to_name": "",
+            "text": "\u4f60\u8fd9\u7ea6\u7b49\u4e8e\u5f7b\u5e95\u89e3\u51b3\u4e00\u5207\u5f3a\u5173\u8054\u7cfb\u7edf\u30022D Hubbard \u6700\u5927\u7684\u95ee\u9898\u662f\u5f3a\u5173\u8054\u6761\u4ef6\u4e0b\uff0c\u4f60\u751a\u81f3\u4e0d\u77e5\u9053\u91cf\u5b50\u6001\u8be5\u5982\u4f55\u5b9a\u4e49\u3002"
+          }
+        ],
+        "reply_to_author_id": "",
+        "reply_to_name": "",
+        "text": "\u6211\u548c\u6211\u5e08\u5f1f\u804a\u8fc7\u8fd9\u4e2a\u8bdd\u9898\uff0c\u4ed6\u4e5f\u89c9\u5f97\u6570\u5b66\u5bb6\u592a\u656c\u4e1a\u4e86\uff0c\u7ed9AI\u63d0\u4f9b\u4e86\u5f88\u591a\u6709\u6548\u6570\u636e\uff0c\u624d\u5bfc\u81f4AI\u5feb\u901f\u7206\u7834\u8fd9\u4e2a\u9886\u57df\u3002\u62ff\u7269\u7406\u9886\u57df\u6765\u8bf4\uff0c\u6211\u4eec\u662f\u60f3\u77e5\u9053AI\u80fd\u4e0d\u80fd\u7ed92D Hubbard\u6a21\u578b\u63d0\u51fa\u4e00\u4e2a\u89e3\u6790\u89e3\uff0c\u4f46\u6709\u4e8e\u80fd\u591f\u4e25\u683c\u89e3\u7684\u6a21\u578b\u5f88\u6709\u9650\uff0c\u6240\u4ee5AI\u5e76\u6ca1\u6709\u8db3\u591f\u7684\u5b66\u4e60\u7684\u77e5\u8bc6\u3002[\u7b11\u54ed]"
+      },
+      {
+        "author": {
+          "id": "414496994",
+          "name": "cleanblueartist"
+        },
+        "created_at": null,
+        "created_display": "2026-12-09 17:59",
+        "images": [],
+        "is_default_preview": false,
+        "likes_display": "",
+        "platform_comment_id": null,
+        "replies": [],
+        "reply_to_author_id": "",
+        "reply_to_name": "",
+        "text": "\u65b0\u7684\u7814\u7a76\u6570\u5b66\u7684\u65b9\u5f0f\u548c\u54f2\u5b66\u5e94\u8be5\u66f4\u65b0\u3002\u53ef\u80fd\u627e\u5230\u65b9\u6cd5\u53ef\u80fd\u627e\u4e0d\u5230"
+      },
+      {
+        "author": {
+          "id": "386425752",
+          "name": "\u5c0f\u7537\u5b69\u4e0b\u51e1"
+        },
+        "created_at": null,
+        "created_display": "2026-12-10 00:27",
+        "images": [],
+        "is_default_preview": false,
+        "likes_display": "14",
+        "platform_comment_id": null,
+        "replies": [],
+        "reply_to_author_id": "",
+        "reply_to_name": "",
+        "text": "\u6240\u4ee5\u6570\u5b66\u624d\u4f1a\u5728AI\u5e2e\u52a9\u4e0b\u8fdb\u6b65\u8fd9\u4e48\u5feb\u3002\u6211\u76f8\u4fe1\u5df2\u6545\u7684\u6570\u5b66\u5bb6\u4eec\u4e00\u5b9a\u4f1a\u4e3a\u6b64\u611f\u5230\u6b23\u6170\u7684\uff0c\u81f3\u4e8e\u5728\u4e16\u7684\u5c31\u4e0d\u597d\u8bf4\u4e86[doge]"
+      },
+      {
+        "author": {
+          "id": "109722302",
+          "name": "\u6309\u9519\u6309\u9519"
+        },
+        "created_at": null,
+        "created_display": "2026-12-10 08:48",
+        "images": [],
+        "is_default_preview": false,
+        "likes_display": "",
+        "platform_comment_id": null,
+        "replies": [],
+        "reply_to_author_id": "",
+        "reply_to_name": "",
+        "text": "\u662f\u7684\uff0c\u50cf\u6570\u5b66\u5bb6\u3001\u7a0b\u5e8f\u5458\uff0c\u8fd9\u4e9b\u7fa4\u4f53\u5c31\u76f8\u5bf9\u7eaf\u7cb9\uff0c\u4e3b\u8981\u662f\u6709\u5f88\u591a\u72c2\u4eba\uff0c\u4e0d\u50cf\u533b\u5b66\u754c\u90a3\u4e48\u6342\u7740\uff0c\u6839\u672c\u4e0d\u7ed9AI\u770b\u8d44\u6599[\u7b11\u54ed]"
+      }
+    ],
+    "url": "https://www.bilibili.com/video/BV1HeCazHErU/"
+  }
+]
