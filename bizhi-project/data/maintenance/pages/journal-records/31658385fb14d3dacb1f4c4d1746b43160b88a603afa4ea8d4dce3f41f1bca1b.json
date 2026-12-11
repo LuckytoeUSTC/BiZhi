@@ -4,6 +4,170 @@
     {
       "archive_proof_path": "bizhi-project/data/maintenance/proofs/6309ebcdf37ac5bbb26e98286441495be3fee8b1119f91c7172ab8a60b6e5839.json",
       "archive_proof_sha": "67f1e017c79c4d7dbae76582e8ee52f139041caa",
+      "bytes": 12304,
+      "deleted_local": true,
+      "first_unreferenced_at": "2026-12-05T09:04:54+00:00",
+      "kind": "canonical",
+      "local_path": "data/items/698dc2e4e8d35d822a0a23e3c5b390f3333e66a4f8c796f53df96a2b46be6667.json",
+      "path": "bizhi-project/data/items/698dc2e4e8d35d822a0a23e3c5b390f3333e66a4f8c796f53df96a2b46be6667.json",
+      "sha": "b129ecbeb96a960831f5563c181b0d4d83935abd",
+      "sha256": "698dc2e4e8d35d822a0a23e3c5b390f3333e66a4f8c796f53df96a2b46be6667"
+    },
+    {
+      "bytes": 9361,
+      "deleted_local": false,
+      "first_unreferenced_at": "2026-12-08T17:14:43+00:00",
+      "kind": "canonical",
+      "local_path": "data/items/69c74cbebafa0638c59a58fcfe9acbab8b665a2f9d831bbda03af4423da3f1e9.json",
+      "path": "bizhi-project/data/items/69c74cbebafa0638c59a58fcfe9acbab8b665a2f9d831bbda03af4423da3f1e9.json",
+      "sha": "811f9f553aeca540c205b291ec0a51c60c4c104e",
+      "sha256": "69c74cbebafa0638c59a58fcfe9acbab8b665a2f9d831bbda03af4423da3f1e9"
+    },
+    {
+      "bytes": 4060,
+      "deleted_local": false,
+      "first_unreferenced_at": "2026-12-08T17:14:43+00:00",
+      "kind": "canonical",
+      "local_path": "data/items/69ff9a09b2fab53ad8c93b02bbba8930fbfb34c99a6ee308af0435e9d5cf931d.json",
+      "path": "bizhi-project/data/items/69ff9a09b2fab53ad8c93b02bbba8930fbfb34c99a6ee308af0435e9d5cf931d.json",
+      "sha": "2686a071b7301205de9a25e2832e24011f69d8e4",
+      "sha256": "69ff9a09b2fab53ad8c93b02bbba8930fbfb34c99a6ee308af0435e9d5cf931d"
+    },
+    {
+      "archive_proof_path": "bizhi-project/data/maintenance/proofs/6309ebcdf37ac5bbb26e98286441495be3fee8b1119f91c7172ab8a60b6e5839.json",
+      "archive_proof_sha": "67f1e017c79c4d7dbae76582e8ee52f139041caa",
+      "bytes": 23820,
+      "deleted_local": true,
+      "first_unreferenced_at": "2026-12-05T09:04:54+00:00",
+      "kind": "canonical",
+      "local_path": "data/items/6aaac1df18e10734a4d8f7b7aa94ff913b242fad538b6c0b0abfacc3caed6842.json",
+      "path": "bizhi-project/data/items/6aaac1df18e10734a4d8f7b7aa94ff913b242fad538b6c0b0abfacc3caed6842.json",
+      "sha": "5517baa8a0618ce91ed25bfe334af5ccd9ec3740",
+      "sha256": "6aaac1df18e10734a4d8f7b7aa94ff913b242fad538b6c0b0abfacc3caed6842"
+    },
+    {
+      "archive_proof_path": "bizhi-project/data/maintenance/proofs/6309ebcdf37ac5bbb26e98286441495be3fee8b1119f91c7172ab8a60b6e5839.json",
+      "archive_proof_sha": "67f1e017c79c4d7dbae76582e8ee52f139041caa",
+      "bytes": 17826,
+      "deleted_local": true,
+      "first_unreferenced_at": "2026-12-05T09:04:54+00:00",
+      "kind": "canonical",
+      "local_path": "data/items/6ac45b00afc5f6e418a3cc03963ecdd961b57a5e277953325f987b982ec3af5d.json",
+      "path": "bizhi-project/data/items/6ac45b00afc5f6e418a3cc03963ecdd961b57a5e277953325f987b982ec3af5d.json",
+      "sha": "fb80814c667700f43f4889bd3a50cbe595386be1",
+      "sha256": "6ac45b00afc5f6e418a3cc03963ecdd961b57a5e277953325f987b982ec3af5d"
+    },
+    {
+      "archive_proof_path": "bizhi-project/data/maintenance/proofs/6309ebcdf37ac5bbb26e98286441495be3fee8b1119f91c7172ab8a60b6e5839.json",
+      "archive_proof_sha": "67f1e017c79c4d7dbae76582e8ee52f139041caa",
+      "bytes": 14939,
+      "deleted_local": true,
+      "first_unreferenced_at": "2026-12-05T09:04:54+00:00",
+      "kind": "canonical",
+      "local_path": "data/items/6c2fa347ffe865e4408dcdd602c5b913b165ab9f873b8b575da0f2d98091c1ea.json",
+      "path": "bizhi-project/data/items/6c2fa347ffe865e4408dcdd602c5b913b165ab9f873b8b575da0f2d98091c1ea.json",
+      "sha": "195b233eead38c17fc8deb423267267e34dfe849",
+      "sha256": "6c2fa347ffe865e4408dcdd602c5b913b165ab9f873b8b575da0f2d98091c1ea"
+    },
+    {
+      "bytes": 2627,
+      "deleted_local": false,
+      "first_unreferenced_at": "2026-12-08T17:14:43+00:00",
+      "kind": "canonical",
+      "local_path": "data/items/6c3a36a505c57d87d2e1c8b81bfba5a63f4486d6e22a4713f1a60e7c247e614a.json",
+      "path": "bizhi-project/data/items/6c3a36a505c57d87d2e1c8b81bfba5a63f4486d6e22a4713f1a60e7c247e614a.json",
+      "sha": "dda24ded151de5995b2018c631e0d9348eee4b48",
+      "sha256": "6c3a36a505c57d87d2e1c8b81bfba5a63f4486d6e22a4713f1a60e7c247e614a"
+    },
+    {
+      "bytes": 1117,
+      "deleted_local": false,
+      "first_unreferenced_at": "2026-12-08T17:14:43+00:00",
+      "kind": "canonical",
+      "local_path": "data/items/6dbed819b18b8b8ec2991ab69c3202023cb1e71b92be1953ce2cbaf20c17cabe.json",
+      "path": "bizhi-project/data/items/6dbed819b18b8b8ec2991ab69c3202023cb1e71b92be1953ce2cbaf20c17cabe.json",
+      "sha": "7472f446cbe846ba8c054256c06670df32529bf3",
+      "sha256": "6dbed819b18b8b8ec2991ab69c3202023cb1e71b92be1953ce2cbaf20c17cabe"
+    },
+    {
+      "archive_proof_path": "bizhi-project/data/maintenance/proofs/6309ebcdf37ac5bbb26e98286441495be3fee8b1119f91c7172ab8a60b6e5839.json",
+      "archive_proof_sha": "67f1e017c79c4d7dbae76582e8ee52f139041caa",
+      "bytes": 38000,
+      "deleted_local": true,
+      "first_unreferenced_at": "2026-12-05T09:04:54+00:00",
+      "kind": "canonical",
+      "local_path": "data/items/6e2c5762965e1923705d2a7359cc10a0221ee02035ae5c7f21cfa988d6980719.json",
+      "path": "bizhi-project/data/items/6e2c5762965e1923705d2a7359cc10a0221ee02035ae5c7f21cfa988d6980719.json",
+      "sha": "76b1eeeaba82a9c0c463242dbb99a8b0da58c59d",
+      "sha256": "6e2c5762965e1923705d2a7359cc10a0221ee02035ae5c7f21cfa988d6980719"
+    },
+    {
+      "bytes": 1373,
+      "deleted_local": false,
+      "first_unreferenced_at": "2026-12-05T09:04:54+00:00",
+      "kind": "canonical",
+      "local_path": "data/items/6e80a3c34f13b1076e4e9241743d4b195d35a4fee03879a94ea2de518e503c02.json",
+      "path": "bizhi-project/data/items/6e80a3c34f13b1076e4e9241743d4b195d35a4fee03879a94ea2de518e503c02.json",
+      "sha": "3c172d643dc7fd8327f7e373b9049747628830fd",
+      "sha256": "6e80a3c34f13b1076e4e9241743d4b195d35a4fee03879a94ea2de518e503c02"
+    },
+    {
+      "bytes": 11494,
+      "deleted_local": false,
+      "first_unreferenced_at": "2026-12-11T16:37:35+00:00",
+      "kind": "canonical",
+      "local_path": "data/items/6e8d67edef9c34c427da44bdd6fa2d60a6e7cfa37ed5f1a85209fd94b2b11521.json",
+      "path": "bizhi-project/data/items/6e8d67edef9c34c427da44bdd6fa2d60a6e7cfa37ed5f1a85209fd94b2b11521.json",
+      "sha": "2bea64f65478c9af5033f203cc4ffa4db3ea5e2b",
+      "sha256": "6e8d67edef9c34c427da44bdd6fa2d60a6e7cfa37ed5f1a85209fd94b2b11521"
+    },
+    {
+      "bytes": 37343,
+      "deleted_local": false,
+      "first_unreferenced_at": "2026-12-08T17:14:43+00:00",
+      "kind": "canonical",
+      "local_path": "data/items/6f5c0936e9705b587dde7bd4f541b978704a827f8a12e8ea874e0816b0827206.json",
+      "path": "bizhi-project/data/items/6f5c0936e9705b587dde7bd4f541b978704a827f8a12e8ea874e0816b0827206.json",
+      "sha": "dd4708d21adeb0b4a85d8e8ddd2683fe9f0fe719",
+      "sha256": "6f5c0936e9705b587dde7bd4f541b978704a827f8a12e8ea874e0816b0827206"
+    },
+    {
+      "archive_proof_path": "bizhi-project/data/maintenance/proofs/6309ebcdf37ac5bbb26e98286441495be3fee8b1119f91c7172ab8a60b6e5839.json",
+      "archive_proof_sha": "67f1e017c79c4d7dbae76582e8ee52f139041caa",
+      "bytes": 180418,
+      "deleted_local": true,
+      "first_unreferenced_at": "2026-12-05T09:04:54+00:00",
+      "kind": "canonical",
+      "local_path": "data/items/6f7ca1666b832f55cc0ae6555a0c53ed2d30ae90108b7bcfde7d24ae7267f3dd.json",
+      "path": "bizhi-project/data/items/6f7ca1666b832f55cc0ae6555a0c53ed2d30ae90108b7bcfde7d24ae7267f3dd.json",
+      "sha": "0a826bcb085729ec7ae3c7a567cd0fca619b3dcd",
+      "sha256": "6f7ca1666b832f55cc0ae6555a0c53ed2d30ae90108b7bcfde7d24ae7267f3dd"
+    },
+    {
+      "bytes": 29845,
+      "deleted_local": false,
+      "first_unreferenced_at": "2026-12-11T16:37:35+00:00",
+      "kind": "canonical",
+      "local_path": "data/items/6f9bddea48b4b12526589741bcf2b4bd2dfe986df6e59d19b5f8aa013e302691.json",
+      "path": "bizhi-project/data/items/6f9bddea48b4b12526589741bcf2b4bd2dfe986df6e59d19b5f8aa013e302691.json",
+      "sha": "02b1890be88cd03f737ee7cc8c0a8932d610ac4b",
+      "sha256": "6f9bddea48b4b12526589741bcf2b4bd2dfe986df6e59d19b5f8aa013e302691"
+    },
+    {
+      "archive_proof_path": "bizhi-project/data/maintenance/proofs/6309ebcdf37ac5bbb26e98286441495be3fee8b1119f91c7172ab8a60b6e5839.json",
+      "archive_proof_sha": "67f1e017c79c4d7dbae76582e8ee52f139041caa",
+      "bytes": 15579,
+      "deleted_local": true,
+      "first_unreferenced_at": "2026-12-05T09:04:54+00:00",
+      "kind": "canonical",
+      "local_path": "data/items/715a7a893cc1546278a9b08e6362a4f681ccdf4ef24543cf0c490dbc5f2901e2.json",
+      "path": "bizhi-project/data/items/715a7a893cc1546278a9b08e6362a4f681ccdf4ef24543cf0c490dbc5f2901e2.json",
+      "sha": "984a8c27ed70582b07dbb50376bc25833ccd422f",
+      "sha256": "715a7a893cc1546278a9b08e6362a4f681ccdf4ef24543cf0c490dbc5f2901e2"
+    },
+    {
+      "archive_proof_path": "bizhi-project/data/maintenance/proofs/6309ebcdf37ac5bbb26e98286441495be3fee8b1119f91c7172ab8a60b6e5839.json",
+      "archive_proof_sha": "67f1e017c79c4d7dbae76582e8ee52f139041caa",
       "bytes": 14743,
       "deleted_local": true,
       "first_unreferenced_at": "2026-12-05T09:04:54+00:00",
@@ -142,6 +306,26 @@
       "sha256": "7b82ab0c946797f57efcfc0c7cc223d762b9e69ae357265f4376c9bab1ed8769"
     },
     {
+      "bytes": 16413,
+      "deleted_local": false,
+      "first_unreferenced_at": "2026-12-11T16:37:35+00:00",
+      "kind": "canonical",
+      "local_path": "data/items/7cfe19ff49274ca469f7048267d197613f752cd80101cd7b7663e21401506498.json",
+      "path": "bizhi-project/data/items/7cfe19ff49274ca469f7048267d197613f752cd80101cd7b7663e21401506498.json",
+      "sha": "e46af6f0b5856ba6fedf6daf43aa6bbc7127ebec",
+      "sha256": "7cfe19ff49274ca469f7048267d197613f752cd80101cd7b7663e21401506498"
+    },
+    {
+      "bytes": 1370,
+      "deleted_local": false,
+      "first_unreferenced_at": "2026-12-11T16:37:35+00:00",
+      "kind": "canonical",
+      "local_path": "data/items/7d083d3e3e1fd08d75f8dd601093836efd21347b9d6df236854cf95ec75944eb.json",
+      "path": "bizhi-project/data/items/7d083d3e3e1fd08d75f8dd601093836efd21347b9d6df236854cf95ec75944eb.json",
+      "sha": "4dfec923b5cfd82c4112904d256c2defee62df3b",
+      "sha256": "7d083d3e3e1fd08d75f8dd601093836efd21347b9d6df236854cf95ec75944eb"
+    },
+    {
       "archive_proof_path": "bizhi-project/data/maintenance/proofs/6309ebcdf37ac5bbb26e98286441495be3fee8b1119f91c7172ab8a60b6e5839.json",
       "archive_proof_sha": "67f1e017c79c4d7dbae76582e8ee52f139041caa",
       "bytes": 272123,
@@ -244,6 +428,16 @@
       "sha256": "83685a4e073842bf983a1e7a78ee0810647bddfcf3a6324632b0b4c05bffcb42"
     },
     {
+      "bytes": 3611,
+      "deleted_local": false,
+      "first_unreferenced_at": "2026-12-11T16:37:35+00:00",
+      "kind": "canonical",
+      "local_path": "data/items/8519536c9a4831711daced8d50d3f9d278b9b30f6d823a90a61e6e9c7c79a8bb.json",
+      "path": "bizhi-project/data/items/8519536c9a4831711daced8d50d3f9d278b9b30f6d823a90a61e6e9c7c79a8bb.json",
+      "sha": "81d810ee2e1c4b37b344317b75fff0617b4c4e9c",
+      "sha256": "8519536c9a4831711daced8d50d3f9d278b9b30f6d823a90a61e6e9c7c79a8bb"
+    },
+    {
       "bytes": 1634,
       "deleted_local": false,
       "first_unreferenced_at": "2026-12-06T08:05:48+00:00",
@@ -298,6 +492,16 @@
       "path": "bizhi-project/data/items/8b9a73f2d93fa3735dfa303059823a914f6fd8cdc0fd9eed762f3f08ec204ea3.json",
       "sha": "b6a9cb70e47f2053236c63022507a2a638262641",
       "sha256": "8b9a73f2d93fa3735dfa303059823a914f6fd8cdc0fd9eed762f3f08ec204ea3"
+    },
+    {
+      "bytes": 1120,
+      "deleted_local": false,
+      "first_unreferenced_at": "2026-12-11T16:37:35+00:00",
+      "kind": "canonical",
+      "local_path": "data/items/8bc0ba9cf0dfe452478c7991750389fc9caf0fe4be50a2d4b32ad81e74faa231.json",
+      "path": "bizhi-project/data/items/8bc0ba9cf0dfe452478c7991750389fc9caf0fe4be50a2d4b32ad81e74faa231.json",
+      "sha": "247b5ec97cdcf689d7e689694841a81d5b190156",
+      "sha256": "8bc0ba9cf0dfe452478c7991750389fc9caf0fe4be50a2d4b32ad81e74faa231"
     },
     {
       "bytes": 1615,
@@ -376,6 +580,16 @@
       "path": "bizhi-project/data/items/8fc95642845650188b55dda3d674ebf8c79cf5468cd01907c7c8a629cb4aff62.json",
       "sha": "ddfd0083d28f7a4259c008319dbf1dfe2b7a401d",
       "sha256": "8fc95642845650188b55dda3d674ebf8c79cf5468cd01907c7c8a629cb4aff62"
+    },
+    {
+      "bytes": 1506,
+      "deleted_local": false,
+      "first_unreferenced_at": "2026-12-11T16:37:35+00:00",
+      "kind": "canonical",
+      "local_path": "data/items/902fbc4cc1cc9d4e921333183fa7a0388914cca575db1c7ba1352b6c5efb0bdd.json",
+      "path": "bizhi-project/data/items/902fbc4cc1cc9d4e921333183fa7a0388914cca575db1c7ba1352b6c5efb0bdd.json",
+      "sha": "1106d600cf848d130bd170e5c102fda25e8b1992",
+      "sha256": "902fbc4cc1cc9d4e921333183fa7a0388914cca575db1c7ba1352b6c5efb0bdd"
     },
     {
       "archive_proof_path": "bizhi-project/data/maintenance/proofs/6309ebcdf37ac5bbb26e98286441495be3fee8b1119f91c7172ab8a60b6e5839.json",
@@ -536,6 +750,16 @@
       "sha256": "9a075260f748cfe2d9049ee6d338a03ff6cb571a1ae757a33f9a850157efe5ed"
     },
     {
+      "bytes": 1251,
+      "deleted_local": false,
+      "first_unreferenced_at": "2026-12-11T16:37:35+00:00",
+      "kind": "canonical",
+      "local_path": "data/items/9a3f127e2c6059fe57b8c90e9b5c88a94aad383c2e74761775692dcfaad5721d.json",
+      "path": "bizhi-project/data/items/9a3f127e2c6059fe57b8c90e9b5c88a94aad383c2e74761775692dcfaad5721d.json",
+      "sha": "c2fa7fe1c645dc0870362448833e990c6bd7adc6",
+      "sha256": "9a3f127e2c6059fe57b8c90e9b5c88a94aad383c2e74761775692dcfaad5721d"
+    },
+    {
       "bytes": 1135,
       "deleted_local": false,
       "first_unreferenced_at": "2026-12-08T17:14:43+00:00",
@@ -600,6 +824,16 @@
       "path": "bizhi-project/data/items/9f1b6c4277f8fe148b223119be2738df2f1b4332ca5047d3c1d2c4645b0f1d26.json",
       "sha": "7d3c912b036f2d813b3f6e9fe91ad294efeffffe",
       "sha256": "9f1b6c4277f8fe148b223119be2738df2f1b4332ca5047d3c1d2c4645b0f1d26"
+    },
+    {
+      "bytes": 1131,
+      "deleted_local": false,
+      "first_unreferenced_at": "2026-12-11T16:37:35+00:00",
+      "kind": "canonical",
+      "local_path": "data/items/a075f45d99f50431906cf0807b3b0d999ac5694fc3887c1d5632813464d73b1c.json",
+      "path": "bizhi-project/data/items/a075f45d99f50431906cf0807b3b0d999ac5694fc3887c1d5632813464d73b1c.json",
+      "sha": "152880e6572c2a33509cd0aea5e8b196126d3b65",
+      "sha256": "a075f45d99f50431906cf0807b3b0d999ac5694fc3887c1d5632813464d73b1c"
     },
     {
       "archive_proof_path": "bizhi-project/data/maintenance/proofs/6309ebcdf37ac5bbb26e98286441495be3fee8b1119f91c7172ab8a60b6e5839.json",
@@ -668,6 +902,16 @@
       "path": "bizhi-project/data/items/a572ea3ab5f2e0b6efb5d91ef219d01e32de7527b0ebbbed9fe42f63cd551b95.json",
       "sha": "93c4d956006a7d2579c420863c62261b0cc804e1",
       "sha256": "a572ea3ab5f2e0b6efb5d91ef219d01e32de7527b0ebbbed9fe42f63cd551b95"
+    },
+    {
+      "bytes": 1386,
+      "deleted_local": false,
+      "first_unreferenced_at": "2026-12-11T16:37:35+00:00",
+      "kind": "canonical",
+      "local_path": "data/items/a625bfd76e564863fa90053bd0b999f79726c52cd8088e5cb1d1db9794952eec.json",
+      "path": "bizhi-project/data/items/a625bfd76e564863fa90053bd0b999f79726c52cd8088e5cb1d1db9794952eec.json",
+      "sha": "da763a1b43a106b5e788fecfe75ad120020f3e76",
+      "sha256": "a625bfd76e564863fa90053bd0b999f79726c52cd8088e5cb1d1db9794952eec"
     },
     {
       "archive_proof_path": "bizhi-project/data/maintenance/proofs/6309ebcdf37ac5bbb26e98286441495be3fee8b1119f91c7172ab8a60b6e5839.json",
@@ -748,6 +992,16 @@
       "path": "bizhi-project/data/items/a889077a2084e25289eb2b45b4524460d999f9928b11fb34be8f10cd69f7c714.json",
       "sha": "21a25ee724f5329ee74d283cb4de83f66eb20402",
       "sha256": "a889077a2084e25289eb2b45b4524460d999f9928b11fb34be8f10cd69f7c714"
+    },
+    {
+      "bytes": 3507,
+      "deleted_local": false,
+      "first_unreferenced_at": "2026-12-11T16:37:35+00:00",
+      "kind": "canonical",
+      "local_path": "data/items/a94e5f7efef3b617aceadd4eacfd659aa44c0e758827d15d3928b1e733738803.json",
+      "path": "bizhi-project/data/items/a94e5f7efef3b617aceadd4eacfd659aa44c0e758827d15d3928b1e733738803.json",
+      "sha": "cc6bb85601aa7c510c2bdcad651ef0a6971d0f50",
+      "sha256": "a94e5f7efef3b617aceadd4eacfd659aa44c0e758827d15d3928b1e733738803"
     },
     {
       "archive_proof_path": "bizhi-project/data/maintenance/proofs/6309ebcdf37ac5bbb26e98286441495be3fee8b1119f91c7172ab8a60b6e5839.json",
@@ -1148,6 +1402,16 @@
       "sha256": "c0a2b768900064f7e283572bc1b69a0b53bb77e7651f087408b8c335bb5c5ede"
     },
     {
+      "bytes": 1120,
+      "deleted_local": false,
+      "first_unreferenced_at": "2026-12-11T16:37:35+00:00",
+      "kind": "canonical",
+      "local_path": "data/items/c225a258041b450f42756a7d499941f46900424a6512ad559c9601c009e0e088.json",
+      "path": "bizhi-project/data/items/c225a258041b450f42756a7d499941f46900424a6512ad559c9601c009e0e088.json",
+      "sha": "f80051d3e125c8ec80fc6e5f6ec167e1eacf5e10",
+      "sha256": "c225a258041b450f42756a7d499941f46900424a6512ad559c9601c009e0e088"
+    },
+    {
       "bytes": 1319,
       "deleted_local": false,
       "first_unreferenced_at": "2026-12-08T17:14:43+00:00",
@@ -1166,288 +1430,6 @@
       "path": "bizhi-project/data/items/c33478fe6fef886ac3ec19982f96c08604e4f651f5fc16e9b41d28ae4ac97cec.json",
       "sha": "a95da5ead212af4adcc5b6bf1fc8cf3bad4ac870",
       "sha256": "c33478fe6fef886ac3ec19982f96c08604e4f651f5fc16e9b41d28ae4ac97cec"
-    },
-    {
-      "archive_proof_path": "bizhi-project/data/maintenance/proofs/6309ebcdf37ac5bbb26e98286441495be3fee8b1119f91c7172ab8a60b6e5839.json",
-      "archive_proof_sha": "67f1e017c79c4d7dbae76582e8ee52f139041caa",
-      "bytes": 27989,
-      "deleted_local": true,
-      "first_unreferenced_at": "2026-12-05T09:04:54+00:00",
-      "kind": "canonical",
-      "local_path": "data/items/c3c14c21e6aa29e67dfcef9fd92360bca7bcf73dc194b73edab1305cfac5c1a8.json",
-      "path": "bizhi-project/data/items/c3c14c21e6aa29e67dfcef9fd92360bca7bcf73dc194b73edab1305cfac5c1a8.json",
-      "sha": "652f9f94a24ba18c19c17c111754984697be99e8",
-      "sha256": "c3c14c21e6aa29e67dfcef9fd92360bca7bcf73dc194b73edab1305cfac5c1a8"
-    },
-    {
-      "archive_proof_path": "bizhi-project/data/maintenance/proofs/6309ebcdf37ac5bbb26e98286441495be3fee8b1119f91c7172ab8a60b6e5839.json",
-      "archive_proof_sha": "67f1e017c79c4d7dbae76582e8ee52f139041caa",
-      "bytes": 47538,
-      "deleted_local": true,
-      "first_unreferenced_at": "2026-12-05T09:04:54+00:00",
-      "kind": "canonical",
-      "local_path": "data/items/c50b030328ea40404a9226a56f6a762416913a5a10ee4bf5e571fafcf2e3937a.json",
-      "path": "bizhi-project/data/items/c50b030328ea40404a9226a56f6a762416913a5a10ee4bf5e571fafcf2e3937a.json",
-      "sha": "4dfdbe7c2a7eaadd2b60b7ef8e66372f19a7f786",
-      "sha256": "c50b030328ea40404a9226a56f6a762416913a5a10ee4bf5e571fafcf2e3937a"
-    },
-    {
-      "archive_proof_path": "bizhi-project/data/maintenance/proofs/6309ebcdf37ac5bbb26e98286441495be3fee8b1119f91c7172ab8a60b6e5839.json",
-      "archive_proof_sha": "67f1e017c79c4d7dbae76582e8ee52f139041caa",
-      "bytes": 549029,
-      "deleted_local": true,
-      "first_unreferenced_at": "2026-12-05T09:04:54+00:00",
-      "kind": "canonical",
-      "local_path": "data/items/c53034adfc4f537db09be14f0d7ecdd9021386400541b8c9a464344f80c2f7ae.json",
-      "path": "bizhi-project/data/items/c53034adfc4f537db09be14f0d7ecdd9021386400541b8c9a464344f80c2f7ae.json",
-      "sha": "5919505b6cb9a1200c8edadf2eb6a4698fced806",
-      "sha256": "c53034adfc4f537db09be14f0d7ecdd9021386400541b8c9a464344f80c2f7ae"
-    },
-    {
-      "archive_proof_path": "bizhi-project/data/maintenance/proofs/6309ebcdf37ac5bbb26e98286441495be3fee8b1119f91c7172ab8a60b6e5839.json",
-      "archive_proof_sha": "67f1e017c79c4d7dbae76582e8ee52f139041caa",
-      "bytes": 533056,
-      "deleted_local": true,
-      "first_unreferenced_at": "2026-12-05T09:04:54+00:00",
-      "kind": "canonical",
-      "local_path": "data/items/c60f0121d7b1b6c40fd4c2509707c0ce6754526999dad33f9080909dfcfe2e00.json",
-      "path": "bizhi-project/data/items/c60f0121d7b1b6c40fd4c2509707c0ce6754526999dad33f9080909dfcfe2e00.json",
-      "sha": "e8a6381816c7230b6a8dad9bca9397eb50e143c8",
-      "sha256": "c60f0121d7b1b6c40fd4c2509707c0ce6754526999dad33f9080909dfcfe2e00"
-    },
-    {
-      "archive_proof_path": "bizhi-project/data/maintenance/proofs/6309ebcdf37ac5bbb26e98286441495be3fee8b1119f91c7172ab8a60b6e5839.json",
-      "archive_proof_sha": "67f1e017c79c4d7dbae76582e8ee52f139041caa",
-      "bytes": 91335,
-      "deleted_local": true,
-      "first_unreferenced_at": "2026-12-05T09:04:54+00:00",
-      "kind": "canonical",
-      "local_path": "data/items/c8ee5a629c5e716b65e28332b6bfaf3004dc0df30213db0d3d0a8878c3256673.json",
-      "path": "bizhi-project/data/items/c8ee5a629c5e716b65e28332b6bfaf3004dc0df30213db0d3d0a8878c3256673.json",
-      "sha": "ebdfaa3838100cad4a97f284abd906ab74f3be12",
-      "sha256": "c8ee5a629c5e716b65e28332b6bfaf3004dc0df30213db0d3d0a8878c3256673"
-    },
-    {
-      "archive_proof_path": "bizhi-project/data/maintenance/proofs/6309ebcdf37ac5bbb26e98286441495be3fee8b1119f91c7172ab8a60b6e5839.json",
-      "archive_proof_sha": "67f1e017c79c4d7dbae76582e8ee52f139041caa",
-      "bytes": 4478,
-      "deleted_local": true,
-      "first_unreferenced_at": "2026-12-05T09:04:54+00:00",
-      "kind": "canonical",
-      "local_path": "data/items/cab148522535559c9c0da6c9d0d914e000e3e14217530ba31f1e40a02fec6f25.json",
-      "path": "bizhi-project/data/items/cab148522535559c9c0da6c9d0d914e000e3e14217530ba31f1e40a02fec6f25.json",
-      "sha": "5e6b913f796bc30ed5e0b8e6bc636ebff41a4bad",
-      "sha256": "cab148522535559c9c0da6c9d0d914e000e3e14217530ba31f1e40a02fec6f25"
-    },
-    {
-      "archive_proof_path": "bizhi-project/data/maintenance/proofs/6309ebcdf37ac5bbb26e98286441495be3fee8b1119f91c7172ab8a60b6e5839.json",
-      "archive_proof_sha": "67f1e017c79c4d7dbae76582e8ee52f139041caa",
-      "bytes": 1103511,
-      "deleted_local": true,
-      "first_unreferenced_at": "2026-12-05T09:04:54+00:00",
-      "kind": "canonical",
-      "local_path": "data/items/cc400073f879d91744ed7d3e90bd5380256895d5f53a8be393f2bd89ab194153.json",
-      "path": "bizhi-project/data/items/cc400073f879d91744ed7d3e90bd5380256895d5f53a8be393f2bd89ab194153.json",
-      "sha": "81a703f84822ec4ad6e562cd936710c84bccc2c6",
-      "sha256": "cc400073f879d91744ed7d3e90bd5380256895d5f53a8be393f2bd89ab194153"
-    },
-    {
-      "bytes": 1208,
-      "deleted_local": false,
-      "first_unreferenced_at": "2026-12-05T09:04:54+00:00",
-      "kind": "canonical",
-      "local_path": "data/items/ccd270297144a91d23cfd54000342cbe92995896e487a5bfa78ae3a019f91b64.json",
-      "path": "bizhi-project/data/items/ccd270297144a91d23cfd54000342cbe92995896e487a5bfa78ae3a019f91b64.json",
-      "sha": "3fd8b45563532b1355f8f5946d46d4e9603f0303",
-      "sha256": "ccd270297144a91d23cfd54000342cbe92995896e487a5bfa78ae3a019f91b64"
-    },
-    {
-      "bytes": 21120,
-      "deleted_local": false,
-      "first_unreferenced_at": "2026-12-08T17:14:43+00:00",
-      "kind": "canonical",
-      "local_path": "data/items/cdf77d02b3fbd0b1e4fd23e76001a3234bd06ef09aaf59b55ee31f77787ab165.json",
-      "path": "bizhi-project/data/items/cdf77d02b3fbd0b1e4fd23e76001a3234bd06ef09aaf59b55ee31f77787ab165.json",
-      "sha": "0e2e66482b660791a226c718576dec9507cb04c4",
-      "sha256": "cdf77d02b3fbd0b1e4fd23e76001a3234bd06ef09aaf59b55ee31f77787ab165"
-    },
-    {
-      "archive_proof_path": "bizhi-project/data/maintenance/proofs/6309ebcdf37ac5bbb26e98286441495be3fee8b1119f91c7172ab8a60b6e5839.json",
-      "archive_proof_sha": "67f1e017c79c4d7dbae76582e8ee52f139041caa",
-      "bytes": 10916,
-      "deleted_local": true,
-      "first_unreferenced_at": "2026-12-05T09:04:54+00:00",
-      "kind": "canonical",
-      "local_path": "data/items/ced57b90c78e67609ad73b2d4d46aee025f2f343edd975e0afa480cba5032429.json",
-      "path": "bizhi-project/data/items/ced57b90c78e67609ad73b2d4d46aee025f2f343edd975e0afa480cba5032429.json",
-      "sha": "ff25ad0863fcd57a0b439fa3bb76284448834678",
-      "sha256": "ced57b90c78e67609ad73b2d4d46aee025f2f343edd975e0afa480cba5032429"
-    },
-    {
-      "archive_proof_path": "bizhi-project/data/maintenance/proofs/6309ebcdf37ac5bbb26e98286441495be3fee8b1119f91c7172ab8a60b6e5839.json",
-      "archive_proof_sha": "67f1e017c79c4d7dbae76582e8ee52f139041caa",
-      "bytes": 25329,
-      "deleted_local": true,
-      "first_unreferenced_at": "2026-12-05T09:04:54+00:00",
-      "kind": "canonical",
-      "local_path": "data/items/cee33374978ff71f315f7b4eabfb9403e246e2b79b71ae65c40fa421a6675e60.json",
-      "path": "bizhi-project/data/items/cee33374978ff71f315f7b4eabfb9403e246e2b79b71ae65c40fa421a6675e60.json",
-      "sha": "119e96e3ffca57370a8e865498d4c06192e1a407",
-      "sha256": "cee33374978ff71f315f7b4eabfb9403e246e2b79b71ae65c40fa421a6675e60"
-    },
-    {
-      "archive_proof_path": "bizhi-project/data/maintenance/proofs/6309ebcdf37ac5bbb26e98286441495be3fee8b1119f91c7172ab8a60b6e5839.json",
-      "archive_proof_sha": "67f1e017c79c4d7dbae76582e8ee52f139041caa",
-      "bytes": 306014,
-      "deleted_local": true,
-      "first_unreferenced_at": "2026-12-05T09:04:54+00:00",
-      "kind": "canonical",
-      "local_path": "data/items/cffc557e9225e494a1ed2189494e796a8c63bc415a6aaa4580a56976e9f47296.json",
-      "path": "bizhi-project/data/items/cffc557e9225e494a1ed2189494e796a8c63bc415a6aaa4580a56976e9f47296.json",
-      "sha": "83b57666add53dfbbc1993d4e50ec794cd1fc319",
-      "sha256": "cffc557e9225e494a1ed2189494e796a8c63bc415a6aaa4580a56976e9f47296"
-    },
-    {
-      "bytes": 1223,
-      "deleted_local": false,
-      "first_unreferenced_at": "2026-12-08T17:14:43+00:00",
-      "kind": "canonical",
-      "local_path": "data/items/d0914b21b4fea59dc48f00ab2cdde6c29471359c1c17975a38550cc3bbdfbf4c.json",
-      "path": "bizhi-project/data/items/d0914b21b4fea59dc48f00ab2cdde6c29471359c1c17975a38550cc3bbdfbf4c.json",
-      "sha": "60378e8bc162470888ae4a32dc447d5109cd3294",
-      "sha256": "d0914b21b4fea59dc48f00ab2cdde6c29471359c1c17975a38550cc3bbdfbf4c"
-    },
-    {
-      "bytes": 2868,
-      "deleted_local": false,
-      "first_unreferenced_at": "2026-12-08T17:14:43+00:00",
-      "kind": "canonical",
-      "local_path": "data/items/d0ed4eb3dce784354f6651749e19f604505a8ca734a88ddc4323d07b7a765d28.json",
-      "path": "bizhi-project/data/items/d0ed4eb3dce784354f6651749e19f604505a8ca734a88ddc4323d07b7a765d28.json",
-      "sha": "2557ba4df5cb5c7f626208e7c1fd022497f135ba",
-      "sha256": "d0ed4eb3dce784354f6651749e19f604505a8ca734a88ddc4323d07b7a765d28"
-    },
-    {
-      "bytes": 1585,
-      "deleted_local": false,
-      "first_unreferenced_at": "2026-12-05T09:04:54+00:00",
-      "kind": "canonical",
-      "local_path": "data/items/d26977c06437128356034fe2c33b9583eacebd2cc1dfd4a376bcbfe13697642e.json",
-      "path": "bizhi-project/data/items/d26977c06437128356034fe2c33b9583eacebd2cc1dfd4a376bcbfe13697642e.json",
-      "sha": "9e4e479857ebbeb2f08abe152f9d7df5557176ea",
-      "sha256": "d26977c06437128356034fe2c33b9583eacebd2cc1dfd4a376bcbfe13697642e"
-    },
-    {
-      "archive_proof_path": "bizhi-project/data/maintenance/proofs/6309ebcdf37ac5bbb26e98286441495be3fee8b1119f91c7172ab8a60b6e5839.json",
-      "archive_proof_sha": "67f1e017c79c4d7dbae76582e8ee52f139041caa",
-      "bytes": 10569,
-      "deleted_local": true,
-      "first_unreferenced_at": "2026-12-05T09:04:54+00:00",
-      "kind": "canonical",
-      "local_path": "data/items/d2f4143979a1f9b957a798fc496be8b611059a4eff8b475e839429cfef608a16.json",
-      "path": "bizhi-project/data/items/d2f4143979a1f9b957a798fc496be8b611059a4eff8b475e839429cfef608a16.json",
-      "sha": "991b4f46f35ca9925fb96b2ed73b2f233b56898f",
-      "sha256": "d2f4143979a1f9b957a798fc496be8b611059a4eff8b475e839429cfef608a16"
-    },
-    {
-      "bytes": 1120,
-      "deleted_local": false,
-      "first_unreferenced_at": "2026-12-05T09:04:54+00:00",
-      "kind": "canonical",
-      "local_path": "data/items/d3a13c00485a7c40085623cec16fb5d965c13f0e3e80a08219816be5bb4d9882.json",
-      "path": "bizhi-project/data/items/d3a13c00485a7c40085623cec16fb5d965c13f0e3e80a08219816be5bb4d9882.json",
-      "sha": "fc7c41cf10b0f292bc32c36270018b41194e5666",
-      "sha256": "d3a13c00485a7c40085623cec16fb5d965c13f0e3e80a08219816be5bb4d9882"
-    },
-    {
-      "archive_proof_path": "bizhi-project/data/maintenance/proofs/6309ebcdf37ac5bbb26e98286441495be3fee8b1119f91c7172ab8a60b6e5839.json",
-      "archive_proof_sha": "67f1e017c79c4d7dbae76582e8ee52f139041caa",
-      "bytes": 6405,
-      "deleted_local": true,
-      "first_unreferenced_at": "2026-12-05T09:04:54+00:00",
-      "kind": "canonical",
-      "local_path": "data/items/d3de86da3c2059b977cfc7bf8a386b53a14a07171bd5575b72733be1c4784bcf.json",
-      "path": "bizhi-project/data/items/d3de86da3c2059b977cfc7bf8a386b53a14a07171bd5575b72733be1c4784bcf.json",
-      "sha": "b58f1d4db148dd9e2a3e00b1ea11d056f3ea0266",
-      "sha256": "d3de86da3c2059b977cfc7bf8a386b53a14a07171bd5575b72733be1c4784bcf"
-    },
-    {
-      "archive_proof_path": "bizhi-project/data/maintenance/proofs/6309ebcdf37ac5bbb26e98286441495be3fee8b1119f91c7172ab8a60b6e5839.json",
-      "archive_proof_sha": "67f1e017c79c4d7dbae76582e8ee52f139041caa",
-      "bytes": 69855,
-      "deleted_local": true,
-      "first_unreferenced_at": "2026-12-05T09:04:54+00:00",
-      "kind": "canonical",
-      "local_path": "data/items/d4f75c4c221e36fde479ebe299b75afbed5942cefeab38242831a85016ab7296.json",
-      "path": "bizhi-project/data/items/d4f75c4c221e36fde479ebe299b75afbed5942cefeab38242831a85016ab7296.json",
-      "sha": "d4247b5129a4d2c43335f7ae797cc5088d9f097f",
-      "sha256": "d4f75c4c221e36fde479ebe299b75afbed5942cefeab38242831a85016ab7296"
-    },
-    {
-      "bytes": 1120,
-      "deleted_local": false,
-      "first_unreferenced_at": "2026-12-08T17:14:43+00:00",
-      "kind": "canonical",
-      "local_path": "data/items/d55e45d49a5b7f8b7ef599e484354ebd57b6759205a174800f63fabdbe4bb144.json",
-      "path": "bizhi-project/data/items/d55e45d49a5b7f8b7ef599e484354ebd57b6759205a174800f63fabdbe4bb144.json",
-      "sha": "38ea0b92a79ceb16faff1537d63d59cb922251c2",
-      "sha256": "d55e45d49a5b7f8b7ef599e484354ebd57b6759205a174800f63fabdbe4bb144"
-    },
-    {
-      "bytes": 1302,
-      "deleted_local": false,
-      "first_unreferenced_at": "2026-12-05T09:04:54+00:00",
-      "kind": "canonical",
-      "local_path": "data/items/d65e49f417509013dd540f3ead30b79f009e1cf71acbb9c5b3ff28c7c27e6527.json",
-      "path": "bizhi-project/data/items/d65e49f417509013dd540f3ead30b79f009e1cf71acbb9c5b3ff28c7c27e6527.json",
-      "sha": "88565ab2d8a53d97b9fab66eaa629a162127d1a0",
-      "sha256": "d65e49f417509013dd540f3ead30b79f009e1cf71acbb9c5b3ff28c7c27e6527"
-    },
-    {
-      "bytes": 2682,
-      "deleted_local": false,
-      "first_unreferenced_at": "2026-12-08T17:14:43+00:00",
-      "kind": "canonical",
-      "local_path": "data/items/d6bfe0aabf1fed898be3f4c79db51a362ee5f5a314bafbbd7eee2fbfbc5e92aa.json",
-      "path": "bizhi-project/data/items/d6bfe0aabf1fed898be3f4c79db51a362ee5f5a314bafbbd7eee2fbfbc5e92aa.json",
-      "sha": "40944c7b40d013b4985ec3b84f551c2c216d48aa",
-      "sha256": "d6bfe0aabf1fed898be3f4c79db51a362ee5f5a314bafbbd7eee2fbfbc5e92aa"
-    },
-    {
-      "archive_proof_path": "bizhi-project/data/maintenance/proofs/6309ebcdf37ac5bbb26e98286441495be3fee8b1119f91c7172ab8a60b6e5839.json",
-      "archive_proof_sha": "67f1e017c79c4d7dbae76582e8ee52f139041caa",
-      "bytes": 16811,
-      "deleted_local": true,
-      "first_unreferenced_at": "2026-12-05T09:04:54+00:00",
-      "kind": "canonical",
-      "local_path": "data/items/d762450479cccdfd188ce08f88fcedb8d32eeeecbb8d93ea6348c1321d54bbbc.json",
-      "path": "bizhi-project/data/items/d762450479cccdfd188ce08f88fcedb8d32eeeecbb8d93ea6348c1321d54bbbc.json",
-      "sha": "4e06460e155e153a6d5a4d4d32422d1c93a847d5",
-      "sha256": "d762450479cccdfd188ce08f88fcedb8d32eeeecbb8d93ea6348c1321d54bbbc"
-    },
-    {
-      "archive_proof_path": "bizhi-project/data/maintenance/proofs/6309ebcdf37ac5bbb26e98286441495be3fee8b1119f91c7172ab8a60b6e5839.json",
-      "archive_proof_sha": "67f1e017c79c4d7dbae76582e8ee52f139041caa",
-      "bytes": 16779,
-      "deleted_local": true,
-      "first_unreferenced_at": "2026-12-05T09:04:54+00:00",
-      "kind": "canonical",
-      "local_path": "data/items/d80f3768a0102679ca2a2bff198323e8c7e05efaf8179e654709759bf57518e3.json",
-      "path": "bizhi-project/data/items/d80f3768a0102679ca2a2bff198323e8c7e05efaf8179e654709759bf57518e3.json",
-      "sha": "311c814e7725f2abc70c6fd7d01a1c2e9d562d7e",
-      "sha256": "d80f3768a0102679ca2a2bff198323e8c7e05efaf8179e654709759bf57518e3"
-    },
-    {
-      "archive_proof_path": "bizhi-project/data/maintenance/proofs/6309ebcdf37ac5bbb26e98286441495be3fee8b1119f91c7172ab8a60b6e5839.json",
-      "archive_proof_sha": "67f1e017c79c4d7dbae76582e8ee52f139041caa",
-      "bytes": 39099,
-      "deleted_local": true,
-      "first_unreferenced_at": "2026-12-05T09:04:54+00:00",
-      "kind": "canonical",
-      "local_path": "data/items/d8a5fb0493930cd877e41c4d9c6689fc2e63442112e99fd5ae24ca93e5fc008d.json",
-      "path": "bizhi-project/data/items/d8a5fb0493930cd877e41c4d9c6689fc2e63442112e99fd5ae24ca93e5fc008d.json",
-      "sha": "3fc42caa51109c6be07df99e91be6f93d28970a0",
-      "sha256": "d8a5fb0493930cd877e41c4d9c6689fc2e63442112e99fd5ae24ca93e5fc008d"
     }
   ]
 }

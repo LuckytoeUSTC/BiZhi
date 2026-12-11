@@ -4,6 +4,33 @@ Canonical private repository: LuckytoeUSTC/BiZhi, ID 1482265102. Verify the
 current remote identity, visibility, head and complete recursive tree before
 continuing. Source/canonical data remain private; the reader is public.
 
+## Completed December 11 feed
+
+The manual run feed-20261210T175349Z-6947f0b8 is complete. Four sources crossed the ten-day
+boundary. The final source observation was 2026-12-11 02:04:35 Shanghai time.
+The 254-item Stream includes 21 new items in Tide. There are seven Bilibili
+videos, seven dynamics, six Zhihu answers and one article. The new items
+include 25 images and four GalAster reviews. Six partial discussions show
+17 uploader-participating roots and 16 default replies. Six dynamic comment
+requests failed because of an adapter argument error. Do not revisit those
+gaps automatically. See the private comment-issues.json for this run.
+
+The verified reader at https://luckytoeustc.github.io/bizhi/ matched all 258 files.
+All eight personal-site files outside the reader were preserved.
+The previous delivery hold is historical. Owner-managed site deletion is unchanged.
+
+- Public commit 594e5c4afb60a427c103c55f62e2ef458035bf40
+- Public tree 5b0010f91fc8dff7935ae8f1825b0adb3b1f3181
+- Successful Pages workflow 48826299132
+- Feed SHA-256 5fc47e50cc1f2a8e1267647baa7f51ea01744a7775e31f9ad63c0a944469f00a
+- Receipt publication-5fc47e50cc1f2a8e1267
+- Live evidence data/workflow/evidence/feed-20261210T175349Z-6947f0b8-public-live.json
+- Completion maintenance status complete
+
+Keep the completion evidence and maintenance journal in the normal final
+private sync. A newer commit containing these records may supersede the
+checkpoint's saved base. Preserve this completed run on continuation.
+
 ## December 9 video playback investigation
 
 The owner reported playback failures and supplied a Tampermonkey V15.1 cleanup

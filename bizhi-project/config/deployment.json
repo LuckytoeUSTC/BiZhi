@@ -1,11 +1,11 @@
 {
   "audience": "public",
   "branch": "main",
-  "browser_verified_at": "2026-12-08T17:13:27.056Z",
+  "browser_verified_at": "2026-12-11T16:36:59.933Z",
   "canonical_data_public": false,
-  "expected_feed_sha256": "cea1c09c54c37c6c85e914e7a3256e2bcd963d91346e6647a4ec250f94e237be",
+  "expected_feed_sha256": "5fc47e50cc1f2a8e1267647baa7f51ea01744a7775e31f9ad63c0a944469f00a",
   "expected_url": "https://luckytoeustc.github.io/bizhi/",
-  "feed_sha256": "cea1c09c54c37c6c85e914e7a3256e2bcd963d91346e6647a4ec250f94e237be",
+  "feed_sha256": "5fc47e50cc1f2a8e1267647baa7f51ea01744a7775e31f9ad63c0a944469f00a",
   "historical_deployments": [
     {
       "audience": "public",
@@ -50,13 +50,13 @@
     "status": "owner_managed"
   },
   "pages_workflow_conclusion": "success",
-  "pages_workflow_run_id": 48115373360,
+  "pages_workflow_run_id": 48826299132,
   "path_prefix": "bizhi/",
   "provider": "github_pages",
-  "public_commit": "c691250ca8d0c4b71358c50ecae9cf8ca7c9caa3",
+  "public_commit": "594e5c4afb60a427c103c55f62e2ef458035bf40",
   "public_feed_url": "https://luckytoeustc.github.io/bizhi/data/feed.json",
-  "public_tree_sha": "06d9e2d28cc18eecf82b8e1a9bdfff0868c6ac9d",
-  "publication_receipt": "publication-cea1c09c54c37c6c85e9",
+  "public_tree_sha": "5b0010f91fc8dff7935ae8f1825b0adb3b1f3181",
+  "publication_receipt": "publication-5fc47e50cc1f2a8e1267",
   "reader_url": "https://luckytoeustc.github.io/bizhi/",
   "repository_full_name": "LuckytoeUSTC/luckytoeustc.github.io",
   "repository_id": 1450026826,
@@ -68,9 +68,9 @@
   "source_repository_id": 1482265102,
   "static_directory": "dist",
   "status": "deployed",
-  "verification_ref": "data/workflow/evidence/feed-20261208T162644Z-public-live.json",
-  "verified_at": "2026-12-08T17:14:26.030036+00:00",
-  "verified_public_files": 237,
-  "verified_stream_items": 233,
-  "verified_tide_items": 41
+  "verification_ref": "data/workflow/evidence/feed-20261210T175349Z-6947f0b8-public-live.json",
+  "verified_at": "2026-12-11T16:36:43.193842+00:00",
+  "verified_public_files": 258,
+  "verified_stream_items": 254,
+  "verified_tide_items": 21
 }
