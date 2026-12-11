@@ -5,13 +5,13 @@
   ],
   "base": {
     "branch": "main",
-    "head": "91cd3cc35caa87c478113460bc031a25c76d77d6",
+    "head": "c6c7ffe645be9f4aa8a52844533d22a3c65eeb5b",
     "private": true,
     "repository_full_name": "LuckytoeUSTC/BiZhi",
     "repository_id": 1482265102,
-    "tree_sha": "d75f5cf48a30034632be769dc0935fe97ca2428b"
+    "tree_sha": "5866f75cb8138515dbc33b19ca8fec82e87d1a00"
   },
-  "blocker": null,
+  "blocker": "Public Pages publication of the Dec 11 batch was stopped by automatic approval review. Explicit consent for the exact public payload and destination is required. See the private publication-hold.json in this run evidence.",
   "created_at": "2026-12-10T17:53:51+00:00",
   "fingerprint": {
     "authorization_sha256": "7cf7713546835d1d9ddcd9386da5eaf4cb5cb1bfef8f7a86e3eda8237a50fb89",
@@ -22,7 +22,7 @@
     "state_index_sha256": "21bf820c1acb3438b1b32b876e5fc4c5d9041241409b580af7e06a9e5ac4252f"
   },
   "format": "bizhi-workflow-progress-v1",
-  "in_flight": "persist",
+  "in_flight": "deliver",
   "plan_ref": {
     "path": "data/workflow/runs/feed-20261210T175349Z-6947f0b8.plan.json",
     "sha256": "b789762ee1f23324b4f4d3eded3913bc0a3e225f691b808af881fbb0bd084d41"
@@ -80,10 +80,22 @@
         "status": "complete"
       },
       "stage": "build"
+    },
+    "persist": {
+      "recorded_at": "2026-12-11T16:15:11+00:00",
+      "result": {
+        "evidence": {
+          "commit": "c6c7ffe645be9f4aa8a52844533d22a3c65eeb5b",
+          "inventory_sha256": "1c35b5e13795407026e8634a5606d323c34fcf0df4389c71fb4292ad0364a517",
+          "tree_sha": "5866f75cb8138515dbc33b19ca8fec82e87d1a00"
+        },
+        "status": "complete"
+      },
+      "stage": "private_persistence"
     }
   },
   "run_id": "feed-20261210T175349Z-6947f0b8",
-  "status": "active",
-  "updated_at": "2026-12-10T18:05:27+00:00",
+  "status": "blocked",
+  "updated_at": "2026-12-11T16:16:10+00:00",
   "workflow": "feed"
 }

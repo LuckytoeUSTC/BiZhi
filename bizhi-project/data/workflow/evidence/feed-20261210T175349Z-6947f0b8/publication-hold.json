@@ -1,0 +1,120 @@
+{
+  "changed_assets": [
+    {
+      "path": "bizhi/data/feed.json",
+      "sha": "910b17d2865e865326f2908f6fb8b8790491264d"
+    },
+    {
+      "path": "bizhi/data/items/03f49cc245ff0bbdfe9270ea09d8182162777a157244f909ceca03e3e961d9b0.json",
+      "sha": "585fa224bd9bfa2c6c8ff8ea163fc8d5dc25d90a"
+    },
+    {
+      "path": "bizhi/data/items/11bd0b1517b9f6908a43f63a2846236543919b815012e2dd07466380d3a4cc2f.json",
+      "sha": "3fbc0ac91d9bbe05a1ec6d642726f36c81721580"
+    },
+    {
+      "path": "bizhi/data/items/40cf73be6e91d7b7f5fddb1411eeac0500d2c83239fc79bbe12c373c0d745b6d.json",
+      "sha": "b8935057c3e469e086851c3439bd041a188b45c5"
+    },
+    {
+      "path": "bizhi/data/items/45865361c270c59eef8e3c126ec76426fc8b4ca3d98b063ab046ac08d279faf6.json",
+      "sha": "45a56922ca1782a3a36f9a6ee085b0e64ca0ae69"
+    },
+    {
+      "path": "bizhi/data/items/49ffffe2ee383acd38b771af4fac5a46e2b180045d90420bde7986bd837d4080.json",
+      "sha": "2ed06a4a8345e22b4ffc947a3cbfaab09daa01cd"
+    },
+    {
+      "path": "bizhi/data/items/622efbe99ac95fb6d475990ec9be61da27789357f7e0b2b511d132b3ec1bdeff.json",
+      "sha": "588de0379c6fe79675f205fca8fde473e0efd2d7"
+    },
+    {
+      "path": "bizhi/data/items/6feb8b933082a9f84c476b4e0072c1660f03f050f21c0e5640e0b0dd5d99f59c.json",
+      "sha": "99b9696714e093baf9b065c3f65bae6d26de8836"
+    },
+    {
+      "path": "bizhi/data/items/7cc357116db043928909465e23338faee27b4b21770fbce92ff5c656913813e7.json",
+      "sha": "f01f15008c5f4bd0396ec8e6108e660adf07ae19"
+    },
+    {
+      "path": "bizhi/data/items/8a07e80edc562cd15e9f2969f7ec350051e2f707f789dd32a7c2d5dee3a63e50.json",
+      "sha": "e13be5ea6706e6159b0d89a8672ef84211efd834"
+    },
+    {
+      "path": "bizhi/data/items/a3b904d8e984bf0d0fc2157bd6fb0600086096ed24fd0f2c12da0a83f51707a7.json",
+      "sha": "84de3afa7696a3b84174038bd3a687b3839e55ad"
+    },
+    {
+      "path": "bizhi/data/items/a3e7f0c624cdd434a8e754003237751f840afedd9c88cbf7d8ffeefe1a2a749b.json",
+      "sha": "371f03f58e1ad8dbbc1e47922ef5001de55e403a"
+    },
+    {
+      "path": "bizhi/data/items/aaed616ac918b398c895e90e77d5239ae57ed61f76e81f508c43d3506578278b.json",
+      "sha": "309046d529a5b2a8fdc5e50f9b5d93d77073c114"
+    },
+    {
+      "path": "bizhi/data/items/b18ef737c4d5c24a1b1ba7f62c214754fdea26582aceb0472480d5dd28bc5145.json",
+      "sha": "572cac00401b4e9ffddc849617f8459c66160038"
+    },
+    {
+      "path": "bizhi/data/items/b363e487076798c555294271f3100fd196e061edbe300da66a1fe2c8cea4ae48.json",
+      "sha": "4d2884ed56f704258840f359f64a63c62164d37e"
+    },
+    {
+      "path": "bizhi/data/items/baff8f3c13c4e9e3529128d7924512e1afe5d59968d7b9013bd1935e1cd3544c.json",
+      "sha": "b199f178fd15c87bbde05571bf5b83783fad8804"
+    },
+    {
+      "path": "bizhi/data/items/c7213a4166a4b4b5421a7a6c2527e1321cd38dd331609d4802ca8d54180252d1.json",
+      "sha": "853d98b0b2f242215a1c7bb08504ac50a2e1e2bd"
+    },
+    {
+      "path": "bizhi/data/items/c8767d172e68c446aa808a92a37323b5f6acdbcdeb4f5f8d074ca0bb5a3e0a4d.json",
+      "sha": "e3fbb07ee31c7047c92b135401cbdf88559999c2"
+    },
+    {
+      "path": "bizhi/data/items/c8ea00461d00c863d7c6a2ee1d41d28f01ca668247a00d08ec74002e9b503990.json",
+      "sha": "4073351aa51b5da58d55b4919616846cf9a30c40"
+    },
+    {
+      "path": "bizhi/data/items/d3eb1255d8b658b63e78242146d6f1c0c97db158c6171a115c0f54e12220aa7b.json",
+      "sha": "8e463717f0201eaa3a75fc994ee93c3648d0ede6"
+    },
+    {
+      "path": "bizhi/data/items/d89d5d64b96b69b290b3bfec9a6ce36d6d397e26d7d2a281bc55a7b5d265bce2.json",
+      "sha": "075656869c0ffbb90d5671f557e3b335bd80ff25"
+    },
+    {
+      "path": "bizhi/data/items/f3f52e92efe0d9507b910ce950aa7e6eeebca39dd3fcbda9a39ea0abf9ecda46.json",
+      "sha": "a66a508dbf9eac580e4b2d022d764ffe5caa6385"
+    }
+  ],
+  "inventory_sha256": "23f2dece7612ceba96eda844dd2ed2e70f52f6b698525c4f94a605b037eba78e",
+  "next_step": "After explicit approval, confirm the same source and feed hash, reconcile the head and verify the original Pages destination before continuing this delivery. No new Feed.",
+  "private_commit": "c6c7ffe645be9f4aa8a52844533d22a3c65eeb5b",
+  "public_base": {
+    "branch": "main",
+    "head": "c691250ca8d0c4b71358c50ecae9cf8ca7c9caa3",
+    "private": false,
+    "repository_full_name": "LuckytoeUSTC/luckytoeustc.github.io",
+    "repository_id": 1450026826,
+    "tree_sha": "06d9e2d28cc18eecf82b8e1a9bdfff0868c6ac9d"
+  },
+  "public_plan": {
+    "bytes": 3867168,
+    "changed_files": 22,
+    "deleted_files": 0,
+    "feed_sha256": "5fc47e50cc1f2a8e1267647baa7f51ea01744a7775e31f9ad63c0a944469f00a",
+    "files": 258,
+    "noop": false,
+    "prefix": "bizhi/",
+    "preserved_outside_prefix": 8,
+    "reader_url": "https://luckytoeustc.github.io/bizhi/",
+    "unchanged_files": 236,
+    "upload_blobs": 22,
+    "upload_bytes": 623323
+  },
+  "published": false,
+  "reason": "Automatic approval review rejected creating a tree for the public Pages repository. Potentially sensitive third-party posts, images, comments and reviews require explicit authorization for this exact payload at this public destination. No bypass or publication attempted after the decision.",
+  "run_id": "feed-20261210T175349Z-6947f0b8"
+}
