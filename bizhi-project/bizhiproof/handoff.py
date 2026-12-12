@@ -17,6 +17,8 @@ CURRENT = "data/workflow/current.json"
 FORMAT = "bizhi-workflow-progress-v1"
 REPOSITORY = "LuckytoeUSTC/BiZhi"
 REPOSITORY_ID = 1482265102
+RECURRING_ID = "owner-approval-20261212-recurring-uploads-and-pages"
+RECURRING_REF = "config/authorization.json#" + RECURRING_ID
 STAGES = ("acquisition", "build", "private_persistence", "delivery")
 
 
@@ -72,6 +74,43 @@ def _ref(value):
     if not isinstance(value, str) or not value or len(value) > 512 or any(ord(x) < 32 for x in value):
         raise ValidationError("Evidence references must be nonempty bounded text")
     return value
+
+
+def _recurring_evidence(root, supplied, delivery):
+    """Locate the owner's private evidence for this route. No permission is granted."""
+    path = safe_path(root, "config/authorization.json")
+    if supplied["branch"] != "main" or not path.is_file():
+        return False
+    registry = load_json(path)
+    inheritance = registry.get("project_authorization_inheritance", {})
+    if (inheritance.get("recurring_publication_evidence_ref") != RECURRING_ID
+            or registry.get("platform_review_override") is not False
+            or registry.get("repository") != {"full_name": REPOSITORY, "id": REPOSITORY_ID,
+                                              "required_visibility": "private"}):
+        return False
+    matches = [row for row in registry.get("evidence", [])
+               if isinstance(row, dict) and row.get("id") == RECURRING_ID]
+    if (len(matches) != 1 or matches[0].get("status") != "active"
+            or matches[0].get("expires_at", False) is not None
+            or not matches[0].get("original_instruction")):
+        return False
+    scope = registry.get("standing_scope", {})
+    if scope.get("persist_project_incrementally") is not True:
+        return False
+    if not delivery:
+        return True
+    deployment = safe_path(root, "config/deployment.json")
+    if not deployment.is_file() or scope.get("publish_validated_reader_projection") is not True:
+        return False
+    reader = registry.get("public_reader", {})
+    route = {"repository_full_name": "LuckytoeUSTC/luckytoeustc.github.io",
+             "repository_id": 1450026826, "branch": "main", "path_prefix": "bizhi/",
+             "provider": "github_pages", "required_visibility": "public",
+             "audience": "public", "canonical_data_public": False}
+    url = "https://luckytoeustc.github.io/bizhi/"
+    live = load_json(deployment)
+    return (reader.get("url") == live.get("reader_url") == url
+            and all(reader.get(k) == live.get(k) == v for k, v in route.items()))
 
 
 def _read(root):
@@ -214,6 +253,7 @@ def _summary(root, record, plan, checkpoint_sha, supplied):
             "plan_ref": record["plan_ref"], "base_head": record["base"]["head"],
             "stages": counts, "next_action": next_action,
             "authorization_evidence_count": len(record["authorization_evidence"]),
+            "recurring_evidence_ref": record.get("recurring_evidence_ref"),
             "permission_granted_by_checkpoint": False, "remote_verified_by_helper": False,
             "comment_backlog_required": False,
             "maintenance": record.get("maintenance"),
@@ -298,6 +338,9 @@ def start(root, remote, *, run_id, mode="feed", days=10, item_ids=None, evidence
             _preserve_completed(root, current)
         if safe_path(root, "data/workflow/runs/" + run_id + ".complete.json").exists():
             raise ValidationError("Historical completed run IDs cannot be reused after plan archival")
+        recurring = _recurring_evidence(root, supplied, delivery)
+        if recurring and RECURRING_REF not in refs and len(refs) < 20:
+            refs = sorted([*refs, RECURRING_REF])
         full = make_plan(read_state(root), read_sources(root), days=days, mode=mode, item_ids=item_ids) if mode != "launch" else {"workflow": "launch"}
         actions = []
         rows = full.get("sources", []) if mode == "feed" else full.get("targets", [])
@@ -336,6 +379,8 @@ def start(root, remote, *, run_id, mode="feed", days=10, item_ids=None, evidence
                   "receipts": {}, "in_flight": None, "blocker": None,
                   "authorization_evidence": refs,
                   "authority_note": "Evidence only; this record cannot grant permission or override current approval review."}
+        if recurring:
+            record["recurring_evidence_ref"] = RECURRING_REF
         atomic_json(target, record)
         return {**_summary(root, record, frozen, _file_hash(target), supplied), "created": True}
 

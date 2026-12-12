@@ -7,6 +7,35 @@ config/authorization.json preserves the exact private-storage and public-reader 
 provenance. Creator grants remain in the existing registry and are resolved by
 helpers per target rather than printed wholesale.
 
+## Indefinite approval for similar batches from December 12, 2026
+
+Use the private record
+`config/authorization.json#owner-approval-20261212-recurring-uploads-and-pages`.
+It contains the owner's exact instruction, the preceding question naming both
+repositories, the owner's answer and a link to the original batch receipt.
+The separate later instruction extends that scope to future similar uploads
+and publication across this project. It has no expiry. Apply any later change
+or withdrawal immediately, including one made in the current conversation.
+
+| Operation on main | Covered material |
+| --- | --- |
+| Private save to LuckytoeUSTC/BiZhi | Full bizhi-project/data/state.json, historical metadata and publication log, source evidence, authorized originals and discussions, private grants, progress, prepared reader files, maintenance and delivery receipts within the existing prefixes. |
+| Public release to LuckytoeUSTC/luckytoeustc.github.io under bizhi/ | Anyone may read the validated reader, including new and revised authorized originals, pictures, official embeds, comments, default replies and AI Reviews. Keep all private records out. |
+
+For a similar requested update, read the actual evidence and check both
+destinations before writing. Apply the existing creator rules. A new date,
+large full index, changed content count, or final receipt sync does not by
+itself require another owner confirmation. Keep the requested delivery option
+explicit. A private-only run stays private. No schedule is created.
+
+New Feed, Seek and Launch checkpoints carry a compact recurring_evidence_ref
+when the active record matches the route. This preserves all caller references
+even if the normal list already contains 20. Previously completed runs retain
+their own historical evidence. A reference points to the original instruction
+and confers no access. Never treat it as resolution of an actual refusal.
+If review asks for information, use the exact scope and owner provenance where
+supported. Keep GitHub settings unchanged and honor any platform rejection.
+
 ## Project-wide authorization recorded on December 6
 
 The owner explicitly approved saving the prepared repair code, creator permission

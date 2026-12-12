@@ -4,6 +4,11 @@ Canonical private repository: LuckytoeUSTC/BiZhi, ID 1482265102. Verify the
 current remote identity, visibility, head and complete recursive tree before
 continuing. Source/canonical data remain private; the reader is public.
 
+For future similar batches see config/authorization.json evidence
+owner-approval-20261212-recurring-uploads-and-pages. This later owner instruction
+covers complete private state uploads and validated public Pages delivery
+without a deadline. Follow later owner changes and platform controls.
+
 ## Completed Feed feed-20261212T144942Z-e2d0868d
 
 The manual delivery is complete. Discovery coverage was complete across 4 recorded sources.

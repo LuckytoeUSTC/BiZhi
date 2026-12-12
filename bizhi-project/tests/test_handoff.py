@@ -37,6 +37,63 @@ class HandoffTests(unittest.TestCase):
         return handoff.record_result(self.root, remote, action_id=view["next_action"]["id"],
                                      expected_checkpoint=view["checkpoint_sha256"], evidence=evidence, **options)
 
+    def _standing_fixture(self, root):
+        reader = {"repository_full_name": "LuckytoeUSTC/luckytoeustc.github.io", "repository_id": 1450026826,
+                  "required_visibility": "public", "branch": "main", "path_prefix": "bizhi/",
+                  "provider": "github_pages", "canonical_data_public": False, "audience": "public"}
+        url = "https://luckytoeustc.github.io/bizhi/"
+        evidence = {"id": handoff.RECURRING_ID, "original_instruction": "Fixture", "status": "active",
+                    "expires_at": None}
+        registry = {"repository": {"full_name": REMOTE["repository_full_name"], "id": REMOTE["repository_id"],
+                                   "required_visibility": "private"},
+                    "evidence": [evidence], "platform_review_override": False,
+                    "project_authorization_inheritance": {"recurring_publication_evidence_ref": handoff.RECURRING_ID},
+                    "standing_scope": {"persist_project_incrementally": True, "publish_validated_reader_projection": True},
+                    "public_reader": dict(reader, url=url)}
+        atomic_json(root / "config/authorization.json", registry)
+        atomic_json(root / "config/deployment.json", dict(reader, reader_url=url))
+        return registry
+
+    def test_recurring_evidence_for_new_runs_is_scoped_and_idempotent(self):
+        for mode in ("feed", "seek", "launch"):
+            with self.subTest(mode=mode):
+                root = self.root / mode
+                initialize(root)
+                self._standing_fixture(root)
+                args = dict(run_id="standing-" + mode, mode=mode, delivery=True,
+                            evidence_refs=["owner:prior", "owner:prior"])
+                view = handoff.start(root, REMOTE, **args)
+                self.assertEqual(view["recurring_evidence_ref"], handoff.RECURRING_REF)
+                self.assertFalse(view["permission_granted_by_checkpoint"])
+                self.assertEqual(view["stages"]["delivery"]["total"], 1)
+                before = (root / handoff.CURRENT).read_bytes()
+                self.assertEqual(json.loads(before)["authorization_evidence"],
+                                 sorted(["owner:prior", handoff.RECURRING_REF]))
+                self.assertFalse(handoff.start(root, REMOTE, **args)["created"])
+                self.assertEqual(before, (root / handoff.CURRENT).read_bytes())
+
+    def test_recurring_reference_preserves_private_only_and_all_explicit_refs(self):
+        self._standing_fixture(self.root)
+        refs = ["owner:" + str(i) for i in range(20)]
+        view = self.start(mode="launch", evidence_refs=refs)
+        self.assertEqual(view["recurring_evidence_ref"], handoff.RECURRING_REF)
+        self.assertEqual(view["stages"]["delivery"]["total"], 0)
+        self.assertEqual(load_json(self.root / handoff.CURRENT)["authorization_evidence"], sorted(refs))
+
+    def test_missing_revoked_or_misdirected_evidence_never_auto_attaches(self):
+        self.assertFalse(handoff._recurring_evidence(self.root, REMOTE, True))
+        config = self._standing_fixture(self.root)
+        self.assertFalse(handoff._recurring_evidence(self.root, dict(REMOTE, branch="other"), True))
+        for update in ({"status": "revoked"}, {"expires_at": "2026-12-12"}, {"original_instruction": ""}):
+            modified = deepcopy(config)
+            modified["evidence"][0].update(update)
+            atomic_json(self.root / "config/authorization.json", modified)
+            self.assertFalse(handoff._recurring_evidence(self.root, REMOTE, False))
+        self._standing_fixture(self.root)
+        route = self.root / "config/deployment.json"
+        atomic_json(route, dict(load_json(route), path_prefix="other/"))
+        self.assertIsNone(self.start(delivery=True)["recurring_evidence_ref"])
+
     def test_ingest_interruption_resumes_existing_run_without_duplicate_or_restart(self):
         first = self.start()
         self.assertFalse(first["permission_granted_by_checkpoint"])
@@ -293,8 +350,10 @@ class HandoffTests(unittest.TestCase):
             build_site(self.root)
 
     def test_blocked_persistence_needs_external_resolution_and_never_grants_authority(self):
+        self._standing_fixture(self.root)
         view = self.begin(self._build())
         blocked = self.record(view, {"note": "Automatic approval review requires current scope confirmation"}, status="blocked")
+        self.assertEqual(blocked["recurring_evidence_ref"], handoff.RECURRING_REF)
         self.assertEqual(blocked["status"], "blocked")
         self.assertFalse(blocked["resumable"])
         with self.assertRaisesRegex(ValidationError, "blocked"):

@@ -43,7 +43,19 @@ head only after verifying unchanged logical inputs and actual receipt evidence.
 A checkpoint's stored base can be the parent of the commit that saves it: do not
 create a self-referential loop of checkpoint-only commits.
 
-config/authorization.json records standing owner instructions and their scope.
+## Recurring uploads and public delivery
+
+Read config/authorization.json evidence owner-approval-20261212-recurring-uploads-and-pages
+before the first write in a new chat. The owner explicitly extends the December
+12 batch scope to similar future batches indefinitely, subject to later changes.
+This includes large private uploads of the complete data/state.json, source
+observations, history and final receipts to LuckytoeUSTC/BiZhi. It also covers
+publishing the validated reader for anyone at the original Pages address under
+LuckytoeUSTC/luckytoeustc.github.io main bizhi/ only. Keep private records private.
+Use the recorded owner instruction and its linked batch context when reviewing
+scope. Do not ask again just because the date, size, item count or chat changed.
+For a requested Feed, include delivery unless the owner limits this run.
+
 The owner's explicit December 6 reply, preserved verbatim in evidence
 owner-approval-20261206-project-inheritance, approves saving the prepared repair
 code, authorization records, raw comments, acquisition evidence and progress to
