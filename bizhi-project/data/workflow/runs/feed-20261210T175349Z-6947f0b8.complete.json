@@ -1,0 +1,131 @@
+{
+  "authority_note": "Evidence only; this record cannot grant permission or override current approval review.",
+  "authorization_evidence": [
+    "config/authorization.json#owner-approval-20261206-project-inheritance",
+    "data/workflow/evidence/feed-20261210T175349Z-6947f0b8/public-release-approval.json"
+  ],
+  "base": {
+    "branch": "main",
+    "head": "998e26b6618164263c2b13b37b613e5f741ae8f9",
+    "private": true,
+    "repository_full_name": "LuckytoeUSTC/BiZhi",
+    "repository_id": 1482265102,
+    "tree_sha": "15b1b03b8ba282b6d2ba780d496aea406b4059f3"
+  },
+  "blocker": null,
+  "created_at": "2026-12-10T17:53:51+00:00",
+  "fingerprint": {
+    "authorization_sha256": "7cf7713546835d1d9ddcd9386da5eaf4cb5cb1bfef8f7a86e3eda8237a50fb89",
+    "creator-permissions_sha256": "322a85f8f3ea3be354c74263aba8db2e77d36de08cbab0f1a2b7c2876139239c",
+    "deployment_sha256": "85fbfc6a51adf6ba6e34d7efc407bc90d5000cd5aa6c1c5b46a25fcdf8dd836b",
+    "retention_sha256": "54e5b1bc6e735aec26b380d272295c61183e729b1560df466a51975cc0d4bb04",
+    "sources_sha256": "4307c59e22aaee90ea0802467f0a7d6bfd9f20b35cd6d2c0aa04d40db1d0f67f",
+    "state_index_sha256": "a9bc602d3e14767d62b095e523e1f606e4c2f824b7c8f10cf1e635c79754ed8d"
+  },
+  "format": "bizhi-workflow-progress-v1",
+  "in_flight": null,
+  "last_reconciliation_evidence": "data/workflow/evidence/feed-20261210T175349Z-6947f0b8/public-release-approval.json",
+  "maintenance": {
+    "archived_files": 0,
+    "candidates": 196,
+    "changed": true,
+    "completed_at": "2026-12-11T16:37:36+00:00",
+    "deleted_local_files": 0,
+    "format": "bizhi-storage-maintenance-summary-v1",
+    "journal_sha256": "4ed5e8a81650394266ac6304cd5b9702063d08cabc1251a42d15d4156619e055",
+    "private_persistence_required": true,
+    "reclaimed_bytes": 0,
+    "referenced": 509,
+    "remote_delete_manifest": "data/maintenance/remote-delete-candidates.json",
+    "scanned": 558,
+    "status": "complete",
+    "trigger": "workflow_completion"
+  },
+  "plan_ref": {
+    "path": "data/workflow/runs/feed-20261210T175349Z-6947f0b8.plan.json",
+    "sha256": "b789762ee1f23324b4f4d3eded3913bc0a3e225f691b808af881fbb0bd084d41"
+  },
+  "receipts": {
+    "acquire-22b751e20045f2ee": {
+      "recorded_at": "2026-12-10T18:04:57+00:00",
+      "result": {
+        "evidence": {
+          "run_id": "feed-20261210T175349Z-6947f0b8-acquire-22b751e20045f2ee"
+        },
+        "status": "complete"
+      },
+      "stage": "acquisition"
+    },
+    "acquire-59c37a5220e94b39": {
+      "recorded_at": "2026-12-10T18:04:11+00:00",
+      "result": {
+        "evidence": {
+          "run_id": "feed-20261210T175349Z-6947f0b8-acquire-59c37a5220e94b39"
+        },
+        "status": "complete"
+      },
+      "stage": "acquisition"
+    },
+    "acquire-c041478246c141f3": {
+      "recorded_at": "2026-12-10T17:59:05+00:00",
+      "result": {
+        "evidence": {
+          "run_id": "feed-20261210T175349Z-6947f0b8-acquire-c041478246c141f3"
+        },
+        "status": "complete"
+      },
+      "stage": "acquisition"
+    },
+    "acquire-eff3150682b3de4b": {
+      "recorded_at": "2026-12-10T18:03:27+00:00",
+      "result": {
+        "evidence": {
+          "run_id": "feed-20261210T175349Z-6947f0b8-acquire-eff3150682b3de4b"
+        },
+        "status": "complete"
+      },
+      "stage": "acquisition"
+    },
+    "build": {
+      "recorded_at": "2026-12-10T18:05:26+00:00",
+      "result": {
+        "evidence": {
+          "artifact": {
+            "path": "dist/data/feed.json",
+            "sha256": "5fc47e50cc1f2a8e1267647baa7f51ea01744a7775e31f9ad63c0a944469f00a"
+          }
+        },
+        "status": "complete"
+      },
+      "stage": "build"
+    },
+    "deliver": {
+      "recorded_at": "2026-12-11T16:37:35+00:00",
+      "result": {
+        "evidence": {
+          "receipt_id": "publication-5fc47e50cc1f2a8e1267",
+          "url": "https://luckytoeustc.github.io/bizhi/",
+          "verification_ref": "data/workflow/evidence/feed-20261210T175349Z-6947f0b8-public-live.json"
+        },
+        "status": "complete"
+      },
+      "stage": "delivery"
+    },
+    "persist": {
+      "recorded_at": "2026-12-11T16:15:11+00:00",
+      "result": {
+        "evidence": {
+          "commit": "c6c7ffe645be9f4aa8a52844533d22a3c65eeb5b",
+          "inventory_sha256": "1c35b5e13795407026e8634a5606d323c34fcf0df4389c71fb4292ad0364a517",
+          "tree_sha": "5866f75cb8138515dbc33b19ca8fec82e87d1a00"
+        },
+        "status": "complete"
+      },
+      "stage": "private_persistence"
+    }
+  },
+  "run_id": "feed-20261210T175349Z-6947f0b8",
+  "status": "complete",
+  "updated_at": "2026-12-11T16:37:36+00:00",
+  "workflow": "feed"
+}
