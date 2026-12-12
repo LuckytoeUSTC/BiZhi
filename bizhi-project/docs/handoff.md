@@ -4,6 +4,29 @@ Canonical private repository: LuckytoeUSTC/BiZhi, ID 1482265102. Verify the
 current remote identity, visibility, head and complete recursive tree before
 continuing. Source/canonical data remain private; the reader is public.
 
+## Completed Feed feed-20261212T144942Z-e2d0868d
+
+The manual delivery is complete. Discovery coverage was complete across 4 recorded sources.
+The latest successful source check was 2026-12-12T22:56:45+08:00 in Shanghai.
+Stream contains 269 items. Tide contains 15 items and 5 body images.
+Tide includes 3 ready AI reviews. The configured review author has
+0 Tide entries without a ready review.
+Requested comment coverage included complete 1, partial 7. The reader displays 13 discussion
+roots and 13 replies in Tide, including 13 default previews.
+Keep partial coverage as recorded. Do not revisit comment gaps automatically.
+
+All 273 reader files at https://luckytoeustc.github.io/bizhi/ matched the build.
+The 8 personal-site files outside the reader remained unchanged.
+The owner manages the earlier Sites retirement.
+
+- Public commit 67e982264ef8b7c40b33750a0651d0d4dea7fe0e
+- Public tree 90d957471f5e4c74c9c15120c9ea35ec312b47bb
+- Successful Pages workflow 48988955469
+- Feed SHA-256 4aa112e2ec64ba7d7090079188e1a06cf0e9e7548dd18b4fea6ef9ca932ddb53
+- Receipt publication-4aa112e2ec64ba7d7090
+- Live evidence data/workflow/evidence/feed-20261212T144942Z-e2d0868d-public-live.json
+- Completion maintenance status complete
+
 ## Completed December 11 feed
 
 The manual run feed-20261210T175349Z-6947f0b8 is complete. Four sources crossed the ten-day
