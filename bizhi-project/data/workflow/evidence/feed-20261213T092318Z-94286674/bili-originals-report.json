@@ -1,0 +1,27 @@
+{
+  "batches": [
+    {
+      "counts": {
+        "edited": 0,
+        "new": 0,
+        "supplement": 8,
+        "unchanged": 3
+      },
+      "items": 11,
+      "source_id": "bilibili:following"
+    }
+  ],
+  "body_not_applicable": 3,
+  "body_ready": 8,
+  "collection_id": "feed-20261213T092318Z-94286674-originals",
+  "counts": {
+    "edited": 0,
+    "new": 0,
+    "supplement": 8,
+    "unchanged": 3
+  },
+  "image_records": 10,
+  "purpose": "supplement",
+  "state_written": false,
+  "tide_unchanged": true
+}

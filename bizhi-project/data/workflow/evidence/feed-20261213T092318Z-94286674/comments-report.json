@@ -1,0 +1,124 @@
+{
+  "collection_id": "feed-20261213T092318Z-94286674-comments",
+  "counts": {
+    "edited": 0,
+    "new": 0,
+    "supplement": 10,
+    "unchanged": 0
+  },
+  "items": [
+    {
+      "attempt_only": false,
+      "attempt_status": "partial",
+      "coverage": "partial",
+      "decisions_pending": [],
+      "id": "bilibili:video:BV1fDCfzsEJZ",
+      "missing_times": [],
+      "observed_comments": 28,
+      "preserved_previous_complete": false,
+      "scope": "uploader_selected"
+    },
+    {
+      "attempt_only": false,
+      "attempt_status": "partial",
+      "coverage": "partial",
+      "decisions_pending": [],
+      "id": "bilibili:video:BV1y9yTzsENT",
+      "missing_times": [],
+      "observed_comments": 24,
+      "preserved_previous_complete": false,
+      "scope": "uploader_selected"
+    },
+    {
+      "attempt_only": false,
+      "attempt_status": "partial",
+      "coverage": "partial",
+      "decisions_pending": [],
+      "id": "bilibili:video:BV1SryTzYEkQ",
+      "missing_times": [],
+      "observed_comments": 28,
+      "preserved_previous_complete": false,
+      "scope": "uploader_selected"
+    },
+    {
+      "attempt_only": false,
+      "attempt_status": "partial",
+      "coverage": "partial",
+      "decisions_pending": [],
+      "id": "bilibili:video:BV1eVyMzrE23",
+      "missing_times": [],
+      "observed_comments": 34,
+      "preserved_previous_complete": false,
+      "scope": "uploader_selected"
+    },
+    {
+      "attempt_only": false,
+      "attempt_status": "partial",
+      "coverage": "partial",
+      "decisions_pending": [],
+      "id": "bilibili:video:BV1nryMzpEhS",
+      "missing_times": [],
+      "observed_comments": 38,
+      "preserved_previous_complete": false,
+      "scope": "uploader_selected"
+    },
+    {
+      "attempt_only": false,
+      "attempt_status": "partial",
+      "coverage": "partial",
+      "decisions_pending": [],
+      "id": "bilibili:video:BV1bsyMzPERS",
+      "missing_times": [],
+      "observed_comments": 42,
+      "preserved_previous_complete": false,
+      "scope": "uploader_selected"
+    },
+    {
+      "attempt_only": false,
+      "attempt_status": "partial",
+      "coverage": "partial",
+      "decisions_pending": [],
+      "id": "bilibili:video:BV1uKyuzKENN",
+      "missing_times": [],
+      "observed_comments": 45,
+      "preserved_previous_complete": false,
+      "scope": "uploader_selected"
+    },
+    {
+      "attempt_only": false,
+      "attempt_status": "ready",
+      "coverage": "complete",
+      "decisions_pending": [],
+      "id": "bilibili:dynamic:1281066183242547201",
+      "missing_times": [],
+      "observed_comments": 2,
+      "preserved_previous_complete": false,
+      "scope": "uploader_selected"
+    },
+    {
+      "attempt_only": false,
+      "attempt_status": "partial",
+      "coverage": "partial",
+      "decisions_pending": [],
+      "id": "bilibili:dynamic:1281062115934732306",
+      "missing_times": [],
+      "observed_comments": 9,
+      "preserved_previous_complete": false,
+      "scope": "uploader_selected"
+    },
+    {
+      "attempt_only": false,
+      "attempt_status": "partial",
+      "coverage": "partial",
+      "decisions_pending": [],
+      "id": "bilibili:dynamic:1281046435014377477",
+      "missing_times": [],
+      "observed_comments": 16,
+      "preserved_previous_complete": false,
+      "scope": "uploader_selected"
+    }
+  ],
+  "purpose": "supplement",
+  "state_written": false,
+  "tide_unchanged": true
+}
