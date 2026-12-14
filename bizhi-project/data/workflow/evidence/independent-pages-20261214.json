@@ -1,0 +1,56 @@
+{
+  "schema_version": 1,
+  "id": "independent-pages-20261214",
+  "recorded_at": "2026-12-14T04:17:37.725306+00:00",
+  "authority_evidence_ref": "owner-clarification-20261214-independent-repository",
+  "status": "awaiting_pages_activation",
+  "source_snapshot": {
+    "repository_full_name": "LuckytoeUSTC/BiZhi",
+    "repository_id": 1482265102,
+    "private": true,
+    "branch": "main",
+    "head": "303458ee6318391f64d47c06366864735f9d8302",
+    "tree_sha": "eba9f1bb7d07467eb6447f07b430c4594fbb1f6f"
+  },
+  "legacy_snapshot": {
+    "repository_full_name": "LuckytoeUSTC/luckytoeustc.github.io",
+    "repository_id": 1450026826,
+    "private": false,
+    "branch": "main",
+    "head": "27dd49baf199907411cc7e58d3c9cbc45c5565ab",
+    "tree_sha": "7b12d82f6c50d37a40458f8bb2c965637485379a"
+  },
+  "prepared_reader": {
+    "repository_full_name": "LuckytoeUSTC/BiZhi",
+    "repository_id": 1482265102,
+    "private": true,
+    "branch": "gh-pages",
+    "head": "19a28fd8b65a72fc726fe2c571f8c830c8787da9",
+    "tree_sha": "06bd2d89bb72108317d74f581daacc2cc11a7ba2",
+    "files": 297,
+    "feed_sha256": "37b29b17a49a115b207ff33d6abb220174fa67b27e55de2dd4b663bf4b08932e",
+    "pages_enabled": false,
+    "live_verified": false
+  },
+  "source_feed_unchanged": true,
+  "new_collection_started": false,
+  "pages_enabled": false,
+  "live_verified": false,
+  "github_plugin_limitation": "The available GitHub plugin supports repository content writes but exposes no Pages configuration operation.",
+  "browser_observation": {
+    "origin": "https://github.com",
+    "requested_page": "https://github.com/LuckytoeUSTC/BiZhi/settings/pages",
+    "state": "signed_out",
+    "normal_sign_in_required": true
+  },
+  "tab_cleanup": {
+    "closed_finished_cloud_tabs": 18,
+    "remaining": [
+      "current reader",
+      "required GitHub sign-in handoff"
+    ],
+    "local_browser_used": false
+  },
+  "next_action": "Enable Pages for gh-pages root in the private repository, verify live delivery, then remove the legacy personal-site subtree.",
+  "legacy_reader_deleted": false
+}

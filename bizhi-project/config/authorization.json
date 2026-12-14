@@ -1,5 +1,5 @@
 {
-  "approval_handling": "Use the December 12 standing instruction and the December 6 project inheritance evidence across tasks and chats. For similar uploads and releases there is no expiry or per-batch renewal. Check the current scope, apply later owner changes and retain platform review. If review refuses an operation, preserve progress, state the actual reason and ask only for any genuinely missing approval. Never bypass a refusal.",
+  "approval_handling": "Apply the indefinite December 12 content/upload approval and December 6 project inheritance together with the December 14 independent-repository correction. Current route authority supersedes historical personal-site destinations. No renewal is needed solely for date, size or chat boundaries. Keep platform review binding; an actual rejection must be reported accurately and never bypassed.",
   "completed_one_time_cleanup": {
     "commit": "49d1de62fdcff3d3e9ae619864bd700f17f3b086",
     "prefixes": [
@@ -66,13 +66,34 @@
       "source": "Direct owner message in BiZhiProof-Tool after the December 12 Feed was confirmed published.",
       "status": "active",
       "timezone": "Asia/Shanghai"
+    },
+    {
+      "id": "owner-clarification-20261214-independent-repository",
+      "status": "active",
+      "at": "2026-12-14",
+      "timezone": "Asia/Shanghai",
+      "source": "Direct owner clarification in the current BiZhiProof-Tool conversation.",
+      "original_instruction": "\u6211\u8bf4\u8fc7\u8981\u5b8c\u5168\u8f6c\u79fb\u7684\uff0c\u4e3a\u4ec0\u4e48\u6ca1\u6709\u5b8c\u5168\u8f6c\u79fb\uff1f",
+      "context": "The owner asks why BiZhi remains in LuckytoeUSTC/luckytoeustc.github.io, and cites the independent trees-you-know-by-name repository as the intended model.",
+      "instruction": "Complete migration away from the personal website repository. Audit both repositories, update stale README and workflow instructions, and remove obsolete BiZhi files while preserving unrelated personal-site content.",
+      "implementation": "Use private LuckytoeUSTC/BiZhi main for canonical project storage and an isolated gh-pages branch root for the existing public reader. The assistant selected this branch layout under the independent-repository requirement; Pages activation and account eligibility remain unverified.",
+      "effect": "Supersede the old personal-repository publication route. Keep the existing indefinite content and private-storage authorization, now within the current independent route. Allow exact legacy bizhi/ cleanup after independently verified delivery.",
+      "exclusions": "No public main/canonical records, unrelated personal files, repository visibility changes, additional hosting providers, history rewriting, account upgrades, or new schedules."
+    },
+    {
+      "id": "owner-instruction-20261214-normal-tab-cleanup",
+      "status": "active",
+      "at": "2026-12-14",
+      "source": "Direct owner instruction in the current conversation.",
+      "original_instruction": "\u5b9a\u671f\u5173\u95ed\u6d4f\u89c8\u5668\u5185\u7684tab\u4e5f\u7b97\u4f5c\u6b63\u5e38\u6d41\u7a0b",
+      "instruction": "Include closing finished cloud-browser work tabs in the normal project workflow at phase boundaries and before finishing. Keep active handoffs, unsaved work and the useful result tab. This does not authorize a scheduled task or access to the owner's computer browser."
     }
   ],
   "exclusions": [
-    "unrelated repositories and personal website paths outside the authorized public bizhi/ reader prefix",
+    "unrelated repositories and personal website files; the old personal-repository bizhi/ subtree is authorized only for verified migration cleanup",
     "force pushes and history rewriting",
     "canonical/workflow/session/permission data in public hosting",
-    "permission-setting changes",
+    "unrelated account or plugin permission-setting changes",
     "unrequested schedules",
     "local user browser or cookie export"
   ],
@@ -87,6 +108,27 @@
         "private_repository_storage",
         "public_reader_access"
       ]
+    },
+    {
+      "at": "2026-12-14",
+      "status": "superseded",
+      "route": {
+        "audience": "public",
+        "branch": "main",
+        "canonical_data_public": false,
+        "only_artifact": "validated dist reader closure",
+        "path_prefix": "bizhi/",
+        "preserve_paths_outside_prefix": true,
+        "provider": "github_pages",
+        "repository_full_name": "LuckytoeUSTC/luckytoeustc.github.io",
+        "repository_id": 1450026826,
+        "required_visibility": "public",
+        "retention": "latest_validated_publication_only",
+        "selection_basis": "current_user_explicit_request",
+        "url": "https://luckytoeustc.github.io/bizhi/"
+      },
+      "superseded_by": "owner-clarification-20261214-independent-repository",
+      "reason": "The owner requires complete separation from the personal website repository."
     }
   ],
   "kind": "owner_instruction_evidence",
@@ -110,7 +152,8 @@
     "bizhi-project/",
     "bizhi/",
     "workflow/bizhi-follow/",
-    "archive/migration/"
+    "archive/migration/",
+    "README.md"
   ],
   "project_authorization_inheritance": {
     "applies_to": "All project tasks and conversations within the existing authorized scope.",
@@ -126,29 +169,35 @@
       "public_reader",
       "storage_maintenance",
       "one_time_hosting_correction",
-      "exclusions"
+      "exclusions",
+      "independent_repository_migration"
     ],
-    "subject_to_later_user_instructions": true
+    "subject_to_later_user_instructions": true,
+    "current_route_evidence_ref": "owner-clarification-20261214-independent-repository"
   },
   "public_reader": {
-    "audience": "public",
-    "branch": "main",
-    "canonical_data_public": false,
-    "only_artifact": "validated dist reader closure",
-    "path_prefix": "bizhi/",
-    "preserve_paths_outside_prefix": true,
     "provider": "github_pages",
-    "repository_full_name": "LuckytoeUSTC/luckytoeustc.github.io",
-    "repository_id": 1450026826,
-    "required_visibility": "public",
+    "repository_full_name": "LuckytoeUSTC/BiZhi",
+    "repository_id": 1482265102,
+    "required_visibility": "private",
+    "branch": "gh-pages",
+    "path_prefix": "",
+    "audience": "public",
+    "canonical_data_public": false,
+    "static_directory": "dist",
+    "expected_url": "https://luckytoeustc.github.io/BiZhi/",
+    "url": "https://luckytoeustc.github.io/BiZhi/",
+    "authority_evidence_ref": "owner-clarification-20261214-independent-repository",
+    "only_artifact": "validated dist reader closure plus empty root .nojekyll",
     "retention": "latest_validated_publication_only",
-    "selection_basis": "current_user_explicit_request",
-    "url": "https://luckytoeustc.github.io/bizhi/"
+    "preserve_paths_outside_prefix": false,
+    "selection_basis": "owner_independent_repository_requirement"
   },
   "repository": {
     "full_name": "LuckytoeUSTC/BiZhi",
     "id": 1482265102,
-    "required_visibility": "private"
+    "required_visibility": "private",
+    "branch": "main"
   },
   "schema_version": 1,
   "standing_scope": {
@@ -159,7 +208,8 @@
     "manual_feed_seek_status_resume": true,
     "persist_project_incrementally": true,
     "publish_validated_reader_projection": true,
-    "reclaim_unreferenced_redundant_storage": true
+    "reclaim_unreferenced_redundant_storage": true,
+    "close_finished_cloud_browser_tabs": true
   },
   "storage_maintenance": {
     "allow_post_success_maintenance": true,
@@ -169,5 +219,21 @@
     "preserve_current_originals": true,
     "protect_unfinished_work": true,
     "public_generation_compatibility_required": false
+  },
+  "independent_repository_migration": {
+    "evidence_ref": "owner-clarification-20261214-independent-repository",
+    "source_branch": "main",
+    "reader_branch": "gh-pages",
+    "forbidden_publication_repository": "LuckytoeUSTC/luckytoeustc.github.io",
+    "legacy_cleanup_only": {
+      "repository_full_name": "LuckytoeUSTC/luckytoeustc.github.io",
+      "repository_id": 1450026826,
+      "branch": "main",
+      "path_prefix": "bizhi/",
+      "expected_files": 296,
+      "preserved_personal_files": 8,
+      "condition": "Independent live reader and exact deployment identity verified first"
+    },
+    "preserve_history": true
   }
 }

@@ -17,6 +17,7 @@ PROJECT_ROOT = Path(__file__).resolve().parents[1]
 if str(PROJECT_ROOT) not in sys.path:
     sys.path.insert(0, str(PROJECT_ROOT))
 
+from bizhiproof.deployment import REPOSITORY, REPOSITORY_ID, SOURCE_BRANCH
 from bizhiproof.layout import output_directory
 from bizhiproof.state_shards import _safe_path
 from tools import publication_manifest as publication
@@ -32,13 +33,13 @@ def prepare_transport(root, base_tree, snapshot, staging, output="dist",
     root, staging = _safe_path(root), _safe_path(staging)
     if staging.is_relative_to(root) or root.is_relative_to(staging) or staging.exists():
         raise ValueError("Use a new staging directory outside the project; existing checkpoints are preserved")
-    if (snapshot.get("repository_full_name") != "LuckytoeUSTC/BiZhi"
-            or str(snapshot.get("repository_id")) != "1482265102"
-            or snapshot.get("private") is not True
+    if (not isinstance(snapshot, dict) or snapshot.get("repository_full_name") != REPOSITORY
+            or type(snapshot.get("repository_id")) is not int or snapshot["repository_id"] != REPOSITORY_ID
+            or snapshot.get("private") is not True or snapshot.get("branch") != SOURCE_BRANCH
             or any(not isinstance(snapshot.get(key), str)
                    or not re.fullmatch(r"[0-9a-f]{40}", snapshot[key]) for key in ("head", "tree"))
             or snapshot["tree"] != base_tree.get("sha")):
-        raise ValueError("Supply exact caller-verified private repository identity, head, and actual tree")
+        raise ValueError("Supply exact caller-verified private main repository identity, head, and actual tree")
     if not isinstance(max_request_bytes, int) or isinstance(max_request_bytes, bool) or max_request_bytes < 512:
         raise ValueError("Request byte limit must be an integer of at least 512")
     destination = output_directory(root, output)

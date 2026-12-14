@@ -53,10 +53,10 @@ def progress(root, snapshot, arguments, base_tree=None):
 
 def reader_url_for(settings, deployment):
     expected = {
-        "provider": "github_pages", "repository_full_name": "LuckytoeUSTC/luckytoeustc.github.io",
-        "repository_id": 1450026826, "required_visibility": "public", "branch": "main",
-        "path_prefix": "bizhi/", "audience": "public", "static_directory": "dist",
-        "expected_url": "https://luckytoeustc.github.io/bizhi/",
+        "provider": "github_pages", "repository_full_name": "LuckytoeUSTC/BiZhi",
+        "repository_id": 1482265102, "required_visibility": "private", "branch": "gh-pages",
+        "path_prefix": "", "audience": "public", "static_directory": "dist",
+        "expected_url": "https://luckytoeustc.github.io/BiZhi/",
     }
     reader = settings.get("public_reader")
     if (settings.get("reader_provider") != expected["provider"] or not isinstance(reader, dict)
@@ -81,10 +81,7 @@ def reader_url_for(settings, deployment):
 
 
 def retirement_followup(settings, deployment, reader_url):
-    if deployment is not None:
-        retirement = deployment.get("retiring_site")
-    else:
-        retirement = settings.get("historical_sites_reader")
+    retirement = deployment.get("retiring_site") if deployment is not None else None
     if retirement is None:
         return None
     if (not isinstance(retirement, dict) or retirement.get("provider") != "sites"
@@ -99,6 +96,26 @@ def retirement_followup(settings, deployment, reader_url):
     blocker = retirement.get("blocked_reason", retirement.get("blocker"))
     if isinstance(blocker, str) and blocker:
         result["blocked_reason"] = blocker[:300]
+    return result
+
+
+def hosting_migration_followup(deployment):
+    migration = deployment.get("hosting_migration") if isinstance(deployment, dict) else None
+    if migration is None:
+        return None
+    if (not isinstance(migration, dict) or migration.get("id") != "independent-pages-20261214"
+            or not isinstance(migration.get("status"), str) or not migration["status"]):
+        raise ValueError("Expected the recorded independent Pages migration status.")
+    result = {"id": migration["id"], "status": migration["status"][:80]}
+    result["pending"] = result["status"] not in ("complete", "completed", "cancelled")
+    for key, limit in (("next_action", 600), ("blocker", 300), ("evidence_ref", 512)):
+        value = migration.get(key)
+        if value is not None:
+            if not isinstance(value, str) or any(ord(char) < 32 for char in value):
+                raise ValueError("Migration follow-up fields must be bounded plain text.")
+            result[key] = value[:limit]
+    if result["pending"] and not result.get("next_action"):
+        raise ValueError("A pending hosting migration needs its recorded next action.")
     return result
 
 
@@ -124,6 +141,7 @@ def main():
     deployment = json.loads(deployment_path.read_text()) if deployment_path.is_file() else None
     reader_url = reader_url_for(settings, deployment)
     retirement = retirement_followup(settings, deployment, reader_url)
+    migration = hosting_migration_followup(deployment)
     snapshot_path = args.snapshot.resolve() if args.snapshot else None
     base_tree_path = args.base_tree.resolve() if args.base_tree else None
     if base_tree_path is not None and snapshot_path is None:
@@ -133,10 +151,10 @@ def main():
         if (not isinstance(supplied, dict)
                 or supplied.get("repository_full_name") != settings["repository_full_name"]
                 or supplied.get("repository_id") != settings["repository_id"]
-                or supplied.get("private") is not True or not supplied.get("branch")
+                or supplied.get("private") is not True or supplied.get("branch") != "main"
                 or not re.fullmatch(r"[0-9a-f]{40}", supplied.get("head", ""))
                 or not re.fullmatch(r"[0-9a-f]{40}", supplied.get("tree_sha", ""))):
-            raise ValueError("Snapshot identity, private visibility, branch, head, and actual tree are required.")
+            raise ValueError("Snapshot identity, private visibility, main branch, head, and actual tree are required.")
         if args.remote_head and args.remote_head.lower() != supplied["head"]:
             raise ValueError("--remote-head does not match the supplied snapshot.")
     elif not args.remote_head or not re.fullmatch(r"[0-9a-fA-F]{40}", args.remote_head):
@@ -152,6 +170,7 @@ def main():
               "repository_locator": settings["repository_full_name"],
               "publication_mode": settings["publication_mode"], "remote_verification_performed": False,
               "reader_url": reader_url,
+              "reader_deployment_status": deployment.get("status") if isinstance(deployment, dict) else None,
               "publication_performed": False}
     checkpoint_exists = (root / "data/workflow/current.json").is_file()
     current = progress(root, snapshot_path, ["show"], base_tree_path) if snapshot_path and checkpoint_exists else None
@@ -192,6 +211,11 @@ def main():
         output["retirement"] = retirement
         if module == "resume" and (current is None or current.get("status") == "complete"):
             output["next_action"] = retirement["next_action"]
+    if migration:
+        output["hosting_migration"] = migration
+        if (migration["pending"] and module in ("resume", "status")
+                and (current is None or current.get("status") == "complete")):
+            output["next_action"] = migration["next_action"]
     print(json.dumps(output, ensure_ascii=True, separators=(",", ":")))
 
 

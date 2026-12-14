@@ -22,6 +22,7 @@ from .model import (
 from .safety import ValidationError, reject_secrets, safe_url
 from .storage import StateLock, atomic_json, load_json
 from .layout import output_directory
+from .deployment import require_reader_configuration, require_reader_url
 from .policies import DEFAULT_COMMENT_POLICY, DEFAULT_REVIEW_POLICY, apply_source_policies, comment_policy, review_policy, review_input_hash, review_original_ready
 
 
@@ -257,10 +258,11 @@ def mark_published(root, feed_path, site_url):
 
     feed = read_public_bundle(feed_path)
     validate_feed(feed)
-    site_url = safe_url(site_url)
+    site_url = require_reader_url(safe_url(site_url))
     feed_digest = hashlib.sha256(Path(feed_path).read_bytes()).hexdigest()
     publication_id = "publication-" + feed_digest[:20]
     with StateLock(root):
+        require_reader_configuration(root)
         state = read_state(root)
         current = public_feed(state, read_sources(root))
         if ({key: value for key, value in feed.items() if key != "updated_at"}

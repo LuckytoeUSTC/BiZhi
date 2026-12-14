@@ -1,42 +1,54 @@
-# Repository routing investigation and private migration
+# Repository routing and migration history
 
-## Current status
+## Current instruction and evidence limits
 
-The owner authorized moving all BiZhi project files to a new private repository
-before investigating the earlier use of the personal website repository. The owner
-created `LuckytoeUSTC/BiZhi`, repository ID `1482265102`. Source persistence is
-private; the owner subsequently clarified that the reader URL must be public.
-That clarification did not establish a choice of hosting provider. The assistant
-selected Sites. The current user instruction explicitly restores the original
-GitHub Pages reader and removes the extra Sites site after successful restoration.
-Verify the exact canonical repository identity and private visibility before writes.
+The latest owner clarification requires the entire reader to leave the personal
+website repository, including its public `bizhi/` subtree. Private source remains
+on `main` in `LuckytoeUSTC/BiZhi`, repository ID `1482265102`. The prepared reader
+target is that repository's `gh-pages` root and expected URL
+`https://luckytoeustc.github.io/BiZhi/`. Pages is not enabled yet; account support,
+activation, and live delivery still need verification. Future Feed publication
+must not write to the personal repository. Keep its working reader until the
+replacement is verified, then apply the reviewed old-reader cleanup.
+Follow [the current handoff](handoff.md) for progress. The chronology below
+describes what earlier records establish; it does not reinstate an old route.
 
-The complete private copy is committed and verified at
-`13ed38d934e9712eb7dd851ee0b91c7b1b1bcc87`, actual tree
-`426dbe4d61e5d00b076f5e560395745a0a062cef`. It preserves the exact 456-file
-initial inventory and both current item-reference closures. Cleanup of the old
-project directories is also complete and verified at commit
-`49d1de62fdcff3d3e9ae619864bd700f17f3b086`, as detailed below.
+Historical authorization records, deployment receipts, source URLs, and Git
+objects stay unchanged. A later correction changes future work, not past facts.
 
-The active public target is `https://luckytoeustc.github.io/bizhi/`, served from
-public `LuckytoeUSTC/luckytoeustc.github.io`, ID `1450026826`, branch `main`,
-prefix `bizhi/`. Only the validated reader projection may be restored there.
-Source, canonical state, grants, workflow records and archives stay private;
-all unrelated personal-site paths remain unchanged. Pages restoration is verified
-at public commit `91b79bdc784db8a840fef243791e1435ecc57470`, actual tree
-`9e8325834ec44c95bd0c1e9a467cafef2c9af040`. GitHub Pages workflow 47619213628
-succeeded. All 196 live reader assets match their expected hashes; all eight
-personal-site files are unchanged. The owner subsequently took over deletion of
-the extra Sites project manually. Automated authentication and deletion are stopped;
-no completed deletion is claimed. The handoff is recorded in
-`config/deployment.json` under `owner_managed_site_deletion`; `retiring_site` is null.
+## Verified routing chronology
 
-Previous Sites delivery is retained as historical evidence, including the initial
-173-item receipt `publication-15f8b29ce04e0fa10abb` and the later 192-item receipt
-listed in `docs/handoff.md`. Historical success does not establish that the owner
-selected Sites, and it does not prove that Pages restoration or site deletion has
-already occurred. `config/deployment.json` separates verified Pages routing and pending Sites
-retirement from those old provider receipts.
+| Stage | Evidence and meaning |
+| --- | --- |
+| November 30, 2026 | The initial implementation reused the already enabled personal Pages repository for source and reader. The committed instructions describe convenience; they do not establish that the requested separate repository was created. |
+| December 3 | The saved owner instruction required moving all project files to a new private repository before investigating the original routing. The owner created `LuckytoeUSTC/BiZhi`. |
+| December 4 UTC / December 5 Shanghai | The complete initial private copy and deletion of 52 old project paths were verified. The assistant-selected Sites reader was also deployed. The owner had required public access, which did not itself select Sites. |
+| December 6, 14:36-14:44 Shanghai | `launch-20261206-pages-restore` restored the validated reader to the personal Pages repository. Its saved authority reference identifies a conversation request to restore the original reader and delete the extra Site. |
+| December 6, 16:06 Shanghai | A later owner handoff stopped automated Sites authentication and deletion. The owner would handle deletion; no verified deletion is recorded. |
+| December 12 | The saved batch question explicitly named public `LuckytoeUSTC/luckytoeustc.github.io/bizhi/`; the saved answer approved that batch's private save and public publication. A separate instruction extended similar future batches without expiry, subject to later owner changes. |
+| Latest clarification | The owner requires complete departure from the personal repository. This instruction supersedes the earlier operational routing. The replacement must be verified before completion is claimed. |
+
+The December 6 restoration record contains an English summary and an authority
+reference, but not the original verbatim user message or its exact instruction
+timestamp. Its workflow timestamps prove when the restoration ran. Do not present
+the summary as an independently recovered quotation or infer an unrecorded
+reason for the owner's earlier wording.
+
+The restoration completed at public commit
+`91b79bdc784db8a840fef243791e1435ecc57470`, tree
+`9e8325834ec44c95bd0c1e9a467cafef2c9af040`; Pages workflow `47619213628`
+succeeded. All 196 reader files then matched the prepared payload and all eight
+unrelated personal-site files remained unchanged. It used the existing 192-item
+Stream and 19-item Tide, with no new source collection. Those are restoration-time
+counts, not current totals.
+
+Pinned evidence at the audited private commit:
+
+- [Restoration completion and authority reference](https://github.com/LuckytoeUSTC/BiZhi/blob/303458ee6318391f64d47c06366864735f9d8302/bizhi-project/data/workflow/runs/launch-20261206-pages-restore.complete.json).
+- [Restoration live verification](https://github.com/LuckytoeUSTC/BiZhi/blob/303458ee6318391f64d47c06366864735f9d8302/bizhi-project/data/workflow/evidence/launch-20261206-pages-restore-live.json).
+- [Owner-managed Sites handoff](https://github.com/LuckytoeUSTC/BiZhi/blob/303458ee6318391f64d47c06366864735f9d8302/bizhi-project/data/workflow/evidence/sites-retirement-owner-handoff-20261206.json).
+- [December 12 batch question and answer](https://github.com/LuckytoeUSTC/BiZhi/blob/303458ee6318391f64d47c06366864735f9d8302/bizhi-project/data/workflow/evidence/feed-20261212T144942Z-e2d0868d/batch-approval.json).
+- [Authorization record with the later recurring instruction](https://github.com/LuckytoeUSTC/BiZhi/blob/303458ee6318391f64d47c06366864735f9d8302/bizhi-project/config/authorization.json).
 
 ## What the Git history establishes
 
@@ -71,7 +83,7 @@ automatic repository selection, or a connector limitation without new evidence.
 The original decision-making beyond the committed instructions is not recorded
 in these Git objects.
 
-## Private-copy and cleanup boundaries
+## Historical private-copy and cleanup boundaries
 
 Preserve the complete current source, configuration, tests, canonical state,
 current item-reference closures, generated reader bundle, historical acquisition
@@ -87,11 +99,12 @@ snapshot contained 52 project files under `bizhi-project/` and `bizhi/`. These a
 historical planning inputs, not an executed deletion or a substitute for a fresh
 remote snapshot.
 
-After verifying the complete private copy, resolve a fresh head and complete
-recursive tree of the old repository. Reconcile current ownership and blob hashes,
-then remove only the verified project paths within those two prefixes using an
-expected-head lease. Preserve every unrelated path and concurrent change. Never
-force push or rewrite the personal repository's existing Git history.
+The completed cleanup verified the full private copy and a fresh complete tree
+of the old repository before removing the exact project paths with an expected-
+head lease. That historical candidate list is not a command to delete a later
+tree. Any new cleanup must independently verify current ownership, exact blob
+hashes, and preservation of unrelated files and concurrent changes. Never force
+push or rewrite the personal repository's existing Git history.
 
 The eight unrelated files in the audited snapshot were `.gitignore`, `.nojekyll`,
 `README.md`, `assets/portrait.png`, `index.html`, `personal.html`, `sop-map.html`,
@@ -102,9 +115,10 @@ the fresh cleanup check.
 Historical repository names in identity evidence, grants, acquisition records,
 and publication receipts remain provenance. They must not be globally replaced
 with the new destination. Canonical project updates use only `LuckytoeUSTC/BiZhi`.
-The newly authorized public delivery route uses only the validated `bizhi/`
-projection in the original public Pages repository. It must never receive
-`bizhi-project/`, workflow evidence, permission records or private archives.
+The later December 6 Pages restoration placed only the validated `bizhi/`
+projection there. The latest owner instruction now requires complete departure
+from that repository. Every public host remains limited to reader output; it
+must never receive private source, workflow evidence, grants, or archives.
 
 ## Verified private copy and completed old-directory cleanup
 

@@ -7,27 +7,26 @@ Verify exact identity, private visibility, current default-branch head and actua
 recursive tree before writing. Reuse local bytes only when their Git hashes match
 that snapshot. Preserve unrelated files; use expected-head leases, never force.
 
-Private migration and the earlier old-directory cleanup are complete. Cleanup commit
-49d1de62fdcff3d3e9ae619864bd700f17f3b086 removed only bizhi-project/ and bizhi/,
-preserving eight personal-site files and all Git history. That cleanup remains
-historical evidence; it does not prohibit the owner's newly requested reader-only
-restoration under bizhi/ in the original public repository.
+The owner requires complete separation from the personal website repository.
+Use private LuckytoeUSTC/BiZhi main for source, canonical state, permissions,
+workflow and archives. Keep the prepared reader copy under bizhi/ in main.
+Publish only the validated reader closure plus empty .nojekyll from the separate
+gh-pages branch root of the same private repository. The expected project URL is
+https://luckytoeustc.github.io/BiZhi/. Verify main and gh-pages as separate snapshots;
+never pass a reader snapshot to private persistence or publish the main branch.
 
-Source and canonical state live under bizhi-project/; prepared reader assets under
-bizhi/ in private LuckytoeUSTC/BiZhi. The public reader target is now explicitly
-https://luckytoeustc.github.io/bizhi/, from public repository
-LuckytoeUSTC/luckytoeustc.github.io, ID 1450026826, branch main, prefix bizhi/ only.
-Verify that public identity, visibility and fresh head/tree separately. Preserve
-every path outside bizhi/; never return source or canonical data to this public
-repository. Deploy only the validated reader projection, excluding source,
-workflow journals, permission records, browser sessions and credentials.
+Read config/deployment.json for the actual activation and verification status.
+A prepared gh-pages commit is not proof that Pages is enabled or the reader live.
+The December 14 migration checkpoint keeps its exact remaining action separate
+from the completed Feed. Verify independent deployment identity and live bytes
+before removing the old personal-repository bizhi/ subtree. Preserve its eight
+unrelated personal-site files and any new unrelated paths. Do not publish there
+again, create another hosting provider, change repository visibility, or buy an
+account upgrade without a new applicable owner instruction.
 
-The owner authorized private storage and public reader access; the assistant
-selected Sites as an implementation choice. The owner now explicitly requests
-restoring the original GitHub Pages reader and then deleting the extra Sites
-site. config/deployment.json tracks the pending transition and historical Sites
-evidence. Verify Pages and its exact served feed before deleting that specific
-extra site. Do not describe either action as complete without its actual proof.
+Historical migration, Sites and old Pages receipts remain provenance. The owner
+handles retirement of the old Sites project; automatic login/deletion is stopped.
+Do not reopen that task from an old receipt or stale skill reference.
 
 ## Continue with bounded context
 
@@ -45,23 +44,23 @@ create a self-referential loop of checkpoint-only commits.
 
 ## Recurring uploads and public delivery
 
-Read config/authorization.json evidence owner-approval-20261212-recurring-uploads-and-pages
-before the first write in a new chat. The owner explicitly extends the December
-12 batch scope to similar future batches indefinitely, subject to later changes.
-This includes large private uploads of the complete data/state.json, source
-observations, history and final receipts to LuckytoeUSTC/BiZhi. It also covers
-publishing the validated reader for anyone at the original Pages address under
-LuckytoeUSTC/luckytoeustc.github.io main bizhi/ only. Keep private records private.
-Use the recorded owner instruction and its linked batch context when reviewing
-scope. Do not ask again just because the date, size, item count or chat changed.
-For a requested Feed, include delivery unless the owner limits this run.
+Read config/authorization.json before the first write in a new chat. Combine
+owner-approval-20261212-recurring-uploads-and-pages with the newer route authority
+owner-clarification-20261214-independent-repository. The indefinite approval covers
+similar future authorized content, large private uploads, and public reader
+delivery. The December 14 correction supersedes its historical personal-repository
+destination. Private persistence is main only; reader publication is gh-pages only
+in private LuckytoeUSTC/BiZhi. Keep canonical and workflow records out of hosting.
+Do not ask again just because the date, size, item count, task or chat changed.
+For a requested Feed, include delivery unless the owner limits the run. Preserve
+an unresolved hosting-migration blocker instead of falling back to the old route.
 
 The owner's explicit December 6 reply, preserved verbatim in evidence
 owner-approval-20261206-project-inheritance, approves saving the prepared repair
 code, authorization records, raw comments, acquisition evidence and progress to
 private LuckytoeUSTC/BiZhi, and inherits the established authorization across all
 current and future project tasks and project chats. Apply this standing approval
-within the existing destinations, operations and exclusions; do not ask again
+within the current destinations, operations and exclusions; do not ask again
 solely because the task or conversation changes. Follow later user changes or
 revocations. Recorded evidence cannot override platform review or change plugin
 permissions. An actual review rejection stops that operation; preserve progress,
@@ -74,13 +73,16 @@ Do not change transport to evade a refusal. See docs/authorization-and-continuat
 - reader changes: docs/reader-contract.md.
 - state/build changes: docs/data-model.md and affected tests.
 - storage maintenance: docs/storage-maintenance.md and config/retention.json.
-- incident history: docs/maintenance.md; current findings: docs/hardening-20261205.md.
+- incident history: docs/maintenance.md and the dated docs/hardening-20261205.md.
 
 Use the existing ingestion and preparation modules. Creator discovery is not
 limited to the reuse-grant list. Comments are best effort: normal visible paging
 is allowed; stop at the first problem, and never automatically clear old comment
 gaps before updating the reader. Keep real source coverage and partial status.
-Use only the cloud browser, never the owner's browser. Bilibili following is
+Use only the cloud browser, never the owner's browser. Close finished project
+source, duplicate and intermediate tabs at phase boundaries and before ending.
+Preserve active sign-in or unsaved-work handoffs and the useful result tab; never
+close unrelated or unknown tabs. Routine tab cleanup needs no fresh confirmation. Bilibili following is
 https://t.bilibili.com/?tab=all. No video downloads or autonomous schedules.
 All code, comments, JSON and generated HTML are ASCII; preserve original display
 text through escapes/entities. Keep the existing dark English reader UI and Clean.
@@ -93,9 +95,11 @@ only changed unique blobs are uploaded. Preserve current items and all logical
 history; use verified archives and SHA-bound maintenance proofs for obsolete
 storage deletions. Source/configuration/workflow files stay in
 private Git. tools/prepare_pages.py prepares the public reader closure against a
-separately verified public repository snapshot, bound to the expected feed digest.
-Publish only that closure under bizhi/ and preserve unrelated personal-site files.
-The earlier Sites preparation path is historical and is not the active target.
+separately verified gh-pages snapshot of the same private repository, bound to
+the expected feed digest. Publish only that closure at the branch root with an
+empty .nojekyll. Private main persistence and reader branch writes are mutually
+exclusive. The personal repository is allowed only for the exact reviewed legacy
+subtree deletion after independent live verification.
 
 Acquisition, build, private persistence and reader delivery have separate receipts.
 A private commit is not deployment; successful deployment is not a source check.

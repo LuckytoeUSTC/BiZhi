@@ -144,8 +144,8 @@ Only the live page closure is uploaded. The planner removes obsolete remote GC
 pages by their exact base SHA, while retaining archives and proof payloads.
 
 Keep archives, journals, completion receipts, and deletion manifests in the
-private repository. The public Site receives only the latest validated reader
-closure. Commit with the expected-head lease, then verify the resulting tree;
+private repository. The selected public host receives only the latest validated
+reader closure. Commit with the expected-head lease, then verify the resulting tree;
 neither local cleanup nor a prepared deletion plan proves remote persistence.
 
 ## Bounds and limits

@@ -9,6 +9,7 @@ import unittest
 from unittest.mock import patch
 
 from bizhiproof import handoff
+from bizhiproof.deployment import READER_ROUTE, READER_URL, ROUTE_AUTHORIZATION_ID, ROUTE_AUTHORIZATION_REF
 from bizhiproof.cli import build_site, initialize, mark_published, read_sources, read_state
 from bizhiproof.model import ingest_document, public_feed
 from bizhiproof.safety import ValidationError
@@ -25,6 +26,7 @@ class HandoffTests(unittest.TestCase):
         self.addCleanup(temporary.cleanup)
         self.root = Path(temporary.name)
         initialize(self.root)
+        atomic_json(self.root / "config/deployment.json", dict(READER_ROUTE, reader_url=READER_URL))
 
     def start(self, **options):
         return handoff.start(self.root, REMOTE, run_id="feed-20261204", **options)
@@ -38,18 +40,18 @@ class HandoffTests(unittest.TestCase):
                                      expected_checkpoint=view["checkpoint_sha256"], evidence=evidence, **options)
 
     def _standing_fixture(self, root):
-        reader = {"repository_full_name": "LuckytoeUSTC/luckytoeustc.github.io", "repository_id": 1450026826,
-                  "required_visibility": "public", "branch": "main", "path_prefix": "bizhi/",
-                  "provider": "github_pages", "canonical_data_public": False, "audience": "public"}
-        url = "https://luckytoeustc.github.io/bizhi/"
+        reader = dict(READER_ROUTE)
+        url = READER_URL
         evidence = {"id": handoff.RECURRING_ID, "original_instruction": "Fixture", "status": "active",
                     "expires_at": None}
         registry = {"repository": {"full_name": REMOTE["repository_full_name"], "id": REMOTE["repository_id"],
                                    "required_visibility": "private"},
-                    "evidence": [evidence], "platform_review_override": False,
+                    "evidence": [evidence, {"id": ROUTE_AUTHORIZATION_ID, "status": "active",
+                                            "original_instruction": "Use the independent project repository."}],
+                    "platform_review_override": False,
                     "project_authorization_inheritance": {"recurring_publication_evidence_ref": handoff.RECURRING_ID},
                     "standing_scope": {"persist_project_incrementally": True, "publish_validated_reader_projection": True},
-                    "public_reader": dict(reader, url=url)}
+                    "public_reader": dict(reader, url=url, authority_evidence_ref=ROUTE_AUTHORIZATION_ID)}
         atomic_json(root / "config/authorization.json", registry)
         atomic_json(root / "config/deployment.json", dict(reader, reader_url=url))
         return registry
@@ -68,7 +70,8 @@ class HandoffTests(unittest.TestCase):
                 self.assertEqual(view["stages"]["delivery"]["total"], 1)
                 before = (root / handoff.CURRENT).read_bytes()
                 self.assertEqual(json.loads(before)["authorization_evidence"],
-                                 sorted(["owner:prior", handoff.RECURRING_REF]))
+                                 sorted(["owner:prior", handoff.RECURRING_REF, ROUTE_AUTHORIZATION_REF]))
+                self.assertEqual(view["reader_route_evidence_ref"], ROUTE_AUTHORIZATION_REF)
                 self.assertFalse(handoff.start(root, REMOTE, **args)["created"])
                 self.assertEqual(before, (root / handoff.CURRENT).read_bytes())
 
@@ -92,7 +95,24 @@ class HandoffTests(unittest.TestCase):
         self._standing_fixture(self.root)
         route = self.root / "config/deployment.json"
         atomic_json(route, dict(load_json(route), path_prefix="other/"))
-        self.assertIsNone(self.start(delivery=True)["recurring_evidence_ref"])
+        self.assertFalse(handoff._recurring_evidence(self.root, REMOTE, True))
+        with self.assertRaisesRegex(ValidationError, "independent BiZhi"):
+            self.start(delivery=True)
+        self.assertFalse((self.root / handoff.CURRENT).exists())
+
+    def test_route_direction_is_required_and_cannot_be_revoked_or_replaced(self):
+        config = self._standing_fixture(self.root)
+        for change in ("missing", "revoked", "wrong-reference"):
+            modified = deepcopy(config)
+            if change == "missing":
+                modified["evidence"] = modified["evidence"][:1]
+            elif change == "revoked":
+                modified["evidence"][1]["status"] = "revoked"
+            else:
+                modified["public_reader"]["authority_evidence_ref"] = "unrelated"
+            atomic_json(self.root / "config/authorization.json", modified)
+            self.assertFalse(handoff._recurring_evidence(self.root, REMOTE, True))
+            self.assertTrue(handoff._recurring_evidence(self.root, REMOTE, False))
 
     def test_ingest_interruption_resumes_existing_run_without_duplicate_or_restart(self):
         first = self.start()
@@ -135,7 +155,8 @@ class HandoffTests(unittest.TestCase):
 
     def test_identity_path_escape_and_symlinks_are_rejected(self):
         for changed in ({**REMOTE, "private": False}, {**REMOTE, "repository_id": 1},
-                        {**REMOTE, "repository_full_name": "LuckytoeUSTC/luckytoeustc.github.io"}):
+                        {**REMOTE, "repository_full_name": "LuckytoeUSTC/luckytoeustc.github.io"},
+                        {**REMOTE, "branch": "gh-pages"}):
             with self.assertRaisesRegex(ValidationError, "repository identity"):
                 handoff.start(self.root, changed, run_id="safe")
         for name in ("../escape", "/tmp/escape", "a/../../b", "a\\b"):
@@ -182,10 +203,14 @@ class HandoffTests(unittest.TestCase):
         self.assertEqual(len(read_state(self.root)["publications"]), 0)
         delivering = self.begin(persisted, new_remote)
         with self.assertRaisesRegex(ValidationError, "verified-deployment receipt"):
-            self.record(delivering, {"receipt_id": "invented", "url": "https://example.org/reader/",
+            self.record(delivering, {"receipt_id": "invented", "url": READER_URL,
                                     "verification_ref": "observed-deployment"}, new_remote)
-        receipt = mark_published(self.root, self.root / "dist/data/feed.json", "https://example.org/reader/")
-        complete = self.record(delivering, {"receipt_id": receipt["id"], "url": "https://example.org/reader/",
+        with self.assertRaisesRegex(ValidationError, "retired routes"):
+            self.record(delivering, {"receipt_id": "historical-personal-site",
+                                     "url": "https://luckytoeustc.github.io/bizhi/",
+                                     "verification_ref": "historical-deployment"}, new_remote)
+        receipt = mark_published(self.root, self.root / "dist/data/feed.json", READER_URL)
+        complete = self.record(delivering, {"receipt_id": receipt["id"], "url": READER_URL,
                                            "verification_ref": "observed-deployment"}, new_remote)
         self.assertEqual(complete["status"], "complete")
         self.assertEqual(complete["stages"]["delivery"]["outcomes"]["complete"], 1)

@@ -1,323 +1,207 @@
 # BiZhiProof Tool
 
-A lightweight creator reader for Bilibili and Zhihu, updated through manual chat
-tasks. The website uses plain HTML, CSS, and JavaScript. The durable update ledger
-and offline build tools use Python's standard library.
+A reader for Bilibili and Zhihu, updated through explicit chat tasks. The static
+frontend uses HTML, CSS, and JavaScript. The offline data engine and build tools
+use Python's standard library. There is no background collection service.
 
-## Repository and deployment status
+## Current work and repository boundaries
 
-The complete project has been copied to the verified private repository
-`LuckytoeUSTC/BiZhi` (repository ID `1482265102`). Initial migration commit
-`13ed38d934e9712eb7dd851ee0b91c7b1b1bcc87`, tree
-`426dbe4d61e5d00b076f5e560395745a0a062cef`, contains the verified 456-file
-inventory totaling 20,293,227 bytes. The layout uses `bizhi-project/` for source,
-configuration, and canonical state, and `bizhi/` for the generated reader bundle.
-Workflow and archival material are preserved alongside them.
+Source, configuration, canonical state, grants, workflow records, and recoverable
+history live in private `LuckytoeUSTC/BiZhi`, repository ID `1482265102`.
+Read [the current handoff](docs/handoff.md) for the latest completed Feed and open
+work. Historical counts and migration receipts are in
+[repository history](docs/repository-migration.md); they are not current totals.
 
-The initial private snapshot preserved 173 Stream items, 11 newly discovered Tide
-items, 111 acquisition runs, and seven historical publication receipts. The latest
-completed Feed contains 192 Stream items and 19 Tide items. Its prepared feed
-SHA-256 is `d9446e9d5959cf07ec3f0e7d078cf896f960fd4958093c4e2dad85b72df298b7`.
-Keep those source records and the existing delivery receipts unchanged during
-the hosting correction.
+The prepared independent reader uses the root of `gh-pages` in the same private
+repository, with expected URL <https://luckytoeustc.github.io/BiZhi/>. Canonical
+material stays on `main`; only the validated reader belongs on `gh-pages`.
+The repository currently reports Pages disabled. Activation and account support
+remain unresolved, so the expected URL is not a verified delivery.
 
-The owner explicitly requests the original public reader URL,
-<https://luckytoeustc.github.io/bizhi/>, while keeping source and canonical data in
-private `LuckytoeUSTC/BiZhi`. Only the validated reader projection belongs under
-`bizhi/` in public `LuckytoeUSTC/luckytoeustc.github.io` (ID `1450026826`, branch
-`main`). The original Pages reader was restored and fully verified on December 6,
-2026 at 14:44 Asia/Shanghai. Public commit
-`91b79bdc784db8a840fef243791e1435ecc57470` preserves every unrelated personal-site
-file. All 196 public assets match the prepared reader; Stream/Tide remain 192/19.
-The owner subsequently chose to delete the extra Sites project manually.
-Automated authentication/deletion is stopped; deletion is not claimed or verified.
-`config/deployment.json` records the verified active Pages URL and that pending
-retirement separately from historical deployment evidence.
+The personal website repository is a legacy serving location only. Future Feed
+publication must not write there. Preserve that reader until its replacement is
+verified, then remove only the reviewed reader paths and preserve unrelated
+personal-site files. Read [deployment state](config/deployment.json) and
+[the current handoff](docs/handoff.md) before acting.
 
-The earlier user instructions authorized private source storage and public reader
-access. Choosing Sites was the assistant's implementation decision; those
-instructions did not establish that the user chose that provider. Prior Sites
-delivery receipts remain historical facts, with their original URLs and hashes.
-
-Cleanup of the old personal website repository is complete at commit
-`49d1de62fdcff3d3e9ae619864bd700f17f3b086`, tree
-`107f6619c94fa240bb05fc24be941dc8eb22d558`: all 52 project files under
-`bizhi-project/` and `bizhi/` were removed, and all eight unrelated personal
-website files were preserved exactly. Existing Git history was retained.
-The new restoration request reuses only the public `bizhi/` reader prefix. It does
-not move private source back or undo the historical cleanup evidence. See
-`docs/repository-migration.md` for routing provenance and
-`docs/hardening-20261205.md` for the verified repairs, qualified local benchmarks,
-and continuation workflow.
-
-## Reader
-
-A dark three-pane layout contains a fully expanded platform/author directory,
-one chronological timeline, and the selected content. Interface controls are
-English; author names and original material retain their source language.
-Only the `B` and `Z` letter tiles are retained as navigation icons.
-
-The footer spans the first two panes. Its switch defaults to `Tide`, the latest
-collection batch's newly discovered items. Switching to `Stream` displays the
-entire archive. Counts follow the selected mode; authors with zero items in that
-mode are hidden, while the internal author inventory is preserved. A subtly
-outlined text-only `Clean` button clears the browser's Tide view on double-click,
-across every platform and author. Stream retains the full archive, and the selected Tide/Stream
-mode stays unchanged. This does not delete or modify any canonical record or
-published collection. The browser stores the Clean marker in `localStorage`, so
-reloads and reopening retain it and other tabs of the same reader synchronize it.
-
-After Clean, the entire `Last update:` text, relative age, and numeric time are
-struck through. This lasts until loaded publication data contains a valid
-discovery collection newer than the one recorded by Clean, from a later chat
-`feed`. At least one real source run must be `complete` or `partial`; this does
-not claim complete coverage of every source. A successful check with no new items
-releases the strikeout and leaves Tide empty. All-failed/blocked attempts,
-supplements, AI-only work, code-only publications, and publication receipts do
-not release Clean. Retrying the cleaned batch is insufficient, while a newer
-batch can qualify after a successful retry. A later failed attempt does not
-restore the strikeout after Clean has been released. The current mode is retained
-when new data loads. Empty Tide views are allowed, and their zero-count authors
-stay hidden.
-
-The latest observed source-check time is shown as a solid freshness dot,
-`Last update: `, English elapsed time, and
-a Beijing month-day/time including seconds, without the year. The dot is 19px
-within the existing 19.6px text line, so it does not enlarge the line. It cools continuously from the
-supplied warm color to its blue-gray endpoint over 30 days, without a glow.
-Elapsed labels use whole minutes, hours, days, and weeks; at 30 days they become
-exactly `more than 1 month`. Future times count as `just now`. No update indicator
-appears without a valid acquisition/check time. Publication receipts and AI-only
-review activity are excluded.
-Original supplements update that time without changing Tide membership or
-releasing the browser's Clean marker.
-
-The footer age is recomputed every 30 seconds while the page is visible and again
-when visibility resumes. This preserves the Clean strikeout, performs no data
-request, and does not rerender the reader or player. The footer grows modestly
-when its text wraps on narrow screens.
-
-Only Timeline titles carry a tiny outlined monospace type label: `Post` for
-text/image/repost content, `Video`, `Answer`, or `Article`. The reader has no
-search, guides, status badges, provenance toolbar, or open-original links. An
-unavailable body region displays only `Unaccessible`. The backend continues to
-retain truthful coverage and completeness records.
-
-Supplied or permitted original text, images, references, questions, and relevant
-discussion threads use the reading pane. Discussions follow the original content
-under a centered `Reviews` divider. Full-discussion creators retain every observed
-comment; selected-discussion creators show meaningful uploader-participating floors
-with their default preview replies. Names, source times, images, and reply context
-remain visible. No comments are collected for unrequested creators.
-
-GalAster originals receive a separate `AI Review` section with a main-idea summary,
-interpretation, and critical evaluation. Each review is tied to the original
-revision and its images/references; changed originals enqueue a new review and
-hide outdated analysis. The review workflow is part of each manual acquisition,
-not a background API service.
-
-Official Bilibili players load
-on demand with autoplay and danmaku requested off. The provider's actual danmaku
-control must be checked separately; the current live test did not honor the
-requested setting. There is no video download branch.
+The public payload is only the validated reader closure. Canonical state,
+permission records, source evidence, workflow checkpoints, source code, and
+private archives must not be published. Keep historical receipts unchanged when
+the URL changes. [Authorization and continuation](docs/authorization-and-continuation.md)
+explains the standing approval and its boundaries.
 
 ## Everyday use
 
-Ask the installed `bizhi-follow` skill to use `feed`, `status`, `seek`, or `launch`.
-Chinese requests remain supported in conversation. The skill reads this project's
-current configuration and ledger instead of regenerating the application.
+Use the installed [bizhi-follow skill](https://chatgpt.com/skills?skill_id=6b0d834e0f448191a49d22216876c410).
+It loads the existing verified project instead of creating another copy.
+Chinese requests are supported in conversation.
 
-| Module | Purpose |
+| Request | Purpose |
 | --- | --- |
-| `feed` | Check configured sources and publish permitted updates. |
-| `status` | Inspect saved coverage, gaps, and publication evidence. |
-| `seek` | Revisit a selected entry or pending material. |
-| `launch` | Build, verify, publish, and acknowledge prepared data. |
+| `feed` | Check the configured source window, save permitted updates, and deliver when requested. |
+| `status` | Inspect saved coverage, missing components, and publication evidence. |
+| `seek` | Supplement selected existing items or requested saved gaps without a new discovery pass. |
+| `launch` | Build and deliver already prepared data, with no source collection. |
+| `continue` / `resume` | Load the frozen workflow and perform its next unfinished action. |
 
-Skill: <https://chatgpt.com/skills?skill_id=6b0d834e0f448191a49d22216876c410>.
+A continuation preserves the saved run ID, source window, completed steps, and
+unpublished candidate work. Verify repository identity, visibility, exact head,
+and complete tree before reusing local bytes or writing. Never run `init` on an
+existing project. Follow [AGENTS.md](AGENTS.md),
+[the collection contract](docs/collection-contract.md), and the relevant adapter.
 
-When resuming interrupted work, read the
-[current handoff and recovery guide](docs/maintenance.md#current-handoff) before
-replacing local files or repeating collection. Preserve unpublished candidate
-work and verify it against the current remote snapshot.
+## Reader behavior
 
-The static website loads published data on startup. Its local `Clean` action
-replaces the former reload control; there is no webpage Feed button or dedicated
-data-reload action. Reopen or reload the page to load a later publication. Source
-collection remains the chat `feed` module and runs in an explicit ChatGPT task
-with access to the source websites. The static page cannot
-borrow login sessions from another browser tab. There is no unattended monitor or
-scheduled job configured by this project.
+The dark three-pane reader shows a platform/author directory, a chronological
+Timeline, and the selected original. Controls are English; author names, titles,
+and original material keep their source language. The exact UI requirements are
+in [the reader contract](docs/reader-contract.md).
 
-## Commands
+`Tide` contains newly discovered IDs from the newest collection. `Stream`
+contains the complete archive. Opening an item does not clear it from Tide.
+Double-clicking `Clean` hides the entire Tide in the current browser, preserves
+Stream and the selected mode, and synchronizes the marker across tabs of the
+same reader. It changes no canonical data. The update text stays struck through
+until a newer successful discovery collection is loaded, including a successful
+collection with no new items. Supplements, builds, AI-only work, and publication
+receipts do not release Clean.
 
-Run from this project directory with Python 3.11 or newer:
+Freshness uses actual source observation time. Reloading the page loads the
+latest publication; it does not collect sources. There is no website Feed button.
+The static page cannot use a source login session from another browser tab.
+
+Originals and permitted images appear in the reading pane. An unavailable body
+shows `Unaccessible`; the private ledger keeps the actual reason and coverage.
+Discussions appear under `Reviews`. GalAster originals have a separately
+attributed `AI Review` with Summary, Interpretation, and Critique, bound to the
+current original fingerprint. Changed originals invalidate earlier reviews.
+
+Bilibili video uses the official player on demand. Autoplay and danmaku are
+requested off, but provider controls must be observed before reporting their
+actual state. This workflow does not download video or modify the cross-origin
+player. Source-page playback is paused after checks.
+
+## Local commands
+
+Run from the project directory with Python 3.11 or newer. These are alternatives
+for the requested operation, not an unconditional sequence:
 
 ```bash
-python3 -m bizhiproof status --json
-python3 -m bizhiproof plan --mode feed --json
-python3 -m bizhiproof plan --mode seek --item-id PLATFORM_CONTENT_ID --json
+python3 -m bizhiproof status --compact --limit 5
+python3 -m bizhiproof plan --mode feed --days 10 --compact --limit 5
+python3 -m bizhiproof plan --mode seek --item-id PLATFORM_CONTENT_ID --compact --limit 5
 python3 -m bizhiproof ingest /absolute/path/to/intake.json
 python3 -m bizhiproof build --output dist
 ```
 
-Choose the plan for the requested module; these are command examples, not a list
-to run for every request. Feed includes discovery and recent discussion rechecks.
-Seek targets saved gaps, or the explicitly selected IDs even when already ready,
-and includes no discovery sources or general discussion-refresh queue. Launch
-builds already prepared data. Build validates the canonical state and public
-payload and returns that result plus the exact feed SHA-256. The standalone
-`validate` and `validate --public <feed.json>` commands remain diagnostic tools.
+Build validates canonical state and the public payload and returns the exact
+feed SHA-256. Reuse this result for routine publication. Standalone `validate`
+commands are available for a concrete diagnostic need.
 
-`browser-adapters/` contains separate read-only DOM collectors for list metadata
-and authorized originals. Run them through the supported browser API after
-inspecting the active page. They make no network requests and access no cookies
-or hidden application state. `tools/prepare_intake.py` normalizes discovery data;
-`tools/prepare_originals.py` prepares supplements from verified original pages.
-See `browser-adapters/README.md` before choosing a collector.
+[Browser adapters](browser-adapters/README.md) read the observed DOM through the
+supported browser API. They do not fetch hidden endpoints, inspect cookies, or
+read internal application stores. Use the documented collectors and normalizers:
 
-```bash
-python3 -m bizhiproof apply-policies
-python3 tools/prepare_comments.py --input /absolute/path/to/comments.json --output /absolute/path/to/comment-intake
-python3 tools/prepare_ai_reviews.py --input /absolute/path/to/reviews.json --output /absolute/path/to/review-intake
-```
+| Helper | Input purpose |
+| --- | --- |
+| `tools/prepare_intake.py` | Discovery metadata and source-window evidence. |
+| `tools/prepare_originals.py` | Already indexed, authorized original bodies and images. |
+| `tools/prepare_comments.py` | Permitted discussion observations and preview evidence. |
+| `tools/prepare_ai_reviews.py` | Review drafts bound to the current original fingerprint. |
 
-Ingest each generated source batch using the regular ingest command. Inspect the
-normalizers' preparation reports first; reports are not intake batches. Comment
-selection and collection completeness are independent. The AI review draft must
-include the fingerprint of the source revision that was analyzed. Plan/status
-show pending or stale reviews as well as requested discussion work.
-The separate `discussion_refresh` list is for `plan --mode feed`: revisit requested creators'
-recent discussions within the ten-day lookback even when the previous snapshot
-was complete, since replies can change without an original-body edit. It does
-not downgrade saved comments or require another source visit during `launch`.
-Omitted comment media is retained as acquisition evidence and keeps coverage partial.
+Inspect the preparation report, then ingest its generated batch files. A report
+is not an intake batch. Reuse ready content and stable identities. Begin the
+saved acquisition action before ingesting its discovery or selected supplements;
+record the action only after those mutations finish. This keeps the checkpoint's
+state fingerprint aligned with the work it acknowledges. If interrupted, inspect
+the existing canonical runs before collecting again.
 
-## Record meaning
+Comments are best effort under the current per-author policy. Preserve default
+previews before expansion and save valid partial results. Stop that discussion
+at the first issue; do not retry it, audit counts exhaustively, or clear historical
+comment-only gaps automatically. The planner's `discussion_refresh` array is a
+candidate list, not a requirement to revisit every recent discussion. Seek is
+the route for explicitly requested follow-up work.
 
-`metadata`, `body`, `images`, `comments`, and `video` have independent states.
-An indexed title is not a saved article. An iframe URL is not a video backup.
-Missing content remains retryable; the minimal UI displays `Unaccessible` while
-the ledger retains detailed reasons. A source window is complete only if its
-actual boundary was observed. Canonical Tide membership is independent of reading
-or delivery status; edits and supplements do not create new entries. Clean only
-masks the browser-visible Tide and leaves that canonical membership intact.
+## Content and authorization
 
-The public reader accepts user-provided or authorized original bodies.
-Original-body supplements retain the same item IDs and acquisition batches;
-they do not count as newly discovered content.
-`config/creator-permissions.json` records the user's November 30, 2026 report of
-creator grants for copying public creator-owned content for personal reading.
-Match verified creator identities and cite the grant on each authorized import;
-pending identities and third-party content are not automatically covered. These
-grants do not change the following scope or the external-player video policy.
-The December 2 supplemental grants cover all comments under five specific
-creators and AI interpretation of GalAster. The exact resolved IDs, grant scopes,
-and per-author collection modes are stored in the same registry and sources.
-See `docs/data-model.md` for the intake format, permission usage, and merge behavior.
+Metadata, body, images, comments, and video have independent states. A title is
+not a saved original, and a player URL is not a video backup. A source window is
+complete only when its documented boundary was observed. Edits and supplements
+do not create new discovery membership or change source freshness by themselves.
 
-## Private synchronization and public reader deployment
+[Creator permissions](config/creator-permissions.json) record the owner's grants.
+Resolve them by verified platform and creator ID, preserve the grant reference,
+and include the applicable reuse evidence on each protected import. The December
+6 clarification includes third-party reposts, quotations, images, and visible
+link cards rendered inside a permitted creator's public Bilibili dynamic. It
+does not recursively authorize linked course contents or unrelated pages.
+Separate recorded scopes govern comments under five creators and GalAster AI
+interpretation. These grants do not expand the configured source list or permit
+video downloads. See [the data model](docs/data-model.md) for exact import and
+merge contracts.
 
-Verify each destination independently: private `LuckytoeUSTC/BiZhi`, ID
-`1482265102`, stores the complete project; public
-`LuckytoeUSTC/luckytoeustc.github.io`, ID `1450026826`, serves only `bizhi/` through
-its existing GitHub Pages setup. Read each actual branch head and complete
-recursive tree before its write. Reuse exact matching Git blobs and preserve
-unrelated paths with expected-head leases.
+The existing project authorization carries across project tasks and chats,
+including similar future private uploads and authorized public releases. A new
+date, larger index, or final receipt sync does not alone require confirmation.
+Apply later owner changes to the destination and scope. Stored approval is
+evidence; it does not alter plugin settings or override a platform rejection.
 
-Build once. Synchronize source, canonical history, grants, tests, workflow and
-archive evidence to the private repository using the existing manifest tool.
-Prepare the validated reader closure separately for public `main:bizhi/`, bound
-to the exact feed hash. No source, canonical state, permission registry, workflow
-or archive file belongs in that public payload. Preserve all personal-site files
-outside `bizhi/`; do not change repository visibility or move the project back.
-Verify the Pages build, served feed bytes and reader behavior before recording
-delivery. Delete only the extra Sites reader after Pages verification succeeds;
-retain its historical receipts and keep this transition separate from acquisition.
-Build refuses a complete, available GalAster original whose required AI Review
-is pending, stale, or blocked, and lists the item IDs plus the review preparation
-command. Incomplete originals do not block publication of other ready material.
+## Persistence and delivery
 
-Canonical state and public content use immutable files per item. The small
-`data/state.json` index references canonical item files; the reader's
-`data/feed.json` index references public item files and loads selected content on
-demand. An item update replaces only its affected files and indexes. Unchanged
-source checks update index metadata without re-uploading content. Recording
-delivery changes the state index alone. The first migration writes existing
-items once; later synchronizations reuse unchanged Git blobs.
+Build once and use that output directory consistently. Freeze the private delta
+against a freshly verified private snapshot. Freeze the public reader separately
+against the actual selected hosting target. Never substitute one repository's
+identity or tree for another. Preserve unrelated paths and use expected-head
+leases for Git writes; do not force push or rewrite history.
 
-Storage maintenance runs automatically when a durable workflow records its final
-successful required action. It preserves every current Stream item and all
-canonical history, and protects active checkpoints and orphaned plans. Unreferenced
-canonical shards normally receive a 30-day grace period measured from their first
-verified unreferenced observation. A duplicate copy already verified in an archive
-can be removed immediately. Obsolete public shards may also be removed immediately:
-the latest reader is the only supported public version, and old open tabs do not
-require retaining obsolete public payloads.
-
-Maintenance archives, journals, and deletion proofs join the next private sync
-when changed. They do not invalidate the completed Feed or impersonate a delivery
-receipt. No independent polling task is installed. Archives can continue growing,
-and removing files from the current repository tree does not rewrite or shrink
-existing Git history. See [storage maintenance](docs/storage-maintenance.md) for
-the exact retention policy, safeguards, and compact reporting.
-
-The existing manifest tool provides small metadata and delta outputs:
+Canonical state and public content use immutable item files with small indexes.
+An update changes only the affected shards and indexes. Recording publication
+changes the canonical index without pretending that another source check ran.
+Use the existing private manifest and transport helpers:
 
 ```bash
 python3 tools/publication_manifest.py --mode index --output dist
-python3 tools/publication_manifest.py --mode plan --output dist --base-tree /absolute/path/to/remote-tree.json
+python3 tools/publication_manifest.py --mode plan --output dist --base-tree /absolute/path/to/private-tree.json
 ```
 
-Index lists exact Git blob SHAs. Plan compares a complete recursive remote tree,
-deduplicates changed blobs, and produces small SHA-based tree entries. A no-op
-plan needs no upload or commit. Read planned bytes through content mode with
-`--path` and `--expect-sha`; optional `--offset`/`--limit` support exact transport
-chunks. Use the same `--output` as build, including a custom directory. A verified
-maintenance deletion manifest selects only exact obsolete item paths whose base
-Git blob SHAs still match its proof. Latest-only public shards and obsolete derived
-maintenance pages are also selected against the verified current closure and
-exact base SHAs. Other deletions require explicit reviewed
-`--delete-path` arguments; unrelated paths and unproved candidates are preserved.
+The plan includes exact Git blob SHAs and preserves unreviewed paths. A no-op
+needs no upload or commit. Content reads support exact slices with `--path`,
+`--expect-sha`, `--offset`, and `--limit`. Use `tools/prepare_transport.py` for a
+frozen private transport. Host-specific helpers must match the verified current
+deployment configuration; a historical helper command does not select a host.
 
-Prepare the public Pages payload with its separate public snapshot:
+Verify the actual public URL, feed bytes, every referenced content file, and
+reader behavior before recording delivery:
 
 ```bash
-python3 tools/prepare_pages.py --root "$PROJECT_ROOT" \
-  --snapshot /absolute/path/to/public-snapshot.json \
-  --base-tree /absolute/path/to/public-tree.json \
-  --staging /absolute/path/to/new-pages-stage \
-  --expect-feed-sha256 "$VERIFIED_PREPARED_FEED_SHA256"
+python3 -m bizhiproof mark-published --feed dist/data/feed.json --url "$VERIFIED_READER_URL"
 ```
 
-The helper pins the public repository ID, `main` and `bizhi/`, freezes only the
-validated reader closure, and preserves the expected inventory outside that
-prefix. It writes bounded upload requests and a final SHA-based tree request.
-It does not upload, advance a branch, run Pages, or prove live delivery. Private
-transport continues to use `tools/prepare_transport.py` with the private snapshot.
+Set the variable to the observed, authorized URL. This command records supplied
+verification; it does not deploy or check the network itself. A private commit,
+prepared build, or successful host build alone is not live-reader proof. Persist
+the returned receipt in the private repository. Identical feed bytes at a new
+verified URL require separate delivery evidence and preserve the earlier receipt.
 
-The default full-inline output and Python prepare API remain compatible. Add
-`--receipt-only` for the acknowledgement plan against a newly read remote tree.
-The helper does not contact GitHub, publish, or acknowledge delivery. See
-`docs/data-model.md` for the snapshot shape, content interface, and recovery rules.
+Build rejects a complete, available GalAster original with a missing or stale
+required AI Review. Incomplete originals do not block other ready material.
+Do not mark a restricted or clipped source complete to pass a gate.
 
-A private repository commit is not a publication receipt. Only after a separately
-authorized reader deployment and verification of its actual access scope and URL,
-record the exact feed that was served:
+## Maintenance and further documentation
 
-```bash
-python3 -m bizhiproof mark-published \
-  --feed dist/data/feed.json \
-  --url "$VERIFIED_READER_URL"
-```
+Completion runs bounded storage maintenance once. It preserves every current
+Stream item and canonical history, protects active work, and normally gives
+unreferenced canonical shards 30 days before verified archival removal. Exact
+archived duplicates and obsolete public projections have separate rules. Changed
+journals, archives, and proofs join the next normal private sync; do not reopen a
+completed Feed or make repeated commits to clear a saved maintenance hint.
 
-Set `VERIFIED_READER_URL` to the observed Pages URL after checking the intended
-`https://luckytoeustc.github.io/bizhi/` target and current served feed. A prepared
-target is not deployment evidence. Persist any resulting receipt
-in the private repository with an expected-head commit. Acknowledgement compares
-the complete public payload and writes delivery/publication evidence without
-changing state.updated_at, source-check times, or Tide. Keep authentication
-credentials and temporary browser captures out of both published directories.
-Identical feed bytes at a newly verified URL need their own delivery evidence.
-Keep the previous URL's receipt and use the returned receipt ID rather than
-deriving one from the feed hash alone.
+- [Storage maintenance](docs/storage-maintenance.md): exact retention and deletion proofs.
+- [Authorization and continuation](docs/authorization-and-continuation.md): standing scope and interruption recovery.
+- [Maintenance history](docs/maintenance.md): recovery guide and dated incidents.
+- [Repository history](docs/repository-migration.md): routing provenance and immutable migration evidence.
+- [December 5 hardening report](docs/hardening-20261205.md): historical measurements and validation.
+
+Archives and Git history can continue growing. Removing redundant active-tree
+files does not erase older Git objects. No independent schedule is created.

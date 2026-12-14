@@ -31,16 +31,19 @@ reader assets under `bizhi/`. Include the complete current reference closures,
 retaining all logical acquisition history, grants, and historical receipts.
 
 Private synchronization does not deploy a reader or create a delivery receipt.
-The owner requires private source storage and a public web reader, and now
-explicitly selects the original `https://luckytoeustc.github.io/bizhi/` URL.
-Public GitHub Pages uses `LuckytoeUSTC/luckytoeustc.github.io`, ID `1450026826`,
-branch `main`, prefix `bizhi/` only. It receives the exact validated reader closure,
-with no source, grants, canonical state or operational checkpoints. Verify its
-public identity and fresh tree independently of the private source destination.
-The earlier Sites choice was the assistant's implementation decision. Its actual
-receipts retain their original URLs, hashes and provenance. Pages restoration and
-subsequent deletion of that extra site require separate execution evidence;
-`config/deployment.json` records their current pending status.
+The prepared independent public reader uses the root of `gh-pages` in private
+`LuckytoeUSTC/BiZhi`, expected URL `https://luckytoeustc.github.io/BiZhi/`.
+Canonical material stays on `main`. The reader branch receives only the exact
+validated public closure, with no source, grants, canonical state, or operational
+checkpoints. Verify the hosting state and each branch independently. Pages is
+not enabled yet; the target is not evidence of live delivery. Future Feed
+publication must not write to the personal website repository.
+
+The earlier Sites choice and December 6 Pages restoration are historical stages.
+Their receipts retain their actual URLs, hashes, and provenance. The owner took
+over the old Sites deletion; it is not an automatic pending workflow. Current
+transition progress belongs in `docs/handoff.md`, with verified delivery evidence
+in `config/deployment.json`. Do not infer completion from a configured target.
 
 Cleanup of the historical `LuckytoeUSTC/luckytoeustc.github.io` repository is
 verified at commit `49d1de62fdcff3d3e9ae619864bd700f17f3b086`, tree
@@ -185,11 +188,13 @@ applied consistently by CLI ingest, plan, status, and public export. Run
 without adding a collection, changing source check times, or advancing Tide.
 Historical discussion evidence remains in canonical state when policy excludes
 its public presentation.
-`plan.discussion_refresh` is a separate feed-only checklist for requested authors'
-items inside the active lookback window (ten days by default), including records
+`plan.discussion_refresh` is a separate feed-only candidate list for requested
+authors' items inside the lookback window (ten days by default), including records
 whose comments were complete at the previous observation. New replies need not
-change the original. This list does not mutate component status, replace missing
-work in `pending`, or require source collection during `launch`.
+change the original. The list does not require another visit or automatically
+reopen historical comment-only gaps. Follow the current best-effort comment
+policy and stop a discussion at its first issue. It does not mutate component
+status, replace missing work in `pending`, or require collection during `launch`.
 
 ### Plan modes and selected work
 
@@ -214,9 +219,9 @@ Run from the project directory with Python 3.11 or later. Choose the command for
 the requested operation; this list is not an unconditional sequence:
 
 ```sh
-python -m bizhiproof status --json
-python -m bizhiproof plan --mode feed --days 10 --json
-python -m bizhiproof plan --mode seek --item-id PLATFORM_CONTENT_ID --json
+python -m bizhiproof status --compact --limit 5
+python -m bizhiproof plan --mode feed --days 10 --compact --limit 5
+python -m bizhiproof plan --mode seek --item-id PLATFORM_CONTENT_ID --compact --limit 5
 python -m bizhiproof ingest /absolute/path/to/batch.json
 python -m bizhiproof build --output dist
 ```
@@ -231,7 +236,7 @@ From another working directory, either put the package on the Python import path
 or use the wrapper:
 
 ```sh
-python /absolute/project/scripts/bizhi.py --root /absolute/project plan --json
+python /absolute/project/scripts/bizhi.py --root /absolute/project plan --compact --limit 5
 ```
 
 `--root` is a global option and precedes the subcommand. The standard library is
@@ -908,11 +913,12 @@ only. No login credentials belong in config, batches, state, or public output.
 output directory into place. Internal retry/delivery history is not part of the
 reader projection. Source URLs and observed coverage remain in that projection
 for provenance. Canonical state, source code, permission evidence, and workflow
-checkpoints stay in the private GitHub repository. The owner's selected public
-route is the existing GitHub Pages reader under public `main:bizhi/`; only the
-prepared reader artifact belongs there. A successful build or Git synchronization
-does not establish deployed bytes or reader delivery. Preserve unrelated
-personal-site files and keep unneeded account information out of metadata.
+checkpoints stay in the private GitHub repository. Only the prepared reader
+artifact belongs at the independently verified current public target. The latest
+owner instruction supersedes the former personal-repository route. A successful
+build or Git synchronization does not establish deployed bytes or reader
+delivery. Preserve unrelated files and keep unneeded account information out of
+metadata.
 
 Run the behavioral gate with:
 
@@ -933,6 +939,8 @@ output. The compact helper never changes source timestamps or claims delivery.
 progress distinguish acquisition, build, private persistence, and optional
 verified deployment. Stable ingest run IDs and idempotent result records allow a
 new chat to continue an interrupted action without restarting the collection.
+Begin an acquisition action before its discovery and selected supplement writes.
+Record that action after those writes so its stored fingerprint includes them.
 Default feed and implicit seek do not require historical comment-only backlog.
 
 The helper checks caller-verified private repository identity, current head,

@@ -9,6 +9,7 @@ import unittest
 from bizhiproof.cli import DEFAULT_SOURCES, build_site, initialize, make_plan, mark_published, migrate_legacy
 from bizhiproof.model import content_hash, ingest_document, new_state, public_feed, validate_feed, validate_state
 from bizhiproof.safety import ValidationError
+from bizhiproof.deployment import READER_ROUTE, READER_URL
 from bizhiproof.storage import StateLock, atomic_json, load_json
 from bizhiproof.public_bundle import read_public_bundle
 
@@ -281,6 +282,7 @@ class IncrementalTests(unittest.TestCase):
         with tempfile.TemporaryDirectory() as directory:
             root = Path(directory)
             initialize(root)
+            atomic_json(root / "config/deployment.json", dict(READER_ROUTE, reader_url=READER_URL))
             state, _ = put(load_json(root / "data/state.json"), video())
             atomic_json(root / "data/state.json", state)
             (root / "web").mkdir()
@@ -290,9 +292,9 @@ class IncrementalTests(unittest.TestCase):
             validate_feed(exported)
             self.assertNotIn("deliveries", exported["items"][0])
             self.assertEqual(load_json(root / "data/state.json")["publications"], [])
-            receipt = mark_published(root, root / "dist/data/feed.json", "https://example.org/bizhi/")
+            receipt = mark_published(root, root / "dist/data/feed.json", READER_URL)
             self.assertTrue(receipt["recorded"])
-            self.assertFalse(mark_published(root, root / "dist/data/feed.json", "https://example.org/bizhi/")["recorded"])
+            self.assertFalse(mark_published(root, root / "dist/data/feed.json", READER_URL)["recorded"])
             with StateLock(root):
                 with self.assertRaises(ValidationError):
                     with StateLock(root):

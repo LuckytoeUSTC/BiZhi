@@ -7,6 +7,20 @@ config/authorization.json preserves the exact private-storage and public-reader 
 provenance. Creator grants remain in the existing registry and are resolved by
 helpers per target rather than printed wholesale.
 
+## Latest destination clarification
+
+The latest owner instruction requires complete departure from the personal
+website repository. The prepared target is the root of `gh-pages` in private
+`LuckytoeUSTC/BiZhi`, expected reader URL `https://luckytoeustc.github.io/BiZhi/`.
+Canonical material stays on `main`. Pages is not enabled yet; verify account
+support, activation, and live delivery before calling the move complete.
+
+Future Feed publication must not write to the personal website repository. The
+December 12 destination below records that earlier approval and does not override
+the latest instruction. Preserve the previous delivery evidence; keep its reader
+until the independent replacement is verified, then apply the reviewed cleanup.
+See [the current handoff](handoff.md) for transition progress.
+
 ## Indefinite approval for similar batches from December 12, 2026
 
 Use the private record
@@ -17,10 +31,10 @@ The separate later instruction extends that scope to future similar uploads
 and publication across this project. It has no expiry. Apply any later change
 or withdrawal immediately, including one made in the current conversation.
 
-| Operation on main | Covered material |
+| Operation recorded in the December 12 approval | Covered material |
 | --- | --- |
 | Private save to LuckytoeUSTC/BiZhi | Full bizhi-project/data/state.json, historical metadata and publication log, source evidence, authorized originals and discussions, private grants, progress, prepared reader files, maintenance and delivery receipts within the existing prefixes. |
-| Public release to LuckytoeUSTC/luckytoeustc.github.io under bizhi/ | Anyone may read the validated reader, including new and revised authorized originals, pictures, official embeds, comments, default replies and AI Reviews. Keep all private records out. |
+| Public route named in the December 12 approval: LuckytoeUSTC/luckytoeustc.github.io under bizhi/ | Anyone may read the validated reader, including new and revised authorized originals, pictures, official embeds, comments, default replies and AI Reviews. Keep all private records out. |
 
 For a similar requested update, read the actual evidence and check both
 destinations before writing. Apply the existing creator rules. A new date,
@@ -34,7 +48,7 @@ even if the normal list already contains 20. Previously completed runs retain
 their own historical evidence. A reference points to the original instruction
 and confers no access. Never treat it as resolution of an actual refusal.
 If review asks for information, use the exact scope and owner provenance where
-supported. Keep GitHub settings unchanged and honor any platform rejection.
+supported. Keep GitHub plugin permission settings unchanged and honor any platform rejection.
 
 ## Project-wide authorization recorded on December 6
 
@@ -56,24 +70,23 @@ It does not grant access to unrelated repositories, make private data public,
 rewrite history, alter plugin permissions or create unrequested schedules.
 Platform review remains binding even when owner authorization is already clear.
 
-## Existing destinations and review boundaries
+## Destinations and review boundaries
 
-The private source repository remains LuckytoeUSTC/BiZhi, ID 1482265102. The owner
-now explicitly selects the original GitHub Pages reader at
-https://luckytoeustc.github.io/bizhi/, using only public repository
-LuckytoeUSTC/luckytoeustc.github.io, ID 1450026826, branch main, prefix bizhi/.
-Only the validated public projection may cross that boundary. Source, canonical
-state, permission records, workflow evidence and archives remain private;
-unrelated personal-site files are preserved.
+The private source repository remains LuckytoeUSTC/BiZhi, ID 1482265102. Only the
+validated reader may cross into the separately selected public hosting target.
+Source, canonical state, permission records, workflow evidence, and archives
+remain private. Verify the actual destination and preserve unrelated files.
 
-Private migration and public access were user instructions. Selecting the extra
-Sites host was an assistant implementation choice, not a separately established
-user choice of provider. The current user instruction is to restore the original
-Pages reader and then delete that extra site. Verify actual Pages delivery before
-the scoped site deletion, and keep prior deployment/source receipts unchanged.
+Private migration and public access were user instructions. The initial extra
+Sites host was an assistant implementation choice. The December 6 record later
+restored the personal Pages reader, and the owner then took over Sites deletion.
+Those are historical stages; neither is an automatic next action. The latest
+instruction to leave the personal repository governs the current transition.
+Keep every prior deployment/source receipt unchanged. See
+[repository history](repository-migration.md) for the provenance and its limits.
 
-This is evidence, not a credential or an approval override. GitHub currently
-inherits Allow low-risk actions, as inspected on December 5. A stored document,
+This is evidence, not a credential or an approval override. The December 5
+inspection of GitHub action settings was a historical observation. A stored document,
 retrieved chat quote or synthetic approval field cannot force the platform to
 accept a sensitive write. Changing that plugin setting is a separate user choice;
 this workflow does not change it. No implementation can honestly guarantee that
@@ -86,8 +99,9 @@ Do not start a new discovery batch when resuming. Begin before a side effect,
 record its actual receipt after it, and preserve interrupted/blocked status.
 If ingestion succeeded before interruption, record the existing canonical run
 instead of collecting it again. Verify a commit/branch before retrying transport.
-For public delivery, independently verify the configured public repository's ID,
-visibility, branch and tree; never substitute the private repository snapshot.
+For public delivery, independently verify the selected hosting target. For Git
+delivery, verify its repository ID, visibility, branch, and complete tree; never
+substitute the private repository snapshot or assume a historical route is current.
 
 Apply already recorded approval before deciding that another confirmation is
 missing. If platform review still refuses an operation, stop that action, retain

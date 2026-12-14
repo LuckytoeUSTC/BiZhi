@@ -6,9 +6,10 @@ The project source and canonical archive remain in the private GitHub repository
 `LuckytoeUSTC/BiZhi`, repository ID `1482265102`. The owner required a public web
 reader; choosing Sites was the assistant's implementation decision. Repository
 visibility and reader access are distinct. This report records the earlier
-verified checkpoint. The owner's later explicit choice of the original GitHub
-Pages reader is tracked in `config/deployment.json` and `docs/handoff.md`; it does
-not rewrite the historical measurements or delivery receipts below.
+verified checkpoint. Later hosting changes and the latest instruction to leave
+the personal website repository are tracked in `docs/handoff.md` and the verified
+deployment records. They do not rewrite the measurements or delivery receipts
+below. This dated report is not a current deployment or collection checklist.
 
 At this historical checkpoint, the reader was deployed at
 <https://lucky-bizhi-reader.oddknoll4.chatgpt.site>. Sites reported successful

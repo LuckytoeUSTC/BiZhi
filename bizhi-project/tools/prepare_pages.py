@@ -1,4 +1,4 @@
-"""Freeze a validated public reader for the existing GitHub Pages URL."""
+"""Freeze only public reader files for private BiZhi gh-pages at its root."""
 
 from __future__ import annotations
 
@@ -15,34 +15,30 @@ if str(PROJECT_ROOT) not in sys.path:
     sys.path.insert(0, str(PROJECT_ROOT))
 
 from bizhiproof.cli import read_sources, read_state
+from bizhiproof.deployment import (PAGES_BRANCH, PAGES_PREFIX as PREFIX, READER_URL,
+                                  REPOSITORY, REPOSITORY_ID, require_reader_configuration)
 from bizhiproof.layout import output_directory
 from bizhiproof.model import public_feed
 from bizhiproof.state_shards import _safe_path
 from bizhiproof.storage import StateLock
 from tools import publication_manifest as publication
-from tools.prepare_site import validated_reader
+from bizhiproof.public_bundle import validated_reader
 from tools.prepare_transport import _freeze_transport
-
-
-REPOSITORY = "LuckytoeUSTC/luckytoeustc.github.io"
-REPOSITORY_ID = 1450026826
-PREFIX = "bizhi/"
-READER_URL = "https://luckytoeustc.github.io/bizhi/"
 
 
 def _snapshot(value, base_tree):
     if (not isinstance(value, dict) or value.get("repository_full_name") != REPOSITORY
             or type(value.get("repository_id")) is not int or value["repository_id"] != REPOSITORY_ID
-            or value.get("private") is not False or value.get("branch") != "main"
-            or value.get("prefix", PREFIX) != PREFIX):
-        raise ValueError("Supply the exact caller-verified public Pages repository, main branch, and bizhi/ prefix")
+            or value.get("private") is not True or value.get("branch") != PAGES_BRANCH
+            or value.get("prefix", PREFIX) != PREFIX or value.get("path_prefix", PREFIX) != PREFIX):
+        raise ValueError("Supply the exact caller-verified private BiZhi repository, gh-pages branch, and root prefix")
     head = publication._sha(value.get("head"))
     tree = publication._sha(value.get("tree", value.get("tree_sha")))
     if (tree != base_tree.get("sha")
             or ("tree_sha" in value and publication._sha(value["tree_sha"]) != tree)):
         raise ValueError("Pages snapshot must bind the exact complete base tree")
     return {"repository_full_name": REPOSITORY, "repository_id": REPOSITORY_ID,
-            "private": False, "branch": "main", "head": head, "tree": tree}
+            "private": True, "branch": PAGES_BRANCH, "head": head, "tree": tree}
 
 
 def _plan(files, remote, tree_sha, feed_sha256):
@@ -50,8 +46,9 @@ def _plan(files, remote, tree_sha, feed_sha256):
     changed = []
     for entry in files:
         target = entry["path"]
-        if not target.startswith(PREFIX):
-            raise ValueError("Public asset escaped the fixed Pages prefix")
+        if (not target or target.startswith("/") or target.startswith("bizhi-project/")
+                or target.startswith("bizhi/") or ".." in target.split("/")):
+            raise ValueError("Public asset escaped the independent reader root")
         prior = remote.get(target)
         if prior and (prior["type"] != "blob" or prior["mode"] not in {"100644", "100755"}):
             raise ValueError("Pages asset conflicts with a directory, submodule, or symlink")
@@ -85,6 +82,7 @@ def _plan(files, remote, tree_sha, feed_sha256):
                "deleted_files": len(deletions), "upload_blobs": len(uploads),
                "upload_bytes": sum(row["bytes"] for row in uploads.values()),
                "preserved_outside_prefix": len(preserved), "prefix": PREFIX,
+               "branch": PAGES_BRANCH, "audience": "public", "canonical_data_public": False,
                "reader_url": READER_URL, "feed_sha256": feed_sha256, "noop": not elements}
     expected = preserved + [{key: row[key] for key in ("path", "mode", "type", "sha")} for row in files]
     return {"mode": "public_pages_plan", "base_tree_sha": tree_sha, "summary": summary,
@@ -105,6 +103,7 @@ def prepare_pages(root, base_tree, snapshot, staging, expected_feed_sha256,
     supplied = _snapshot(snapshot, base_tree)
     source = output_directory(root, output)
     with StateLock(root):
+        require_reader_configuration(root)
         generation = publication._generation(root, source)
         feed_bytes, full_feed, allowed = validated_reader(source, expected_feed_sha256)
         if full_feed != public_feed(read_state(root), read_sources(root)):
@@ -120,9 +119,13 @@ def prepare_pages(root, base_tree, snapshot, staging, expected_feed_sha256,
             contents[target] = raw
             files.append({"path": target, "mode": "100644", "type": "blob",
                           "sha": publication.git_blob_sha(raw), "bytes": len(raw)})
+        contents[".nojekyll"] = b""
+        files.append({"path": ".nojekyll", "mode": "100644", "type": "blob",
+                      "sha": publication.git_blob_sha(b""), "bytes": 0})
         plan, expected = _plan(files, remote, tree_sha, expected_feed_sha256)
 
         def verify_generation():
+            require_reader_configuration(root)
             if generation != publication._generation(root, source):
                 raise ValueError("Reader generation changed during Pages preparation")
             for relative in sorted(allowed):

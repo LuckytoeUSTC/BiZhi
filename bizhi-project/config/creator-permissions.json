@@ -334,11 +334,11 @@
     "repository": "LuckytoeUSTC/luckytoeustc.github.io"
   },
   "project_policy": {
-    "publication": "The owner explicitly selects private LuckytoeUSTC/BiZhi (1482265102) for source, canonical state and workflow evidence, and the original public GitHub Pages reader at https://luckytoeustc.github.io/bizhi/. Publish only the validated reader closure to main:bizhi/ in public LuckytoeUSTC/luckytoeustc.github.io (1450026826), preserving every unrelated personal-site path. Creator grants include the December 6 clarification for all content rendered inside permitted creators' public dynamics; other third-party content remains outside that exception. Canonical state, operation journals, private archives and permission records are never public artifacts.",
+    "publication": "The owner requires complete separation from the personal website repository. Store source, canonical state, permissions and workflow evidence on main in private LuckytoeUSTC/BiZhi (1482265102). Publish only the validated reader closure plus empty .nojekyll from its separate gh-pages branch root, expected URL https://luckytoeustc.github.io/BiZhi/. Read config/deployment.json for actual activation and verification status. Never publish future Feed output to LuckytoeUSTC/luckytoeustc.github.io; its old bizhi/ subtree is authorized only for reviewed migration cleanup. Creator grants retain the December 6 clarification for content rendered inside permitted creators public dynamics; other third-party content remains outside that exception. Canonical state, journals, private archives and permission records are never hosting artifacts.",
     "scope_note": "This is a permission registry, not a following allowlist. It does not narrow or expand collection scope.",
     "subscription_scope": "config/sources.json",
     "video": "official_external_player_only",
-    "hosting_provenance": "Private migration and public reader access were user instructions; choosing Sites was an assistant implementation decision. The current user instruction restores the original GitHub Pages reader and deletes the extra Sites site only after verified Pages delivery. Historical source and publication receipts retain their original provenance."
+    "hosting_provenance": "Private migration and public reader access were user instructions; the earlier Sites host was an assistant implementation choice and its retirement is now owner-managed with no automatic follow-up. The December 14 instruction supersedes the former personal Pages route and requires the independent BiZhi repository. Preserve historical source identities, grants and publication receipts unchanged."
   },
   "provenance": "user_report",
   "recorded_on": "2026-11-30",

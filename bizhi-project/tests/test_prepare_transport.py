@@ -18,7 +18,7 @@ class PrepareTransportTests(unittest.TestCase):
 
     def snapshot(self):
         return {"repository_full_name": "LuckytoeUSTC/BiZhi", "repository_id": 1482265102,
-                "private": True, "head": "b" * 40, "tree": "a" * 40}
+                "private": True, "branch": "main", "head": "b" * 40, "tree": "a" * 40}
 
     def test_unique_blobs_fit_serialized_budget_and_final_tree_preserves_base(self):
         base = self.remote()
@@ -48,7 +48,9 @@ class PrepareTransportTests(unittest.TestCase):
             with self.assertRaisesRegex(ValueError, "existing checkpoints"):
                 prepare_transport(self.root, self.remote(), self.snapshot(), target)
             self.assertEqual((target / "proof.json").read_text(), "preserve")
-            for field, value in (("private", False), ("repository_id", 0), ("tree", "c" * 40)):
+            for field, value in (("private", False), ("repository_id", 0), ("tree", "c" * 40),
+                                 ("branch", "gh-pages"), ("branch", None),
+                                 ("repository_full_name", "LuckytoeUSTC/luckytoeustc.github.io")):
                 wrong = {**self.snapshot(), field: value}
                 with self.subTest(field=field), self.assertRaisesRegex(ValueError, "caller-verified"):
                     prepare_transport(self.root, self.remote(), wrong, Path(directory) / "new")

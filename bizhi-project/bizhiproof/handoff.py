@@ -8,6 +8,9 @@ from pathlib import Path
 import re
 
 from .compact import digest
+from .deployment import (REPOSITORY, REPOSITORY_ID, SOURCE_BRANCH,
+                         ROUTE_AUTHORIZATION_ID, ROUTE_AUTHORIZATION_REF, reader_route_matches,
+                         require_reader_configuration, require_reader_url)
 from .model import utc_now
 from .safety import ValidationError, reject_secrets
 from .storage import StateLock, atomic_json, load_json, state_file_closure
@@ -15,8 +18,6 @@ from .storage import StateLock, atomic_json, load_json, state_file_closure
 
 CURRENT = "data/workflow/current.json"
 FORMAT = "bizhi-workflow-progress-v1"
-REPOSITORY = "LuckytoeUSTC/BiZhi"
-REPOSITORY_ID = 1482265102
 RECURRING_ID = "owner-approval-20261212-recurring-uploads-and-pages"
 RECURRING_REF = "config/authorization.json#" + RECURRING_ID
 STAGES = ("acquisition", "build", "private_persistence", "delivery")
@@ -47,9 +48,9 @@ def _sha(value, length=40):
 def snapshot(value):
     """Validate caller-supplied identity; this helper does not query GitHub."""
     if (not isinstance(value, dict) or value.get("repository_full_name") != REPOSITORY
-            or value.get("repository_id") != REPOSITORY_ID or value.get("private") is not True
-            or not isinstance(value.get("branch"), str) or not value["branch"]):
-        raise ValidationError("Expected the configured private repository identity")
+            or type(value.get("repository_id")) is not int or value["repository_id"] != REPOSITORY_ID
+            or value.get("private") is not True or value.get("branch") != SOURCE_BRANCH):
+        raise ValidationError("Expected the configured private main repository identity")
     return {"repository_full_name": REPOSITORY, "repository_id": REPOSITORY_ID,
             "private": True, "branch": value["branch"], "head": _sha(value.get("head")),
             "tree_sha": _sha(value.get("tree_sha"))}
@@ -103,14 +104,13 @@ def _recurring_evidence(root, supplied, delivery):
     if not deployment.is_file() or scope.get("publish_validated_reader_projection") is not True:
         return False
     reader = registry.get("public_reader", {})
-    route = {"repository_full_name": "LuckytoeUSTC/luckytoeustc.github.io",
-             "repository_id": 1450026826, "branch": "main", "path_prefix": "bizhi/",
-             "provider": "github_pages", "required_visibility": "public",
-             "audience": "public", "canonical_data_public": False}
-    url = "https://luckytoeustc.github.io/bizhi/"
+    direction = [row for row in registry.get("evidence", [])
+                 if isinstance(row, dict) and row.get("id") == ROUTE_AUTHORIZATION_ID]
     live = load_json(deployment)
-    return (reader.get("url") == live.get("reader_url") == url
-            and all(reader.get(k) == live.get(k) == v for k, v in route.items()))
+    return (reader_route_matches(reader, "url") and reader_route_matches(live)
+            and reader.get("authority_evidence_ref") == ROUTE_AUTHORIZATION_ID
+            and len(direction) == 1 and direction[0].get("status") == "active"
+            and bool(direction[0].get("original_instruction")))
 
 
 def _read(root):
@@ -254,6 +254,7 @@ def _summary(root, record, plan, checkpoint_sha, supplied):
             "stages": counts, "next_action": next_action,
             "authorization_evidence_count": len(record["authorization_evidence"]),
             "recurring_evidence_ref": record.get("recurring_evidence_ref"),
+            "reader_route_evidence_ref": record.get("reader_route_evidence_ref"),
             "permission_granted_by_checkpoint": False, "remote_verified_by_helper": False,
             "comment_backlog_required": False,
             "maintenance": record.get("maintenance"),
@@ -323,6 +324,8 @@ def start(root, remote, *, run_id, mode="feed", days=10, item_ids=None, evidence
     if len(refs) > 20:
         raise ValidationError("Too many authorization evidence references")
     options = {"days": days, "item_ids": sorted(set(item_ids or [])), "delivery_requested": bool(delivery)}
+    if delivery:
+        require_reader_configuration(root)
     with StateLock(root):
         target = safe_path(root, CURRENT)
         if target.exists():
@@ -339,8 +342,11 @@ def start(root, remote, *, run_id, mode="feed", days=10, item_ids=None, evidence
         if safe_path(root, "data/workflow/runs/" + run_id + ".complete.json").exists():
             raise ValidationError("Historical completed run IDs cannot be reused after plan archival")
         recurring = _recurring_evidence(root, supplied, delivery)
-        if recurring and RECURRING_REF not in refs and len(refs) < 20:
-            refs = sorted([*refs, RECURRING_REF])
+        if recurring:
+            inherited = [RECURRING_REF, ROUTE_AUTHORIZATION_REF] if delivery else [RECURRING_REF]
+            for reference in inherited:
+                if reference not in refs and len(refs) < 20:
+                    refs = sorted([*refs, reference])
         full = make_plan(read_state(root), read_sources(root), days=days, mode=mode, item_ids=item_ids) if mode != "launch" else {"workflow": "launch"}
         actions = []
         rows = full.get("sources", []) if mode == "feed" else full.get("targets", [])
@@ -381,6 +387,8 @@ def start(root, remote, *, run_id, mode="feed", days=10, item_ids=None, evidence
                   "authority_note": "Evidence only; this record cannot grant permission or override current approval review."}
         if recurring:
             record["recurring_evidence_ref"] = RECURRING_REF
+            if delivery:
+                record["reader_route_evidence_ref"] = ROUTE_AUTHORIZATION_REF
         atomic_json(target, record)
         return {**_summary(root, record, frozen, _file_hash(target), supplied), "created": True}
 
@@ -481,6 +489,8 @@ def record_result(root, remote, *, action_id, expected_checkpoint, evidence, sta
         elif stage == "delivery" and status == "complete":
             allowed.update({"receipt_id", "verification_ref", "url"})
             _ref(evidence.get("verification_ref"))
+            require_reader_configuration(root)
+            require_reader_url(evidence.get("url"))
             receipt = next((x for x in read_state(root).get("publications", []) if x["id"] == evidence.get("receipt_id")), None)
             built = record["receipts"]["build"]["result"]["evidence"]["artifact"]["sha256"]
             if not receipt or receipt.get("feed_sha256") != built or receipt.get("url") != evidence.get("url"):

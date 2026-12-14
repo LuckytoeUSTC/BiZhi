@@ -10,14 +10,20 @@ from pathlib import Path
 import re
 import tempfile
 
+from .model import validate_feed
 from .safety import ValidationError
-from .state_shards import _fsync_directory
+from .state_shards import _fsync_directory, _safe_path
 
 
 PUBLIC_BUNDLE_FORMAT = "bizhi-public-bundle-v1"
 CONTENT_FIELDS = frozenset({"body", "images", "comments", "ai_review"})
 INDEX_FIELDS = frozenset({"last_checked_at", "change_kind"})
 ITEM_PATH = re.compile(r"items/([0-9a-f]{64})\.json\Z")
+
+READER_ASSETS = {"index.html", "app.js", "styles.css", "data/feed.json"}
+READER_RUN_FIELDS = {"id", "source_id", "activity", "purpose", "collection_id",
+              "started_at", "finished_at", "status"}
+READER_SOURCE_FIELDS = {"id", "enabled", "platform", "author"}
 
 
 def _json_bytes(value):
@@ -157,3 +163,39 @@ def read_public_bundle(feed_path):
 def public_item_paths(feed_path):
     """Return only verified item files referenced by the current public index."""
     return _expand_public_bundle(feed_path)[1]
+
+
+def validated_reader(source, expected_feed_sha256):
+    """Return the exact public closure; caller must hold the project state lock."""
+    feed_path = source / "data/feed.json"
+    feed_bytes = _safe_path(feed_path).read_bytes()
+    digest = hashlib.sha256(feed_bytes).hexdigest()
+    if digest != expected_feed_sha256:
+        raise ValidationError("Prepared feed SHA-256 differs from the expected build")
+    index = json.loads(feed_bytes)
+    if index.get("storage_format") != "bizhi-public-bundle-v1":
+        raise ValidationError("Reader preparation requires the current sharded public projection")
+    full_feed = read_public_bundle(feed_path)
+    validate_feed(full_feed)
+    if (set(full_feed) - {"schema_version", "updated_at", "items", "runs", "sources", "tide", "authors"}
+            or len(full_feed["runs"]) > 2
+            or any(set(run) - READER_RUN_FIELDS for run in full_feed["runs"])
+            or any(set(source) - READER_SOURCE_FIELDS for source in full_feed["sources"])
+            or any(set(source.get("author", {})) - {"id", "name", "url"}
+                   for source in full_feed["sources"])):
+        raise ValidationError("Reader build contains internal acquisition metadata")
+    allowed = set(READER_ASSETS)
+    allowed.update("data/" + item["content_ref"]["path"] for item in index["items"])
+    actual = set()
+    for path in source.rglob("*"):
+        _safe_path(path)
+        if path.is_file():
+            actual.add(path.relative_to(source).as_posix())
+        elif not path.is_dir():
+            raise ValidationError("Non-file entry in the reader build")
+    if actual != allowed:
+        raise ValidationError("Reader build differs from the public allowlist: "
+                              + json.dumps({"unexpected": sorted(actual - allowed),
+                                            "missing": sorted(allowed - actual)}))
+    return feed_bytes, full_feed, allowed
+

@@ -185,5 +185,53 @@ class PublicBundleTests(unittest.TestCase):
                 read_public_bundle(result["feed"])
 
 
+class PublicReaderValidationTests(unittest.TestCase):
+    def setUp(self):
+        temporary = tempfile.TemporaryDirectory()
+        self.addCleanup(temporary.cleanup)
+        self.root = Path(temporary.name)
+        self.output = self.root / "dist"
+        self.feed = public_feed(new_state(), [])
+        result = write_public_bundle(self.output, self.feed)
+        self.digest = result["feed_sha256"]
+        for name in ("index.html", "app.js", "styles.css"):
+            (self.output / name).write_text("reader", encoding="ascii")
+
+    def test_exact_projection_returns_only_the_public_inventory(self):
+        raw, feed, allowed = public_bundle.validated_reader(self.output, self.digest)
+        self.assertEqual(feed, self.feed)
+        self.assertEqual(allowed, {"index.html", "app.js", "styles.css", "data/feed.json"})
+        self.assertEqual(hashlib.sha256(raw).hexdigest(), self.digest)
+
+    def test_private_file_contamination_is_rejected(self):
+        private = self.output / "config/creator-permissions.json"
+        private.parent.mkdir()
+        private.write_text("{}", encoding="ascii")
+        with self.assertRaisesRegex(ValidationError, "public allowlist"):
+            public_bundle.validated_reader(self.output, self.digest)
+
+    def test_wrong_feed_hash_is_rejected(self):
+        with self.assertRaisesRegex(ValidationError, "expected build"):
+            public_bundle.validated_reader(self.output, "0" * 64)
+
+    def test_symlinked_public_asset_is_rejected(self):
+        outside = self.root / "private.json"
+        outside.write_text("{}", encoding="ascii")
+        asset = self.output / "app.js"
+        asset.unlink()
+        asset.symlink_to(outside)
+        with self.assertRaisesRegex(ValidationError, "symlink"):
+            public_bundle.validated_reader(self.output, self.digest)
+
+    def test_valid_hash_cannot_authorize_private_runtime_metadata(self):
+        path = self.output / "data/feed.json"
+        index = json.loads(path.read_bytes())
+        index["sources"] = [{"id": "private-source", "comment_policy": {"internal": "notes"}}]
+        raw = json.dumps(index, ensure_ascii=True).encode("ascii")
+        path.write_bytes(raw)
+        with self.assertRaisesRegex(ValidationError, "internal acquisition metadata"):
+            public_bundle.validated_reader(self.output, hashlib.sha256(raw).hexdigest())
+
+
 if __name__ == "__main__":
     unittest.main()

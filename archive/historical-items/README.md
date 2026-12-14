@@ -1,7 +1,8 @@
 # Private historical item preservation
 
 This archive preserves 196 superseded item files byte for byte. It does not add
-them to either current index or change the current 173-item logical ledger.
+them to either current index. At the original migration snapshot, the logical
+ledger contained 173 items; that historical count is not the current total.
 Keep this directory private with the rest of the migrated project.
 
 The payload is a deterministic standard USTAR archive compressed with gzip. To

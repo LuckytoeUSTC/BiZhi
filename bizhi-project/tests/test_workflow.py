@@ -3,6 +3,7 @@
 from contextlib import redirect_stdout
 from copy import deepcopy
 import io
+import hashlib
 import json
 from pathlib import Path
 import shutil
@@ -12,6 +13,7 @@ import unittest
 from bizhiproof.cli import DEFAULT_SOURCES, build_site, initialize, main, make_plan, mark_published
 from bizhiproof.model import ingest_document, new_state, public_feed, validate_feed
 from bizhiproof.safety import ValidationError
+from bizhiproof.deployment import READER_ROUTE, READER_URL
 from bizhiproof.storage import atomic_json, load_json
 from bizhiproof.public_bundle import read_public_bundle
 
@@ -42,19 +44,25 @@ def ingest(state, records, identity, at, purpose="discovery"):
 
 
 class WorkflowTests(unittest.TestCase):
-    def test_same_feed_at_new_url_gets_separate_stable_receipt_without_new_discovery(self):
+    def test_route_migration_preserves_old_receipts_and_rejects_rollback(self):
         state = ingest(new_state(), [original()], "first", T1)
         with tempfile.TemporaryDirectory() as directory:
             root = Path(directory)
             initialize(root)
+            atomic_json(root / "config/deployment.json", dict(READER_ROUTE, reader_url=READER_URL))
             atomic_json(root / "data/state.json", state)
             build_site(root)
             feed = root / "dist/data/feed.json"
             feed_bytes = feed.read_bytes()
-            old_url = "https://lucky-bizhi-reader.oddknoll4.chatgpt.site/"
-            pages_url = "https://luckytoeustc.github.io/bizhi/"
-            old = mark_published(root, feed, old_url)
-            old_receipt = deepcopy(load_json(root / "data/state.json")["publications"][0])
+            old_url = "https://luckytoeustc.github.io/bizhi/"
+            pages_url = READER_URL
+            digest = hashlib.sha256(feed_bytes).hexdigest()
+            old_receipt = {"id": "publication-" + digest[:20], "at": T1,
+                           "url": old_url, "feed_sha256": digest, "item_count": 1}
+            old = {"id": old_receipt["id"]}
+            historical = load_json(root / "data/state.json")
+            historical["publications"].append(deepcopy(old_receipt))
+            atomic_json(root / "data/state.json", historical)
             restored = mark_published(root, feed, pages_url)
             self.assertTrue(restored["recorded"])
             self.assertNotEqual(restored["id"], old["id"])
@@ -66,10 +74,11 @@ class WorkflowTests(unittest.TestCase):
             self.assertEqual(final["updated_at"], state["updated_at"])
             self.assertEqual(public_feed(final, DEFAULT_SOURCES), public_feed(state, DEFAULT_SOURCES))
             checkpoint = (root / "data/state.json").read_bytes()
-            for url, expected in ((old_url, old), (pages_url, restored)):
-                repeated = mark_published(root, feed, url)
-                self.assertFalse(repeated["recorded"])
-                self.assertEqual(repeated["id"], expected["id"])
+            with self.assertRaisesRegex(ValidationError, "retired routes"):
+                mark_published(root, feed, old_url)
+            repeated = mark_published(root, feed, pages_url)
+            self.assertFalse(repeated["recorded"])
+            self.assertEqual(repeated["id"], restored["id"])
             self.assertEqual((root / "data/state.json").read_bytes(), checkpoint)
             self.assertEqual(feed.read_bytes(), feed_bytes)
 
@@ -78,26 +87,27 @@ class WorkflowTests(unittest.TestCase):
         with tempfile.TemporaryDirectory() as directory:
             root = Path(directory)
             initialize(root)
+            atomic_json(root / "config/deployment.json", dict(READER_ROUTE, reader_url=READER_URL))
             atomic_json(root / "data/state.json", state)
             build_site(root)
             feed_path = root / "dist/data/feed.json"
             original_bytes = feed_path.read_bytes()
             shutil.copytree(root / "dist/data", root / "old-data")
             old_feed_path = root / "old-data/feed.json"
-            self.assertTrue(mark_published(root, feed_path, "https://example.org/bizhi/")["recorded"])
+            self.assertTrue(mark_published(root, feed_path, READER_URL)["recorded"])
             recorded = load_json(root / "data/state.json")
             self.assertEqual(recorded["updated_at"], T1)
             build_site(root)
             self.assertEqual(feed_path.read_bytes(), original_bytes)
-            self.assertFalse(mark_published(root, feed_path, "https://example.org/bizhi/")["recorded"])
+            self.assertFalse(mark_published(root, feed_path, READER_URL)["recorded"])
             self.assertEqual(len(load_json(root / "data/state.json")["publications"]), 1)
 
             recorded["updated_at"] = T2
             atomic_json(root / "data/state.json", recorded)
-            self.assertFalse(mark_published(root, old_feed_path, "https://example.org/bizhi/")["recorded"])
+            self.assertFalse(mark_published(root, old_feed_path, READER_URL)["recorded"])
             build_site(root)
             baseline = feed_path.read_bytes()
-            self.assertTrue(mark_published(root, feed_path, "https://example.org/bizhi/")["recorded"])
+            self.assertTrue(mark_published(root, feed_path, READER_URL)["recorded"])
             build_site(root)
             self.assertEqual(feed_path.read_bytes(), baseline)
             final = load_json(root / "data/state.json")
@@ -112,6 +122,7 @@ class WorkflowTests(unittest.TestCase):
         with tempfile.TemporaryDirectory() as directory:
             root = Path(directory)
             initialize(root)
+            atomic_json(root / "config/deployment.json", dict(READER_ROUTE, reader_url=READER_URL))
             atomic_json(root / "data/state.json", state)
             original_state = (root / "data/state.json").read_bytes()
             for field in ("items", "runs", "sources", "tide", "authors", "unexpected"):
@@ -127,7 +138,7 @@ class WorkflowTests(unittest.TestCase):
                     path = root / "wrong-feed.json"
                     atomic_json(path, changed)
                     with self.assertRaisesRegex(ValidationError, "does not match current state"):
-                        mark_published(root, path, "https://example.org/bizhi/")
+                        mark_published(root, path, READER_URL)
                     self.assertEqual((root / "data/state.json").read_bytes(), original_state)
 
     def test_real_content_and_a_successful_empty_discovery_still_get_new_receipts(self):
@@ -135,6 +146,7 @@ class WorkflowTests(unittest.TestCase):
         with tempfile.TemporaryDirectory() as directory:
             root = Path(directory)
             initialize(root)
+            atomic_json(root / "config/deployment.json", dict(READER_ROUTE, reader_url=READER_URL))
             atomic_json(root / "data/state.json", state)
             identities = []
             for change in ("first", "body", "empty-discovery"):
@@ -149,7 +161,7 @@ class WorkflowTests(unittest.TestCase):
                                    purpose="supplement" if change == "body" else "discovery")
                     atomic_json(root / "data/state.json", state)
                 build_site(root)
-                result = mark_published(root, root / "dist/data/feed.json", "https://example.org/bizhi/")
+                result = mark_published(root, root / "dist/data/feed.json", READER_URL)
                 self.assertTrue(result["recorded"], change)
                 identities.append(result["id"])
             self.assertEqual(len(set(identities)), 3)
@@ -175,6 +187,7 @@ class WorkflowTests(unittest.TestCase):
         with tempfile.TemporaryDirectory() as directory:
             root = Path(directory)
             initialize(root)
+            atomic_json(root / "config/deployment.json", dict(READER_ROUTE, reader_url=READER_URL))
             atomic_json(root / "data/state.json", state)
             output = io.StringIO()
             with redirect_stdout(output):

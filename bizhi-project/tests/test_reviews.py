@@ -10,6 +10,7 @@ from bizhiproof.collections import tide_view
 from bizhiproof.model import ingest_document, merge_threads, new_state, public_feed, validate_state, walk_comments
 from bizhiproof.policies import apply_source_policies, review_input_hash
 from bizhiproof.safety import ValidationError
+from bizhiproof.deployment import READER_ROUTE, READER_URL
 from bizhiproof.storage import atomic_json, load_json
 from tools.prepare_ai_reviews import convert as prepare_reviews
 from tools.prepare_comments import convert as prepare_comments
@@ -383,10 +384,11 @@ class AIReviewTests(unittest.TestCase):
         with tempfile.TemporaryDirectory() as directory:
             root = Path(directory)
             initialize(root)
+            atomic_json(root / "config/deployment.json", dict(READER_ROUTE, reader_url=READER_URL))
             atomic_json(root / "data/state.json", state)
             build_site(root)
             feed_path = root / "dist/data/feed.json"
-            first_receipt = mark_published(root, feed_path, "https://example.org/bizhi/")
+            first_receipt = mark_published(root, feed_path, READER_URL)
             state = load_json(root / "data/state.json")
             changed = draft(state)
             changed["critique"] = "A revised analysis tied to the same original."
@@ -395,7 +397,7 @@ class AIReviewTests(unittest.TestCase):
             atomic_json(root / "data/state.json", updated)
             build_site(root)
             published_bytes = feed_path.read_bytes()
-            receipt = mark_published(root, feed_path, "https://example.org/bizhi/")
+            receipt = mark_published(root, feed_path, READER_URL)
             self.assertTrue(receipt["recorded"])
             self.assertNotEqual(receipt["id"], first_receipt["id"])
             build_site(root)
@@ -408,6 +410,7 @@ class AIReviewTests(unittest.TestCase):
         with tempfile.TemporaryDirectory() as directory:
             root = Path(directory)
             initialize(root)
+            atomic_json(root / "config/deployment.json", dict(READER_ROUTE, reader_url=READER_URL))
             for status in ("pending", "stale", "blocked"):
                 pending = deepcopy(state)
                 pending["items"]["zhihu:answer:22"]["ai_review"] = {"status": status}
@@ -463,13 +466,14 @@ class AIReviewTests(unittest.TestCase):
         with tempfile.TemporaryDirectory() as directory:
             root = Path(directory)
             initialize(root)
+            atomic_json(root / "config/deployment.json", dict(READER_ROUTE, reader_url=READER_URL))
             atomic_json(root / "data/state.json", state)
             atomic_json(root / "old-feed.json", public_feed(state, DEFAULT_SOURCES))
             sources = deepcopy(DEFAULT_SOURCES)
             next(s for s in sources if s["id"] == "zhihu:GalAster:answers")["ai_review_policy"]["generation_version"] = "ai-review-v2"
             atomic_json(root / "config/sources.json", {"schema_version": 1, "sources": sources})
             with self.assertRaises(ValidationError):
-                mark_published(root, root / "old-feed.json", "https://example.org/bizhi/")
+                mark_published(root, root / "old-feed.json", READER_URL)
 
 
 if __name__ == "__main__":

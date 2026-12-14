@@ -1,4 +1,4 @@
-"""Pages restoration publishes only the verified reader and preserves the homepage."""
+"""Independent Pages uses only the private repository reader branch root."""
 
 from copy import deepcopy
 import hashlib
@@ -9,6 +9,8 @@ import unittest
 from unittest.mock import patch
 
 from bizhiproof.cli import build_site, initialize
+from bizhiproof.deployment import READER_ROUTE, READER_URL
+from bizhiproof.storage import atomic_json
 from tools import prepare_pages as pages
 from tools import publication_manifest as publication
 
@@ -21,17 +23,17 @@ class PreparePagesTests(unittest.TestCase):
         self.root = self.parent / "project"
         self.root.mkdir()
         initialize(self.root)
+        atomic_json(self.root / "config/deployment.json", dict(READER_ROUTE, reader_url=READER_URL))
         (self.root / "web").mkdir()
         for name in ("index.html", "app.js", "styles.css"):
             (self.root / "web" / name).write_text("reader\n", encoding="ascii")
         self.digest = build_site(self.root)["feed_sha256"]
         self.tree = {"sha": "a" * 40, "recursive": True, "truncated": False,
-                     "tree": [self.row("index.html", b"personal homepage\n"),
-                              self.row("README.md", b"personal readme\n"),
-                              self.row(".nojekyll", b""),
-                              self.row("bizhi-project/data/state.json", b"unrelated historical bytes\n")]}
+                     "tree": [self.row("index.html", b"previous reader\n"),
+                              self.row("old.js", b"obsolete reader asset\n"),
+                              self.row(".nojekyll", b"")]}
         self.snapshot = {"repository_full_name": pages.REPOSITORY, "repository_id": pages.REPOSITORY_ID,
-                         "private": False, "branch": "main", "head": "b" * 40,
+                         "private": True, "branch": "gh-pages", "prefix": "", "head": "b" * 40,
                          "tree": self.tree["sha"], "tree_sha": self.tree["sha"]}
         self.stage = self.parent / "frozen"
 
@@ -41,19 +43,23 @@ class PreparePagesTests(unittest.TestCase):
     def prepare(self, **options):
         return pages.prepare_pages(self.root, self.tree, self.snapshot, self.stage, self.digest, **options)
 
-    def test_exact_public_projection_preserves_all_personal_files_and_is_noop_after_apply(self):
+    def test_exact_public_projection_owns_only_reader_branch_and_is_noop_after_apply(self):
         state = (self.root / "data/state.json").read_bytes()
         result = self.prepare()
         self.assertEqual(result["format"], "bizhi-frozen-pages-transport-v1")
-        self.assertEqual(result["snapshot"]["private"], False)
+        self.assertEqual(result["snapshot"]["private"], True)
+        self.assertEqual(result["snapshot"]["branch"], "gh-pages")
         self.assertEqual(result["expected_head"], self.snapshot["head"])
-        self.assertEqual(result["plan_summary"]["files"], 4)
+        self.assertEqual(result["plan_summary"]["files"], 5)
+        self.assertEqual(result["plan_summary"]["prefix"], "")
         final = json.loads((self.stage / "final-tree.json").read_bytes())
         self.assertEqual(final["base_tree_sha"], self.tree["sha"])
-        self.assertTrue(all(row["path"].startswith("bizhi/") for row in final["tree_elements"]))
+        self.assertTrue(all(not row["path"].startswith("bizhi/") for row in final["tree_elements"]))
         expected = json.loads((self.stage / "expected-files.json").read_bytes())
-        preserved = {row["path"]: row for row in expected if not row["path"].startswith("bizhi/")}
-        self.assertEqual(preserved, {row["path"]: row for row in self.tree["tree"]})
+        self.assertEqual({row["path"] for row in expected},
+                         {".nojekyll", "index.html", "app.js", "styles.css", "data/feed.json"})
+        self.assertEqual(next(row["sha"] for row in expected if row["path"] == ".nojekyll"),
+                         publication.git_blob_sha(b""))
         self.tree["tree"] = expected
         self.stage = self.parent / "again"
         repeated = self.prepare()
@@ -63,8 +69,9 @@ class PreparePagesTests(unittest.TestCase):
 
     def test_wrong_repository_visibility_branch_prefix_or_tree_never_creates_stage(self):
         original = dict(self.snapshot)
-        for key, value in (("repository_full_name", "LuckytoeUSTC/BiZhi"), ("repository_id", 1482265102),
-                           ("private", True), ("branch", "other"), ("prefix", "bizhi-project/"),
+        for key, value in (("repository_full_name", "LuckytoeUSTC/luckytoeustc.github.io"), ("repository_id", 1450026826),
+                           ("private", False), ("branch", "main"), ("prefix", "bizhi/"),
+                           ("path_prefix", "bizhi/"),
                            ("tree", "c" * 40), ("head", "not-a-sha")):
             with self.subTest(key=key):
                 self.snapshot = {**original, key: value}
@@ -75,6 +82,16 @@ class PreparePagesTests(unittest.TestCase):
         self.tree["truncated"] = True
         with self.assertRaises(ValueError):
             self.prepare()
+
+    def test_legacy_deployment_configuration_is_rejected_before_staging(self):
+        route = dict(READER_ROUTE, reader_url=READER_URL)
+        route.update(repository_full_name="LuckytoeUSTC/luckytoeustc.github.io", repository_id=1450026826,
+                     branch="main", path_prefix="bizhi/", required_visibility="public",
+                     reader_url="https://luckytoeustc.github.io/bizhi/")
+        atomic_json(self.root / "config/deployment.json", route)
+        with self.assertRaisesRegex(ValueError, "independent BiZhi"):
+            self.prepare()
+        self.assertFalse(self.stage.exists())
 
     def test_private_files_cannot_enter_public_assets_even_with_valid_feed_hash(self):
         private = self.root / "dist/config/authorization.json"
@@ -102,20 +119,18 @@ class PreparePagesTests(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, "current canonical public projection"):
             self.prepare()
 
-    def test_stale_owned_assets_delete_by_exact_base_sha_and_other_prefixes_survive(self):
-        stale = [self.row("bizhi/old.js"), self.row("bizhi/data/items/" + "e" * 64 + ".json")]
-        outside = [self.row("bizhi-other/old.js"), self.row("personal.html")]
-        self.tree["tree"].extend(stale + outside)
+    def test_stale_reader_branch_assets_delete_by_exact_base_sha(self):
+        stale = [self.row("old-reader.js"), self.row("data/items/" + "e" * 64 + ".json"),
+                 self.row("bizhi/data/obsolete.json"), self.row("bizhi-project/data/state.json")]
+        self.tree["tree"].extend(stale)
         result = self.prepare()
-        self.assertEqual(result["plan_summary"]["deleted_files"], 2)
+        self.assertEqual(result["plan_summary"]["deleted_files"], 5)
         plan = json.loads((self.stage / "plan.json").read_bytes())
+        expected_deleted = [self.row("old.js", b"obsolete reader asset\n"), *stale]
         self.assertEqual({row["path"]: row["expected_sha"] for row in plan["deletions"]},
-                         {row["path"]: row["sha"] for row in stale})
-        self.assertEqual({row["path"] for row in plan["tree_elements"] if row["sha"] is None},
-                         {row["path"] for row in stale})
+                         {row["path"]: row["sha"] for row in expected_deleted})
         expected = json.loads((self.stage / "expected-files.json").read_bytes())
-        for row in outside:
-            self.assertIn(row, expected)
+        self.assertFalse(any(row["path"].startswith(("bizhi/", "bizhi-project/")) for row in expected))
 
     def test_existing_blob_reused_and_requests_support_large_files_with_escaped_budget(self):
         raw = b"const a = 1;\n" * 21000
@@ -130,8 +145,8 @@ class PreparePagesTests(unittest.TestCase):
             request = json.loads(path.read_bytes())
             self.assertEqual(request["repository_full_name"], pages.REPOSITORY)
             contents.extend(request["tree_elements"])
-        self.assertEqual(next(row["content"].encode("ascii") for row in contents if row["path"] == "bizhi/app.js"), raw)
-        self.assertNotIn("bizhi/styles.css", [row["path"] for row in contents])
+        self.assertEqual(next(row["content"].encode("ascii") for row in contents if row["path"] == "app.js"), raw)
+        self.assertNotIn("styles.css", [row["path"] for row in contents])
 
     def test_budget_failure_symlink_and_parent_conflicts_leave_no_partial_checkpoint(self):
         with self.assertRaisesRegex(ValueError, "byte limit"):
@@ -144,14 +159,14 @@ class PreparePagesTests(unittest.TestCase):
             self.prepare()
         asset.unlink()
         asset.write_text("reader\n", encoding="ascii")
-        self.tree["tree"].append(self.row("bizhi"))
+        self.tree["tree"].append(self.row("data"))
         with self.assertRaisesRegex(ValueError, "parent"):
             self.prepare()
         self.assertFalse(self.stage.exists())
 
     def test_explicit_request_limit_accepts_exact_500000_bytes_and_rejects_overflow(self):
         request = {"repository_full_name": pages.REPOSITORY, "tree_elements": [
-            {"path": "bizhi/app.js", "mode": "100644", "type": "blob", "content": ""}]}
+            {"path": "app.js", "mode": "100644", "type": "blob", "content": ""}]}
         overhead = len((json.dumps(request, ensure_ascii=True, sort_keys=True,
                                    separators=(",", ":")) + "\n").encode("ascii"))
         content = "\\" * ((500000 - overhead) // 2) + "x" * ((500000 - overhead) % 2)
@@ -169,7 +184,7 @@ class PreparePagesTests(unittest.TestCase):
             self.assertLessEqual(path.stat().st_size, 500000)
             batch = json.loads(path.read_bytes())
             for entry in batch["tree_elements"]:
-                if entry["path"] == "bizhi/app.js":
+                if entry["path"] == "app.js":
                     matching.append((path.stat().st_size, entry["content"]))
         self.assertEqual(matching, [(500000, content)])
         self.stage = self.parent / "rejected"

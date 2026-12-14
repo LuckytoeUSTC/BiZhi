@@ -8,6 +8,7 @@ import unittest
 from bizhiproof.cli import DEFAULT_SOURCES, build_site, initialize, mark_published
 from bizhiproof.model import ingest_document, new_state, public_feed, validate_feed
 from bizhiproof.storage import atomic_json, load_json
+from bizhiproof.deployment import READER_ROUTE, READER_URL
 from tools.prepare_intake import convert
 
 
@@ -139,11 +140,12 @@ class TideTests(unittest.TestCase):
         with tempfile.TemporaryDirectory() as directory:
             root = Path(directory)
             initialize(root)
+            atomic_json(root / "config/deployment.json", dict(READER_ROUTE, reader_url=READER_URL))
             atomic_json(root / "data/state.json", state)
             expected = public_feed(state, DEFAULT_SOURCES)["tide"]
             build_site(root)
             self.assertEqual(load_json(root / "dist/data/feed.json")["tide"], expected)
-            mark_published(root, root / "dist/data/feed.json", "https://example.org/bizhi/")
+            mark_published(root, root / "dist/data/feed.json", READER_URL)
             build_site(root)
             self.assertEqual(load_json(root / "dist/data/feed.json")["tide"], expected)
 

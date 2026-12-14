@@ -12,6 +12,12 @@
   record the exact blocker and use the documented cloud handoff when required.
   Do not export cookies, inspect browser profiles, solve unapproved challenges,
   or create a background login workaround.
+- Close finished cloud-browser project tabs as normal work, after their evidence
+  is saved at phase boundaries and before ending. Close extracted source pages,
+  duplicates, completed inspection pages and incidental navigation tabs. Keep
+  active authentication or unsaved-work handoffs and the most useful result tab.
+  Do not close unrelated or unknown tabs, reopen saved pages just for cleanup,
+  ask again for routine cleanup, or create a scheduled cleanup task.
 - The Bilibili source is exactly `https://t.bilibili.com/?tab=all`. Follow all
   current followed creators; do not freeze the initial following list or add a
   locale path.

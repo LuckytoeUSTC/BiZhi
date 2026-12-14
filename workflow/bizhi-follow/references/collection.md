@@ -8,7 +8,7 @@ Use one durable discovery collection ID for Feed; Seek is a supplement and does 
 
 For Bilibili, use the configured all-follows URL and filter, distinguish followed content from recommendations/pinned old cards, and retain IDs, creator UIDs, type, links, and date precision. For Zhihu, inspect required profile tabs independently; previews/activity/likes are not proof of full original or category coverage. Mark coverage complete only after observed traversal to its boundary. Preserve blocked/failed checks honestly.
 
-Use the documented cloud browser and read-only DOM adapters. Do not use the user's computer browser, shell browser automation, session export, private requests, or hidden state. Pause video pages before leaving or inspecting unrelated content.
+Use the documented cloud browser and read-only DOM adapters. Do not use the user's computer browser, shell browser automation, session export, private requests, or hidden state. Pause video pages before leaving or inspecting unrelated content. After saving evidence at each phase boundary and before finishing, close completed source, duplicate and incidental project tabs. Preserve the useful result and any active sign-in or unsaved-work handoff. Leave unrelated or unknown tabs alone. Routine tab cleanup is already authorized; do not create a schedule.
 
 | Observation | Existing project normalizer |
 | --- | --- |

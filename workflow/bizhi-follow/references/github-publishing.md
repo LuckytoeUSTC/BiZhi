@@ -1,78 +1,83 @@
-# Private persistence and public reader delivery
+# Private project storage and independent reader delivery
 
-Use the current GitHub connector and repository helpers. Read `project.json` for the two distinct destinations. Source repository `LuckytoeUSTC/BiZhi` (ID `1482265102`) remains private. The owner explicitly restored the original GitHub Pages destination: public `LuckytoeUSTC/luckytoeustc.github.io` (ID `1450026826`), branch `main`, prefix `bizhi/`, URL `https://luckytoeustc.github.io/bizhi/`. Only validated generated `dist` output belongs there. Keep canonical data, configuration, instructions, authorization, workflow, archives, and source internals private. Preserve every public repository path outside `bizhi/` and all history.
+## Two branches with separate purposes
 
-Cleanup commit `49d1de62fdcff3d3e9ae619864bd700f17f3b086`, tree `107f6619c94fa240bb05fc24be941dc8eb22d558`, removed the old project directories while preserving eight unrelated personal-site files. Retain that historical evidence. The current explicit instruction reauthorizes only the generated public `bizhi/` subtree; never restore `bizhi-project/` or private records publicly. The assistant selected the temporary Sites host under the earlier public-reader authorization; it was not the owner's selection of a replacement domain. Do not switch provider or domain automatically again.
+Use private `LuckytoeUSTC/BiZhi`, ID `1482265102`, for both purposes, with separate snapshots and exact branch checks:
 
-## Verify and materialize a snapshot
+| Purpose | Branch | Allowed tree |
+| --- | --- | --- |
+| Project persistence | `main` | Project code, canonical data, permissions, workflow, archives and prepared `bizhi/` reader copy |
+| Public reader publishing | `gh-pages` | Validated `dist` closure at the root, plus empty `.nojekyll` |
 
-Verify the configured repository's identity, private visibility, default branch, exact head, and actual commit tree SHA. Read the complete recursive tree at that head and reject truncation. Compare local Git blob SHAs and fetch only missing/changed content at that exact head; preserve unrelated local edits. Never trust a path, saved head, or previous receipt as freshness evidence.
+The expected project-site URL is `https://luckytoeustc.github.io/BiZhi/`. Repository visibility stays private; the reader audience stays public. Read current `config/deployment.json` for activation and verification status. Never substitute a prepared commit for live delivery.
 
-Retain the complete remote tree in scratch. For manifest planning, `sha` is the actual verified tree SHA; set `recursive: true` only after a recursive read and keep `truncated: false` plus returned entries. Workflow snapshot JSON contains repository name/ID, private visibility, branch, head, and tree SHA. Helpers validate caller-supplied facts and local bindings; they do not query GitHub independently.
+The owner requires complete separation from `LuckytoeUSTC/luckytoeustc.github.io`. That repository must receive no further Feed output. Its old `bizhi/` subtree is authorized only for exact migration cleanup after independent delivery is verified. Preserve unrelated personal-site files and all history. Historical routing records remain provenance; do not globally rewrite them.
 
-## Build and prepare a small difference
+## Verify and materialize
 
-Begin the durable build action, run the project's build once, and record its feed digest. Build already validates canonical state and public projection. Repeat validation only for a concrete additional risk. Use the same output directory throughout; default `dist`.
+Read the repository identity, visibility and exact selected branch head, followed by its actual complete recursive tree. Reject truncation. Compare local Git blob SHAs and fetch only missing/changed bytes pinned to that head. Preserve unrelated local edits.
+
+Snapshot JSON includes `repository_full_name`, integer `repository_id`, `private: true`, exact `branch`, `head` and `tree_sha`. The main and reader snapshots are not interchangeable. Save the actual tree SHA with `recursive: true`, `truncated: false` and returned entries. Helpers validate the supplied bindings but do not independently query GitHub.
+
+## Build and persist main
+
+Begin the durable build action, build once, retain its exact digest and reuse the same output directory. Build validates canonical and public references.
 
 ```bash
 python -m bizhiproof --root PROJECT build --output dist
-python tools/publication_manifest.py --root PROJECT --output dist --mode index
 python tools/publication_manifest.py --root PROJECT --output dist \
-  --mode plan --base-tree /absolute/scratch/remote-tree.json
+  --mode plan --base-tree /absolute/scratch/main-tree.json
 python tools/publication_manifest.py --root PROJECT --output dist --mode content \
   --path REPOSITORY_PATH --expect-sha GIT_BLOB_SHA --offset 0 --limit 24000
 ```
 
-Keep full inventories/content in files or tool orchestration. Show counts and changed paths only when useful. Upload each changed unique blob once; check expected SHA and chunk offsets through EOF. If local bytes changed, replan. Skip a new commit when no paths changed. The planner may select exact obsolete item paths from verified maintenance proofs only when the base Git blob SHAs still match and required canonical archives/proofs are present. Other deletions require explicit reviewed paths; an unproved redundant-file candidate alone is insufficient. Preserve unrelated repository paths and history.
+Freeze private transport against a verified `main` snapshot. Upload changed unique blobs only and check exact content hashes. The default serialized request budget is a transport size limit, not an approval boundary. When needed, measure the full request and use the helper's supported bounded `--max-request-bytes` option; never alter canonical data to fit a request or relabel an approval refusal as a size problem.
 
-For private transport, the preparation helper's 350,000-byte default is a conservative request budget, not an approval boundary. If one exact serialized request exceeds it, measure the full escaped request and use the existing `tools/prepare_transport.py --max-request-bytes` option with a verified sufficient bounded value. This Pages-restoration private save uses `500000`: its intact 397,779-byte state index needs a 443,570-byte request. Keep complete payloads inside orchestration/files and use supported exact content reads; never drop receipts, rewrite canonical data, or start a format refactor merely to fit that default. Public Pages transport remains at 350,000 bytes for this operation. An actual approval rejection is separate and must not be relabeled or bypassed as a size issue.
+Use the verified base tree, exact planned elements, a parent commit and an expected-head lease with `force: false`. Read back the committed tree and the affected closures. Skip commits for no-op plans. On concurrent changes, reverify, reconcile and retry at most three times; never overwrite another change.
 
-## Persist privately
+Record private persistence with a fresh main snapshot and previous base head. A checkpoint's saved base may be the parent of its own persistence commit. Reconcile active workflow drift only after confirming unchanged logical inputs and real receipts. Completed workflow evidence remains historical. Do not create repeated acknowledgement commits to chase self-reference.
 
-Use the current verified tree as the base, create the exact planned entries and commit, then update the branch with an expected-head lease and `force: false`. Verify returned blob SHAs, the committed tree, canonical item-reference closure, and expected source/config/prepared artifact paths. Reuse confirmed objects only inside this verified repository after an interrupted transport. On conflict, reverify, reconcile, and retry at most three times; never overwrite concurrent changes.
+## Prepare and publish gh-pages
 
-Record private persistence using a freshly verified snapshot and previous base head. Keep workflow files private. Persist useful checkpoints at meaningful boundaries so a new chat can restore the current action without reading conversation history. A commit containing a checkpoint necessarily has a newer SHA than that checkpoint's saved base. Active workflows fail closed on this drift; after verifying unchanged logical inputs, reconcile with the current checkpoint digest, previous head, and snapshot evidence. Completed workflows retain historical receipts and report superseded inputs; use the optional verified-tree comparison for current maintenance needs. Do not use `--unblock` unless an actual external blocker was resolved, and do not create repeated commits to chase self-referential head equality.
-
-## Prepare and publish the public Pages subtree
-
-Verify the public repository's exact identity, public visibility, `main` head, and complete recursive tree separately from the private source snapshot. Save a public snapshot with `repository_full_name`, integer `repository_id`, `private: false`, `branch: main`, `head`, and `tree_sha`; optional `tree` must equal `tree_sha`. Never pass this public snapshot to private workflow or persistence helpers. Build once from the verified private source, retain its exact feed SHA-256, and freeze only the validated public closure:
+Verify private `LuckytoeUSTC/BiZhi`, branch `gh-pages`, and its complete tree independently. Freeze only the current canonical public projection:
 
 ```bash
 python tools/prepare_pages.py --root PROJECT \
-  --snapshot PUBLIC_SNAPSHOT_JSON --base-tree PUBLIC_RECURSIVE_TREE_JSON \
+  --snapshot /absolute/scratch/gh-pages-snapshot.json \
+  --base-tree /absolute/scratch/gh-pages-tree.json \
   --staging NEW_SCRATCH_DIRECTORY --expect-feed-sha256 VERIFIED_FEED_SHA256 \
   --output dist
 ```
 
-The helper creates bounded `batches/*.json`, `final-tree.json`, `plan.json`, `expected-files.json`, and `checkpoint.json`. Its compact `bizhi-frozen-pages-transport-v1` summary reports counts, digest, expected head, and no-op status without file bodies. It independently checks that the bundle equals the current canonical public projection, rejecting unexpected private material; it performs no remote write or independent remote verification. Use its frozen bytes and expected-head lease. Upload only the required unique blobs, preserve every path outside `bizhi/`, and remove stale regular blobs within that subtree only through the plan's exact base-SHA checks. Keep only the latest public closure; never copy the whole private repository or an internal source manifest into the public target. The final tree uses SHA references and preserves the personal-site root. If the branch advances, reverify and prepare a new plan; never force-push.
+The helper returns bounded transport batches, an exact final tree, expected files and a checkpoint. It rejects the personal repository, `main` as a reader target, nonprivate source visibility, the old URL, and any bundle that differs from the current canonical public projection. The reader branch owns its whole tree; it contains only the current closure and empty `.nojekyll`. Do not copy the source tree, internal manifests, permission records or workflow evidence into it.
 
-After the public commit, read the complete resulting tree and compare it with `expected-files.json`, including all preserved personal paths. Wait for the existing GitHub Pages deployment, then verify the original URL, exact current feed bytes, every referenced shard, and reader rendering. A successful commit or build is not live-delivery proof. Record a genuine Pages receipt using the actual original URL even when the feed digest matches a previous Sites delivery; receipt idempotency is URL-aware, and legacy receipts remain history. This host restoration does not collect sources or advance Tide/source freshness.
+Push the frozen plan through the supported GitHub tools with an expected-head lease, then verify every resulting path, mode and blob SHA. On drift, rebuild the plan from fresh verified metadata without forcing. Pages setup uses `Deploy from a branch`, `gh-pages`, `/(root)`. The branch must exist first. Private-repository Pages requires the account's applicable GitHub plan; do not purchase an upgrade, make the repository public or choose another host automatically if eligibility is missing.
+
+After deployment, verify the configured Pages source, successful workflow tied to the exact reader commit, actual project URL, current feed bytes, every referenced shard and reader rendering. Verify access without a GitHub login. An old personal-site page serving the same digest does not prove this independent deployment succeeded.
 
 ```bash
 python -m bizhiproof --root PROJECT mark-published \
-  --feed PROJECT/dist/data/feed.json --url https://luckytoeustc.github.io/bizhi/
+  --feed PROJECT/dist/data/feed.json --url https://luckytoeustc.github.io/BiZhi/
 ```
 
-Persist that new receipt privately. The same feed at the same URL reuses its receipt; the same bytes at the newly restored Pages URL require the corresponding Pages receipt. Do not rebuild or reacquire solely to manufacture a different digest.
+Persist the genuine new-URL receipt privately. Receipt identity is URL-aware: unchanged bytes at the new destination require that destination's receipt; old receipts stay intact. Host migration does not collect sources or advance Tide/source freshness.
 
-## Retire the extra Sites project
+## Finish the current migration
 
-Only after the Pages reader and complete current public closure are verified, remove the specifically identified extra Sites project `appgprj_6b133223e54c8191b54ce6161528544f`. Prefer the supported management capability; use the documented cloud browser only when the connector cannot perform the authorized deletion. Verify the actual resulting state. Do not delete another project, remove personal-site files, or create another host. Preserve historical deployment/receipt evidence privately. Keep deletion marked pending if a real review or access blocker remains, and report that exact blocker without claiming success or using a different transport to evade review.
+Follow `config/deployment.json.hosting_migration` and its evidence reference. Keep it separate from the completed Feed checkpoint. After independent delivery is fully verified, re-read the personal repository's fresh head/tree and delete only its reviewed `bizhi/` subtree. Preserve the eight audited personal-site files and any newer unrelated paths by exact hashes. Verify the resulting tree, the personal site's deployment, and the independently served reader after cleanup. Only then mark the migration complete.
 
-Use `config/deployment.json.retiring_site` as the current continuation record. Its exact project ID, status, and recorded blocker must survive completion of the Pages launch; the skill wrapper surfaces them as a compact `retirement` follow-up. On a new-chat `resume`, continue that authorized retirement after Pages verification instead of starting another Feed or treating a completed delivery receipt as proof of deletion. If a cloud sign-in is actually required, first complete all authorized Pages work, then use the documented browser handoff for that observed blocker. Do not solicit login speculatively or mark the Sites project deleted until its actual state is verified.
+The earlier Sites retirement is owner-managed, with `automatic_followup: false` and `retiring_site: null`. Do not reopen login or deletion from a stale skill setting or historical receipt. Preserve its evidence without treating it as a current migration action.
 
-## Consume automatic storage maintenance
+## Maintain storage without another collection
 
-The final required successful workflow receipt triggers the repository's maintenance hook once. It saves completion first; a cleanup error remains separate from that successful Feed. Repeating a result record or reading status does not rerun cleanup. Report its bounded counts, pending work, and proof reference; keep inventories private on disk.
+The final successful workflow action triggers maintenance once. Preserve its success receipt even if later cleanup fails. Follow `docs/storage-maintenance.md` and `config/retention.json`; status/resume is read-only and never starts a polling task.
 
-Follow `docs/storage-maintenance.md` and `config/retention.json`. Unreferenced canonical shards normally wait 30 days from first observation, then require a verified archive. Exact copies already verified in an archive may be pruned immediately. Completed plans require a matching completion receipt and both age checks; archive proof can bypass only the unreferenced grace. Active checkpoints and unproved orphan plans block cleanup. Obsolete public shards may be removed immediately because only the latest reader is supported. Upload only live GC metadata pages; unchanged pages are reused and obsolete derived pages are removed with verified SHA/closure checks. Keep all current Stream content and canonical history; do not rewrite Git history or promise archives stop growing.
+Unreferenced canonical shards normally wait 30 days from first verified unreferenced observation and require a verified archive. Exact duplicate copies already independently verified in an archive may be pruned immediately. Completed workflow plans require proven completion and the specified age checks. Preserve active checkpoints and unproved plans. Obsolete reader shards and derived GC pages may be removed only through verified current-closure and base-SHA proofs. Keep current Stream content, logical history and existing Git history.
 
-Run live maintenance with the actual clock, omitting `--now`; use that override only in isolated fixtures or deterministic review, never to shorten the grace period. Maintenance alone requires no new source collection.
+Run maintenance with the actual clock, never a fabricated `--now` to shorten retention. Include changed archives, journals and proofs in the next normal private sync. Treat `private_persistence_required` as a hint to compare with the current tree, not a reason for endless receipts or a new Feed.
 
-`private_persistence_required` is a follow-up hint: include new archives, journals, completion receipts, and deletion proofs in the next normal private sync. It does not reopen acquisition/build/delivery, require a new Feed on resume, or block an explicitly requested new Feed. Do not create a self-referential loop of commits to clear a stored flag. Never add independent polling, re-register an archive from its name alone, or assume local cleanup proves remote deletion. Use the verified recursive-tree/archive adoption recipe in the project guide when existing archives need to establish duplicate-copy proof.
+For missing canonical restore candidates, fetch at most eight blobs and materialize at most 8 MiB per pass from the same verified private main snapshot. Accept only `bizhi-project/data/items/<sha256>.json`, verify both Git blob SHA and filename SHA-256, avoid symlinks and preserve differing existing bytes. Defer unverified or over-budget files. Then run ordinary maintenance, retaining grace unless exact archive proof allows immediate reclamation. Skip a zero candidate count.
 
-When the compact summary reports `missing_restore_candidates`, read only the next bounded candidate page from its saved plan/metadata. After successful collection/publication, fetch at most eight canonical blobs and materialize at most 8 MiB per pass from that same verified private snapshot. Use exact Git blob SHAs or raw paths pinned to its commit; check both Git SHA and the filename SHA-256. Accept only `bizhi-project/data/items/<sha256>.json`, restore to the matching local `data/items/` path without symlinks, and preserve any differing existing bytes. Keep payloads inside orchestration/files; report counts only. Defer unavailable, unverified, or over-budget blobs and all remaining pages. Run ordinary maintenance after the bounded restore: new unreferenced files enter the grace period unless exact archive proof permits immediate pruning. Skip a zero count. This follow-up must not become an unbounded prerequisite for the next collection, and it never establishes total physical Git shrinkage.
+## Honor current authorization
 
-## Recover and authorization
-
-Use original authorization evidence already available in the session and repository's authorization registry. Retrieve a missing applicable original evidence reference once; do not re-ask merely because this is a new chat. Recorded authority cannot change platform controls or override an actual approval rejection. Do not change GitHub permission settings. If review blocks an action, use only a materially safer authorized alternative; otherwise report the exact action/reason and request the needed confirmation. Never retry the same rejection through another upload shape.
+Use the December 12 recurring content/upload approval and December 6 project inheritance together with `owner-clarification-20261214-independent-repository`. The new route supersedes the old destination; historical approval text remains evidence. Do not ask again solely because a new task or chat began. Do not change plugin permissions. Report an actual platform rejection with its exact action and stated reason; never retry it through a disguised upload or alternate transport.
