@@ -1,0 +1,19 @@
+[
+  {
+    "access_attempt": {
+      "error": "The rendered dynamic shows an access restriction. No original body was acquired.",
+      "error_code": "body_access_blocked",
+      "evidence_file": "dyn.json",
+      "evidence_key": "0",
+      "observed_at": "2026-12-14T02:12:22.260Z",
+      "status": "blocked"
+    },
+    "author": {
+      "id": "180947374",
+      "name": "PiKaChu345",
+      "url": "https://space.bilibili.com/180947374"
+    },
+    "observed_at": "2026-12-14T02:12:22.260Z",
+    "url": "https://t.bilibili.com/1281395233585627143"
+  }
+]

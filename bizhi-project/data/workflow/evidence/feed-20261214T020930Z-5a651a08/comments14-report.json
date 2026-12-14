@@ -1,0 +1,92 @@
+{
+  "collection_id": "feed-20261214T020930Z-5a651a08-comments",
+  "counts": {
+    "edited": 0,
+    "new": 0,
+    "supplement": 6,
+    "unchanged": 1
+  },
+  "items": [
+    {
+      "attempt_only": false,
+      "attempt_status": "partial",
+      "coverage": "partial",
+      "decisions_pending": [],
+      "id": "bilibili:dynamic:1281355414959554567",
+      "missing_times": [],
+      "observed_comments": 20,
+      "preserved_previous_complete": false,
+      "scope": "uploader_selected"
+    },
+    {
+      "attempt_only": false,
+      "attempt_status": "partial",
+      "coverage": "partial",
+      "decisions_pending": [],
+      "id": "bilibili:dynamic:1281307792321282070",
+      "missing_times": [],
+      "observed_comments": 6,
+      "preserved_previous_complete": false,
+      "scope": "uploader_selected"
+    },
+    {
+      "attempt_only": false,
+      "attempt_status": "ready",
+      "coverage": "complete",
+      "decisions_pending": [],
+      "id": "bilibili:dynamic:1281307375717842966",
+      "missing_times": [],
+      "observed_comments": 2,
+      "preserved_previous_complete": false,
+      "scope": "uploader_selected"
+    },
+    {
+      "attempt_only": false,
+      "attempt_status": "partial",
+      "coverage": "partial",
+      "decisions_pending": [],
+      "id": "bilibili:dynamic:1281304034214412289",
+      "missing_times": [],
+      "observed_comments": 19,
+      "preserved_previous_complete": false,
+      "scope": "uploader_selected"
+    },
+    {
+      "attempt_only": false,
+      "attempt_status": "partial",
+      "coverage": "partial",
+      "decisions_pending": [],
+      "id": "bilibili:dynamic:1281288353333903382",
+      "missing_times": [],
+      "observed_comments": 17,
+      "preserved_previous_complete": false,
+      "scope": "uploader_selected"
+    },
+    {
+      "attempt_only": false,
+      "attempt_status": "partial",
+      "coverage": "partial",
+      "decisions_pending": [],
+      "id": "bilibili:video:BV1QRCCziEo3",
+      "missing_times": [],
+      "observed_comments": 35,
+      "preserved_previous_complete": false,
+      "scope": "uploader_selected"
+    },
+    {
+      "attempt_only": true,
+      "attempt_status": "failed",
+      "coverage": "not_checked",
+      "decisions_pending": [],
+      "error_code": "initial_adapter_argument_error",
+      "id": "bilibili:video:BV1oyCCzVErK",
+      "missing_times": [],
+      "observed_comments": 0,
+      "preserved_previous_complete": false,
+      "scope": "uploader_selected"
+    }
+  ],
+  "purpose": "supplement",
+  "state_written": false,
+  "tide_unchanged": true
+}

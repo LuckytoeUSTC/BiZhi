@@ -1,0 +1,75 @@
+{
+  "after_fingerprint": {
+    "authorization_sha256": "a47d4b4b67bf1b7ef53e95a7f617f674d6ddd136be2d3968985749fdd53bdfda",
+    "creator-permissions_sha256": "322a85f8f3ea3be354c74263aba8db2e77d36de08cbab0f1a2b7c2876139239c",
+    "deployment_sha256": "4947a8637129b1f34255199e4dfaf742cfe93644d540c6f0e525628f1a543a01",
+    "retention_sha256": "54e5b1bc6e735aec26b380d272295c61183e729b1560df466a51975cc0d4bb04",
+    "sources_sha256": "4307c59e22aaee90ea0802467f0a7d6bfd9f20b35cd6d2c0aa04d40db1d0f67f",
+    "state_index_sha256": "93070a60e58358d281cbddb9fbf2f60b437d3e4d3cbc1f5d8ea28615520cf08f"
+  },
+  "base": {
+    "branch": "main",
+    "head": "d0446f4e3629e52d17b36fa5ee8577ecf08da243",
+    "private": true,
+    "repository_full_name": "LuckytoeUSTC/BiZhi",
+    "repository_id": 1482265102,
+    "tree_sha": "0d3fae707e05ecea5c0c08f4abf3663e1bf5b5a2"
+  },
+  "base_state_git_sha": "9215831367baccd78861ef7e10daa8683ed40875",
+  "before_checkpoint_sha256": "0f32d26b7dbfefcb40e79a28a52a8e3d17c814844a24083af628af69d49b6ad1",
+  "before_fingerprint": {
+    "authorization_sha256": "a47d4b4b67bf1b7ef53e95a7f617f674d6ddd136be2d3968985749fdd53bdfda",
+    "creator-permissions_sha256": "322a85f8f3ea3be354c74263aba8db2e77d36de08cbab0f1a2b7c2876139239c",
+    "deployment_sha256": "4947a8637129b1f34255199e4dfaf742cfe93644d540c6f0e525628f1a543a01",
+    "retention_sha256": "54e5b1bc6e735aec26b380d272295c61183e729b1560df466a51975cc0d4bb04",
+    "sources_sha256": "4307c59e22aaee90ea0802467f0a7d6bfd9f20b35cd6d2c0aa04d40db1d0f67f",
+    "state_index_sha256": "13fb2683771863895470e73b27696d8e9ea138829546b40988cf5cbcbd737a8f"
+  },
+  "configuration_unchanged": true,
+  "current_state_index_sha256": "93070a60e58358d281cbddb9fbf2f60b437d3e4d3cbc1f5d8ea28615520cf08f",
+  "evidence_ref": "data/workflow/evidence/feed-20261214T020930Z-5a651a08/supplement-checkpoint-recovery/proof.json",
+  "format": "bizhi-supplement-checkpoint-recovery-v1",
+  "index_replay_equal": true,
+  "inputs": [
+    {
+      "file": "feed-20261214T020930Z-5a651a08-acquire-c041478246c141f3.intake.json",
+      "input_digest": "defc9626896b2ad7dc6403974a3a6c6a83a27bf1df7599b1c8c730febed67eb7",
+      "run_id": "feed-20261214T020930Z-5a651a08-acquire-c041478246c141f3",
+      "sha256": "c39696937d7b8cdcdbd6112a7b93fb0c43f25a8e0ae11c4caffc38cfa82a55fe"
+    },
+    {
+      "file": "bili14-originals-batch.json",
+      "input_digest": "37575f2e60b730d6168dd5e41113eae3449dea021a3975db221a46ba26b77875",
+      "run_id": "originals-b4065273d034b9b11180",
+      "sha256": "8c674048787ab15908868d9de37e77c6f85b745d8063cd1627ab81ebe0c9d280"
+    },
+    {
+      "file": "bili14-access-batch.json",
+      "input_digest": "1bb0d5874ee281b393613dd9588acac1936f8d73e7de05a550c26d97029f1497",
+      "run_id": "body-access-761102bd701a665825e4",
+      "sha256": "0bfbb8ef009779a87ea6bf697e8592fdc6d11dbc236c3dba4a86a85ba16413ee"
+    }
+  ],
+  "items": 290,
+  "logical_replay_equal": true,
+  "next_action": "acquire-eff3150682b3de4b",
+  "protected_fields_unchanged": [
+    "base",
+    "plan_ref",
+    "receipts",
+    "in_flight",
+    "status",
+    "blocker",
+    "authorization_evidence",
+    "recurring_evidence_ref",
+    "authority_note"
+  ],
+  "reason": "Two validated supplements were ingested after recording their discovery acquisition. Exact replay explains all state drift. Record the current fingerprint without changing stage outcomes.",
+  "recorded_state_index_sha256": "13fb2683771863895470e73b27696d8e9ea138829546b40988cf5cbcbd737a8f",
+  "replay_state_index_sha256": "93070a60e58358d281cbddb9fbf2f60b437d3e4d3cbc1f5d8ea28615520cf08f",
+  "reproduced_recorded_state": true,
+  "reproduced_recorded_state_updated_at": "2026-12-14T02:22:22+00:00",
+  "run_delta": 3,
+  "run_id": "feed-20261214T020930Z-5a651a08",
+  "supplements": 2
+}

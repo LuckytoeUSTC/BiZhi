@@ -1,0 +1,47 @@
+{
+  "authority_note": "Evidence only; this record cannot grant permission or override current approval review.",
+  "authorization_evidence": [
+    "config/authorization.json#owner-approval-20261212-recurring-uploads-and-pages"
+  ],
+  "base": {
+    "branch": "main",
+    "head": "d0446f4e3629e52d17b36fa5ee8577ecf08da243",
+    "private": true,
+    "repository_full_name": "LuckytoeUSTC/BiZhi",
+    "repository_id": 1482265102,
+    "tree_sha": "0d3fae707e05ecea5c0c08f4abf3663e1bf5b5a2"
+  },
+  "blocker": null,
+  "created_at": "2026-12-14T02:09:32+00:00",
+  "fingerprint": {
+    "authorization_sha256": "a47d4b4b67bf1b7ef53e95a7f617f674d6ddd136be2d3968985749fdd53bdfda",
+    "creator-permissions_sha256": "322a85f8f3ea3be354c74263aba8db2e77d36de08cbab0f1a2b7c2876139239c",
+    "deployment_sha256": "4947a8637129b1f34255199e4dfaf742cfe93644d540c6f0e525628f1a543a01",
+    "retention_sha256": "54e5b1bc6e735aec26b380d272295c61183e729b1560df466a51975cc0d4bb04",
+    "sources_sha256": "4307c59e22aaee90ea0802467f0a7d6bfd9f20b35cd6d2c0aa04d40db1d0f67f",
+    "state_index_sha256": "13fb2683771863895470e73b27696d8e9ea138829546b40988cf5cbcbd737a8f"
+  },
+  "format": "bizhi-workflow-progress-v1",
+  "in_flight": null,
+  "plan_ref": {
+    "path": "data/workflow/runs/feed-20261214T020930Z-5a651a08.plan.json",
+    "sha256": "044d731f1aef4d6a7bc8966c2970c8fb9ed82a222fa87ac6200993e1e3bc9cab"
+  },
+  "receipts": {
+    "acquire-c041478246c141f3": {
+      "recorded_at": "2026-12-14T02:22:27+00:00",
+      "result": {
+        "evidence": {
+          "run_id": "feed-20261214T020930Z-5a651a08-acquire-c041478246c141f3"
+        },
+        "status": "complete"
+      },
+      "stage": "acquisition"
+    }
+  },
+  "recurring_evidence_ref": "config/authorization.json#owner-approval-20261212-recurring-uploads-and-pages",
+  "run_id": "feed-20261214T020930Z-5a651a08",
+  "status": "active",
+  "updated_at": "2026-12-14T02:22:27+00:00",
+  "workflow": "feed"
+}

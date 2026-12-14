@@ -1,0 +1,27 @@
+{
+  "batches": [
+    {
+      "counts": {
+        "edited": 0,
+        "new": 0,
+        "supplement": 2,
+        "unchanged": 0
+      },
+      "items": 2,
+      "source_id": "zhihu:GalAster:answers"
+    }
+  ],
+  "body_not_applicable": 0,
+  "body_ready": 2,
+  "collection_id": "feed-20261214T020930Z-5a651a08-zhihu-originals",
+  "counts": {
+    "edited": 0,
+    "new": 0,
+    "supplement": 2,
+    "unchanged": 0
+  },
+  "image_records": 0,
+  "purpose": "supplement",
+  "state_written": false,
+  "tide_unchanged": true
+}

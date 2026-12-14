@@ -1,0 +1,40 @@
+{
+  "items": [
+    {
+      "attempts": {
+        "comments": {
+          "at": "2026-12-14T02:21:01+00:00",
+          "error": "{\"attempt_status\": \"failed\", \"capture_kind\": \"failure\", \"error\": \"Initial comment capture failed with invalid URL option; stopped without retries.\", \"error_code\": \"initial_adapter_argument_error\", \"item_id\": \"bilibili:video:BV1oyCCzVErK\", \"observed_at\": \"2026-12-14T02:21:01+00:00\", \"url\": \"https://www.bilibili.com/video/BV1oyCCzVErK/\"}",
+          "status": "failed"
+        }
+      },
+      "author": {
+        "id": "2061331764",
+        "name": "\u94b0\u5b50\u4e00",
+        "url": "https://space.bilibili.com/2061331764"
+      },
+      "id": "bilibili:video:BV1oyCCzVErK",
+      "kind": "video",
+      "observed_at": "2026-12-14T02:21:01+00:00",
+      "platform": "bilibili",
+      "source_id": "BV1oyCCzVErK",
+      "url": "https://www.bilibili.com/video/BV1oyCCzVErK/"
+    }
+  ],
+  "run": {
+    "collection_id": "feed-20261214T020930Z-5a651a08-comments",
+    "coverage": {
+      "notes": "Selected discussion supplements only; no feed-window coverage is inferred.",
+      "reached_boundary": false,
+      "window_end": null,
+      "window_start": null
+    },
+    "finished_at": "2026-12-14T02:21:01+00:00",
+    "id": "comments-13d7cc5ac4ef2ccde28b",
+    "purpose": "supplement",
+    "source_id": "bilibili:following",
+    "started_at": "2026-12-14T02:21:01+00:00",
+    "status": "failed"
+  },
+  "schema_version": 1
+}
