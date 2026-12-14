@@ -1,4 +1,4 @@
-"""Capture or verify private local evidence before resuming interrupted work.
+"""Capture or verify local evidence before resuming interrupted work.
 
 A checkpoint records hashes, not file bytes. It is not a backup, a build gate,
 or proof of remote publication. Remote head/tree inputs must be checked by the
@@ -154,7 +154,7 @@ def main():
     parser.add_argument("--remote-head", required=True)
     parser.add_argument("--output", default="dist")
     parser.add_argument("--mode", choices=("capture", "verify"), required=True)
-    parser.add_argument("--file", type=Path, required=True, help="Private checkpoint path outside the project")
+    parser.add_argument("--file", type=Path, required=True, help="Local checkpoint path outside the project")
     args = parser.parse_args()
     try:
         if args.mode == "capture" and args.file.resolve() == args.base_tree.resolve():

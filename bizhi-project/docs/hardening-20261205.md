@@ -2,14 +2,17 @@
 
 ## Historical verified outcome and access model
 
-The project source and canonical archive remain in the private GitHub repository
+At this historical checkpoint, source and the canonical archive were in private
 `LuckytoeUSTC/BiZhi`, repository ID `1482265102`. The owner required a public web
 reader; choosing Sites was the assistant's implementation decision. Repository
 visibility and reader access are distinct. This report records the earlier
 verified checkpoint. Later hosting changes and the latest instruction to leave
 the personal website repository are tracked in `docs/handoff.md` and the verified
 deployment records. They do not rewrite the measurements or delivery receipts
-below. This dated report is not a current deployment or collection checklist.
+below. The owner later made the complete repository public and authorized
+continued uploads and reader publication there. References to private storage
+in this report describe the December 5 checkpoint. This dated report is not a
+current deployment or collection checklist.
 
 At this historical checkpoint, the reader was deployed at
 <https://lucky-bizhi-reader.oddknoll4.chatgpt.site>. Sites reported successful
@@ -55,8 +58,8 @@ Build and manifest preparation now share the existing state lock. Manifest
 collection and content reads also bind the canonical/public index generation
 and output-directory generation, failing closed if a noncooperating writer or
 directory swap changes them during the read. Hidden files, temporary files, and
-lock artifacts are excluded. Current workflow progress remains private source
-data. Site preparation exports the generated reader artifact without adding the
+lock artifacts are excluded. At this checkpoint, workflow progress was kept
+as private source data. Site preparation exports the generated reader artifact without adding the
 private source ledger, grants, or operational checkpoint files to the reader.
 
 ## Measured local performance
@@ -117,7 +120,7 @@ seek do not queue historical comment-only backlog; an explicit item request can
 still select that work. A source blocker is retained honestly and work moves on.
 A persistence blocker stops at the unresolved external action.
 
-Resume guards cover repository identity/private visibility, exact head,
+At this checkpoint, resume guards covered repository identity/private visibility, exact head,
 canonical index and item closure, source/grant configuration, optional
 authorization and deployment configuration, frozen plan hashes, artifact hashes,
 checkpoint concurrency, path escapes, and symlinks. An orphan frozen plan from

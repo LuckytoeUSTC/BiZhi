@@ -15,6 +15,7 @@ PROJECT_ROOT = Path(__file__).resolve().parents[1]
 if str(PROJECT_ROOT) not in sys.path:
     sys.path.insert(0, str(PROJECT_ROOT))
 
+from bizhiproof.deployment import REPOSITORY, REPOSITORY_ID, SOURCE_BRANCH
 from bizhiproof.layout import ROOT_FILES, SOURCE_DIRS, output_directory
 from bizhiproof.public_bundle import public_item_paths
 from bizhiproof.storage import StateLock, state_item_paths
@@ -289,10 +290,12 @@ def _proof_document(root, candidate, wanted, remote, cache):
                 raise ValueError("Archive proof members differ from the verified archive")
         else:
             snapshot = proof.get("snapshot", {})
-            if (not isinstance(snapshot, dict) or snapshot.get("repository_full_name") != "LuckytoeUSTC/BiZhi"
-                    or snapshot.get("repository_id") != 1482265102 or snapshot.get("private") is not True
+            # Saved visibility is historical evidence; current writes use separate route guards.
+            if (not isinstance(snapshot, dict) or snapshot.get("repository_full_name") != REPOSITORY
+                    or type(snapshot.get("repository_id")) is not int or snapshot["repository_id"] != REPOSITORY_ID
+                    or type(snapshot.get("private")) is not bool or snapshot.get("branch") != SOURCE_BRANCH
                     or snapshot.get("verification") != "caller_verified"):
-                raise ValueError("Existing external archives require verified private snapshot evidence")
+                raise ValueError("Existing external archives require verified source snapshot evidence")
             _sha(snapshot.get("head"))
             _sha(snapshot.get("tree_sha"))
             for path in archive_paths:
@@ -372,7 +375,7 @@ def _maintenance_deletions(root, wanted, remote, output):
         if (document.get("format") != "bizhi-storage-delete-candidates-v1"
                 or document.get("repository_full_name") != "LuckytoeUSTC/BiZhi"
                 or document.get("repository_id") != 1482265102 or not isinstance(candidates, list)):
-            raise ValueError("Maintenance candidates require the configured private repository")
+            raise ValueError("Maintenance candidates require the configured project repository")
         current = hashlib.sha256(_read_file(root, root / "data/state.json", SOURCE_SUFFIXES)).hexdigest()
         if document.get("state_index_sha256") != current:
             blocked = "candidate_state_index_changed; rerun maintenance before deleting archived canonical files"

@@ -7,27 +7,32 @@ use Python's standard library. There is no background collection service.
 ## Current work and repository boundaries
 
 Source, configuration, canonical state, grants, workflow records, and recoverable
-history live in private `LuckytoeUSTC/BiZhi`, repository ID `1482265102`.
+history live on `main` in public `LuckytoeUSTC/BiZhi`, repository ID `1482265102`.
+The owner changed its visibility and expressly authorized continued project
+uploads and publication there.
 Read [the current handoff](docs/handoff.md) for the latest completed Feed and open
 work. Historical counts and migration receipts are in
 [repository history](docs/repository-migration.md); they are not current totals.
 
-The prepared independent reader uses the root of `gh-pages` in the same private
-repository, with expected URL <https://luckytoeustc.github.io/BiZhi/>. Canonical
-material stays on `main`; only the validated reader belongs on `gh-pages`.
-The repository currently reports Pages disabled. Activation and account support
-remain unresolved, so the expected URL is not a verified delivery.
+The independent reader uses the root of `gh-pages` in the same public
+repository, at <https://luckytoeustc.github.io/BiZhi/>. Pages is configured for
+that branch and root. Canonical material stays on `main`; only the validated
+reader belongs on `gh-pages`. The independent reader is live and its
+296 served files were verified against the current build. The current handoff
+links the exact build, delivery and cleanup evidence.
 
-The personal website repository is a legacy serving location only. Future Feed
-publication must not write there. Preserve that reader until its replacement is
-verified, then remove only the reviewed reader paths and preserve unrelated
-personal-site files. Read [deployment state](config/deployment.json) and
-[the current handoff](docs/handoff.md) before acting.
+The old personal-site `bizhi/` reader has been removed: 296 files were deleted
+and all eight unrelated personal-site files were preserved exactly. Future Feed
+publication must use this independent repository. Read
+[deployment state](config/deployment.json) and [the current handoff](docs/handoff.md)
+for the verified result and current route.
 
-The public payload is only the validated reader closure. Canonical state,
+The reader payload is only the validated reader closure. Canonical state,
 permission records, source evidence, workflow checkpoints, source code, and
-private archives must not be published. Keep historical receipts unchanged when
-the URL changes. [Authorization and continuation](docs/authorization-and-continuation.md)
+archives are retained on the public `main` branch under the owner's latest
+authorization; they do not belong in the `gh-pages` reader output. Branch
+separation does not make those source records private. Keep historical receipts
+unchanged when the URL changes. [Authorization and continuation](docs/authorization-and-continuation.md)
 explains the standing approval and its boundaries.
 
 ## Everyday use
@@ -71,7 +76,7 @@ latest publication; it does not collect sources. There is no website Feed button
 The static page cannot use a source login session from another browser tab.
 
 Originals and permitted images appear in the reading pane. An unavailable body
-shows `Unaccessible`; the private ledger keeps the actual reason and coverage.
+shows `Unaccessible`; the canonical ledger keeps the actual reason and coverage.
 Discussions appear under `Reviews`. GalAster originals have a separately
 attributed `AI Review` with Summary, Interpretation, and Critique, bound to the
 current original fingerprint. Changed originals invalidate earlier reviews.
@@ -142,33 +147,33 @@ video downloads. See [the data model](docs/data-model.md) for exact import and
 merge contracts.
 
 The existing project authorization carries across project tasks and chats,
-including similar future private uploads and authorized public releases. A new
+including similar future project uploads and authorized reader releases. A new
 date, larger index, or final receipt sync does not alone require confirmation.
 Apply later owner changes to the destination and scope. Stored approval is
 evidence; it does not alter plugin settings or override a platform rejection.
 
 ## Persistence and delivery
 
-Build once and use that output directory consistently. Freeze the private delta
-against a freshly verified private snapshot. Freeze the public reader separately
-against the actual selected hosting target. Never substitute one repository's
-identity or tree for another. Preserve unrelated paths and use expected-head
+Build once and use that output directory consistently. Freeze the canonical
+delta against a freshly verified `main` snapshot. Freeze the reader separately
+against the independently verified `gh-pages` snapshot. Both snapshots identify
+public `LuckytoeUSTC/BiZhi`; their branch heads and trees are not interchangeable. Preserve unrelated paths and use expected-head
 leases for Git writes; do not force push or rewrite history.
 
 Canonical state and public content use immutable item files with small indexes.
 An update changes only the affected shards and indexes. Recording publication
 changes the canonical index without pretending that another source check ran.
-Use the existing private manifest and transport helpers:
+Use the existing canonical manifest and transport helpers:
 
 ```bash
 python3 tools/publication_manifest.py --mode index --output dist
-python3 tools/publication_manifest.py --mode plan --output dist --base-tree /absolute/path/to/private-tree.json
+python3 tools/publication_manifest.py --mode plan --output dist --base-tree /absolute/path/to/canonical-main-tree.json
 ```
 
 The plan includes exact Git blob SHAs and preserves unreviewed paths. A no-op
 needs no upload or commit. Content reads support exact slices with `--path`,
 `--expect-sha`, `--offset`, and `--limit`. Use `tools/prepare_transport.py` for a
-frozen private transport. Host-specific helpers must match the verified current
+frozen canonical transport to `main`. Host-specific helpers must match the verified current
 deployment configuration; a historical helper command does not select a host.
 
 Verify the actual public URL, feed bytes, every referenced content file, and
@@ -179,9 +184,9 @@ python3 -m bizhiproof mark-published --feed dist/data/feed.json --url "$VERIFIED
 ```
 
 Set the variable to the observed, authorized URL. This command records supplied
-verification; it does not deploy or check the network itself. A private commit,
+verification; it does not deploy or check the network itself. A canonical commit,
 prepared build, or successful host build alone is not live-reader proof. Persist
-the returned receipt in the private repository. Identical feed bytes at a new
+the returned receipt on the canonical `main` branch. Identical feed bytes at a new
 verified URL require separate delivery evidence and preserve the earlier receipt.
 
 Build rejects a complete, available GalAster original with a missing or stale
@@ -194,7 +199,7 @@ Completion runs bounded storage maintenance once. It preserves every current
 Stream item and canonical history, protects active work, and normally gives
 unreferenced canonical shards 30 days before verified archival removal. Exact
 archived duplicates and obsolete public projections have separate rules. Changed
-journals, archives, and proofs join the next normal private sync; do not reopen a
+journals, archives, and proofs join the next normal canonical sync; do not reopen a
 completed Feed or make repeated commits to clear a saved maintenance hint.
 
 - [Storage maintenance](docs/storage-maintenance.md): exact retention and deletion proofs.

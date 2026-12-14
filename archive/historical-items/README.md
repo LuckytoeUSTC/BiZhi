@@ -1,9 +1,11 @@
-# Private historical item preservation
+# Historical item preservation
 
 This archive preserves 196 superseded item files byte for byte. It does not add
 them to either current index. At the original migration snapshot, the logical
 ledger contained 173 items; that historical count is not the current total.
-Keep this directory private with the rest of the migrated project.
+This archive was created during the private migration. The owner subsequently
+made the complete BiZhi repository public and authorized its continued use.
+Retain the archive on canonical `main`; it is excluded from the reader branch.
 
 The payload is a deterministic standard USTAR archive compressed with gzip. To
 fit the connector request budget it is stored as ordered base64 JSON parts, each
@@ -16,10 +18,10 @@ From this directory, verify without creating restored files:
 python3 restore.py --verify-only
 ```
 
-To restore, choose a NEW private directory outside the active project:
+To restore, choose a NEW working directory outside the active project:
 
 ```sh
-python3 restore.py --output /absolute/private/historical-item-restore
+python3 restore.py --output /absolute/restoration/historical-item-restore
 ```
 
 The command verifies all hashes before writing. It creates a standard

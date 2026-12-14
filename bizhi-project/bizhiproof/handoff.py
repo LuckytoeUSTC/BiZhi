@@ -8,7 +8,7 @@ from pathlib import Path
 import re
 
 from .compact import digest
-from .deployment import (REPOSITORY, REPOSITORY_ID, SOURCE_BRANCH,
+from .deployment import (REPOSITORY, REPOSITORY_ID, REPOSITORY_PRIVATE, SOURCE_BRANCH,
                          ROUTE_AUTHORIZATION_ID, ROUTE_AUTHORIZATION_REF, reader_route_matches,
                          require_reader_configuration, require_reader_url)
 from .model import utc_now
@@ -49,10 +49,10 @@ def snapshot(value):
     """Validate caller-supplied identity; this helper does not query GitHub."""
     if (not isinstance(value, dict) or value.get("repository_full_name") != REPOSITORY
             or type(value.get("repository_id")) is not int or value["repository_id"] != REPOSITORY_ID
-            or value.get("private") is not True or value.get("branch") != SOURCE_BRANCH):
-        raise ValidationError("Expected the configured private main repository identity")
+            or value.get("private") is not REPOSITORY_PRIVATE or value.get("branch") != SOURCE_BRANCH):
+        raise ValidationError("Expected the configured public main repository identity")
     return {"repository_full_name": REPOSITORY, "repository_id": REPOSITORY_ID,
-            "private": True, "branch": value["branch"], "head": _sha(value.get("head")),
+            "private": REPOSITORY_PRIVATE, "branch": value["branch"], "head": _sha(value.get("head")),
             "tree_sha": _sha(value.get("tree_sha"))}
 
 
@@ -78,16 +78,20 @@ def _ref(value):
 
 
 def _recurring_evidence(root, supplied, delivery):
-    """Locate the owner's private evidence for this route. No permission is granted."""
+    """Locate the owner's current repository and reader evidence. No permission is granted."""
     path = safe_path(root, "config/authorization.json")
-    if supplied["branch"] != "main" or not path.is_file():
+    if supplied["branch"] != SOURCE_BRANCH or supplied.get("private") is not REPOSITORY_PRIVATE or not path.is_file():
         return False
     registry = load_json(path)
     inheritance = registry.get("project_authorization_inheritance", {})
+    repository = registry.get("repository", {})
+    expected_repository = {"full_name": REPOSITORY, "id": REPOSITORY_ID,
+                           "required_visibility": "public", "authority_evidence_ref": ROUTE_AUTHORIZATION_ID}
     if (inheritance.get("recurring_publication_evidence_ref") != RECURRING_ID
             or registry.get("platform_review_override") is not False
-            or registry.get("repository") != {"full_name": REPOSITORY, "id": REPOSITORY_ID,
-                                              "required_visibility": "private"}):
+            or not isinstance(repository, dict)
+            or any(repository.get(key) != expected for key, expected in expected_repository.items())
+            or repository.get("branch", SOURCE_BRANCH) != SOURCE_BRANCH):
         return False
     matches = [row for row in registry.get("evidence", [])
                if isinstance(row, dict) and row.get("id") == RECURRING_ID]
@@ -98,19 +102,21 @@ def _recurring_evidence(root, supplied, delivery):
     scope = registry.get("standing_scope", {})
     if scope.get("persist_project_incrementally") is not True:
         return False
+    direction = [row for row in registry.get("evidence", [])
+                 if isinstance(row, dict) and row.get("id") == ROUTE_AUTHORIZATION_ID]
+    if (len(direction) != 1 or direction[0].get("status") != "active"
+            or not isinstance(direction[0].get("original_instruction"), str)
+            or not direction[0]["original_instruction"].strip()):
+        return False
     if not delivery:
         return True
     deployment = safe_path(root, "config/deployment.json")
     if not deployment.is_file() or scope.get("publish_validated_reader_projection") is not True:
         return False
     reader = registry.get("public_reader", {})
-    direction = [row for row in registry.get("evidence", [])
-                 if isinstance(row, dict) and row.get("id") == ROUTE_AUTHORIZATION_ID]
     live = load_json(deployment)
     return (reader_route_matches(reader, "url") and reader_route_matches(live)
-            and reader.get("authority_evidence_ref") == ROUTE_AUTHORIZATION_ID
-            and len(direction) == 1 and direction[0].get("status") == "active"
-            and bool(direction[0].get("original_instruction")))
+            and reader.get("authority_evidence_ref") == ROUTE_AUTHORIZATION_ID)
 
 
 def _read(root):
@@ -183,9 +189,9 @@ def _failed_ingest_evidence(root, action, workflow, run, evidence, canonical):
     from .policies import source_for_item
     reference = evidence.get("ingest_ref")
     if not isinstance(reference, dict) or set(reference) != {"path", "sha256"}:
-        raise ValidationError("A failed ingest receipt needs its private input path and SHA-256")
+        raise ValidationError("A failed ingest receipt needs its workflow input path and SHA-256")
     if not isinstance(reference["path"], str) or not reference["path"].startswith("data/workflow/"):
-        raise ValidationError("Failed ingest evidence must remain in the private workflow directory")
+        raise ValidationError("Failed ingest evidence must remain in the workflow directory")
     path = safe_path(root, reference["path"])
     if not path.is_file() or _file_hash(path) != _sha(reference["sha256"], 64):
         raise ValidationError("Failed ingest input digest changed")
@@ -255,6 +261,7 @@ def _summary(root, record, plan, checkpoint_sha, supplied):
             "authorization_evidence_count": len(record["authorization_evidence"]),
             "recurring_evidence_ref": record.get("recurring_evidence_ref"),
             "reader_route_evidence_ref": record.get("reader_route_evidence_ref"),
+            "repository_authority_evidence_ref": record.get("repository_authority_evidence_ref"),
             "permission_granted_by_checkpoint": False, "remote_verified_by_helper": False,
             "comment_backlog_required": False,
             "maintenance": record.get("maintenance"),
@@ -343,7 +350,7 @@ def start(root, remote, *, run_id, mode="feed", days=10, item_ids=None, evidence
             raise ValidationError("Historical completed run IDs cannot be reused after plan archival")
         recurring = _recurring_evidence(root, supplied, delivery)
         if recurring:
-            inherited = [RECURRING_REF, ROUTE_AUTHORIZATION_REF] if delivery else [RECURRING_REF]
+            inherited = [RECURRING_REF, ROUTE_AUTHORIZATION_REF]
             for reference in inherited:
                 if reference not in refs and len(refs) < 20:
                     refs = sorted([*refs, reference])
@@ -387,6 +394,7 @@ def start(root, remote, *, run_id, mode="feed", days=10, item_ids=None, evidence
                   "authority_note": "Evidence only; this record cannot grant permission or override current approval review."}
         if recurring:
             record["recurring_evidence_ref"] = RECURRING_REF
+            record["repository_authority_evidence_ref"] = ROUTE_AUTHORIZATION_REF
             if delivery:
                 record["reader_route_evidence_ref"] = ROUTE_AUTHORIZATION_REF
         atomic_json(target, record)
@@ -449,7 +457,7 @@ def record_result(root, remote, *, action_id, expected_checkpoint, evidence, sta
             raise ValidationError("Workflow checkpoint changed concurrently")
         stage = action["stage"]
         if status == "skipped" and stage in {"build", "private_persistence"}:
-            raise ValidationError("Build and private persistence cannot be silently skipped")
+            raise ValidationError("Build and repository persistence cannot be silently skipped")
         current = fingerprint(root)
         move_head = stage == "private_persistence" and status == "complete"
         _guard(record, supplied, current, allow_local_change=stage in {"acquisition", "delivery"}, allow_head_change=move_head)

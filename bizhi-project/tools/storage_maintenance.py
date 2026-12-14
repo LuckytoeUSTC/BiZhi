@@ -19,7 +19,7 @@ def main(argv=None):
     commands = parser.add_subparsers(dest="command", required=True)
     commands.add_parser("plan", help="Read-only eligibility summary")
     commands.add_parser("run", help="Archive and reclaim eligible unreferenced copies")
-    register = commands.add_parser("register-archive", help="Verify an existing private archive against its exact Git tree")
+    register = commands.add_parser("register-archive", help="Verify an existing source archive against its exact public main Git tree")
     register.add_argument("--archive-root", type=Path, required=True)
     register.add_argument("--snapshot", type=Path, required=True)
     register.add_argument("--base-tree", type=Path, required=True)

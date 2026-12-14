@@ -30,7 +30,7 @@ Canonical format compatibility is separate from public-version retention.
 ## Automatic execution and receipt meaning
 
 The durable workflow runs maintenance once when its final required successful
-action is recorded: private persistence for a workflow without delivery, or the
+action is recorded: canonical persistence for a workflow without delivery, or the
 actual verified delivery receipt when delivery is required. It first saves the
 completed checkpoint and real phase receipt, then runs maintenance under the same
 state lock. A build alone, an unfinished workflow, or a blocked final action does
@@ -39,11 +39,12 @@ checkpoint as a small completion receipt.
 
 Maintenance returns a bounded summary in the completed checkpoint. Changed
 journals, archives, and deletion proofs set `private_persistence_required` as a
-follow-up hint: include those files in the next normal private synchronization.
+follow-up hint: include those files in the next normal canonical synchronization.
+The compatibility field name does not promise private repository visibility.
 The completed acquisition, build, persistence, and delivery receipts remain valid.
 Do not reopen those phases, create a new Feed on a continuation request, or make
 repeated commits merely to clear a self-referential saved flag. An explicitly
-requested new Feed may proceed; its normal private sync includes pending evidence.
+requested new Feed may proceed; its normal canonical sync includes pending evidence.
 
 A maintenance failure is recorded separately with a bounded error. It does not
 turn a completed Feed into a failed acquisition or invent a new delivery receipt.
@@ -79,14 +80,14 @@ python tools/storage_maintenance.py --root PROJECT run
 
 `plan` inspects without applying cleanup. `run` uses the same retention rules,
 reference checks, state lock, archive verification, and bounded work limits as
-the automatic hook. Keep the compact output in chat; full manifests stay private
-on disk. Never substitute a shell directory-age deletion for these checks.
+the automatic hook. Keep the compact output in chat; full manifests stay in
+files and the canonical repository. Never substitute a shell directory-age deletion for these checks.
 Use the actual clock for live maintenance and omit `--now`. That option is for
 isolated fixtures and deterministic review, never for shortening the grace period.
 Maintenance does not require starting another source collection.
 
 An existing archive may justify immediate duplicate-copy pruning only after
-registration against an independently verified private Git snapshot:
+registration against an independently verified public canonical Git snapshot:
 
 ```bash
 python tools/storage_maintenance.py --root PROJECT register-archive \
@@ -95,21 +96,23 @@ python tools/storage_maintenance.py --root PROJECT register-archive \
   --archive-prefix archive/historical-items
 ```
 
-The snapshot supplies `repository_full_name`, integer `repository_id`, `private:
-true`, `branch`, `head`, and `tree_sha`. The recursive tree must have that exact
+The current snapshot supplies `repository_full_name`, integer `repository_id`,
+`private: false`, `branch: main`, `head`, and `tree_sha`. The recursive tree must have that exact
 tree SHA, `recursive: true`, `truncated: false`, and the complete matching blob
 inventory under the archive prefix. The caller verifies remote identity and
-freshness; this helper makes no network requests. It independently checks every
+freshness; this helper makes no network requests. Historical archive proofs
+may retain their original `private: true` provenance, but a new registration
+uses the actual current public-main snapshot. It independently checks every
 archive file's Git blob SHA and every decoded gzip/tar member's content hash
 before trusting the archived copy. A filename, earlier claim, or archive directory
 alone is insufficient evidence.
 
-## Private synchronization and deletion proofs
+## Canonical synchronization and deletion proofs
 
 `tools/publication_manifest.py --mode plan` consumes the saved maintenance proof.
 It selects only obsolete item paths whose actual Git blob SHA in the verified
 base tree still equals the proof's expected SHA. Canonical removals also require
-the matching archive and proof to be included in the desired private inventory
+the matching archive and proof to be included in the desired canonical inventory
 or already present with exactly verified base-tree SHAs. A concurrent change,
 current reference, missing archive, or unproved candidate cannot be silently
 deleted. Other reviewed deletions retain the existing explicit `--delete-path`
@@ -123,7 +126,7 @@ a local directory scan cannot establish their eligibility by itself.
 Treat a nonzero `missing_restore_candidates` count as bounded follow-up work, not
 as completed canonical cleanup. After successful collection/publication, inspect
 the next candidate page and restore at most eight blobs and 8 MiB per pass. Fetch
-each exact blob or raw path pinned to the same verified private commit. Require
+each exact blob or raw path pinned to the same verified canonical commit. Require
 both its expected Git blob SHA and the SHA-256 encoded in its filename; accept
 only canonical `bizhi-project/data/items/<sha256>.json` paths and materialize them
 as `data/items/<sha256>.json` without symlinks or overwriting different bytes.
@@ -143,9 +146,9 @@ pages are pruned; a partial write preserves the previous complete page closure.
 Only the live page closure is uploaded. The planner removes obsolete remote GC
 pages by their exact base SHA, while retaining archives and proof payloads.
 
-Keep archives, journals, completion receipts, and deletion manifests in the
-private repository. The selected public host receives only the latest validated
-reader closure. Commit with the expected-head lease, then verify the resulting tree;
+Keep archives, journals, completion receipts, and deletion manifests on the
+public canonical `main` branch. The `gh-pages` reader branch receives only the
+latest validated reader closure; this separation does not make main private. Commit with the expected-head lease, then verify the resulting tree;
 neither local cleanup nor a prepared deletion plan proves remote persistence.
 
 ## Bounds and limits
@@ -159,7 +162,7 @@ inventories or original content.
 
 A direct maintenance report describes changes in that invocation, not proof of
 remote persistence. Use the completed-workflow verified-tree comparison above to
-decide whether current evidence still needs private synchronization.
+decide whether current evidence still needs canonical synchronization.
 
 Do not remove lock files, unknown temporary candidates, sessions, or unrelated
 repository paths. Archives can continue growing because history is retained.

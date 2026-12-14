@@ -4,7 +4,9 @@ Current operations and resume instructions are in docs/handoff.md. The sections
 below retain historical incidents; old destination or pending-stage statements
 are historical evidence, not current routing. See docs/hardening-20261205.md for
 the dated December 5 verification and docs/repository-migration.md for routing
-provenance. The current handoff takes precedence over old pending-task prose.
+provenance. The owner later made the complete canonical repository public.
+Private-storage statements in dated incidents retain their historical meaning.
+The current handoff takes precedence over old pending-task prose.
 
 ## Recovery guide
 
@@ -44,15 +46,15 @@ and must not delay an update.
 | The largest individual canonical item still exceeds 1 MiB, while the 307 KB public index uploads successfully. | Preserve its full logical payload and use the canonical writer's lossless gzip/base64 envelope for items larger than 256 KiB. Reuse acknowledged smaller blobs; verify the new stored SHA before continuing the same plan. | At the historical incident, the largest encoded item was below 279 KB; measure a new candidate rather than assuming that bound. Stored and decompressed hashes are both checked, old raw shards remain readable, and public reader payloads are unchanged. Compression does not discard comments, observations, or attempt history. |
 | Individual connector requests introduce excessive latency even for small files. | Use bounded serialized Git tree batches with inline planned file content, chaining each returned tree as the next base. Verify the complete resulting tree against expected paths and blob SHAs before advancing the branch. | Preserve acknowledged objects and per-batch tree checkpoints. Immutable object creation is separate from the final branch update; batch transport must not expand the publication allowlist or bypass a rejection. |
 
-### Private checkpoints
+### Canonical checkpoints
 
 `tools/checkpoint.py` captures a digest-bound inventory using the publication
 manifest's existing allowlist. Keep its JSON file outside the project root:
 
 ```sh
 python3 tools/checkpoint.py --root /absolute/project \
-  --base-tree /absolute/private/remote-tree.json --remote-head VERIFIED_COMMIT_SHA \
-  --output dist --mode capture --file /absolute/private/checkpoint.json
+  --base-tree /absolute/work/remote-tree.json --remote-head VERIFIED_COMMIT_SHA \
+  --output dist --mode capture --file /absolute/work/checkpoint.json
 ```
 
 Before resuming, obtain the current remote head and its complete tree, then run
@@ -72,8 +74,9 @@ Keep a recoverable copy or repository commit of candidate bytes separately.
 Record the date and stage, observed symptom and reproducible evidence, confirmed
 cause (or explicitly unknown cause), smallest safe recovery, and the check that
 shows recovery succeeded. Reference the affected code or existing test when
-available. Keep credentials, browser/session data, raw captures and private
-operation metadata out of this public record.
+available. Keep credentials, browser/session data, and unrelated personal
+information out of checked-in records. Store permitted source evidence in the
+canonical evidence files and reference only the necessary incident details here.
 
 Promote a repeatable failure into a narrow guard or regression test when the
 program can detect it: identity mismatch, changed bytes during upload, stale

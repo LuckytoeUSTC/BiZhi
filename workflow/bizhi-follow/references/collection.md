@@ -4,7 +4,7 @@ Read the verified project collection contract, configured sources/reuse grants, 
 
 ## Plan and collect
 
-Use one durable discovery collection ID for Feed; Seek is a supplement and does not advance Tide. Reuse stable IDs, ready components, and current AI Reviews. Preserve actual per-item observation times. The frozen plan remains private on disk. Compact plan pages are for targeted inspection and do not replace that saved plan.
+Use one durable discovery collection ID for Feed; Seek is a supplement and does not advance Tide. Reuse stable IDs, ready components, and current AI Reviews. Preserve actual per-item observation times. Keep the full frozen plan on disk and persist it to the authorized public main branch. Compact plan pages are for targeted inspection and do not replace that saved plan.
 
 For Bilibili, use the configured all-follows URL and filter, distinguish followed content from recommendations/pinned old cards, and retain IDs, creator UIDs, type, links, and date precision. For Zhihu, inspect required profile tabs independently; previews/activity/likes are not proof of full original or category coverage. Mark coverage complete only after observed traversal to its boundary. Preserve blocked/failed checks honestly.
 
@@ -40,10 +40,10 @@ Use the digest returned by the immediately preceding operation. Begin before sid
 | --- | --- |
 | Acquisition | `{"run_id":"SAVED_INGEST_RUN_ID"}` |
 | Build | `{"artifact":{"path":"dist/data/feed.json","sha256":"BUILD_SHA256"}}` |
-| Private persistence | `{"commit":"COMMIT_SHA","tree_sha":"TREE_SHA","inventory_sha256":"INVENTORY_SHA256"}` |
+| Project persistence | `{"commit":"COMMIT_SHA","tree_sha":"TREE_SHA","inventory_sha256":"INVENTORY_SHA256"}` |
 | Requested live delivery | `{"receipt_id":"RECEIPT_ID","url":"VERIFIED_URL","verification_ref":"EVIDENCE_REF"}` |
 
-For private persistence, use a freshly verified new-head snapshot plus `record --previous-head OLD_BASE_HEAD`. Delivery evidence must match the actual `mark-published` receipt and built feed hash. A private commit cannot stand in for delivery.
+For project persistence (the compatibility stage is named `private_persistence`), use a freshly verified new-head snapshot plus `record --previous-head OLD_BASE_HEAD`. Delivery evidence must match the actual `mark-published` receipt and built feed hash. A main-branch commit cannot stand in for reader delivery.
 
 If `show` reports an in-flight action, inspect its existing result first. After an interrupted ingestion, `record_existing_ingest` resolves the saved action without repeating acquisition. Its changed-index blocker is expected; record actual canonical evidence with the saved checkpoint digest. For unrelated remote changes, reverify/reconcile before acting:
 
@@ -53,8 +53,8 @@ python tools/workflow_progress.py --root PROJECT --snapshot NEW_SNAPSHOT \
   --evidence-ref RESOLUTION_EVIDENCE
 ```
 
-Use `--unblock` only after the external blocker is actually resolved and evidenced. It records resolution; it never grants platform permission. Keep `data/workflow/current.json` and `data/workflow/runs/*.plan.json` private and preserve them across chats. Never create a new run merely because a previous conversation ended.
+Use `--unblock` only after the external blocker is actually resolved and evidenced. It records resolution; it never grants platform permission. Keep `data/workflow/current.json` and `data/workflow/runs/*.plan.json` on public main and preserve them across chats; exclude them from gh-pages. Never create a new run merely because a previous conversation ended.
 
-Recording the final successful required action also runs the local storage-maintenance hook once. Read its bounded summary and preserve the real completion receipt even if cleanup fails. Changed maintenance evidence joins the next private sync; it does not restart collection or create a second delivery. Follow `docs/storage-maintenance.md` for retention and `github-publishing.md` for proof-bound persistence.
+Recording the final successful required action also runs the local storage-maintenance hook once. Read its bounded summary and preserve the real completion receipt even if cleanup fails. Changed maintenance evidence joins the next project sync; it does not restart collection or create a second delivery. Follow `docs/storage-maintenance.md` for retention and `github-publishing.md` for proof-bound persistence.
 
 For completed-workflow inspection, add global `--base-tree VERIFIED_RECURSIVE_TREE_JSON` before `show`. The helper compares maintenance files/deletion evidence with that exact caller-verified tree and reports current persistence needs without writing an acknowledgement. A historical stored dirty hint need not cause another commit; completed inputs may be superseded while active-workflow guards remain strict. If completion was saved with maintenance still `pending`, inspect the journal and repeat the exact saved final result to recover that unfinished hook; saved successful or failed maintenance is not rerun automatically.

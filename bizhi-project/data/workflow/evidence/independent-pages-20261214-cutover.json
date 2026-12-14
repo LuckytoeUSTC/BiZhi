@@ -1,0 +1,109 @@
+{
+  "schema_version": 1,
+  "verified_at": "2026-12-14T04:51:43.699235+00:00",
+  "legacy_cleanup_commit": "127069e754067726f842d2f012560596b3c1d741",
+  "legacy_cleanup_tree": "107f6619c94fa240bb05fc24be941dc8eb22d558",
+  "legacy_pages_run_id": 49215004462,
+  "legacy_pages_conclusion": "success",
+  "legacy_bizhi_files_remaining": 0,
+  "personal_files_preserved_exactly": 8,
+  "checks": [
+    {
+      "url": "https://luckytoeustc.github.io/README.md",
+      "git_blob_sha": "f9b7ac7befb5e1c68a3f904c6bfb6494332c6e03",
+      "kind": "personal",
+      "status": 200,
+      "bytes": 742,
+      "sha256": "8396f043683b930cee46be7a05e27a1c5d1662d7fde8c41030cf9d1d71013316"
+    },
+    {
+      "url": "https://luckytoeustc.github.io/assets/portrait.png",
+      "git_blob_sha": "e1388139e165f7c8ba13b1fe754aaccba84f70bc",
+      "kind": "personal",
+      "status": 200,
+      "bytes": 509393,
+      "sha256": "b6406b44d99f418bc89211206d5164041a16ef26233cd1a1e6faa6360e59a518"
+    },
+    {
+      "url": "https://luckytoeustc.github.io/index.html",
+      "git_blob_sha": "de25e1459c2c75399a6f1d85c4b43f8e644a7c44",
+      "kind": "personal",
+      "status": 200,
+      "bytes": 5786,
+      "sha256": "414421bd689bd4214d6de9d8a53d253acc2d96f9602f0976f3e2a3a7cc59e66f"
+    },
+    {
+      "url": "https://luckytoeustc.github.io/personal.html",
+      "git_blob_sha": "0453e22f6e7e17b95046606ebf421e082f6f6f40",
+      "kind": "personal",
+      "status": 200,
+      "bytes": 3917,
+      "sha256": "847e09aaceb2494e5c490e827b83965917f264699a474c25ada53ebbdb957bac"
+    },
+    {
+      "url": "https://luckytoeustc.github.io/sop-map.html",
+      "git_blob_sha": "1e38e50b2f49373976d84d45ebebc11ace8a54f1",
+      "kind": "personal",
+      "status": 200,
+      "bytes": 183277,
+      "sha256": "e3ec9c374211a8215053ba2d7f547cb5702c52134fc9298b84eea902feaf679f"
+    },
+    {
+      "url": "https://luckytoeustc.github.io/style.css",
+      "git_blob_sha": "db89838d64031abc4669fcd04b7e91b6f805513e",
+      "kind": "personal",
+      "status": 200,
+      "bytes": 2871,
+      "sha256": "72b7c9e3db79868990b46484044f313cd29730522329378bcbe8171e993a17ea"
+    },
+    {
+      "url": "https://luckytoeustc.github.io/BiZhi/index.html",
+      "sha256": "578d6046b0219af03f7a7318d1400cf1761ecb224c9b46a0ccebd27763920f73",
+      "kind": "independent_reader",
+      "status": 200,
+      "bytes": 2169
+    },
+    {
+      "url": "https://luckytoeustc.github.io/BiZhi/app.js",
+      "sha256": "2e2eeed407fef09bb4f3e75ec36afb9e59482124df05eaf68b8d1389e9fc002f",
+      "kind": "independent_reader",
+      "status": 200,
+      "bytes": 39633
+    },
+    {
+      "url": "https://luckytoeustc.github.io/BiZhi/styles.css",
+      "sha256": "640c1225d140124e0e96d962dbffa23a223e6875d4005ca706878073c66b074a",
+      "kind": "independent_reader",
+      "status": 200,
+      "bytes": 14968
+    },
+    {
+      "url": "https://luckytoeustc.github.io/BiZhi/data/feed.json",
+      "sha256": "37b29b17a49a115b207ff33d6abb220174fa67b27e55de2dd4b663bf4b08932e",
+      "kind": "independent_reader",
+      "status": 200,
+      "bytes": 417050
+    },
+    {
+      "url": "https://luckytoeustc.github.io/BiZhi/data/items/0026ec8c94cfc3152a22dad0f2db23e006604221fd93d768e0f73c276eb5850f.json",
+      "sha256": "0026ec8c94cfc3152a22dad0f2db23e006604221fd93d768e0f73c276eb5850f",
+      "kind": "independent_reader",
+      "status": 200,
+      "bytes": 3177
+    },
+    {
+      "url": "https://luckytoeustc.github.io/BiZhi/data/items/ffe60aca34ca51c5fdb76d9b818795b50790650bb3693cd7a5c05d0e760c8ba6.json",
+      "sha256": "ffe60aca34ca51c5fdb76d9b818795b50790650bb3693cd7a5c05d0e760c8ba6",
+      "kind": "independent_reader",
+      "status": 200,
+      "bytes": 1277
+    }
+  ],
+  "old_lowercase_url_observation": {
+    "requested_url": "https://luckytoeustc.github.io/bizhi/",
+    "status": 404,
+    "final_url": "https://luckytoeustc.github.io/bizhi/",
+    "sha256": "b620507312c5e97566a3c6cfaf99144fefc18a0da7d941401dfa0f5f58fb0368"
+  },
+  "independent_reader_verified_after_cleanup": true
+}

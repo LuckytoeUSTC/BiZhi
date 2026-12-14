@@ -235,7 +235,7 @@ class MaintenanceTests(unittest.TestCase):
         (destination / "README.md").write_text("Archive verification fixture.\n", encoding="ascii")
         inventory = m._inventory(destination, "archive/historical-items")
         snapshot = {"repository_full_name": m.REPOSITORY, "repository_id": m.REPOSITORY_ID,
-                    "private": True, "branch": "main", "head": "a" * 40, "tree_sha": "b" * 40}
+                    "private": False, "branch": "main", "head": "a" * 40, "tree_sha": "b" * 40}
         tree = {"sha": "b" * 40, "recursive": True, "truncated": False,
                 "tree": [{"path": x["path"], "sha": x["sha"], "mode": "100644", "type": "blob"} for x in inventory]}
         other = self.root.parent / "imported-project"
@@ -254,9 +254,38 @@ class MaintenanceTests(unittest.TestCase):
         self.assertFalse((other / "data/items" / self.old.name).exists())
         self.assertEqual(load_json(other / "data/state.json"), self.state)
 
+    def test_saved_archive_visibility_remains_historical_evidence(self):
+        from tools import publication_manifest as publication
+        other, directory, snapshot, tree = self._external_archive()
+        registered = m.register_archive(other, directory, snapshot, tree, now=START)
+        original_path = other / registered["archive_proof_path"][len("bizhi-project/"):]
+        original_bytes = original_path.read_bytes()
+        original = json.loads(original_bytes)
+        member = original["files"][0]
+        for visibility in (True, False, "false", None):
+            proof = deepcopy(original)
+            proof["snapshot"]["private"] = visibility
+            relative = "data/maintenance/proofs/" + m._sha(m._bytes(proof)) + ".json"
+            atomic_json(other / relative, proof)
+            raw = (other / relative).read_bytes()
+            target = "bizhi-project/" + relative
+            candidate = {"path": member["path"], "expected_sha": member["sha"], "bytes": member["bytes"],
+                         "archive_proof_path": target, "archive_proof_sha": publication.git_blob_sha(raw)}
+            remote = {row["path"]: row for row in tree["tree"]}
+            remote[target] = {"path": target, "mode": "100644", "type": "blob", "sha": candidate["archive_proof_sha"]}
+            if type(visibility) is bool:
+                verified, retained_member = publication._proof_document(other, candidate, {}, remote, {})
+                self.assertIs(verified["snapshot"]["private"], visibility)
+                self.assertEqual(retained_member, member)
+            else:
+                with self.assertRaisesRegex(ValueError, "source snapshot evidence"):
+                    publication._proof_document(other, candidate, {}, remote, {})
+        self.assertEqual(original_path.read_bytes(), original_bytes)
+
     def test_archive_import_rejects_tree_identity_inventory_or_member_corruption(self):
         other, directory, snapshot, tree = self._external_archive()
-        for changed in ({**snapshot, "private": False}, {**snapshot, "repository_id": 1}):
+        for changed in ({**snapshot, "private": True}, {**snapshot, "repository_id": 1},
+                        {**snapshot, "branch": "gh-pages"}, {**snapshot, "branch": None}):
             with self.assertRaises(ValidationError):
                 m.register_archive(other, directory, changed, tree)
         for changed in ({**tree, "truncated": True}, {**tree, "recursive": False}, {**tree, "tree": tree["tree"][:-1]}):

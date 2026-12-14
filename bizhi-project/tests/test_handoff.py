@@ -17,7 +17,7 @@ from bizhiproof.storage import StateLock, atomic_json, load_json
 
 
 REMOTE = {"repository_full_name": "LuckytoeUSTC/BiZhi", "repository_id": 1482265102,
-          "private": True, "branch": "main", "head": "a" * 40, "tree_sha": "b" * 40}
+          "private": False, "branch": "main", "head": "a" * 40, "tree_sha": "b" * 40}
 
 
 class HandoffTests(unittest.TestCase):
@@ -45,9 +45,10 @@ class HandoffTests(unittest.TestCase):
         evidence = {"id": handoff.RECURRING_ID, "original_instruction": "Fixture", "status": "active",
                     "expires_at": None}
         registry = {"repository": {"full_name": REMOTE["repository_full_name"], "id": REMOTE["repository_id"],
-                                   "required_visibility": "private"},
+                                   "required_visibility": "public",
+                                   "authority_evidence_ref": ROUTE_AUTHORIZATION_ID},
                     "evidence": [evidence, {"id": ROUTE_AUTHORIZATION_ID, "status": "active",
-                                            "original_instruction": "Use the independent project repository."}],
+                                            "original_instruction": "The repository is public; transfer all upload and publication permission to it."}],
                     "platform_review_override": False,
                     "project_authorization_inheritance": {"recurring_publication_evidence_ref": handoff.RECURRING_ID},
                     "standing_scope": {"persist_project_incrementally": True, "publish_validated_reader_projection": True},
@@ -72,16 +73,29 @@ class HandoffTests(unittest.TestCase):
                 self.assertEqual(json.loads(before)["authorization_evidence"],
                                  sorted(["owner:prior", handoff.RECURRING_REF, ROUTE_AUTHORIZATION_REF]))
                 self.assertEqual(view["reader_route_evidence_ref"], ROUTE_AUTHORIZATION_REF)
+                self.assertEqual(view["repository_authority_evidence_ref"], ROUTE_AUTHORIZATION_REF)
                 self.assertFalse(handoff.start(root, REMOTE, **args)["created"])
                 self.assertEqual(before, (root / handoff.CURRENT).read_bytes())
 
-    def test_recurring_reference_preserves_private_only_and_all_explicit_refs(self):
+    def test_recurring_reference_preserves_source_only_and_all_explicit_refs(self):
         self._standing_fixture(self.root)
         refs = ["owner:" + str(i) for i in range(20)]
         view = self.start(mode="launch", evidence_refs=refs)
         self.assertEqual(view["recurring_evidence_ref"], handoff.RECURRING_REF)
         self.assertEqual(view["stages"]["delivery"]["total"], 0)
+        self.assertEqual(view["repository_authority_evidence_ref"], ROUTE_AUTHORIZATION_REF)
         self.assertEqual(load_json(self.root / handoff.CURRENT)["authorization_evidence"], sorted(refs))
+
+    def test_source_only_run_attaches_public_transfer_without_delivery(self):
+        self._standing_fixture(self.root)
+        view = self.start(mode="launch")
+        saved = load_json(self.root / handoff.CURRENT)
+        self.assertIs(saved["base"]["private"], False)
+        self.assertEqual(saved["base"]["branch"], "main")
+        self.assertEqual(saved["authorization_evidence"],
+                         sorted([handoff.RECURRING_REF, ROUTE_AUTHORIZATION_REF]))
+        self.assertEqual(view["repository_authority_evidence_ref"], ROUTE_AUTHORIZATION_REF)
+        self.assertIsNone(view["reader_route_evidence_ref"])
 
     def test_missing_revoked_or_misdirected_evidence_never_auto_attaches(self):
         self.assertFalse(handoff._recurring_evidence(self.root, REMOTE, True))
@@ -100,19 +114,21 @@ class HandoffTests(unittest.TestCase):
             self.start(delivery=True)
         self.assertFalse((self.root / handoff.CURRENT).exists())
 
-    def test_route_direction_is_required_and_cannot_be_revoked_or_replaced(self):
+    def test_public_transfer_evidence_is_required_for_source_and_reader(self):
         config = self._standing_fixture(self.root)
-        for change in ("missing", "revoked", "wrong-reference"):
+        for change in ("missing", "revoked", "wrong-reference", "wrong-source-reference"):
             modified = deepcopy(config)
             if change == "missing":
                 modified["evidence"] = modified["evidence"][:1]
             elif change == "revoked":
                 modified["evidence"][1]["status"] = "revoked"
+            elif change == "wrong-source-reference":
+                modified["repository"]["authority_evidence_ref"] = "unrelated"
             else:
                 modified["public_reader"]["authority_evidence_ref"] = "unrelated"
             atomic_json(self.root / "config/authorization.json", modified)
             self.assertFalse(handoff._recurring_evidence(self.root, REMOTE, True))
-            self.assertTrue(handoff._recurring_evidence(self.root, REMOTE, False))
+            self.assertEqual(handoff._recurring_evidence(self.root, REMOTE, False), change == "wrong-reference")
 
     def test_ingest_interruption_resumes_existing_run_without_duplicate_or_restart(self):
         first = self.start()
@@ -154,7 +170,7 @@ class HandoffTests(unittest.TestCase):
             handoff.show(self.root, REMOTE)
 
     def test_identity_path_escape_and_symlinks_are_rejected(self):
-        for changed in ({**REMOTE, "private": False}, {**REMOTE, "repository_id": 1},
+        for changed in ({**REMOTE, "private": True}, {**REMOTE, "repository_id": 1},
                         {**REMOTE, "repository_full_name": "LuckytoeUSTC/luckytoeustc.github.io"},
                         {**REMOTE, "branch": "gh-pages"}):
             with self.assertRaisesRegex(ValidationError, "repository identity"):
@@ -190,7 +206,7 @@ class HandoffTests(unittest.TestCase):
         artifact = {"path": "dist/data/feed.json", "sha256": result["feed_sha256"]}
         return self.record(view, {"artifact": artifact})
 
-    def test_build_private_persistence_and_delivery_have_separate_evidence(self):
+    def test_build_source_persistence_and_delivery_have_separate_evidence(self):
         built = self._build(delivery=True)
         self.assertEqual(built["next_action"]["stage"], "private_persistence")
         begun = self.begin(built)

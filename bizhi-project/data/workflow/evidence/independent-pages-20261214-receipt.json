@@ -1,0 +1,45 @@
+{
+  "schema_version": 1,
+  "recorded_at": "2026-12-14T04:56:27.132590+00:00",
+  "publication_receipt": {
+    "at": "2026-12-14T04:55:14+00:00",
+    "feed_sha256": "37b29b17a49a115b207ff33d6abb220174fa67b27e55de2dd4b663bf4b08932e",
+    "id": "publication-37b29b17a49a115b207f-c476eed38a8c17088c53",
+    "item_count": 292,
+    "url": "https://luckytoeustc.github.io/BiZhi/"
+  },
+  "unchanged_item_reference_count": 292,
+  "source_updated_at_unchanged": true,
+  "feed_sha256_unchanged": "37b29b17a49a115b207ff33d6abb220174fa67b27e55de2dd4b663bf4b08932e",
+  "workflow_checkpoint_sha256_unchanged": "e96e519b262883c2b1e032622e8f40cef095723a6a87390c1b0fbbf2e2ad199a",
+  "previous_publication_count": 17,
+  "publication_count": 18,
+  "new_collection_started": false,
+  "reader_branch_changed_for_receipt": false,
+  "verification_ref": "data/workflow/evidence/independent-pages-20261214-live.json",
+  "cutover_verification_ref": "data/workflow/evidence/independent-pages-20261214-cutover.json",
+  "post_receipt_storage_proof_refresh": {
+    "reason": "Update the cleanup candidate proof to the current state index after the new-URL receipt; do not repeat the completed Feed hook.",
+    "summary": {
+      "archived_files": 0,
+      "archived_raw_bytes": 0,
+      "candidates": 196,
+      "changed": true,
+      "deleted_local_files": 0,
+      "format": "bizhi-storage-maintenance-summary-v1",
+      "journal_sha256": "48cb5f89a0ffc87efc54509a20c8eb5247fb95bbd51c0ec35ceb31fe9e411617",
+      "metadata_pages_pruned": 0,
+      "next_pending": 0,
+      "persistence_status_basis": "changes_in_this_invocation",
+      "private_persistence_required": true,
+      "protected_plans": 1,
+      "reclaimed_bytes": 0,
+      "referenced": 585,
+      "remote_delete_manifest": "data/maintenance/remote-delete-candidates.json",
+      "remote_verified_by_helper": false,
+      "scanned": 708,
+      "status": "complete",
+      "waiting_for_grace": 225
+    }
+  }
+}

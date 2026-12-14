@@ -1,4 +1,4 @@
-"""Frozen transport requests bind exact source bytes and a private base tree."""
+"""Frozen transport requests bind exact source bytes and a public main base tree."""
 
 import json
 from pathlib import Path
@@ -18,7 +18,7 @@ class PrepareTransportTests(unittest.TestCase):
 
     def snapshot(self):
         return {"repository_full_name": "LuckytoeUSTC/BiZhi", "repository_id": 1482265102,
-                "private": True, "branch": "main", "head": "b" * 40, "tree": "a" * 40}
+                "private": False, "branch": "main", "head": "b" * 40, "tree": "a" * 40}
 
     def test_unique_blobs_fit_serialized_budget_and_final_tree_preserves_base(self):
         base = self.remote()
@@ -39,6 +39,8 @@ class PrepareTransportTests(unittest.TestCase):
             self.assertEqual(len(final["tree_elements"]), 2)
             self.assertFalse(any("content" in entry for entry in final["tree_elements"]))
             self.assertEqual(result["snapshot_verification"], "caller_verified")
+            self.assertIs(result["snapshot"]["private"], False)
+            self.assertEqual(result["snapshot"]["branch"], "main")
 
     def test_existing_checkpoint_and_untrusted_destination_are_never_replaced(self):
         with tempfile.TemporaryDirectory() as directory:
@@ -48,7 +50,7 @@ class PrepareTransportTests(unittest.TestCase):
             with self.assertRaisesRegex(ValueError, "existing checkpoints"):
                 prepare_transport(self.root, self.remote(), self.snapshot(), target)
             self.assertEqual((target / "proof.json").read_text(), "preserve")
-            for field, value in (("private", False), ("repository_id", 0), ("tree", "c" * 40),
+            for field, value in (("private", True), ("repository_id", 0), ("tree", "c" * 40),
                                  ("branch", "gh-pages"), ("branch", None),
                                  ("repository_full_name", "LuckytoeUSTC/luckytoeustc.github.io")):
                 wrong = {**self.snapshot(), field: value}

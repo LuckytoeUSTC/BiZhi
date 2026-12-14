@@ -1,4 +1,4 @@
-"""The fixed independent reader route and its private source boundary."""
+"""The public project repository and its separate reader branch."""
 
 import json
 from pathlib import Path
@@ -9,11 +9,12 @@ from .state_shards import _safe_path
 
 REPOSITORY = "LuckytoeUSTC/BiZhi"
 REPOSITORY_ID = 1482265102
+REPOSITORY_PRIVATE = False
 SOURCE_BRANCH = "main"
 PAGES_BRANCH = "gh-pages"
 PAGES_PREFIX = ""
 READER_URL = "https://luckytoeustc.github.io/BiZhi/"
-ROUTE_AUTHORIZATION_ID = "owner-clarification-20261214-independent-repository"
+ROUTE_AUTHORIZATION_ID = "owner-approval-20261214-public-repository-transfer"
 ROUTE_AUTHORIZATION_REF = "config/authorization.json#" + ROUTE_AUTHORIZATION_ID
 READER_ROUTE = {
     "repository_full_name": REPOSITORY,
@@ -21,9 +22,10 @@ READER_ROUTE = {
     "branch": PAGES_BRANCH,
     "path_prefix": PAGES_PREFIX,
     "provider": "github_pages",
-    "required_visibility": "private",
+    "required_visibility": "public",
     "audience": "public",
-    "canonical_data_public": False,
+    "canonical_data_in_reader": False,
+    "canonical_repository_public": True,
 }
 
 
@@ -40,7 +42,7 @@ def require_reader_configuration(root):
     except (OSError, ValueError) as error:
         raise ValidationError("The independent BiZhi reader configuration is required") from error
     if not reader_route_matches(value):
-        raise ValidationError("Deployment must use the independent BiZhi reader on private gh-pages root")
+        raise ValidationError("Deployment must use the independent BiZhi reader on public gh-pages root")
     return value
 
 

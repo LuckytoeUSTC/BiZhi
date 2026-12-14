@@ -1,46 +1,61 @@
 # Current handoff
 
-Canonical private repository: `LuckytoeUSTC/BiZhi`, ID `1482265102`.
-Verify its current identity, visibility, head, and complete tree before continuing.
-Source and canonical state remain private. The baseline for this audit is commit
-`303458ee6318391f64d47c06366864735f9d8302`, tree
-`eba9f1bb7d07467eb6447f07b430c4594fbb1f6f`; later verified work may supersede it.
+Canonical repository: public `LuckytoeUSTC/BiZhi`, ID `1482265102`, branch `main`.
+The owner made it public and expressly authorized continued project uploads and
+publication there. Source, canonical data, grants, workflow evidence, and
+archives on `main` are publicly accessible. Verify the current identity,
+visibility, branch, head, and complete tree before continuing.
 
-## Current task: leave the personal website repository
+The document baseline is commit `d6e0256d65d4ce9ff47cad42dc163609d7b583dc`,
+tree `6f58842029ed2a0c801c5452670c2ca4274beefd`. That commit was prepared under
+the earlier private-repository plan; the later visibility change supersedes that
+operating assumption without altering historical evidence.
 
-The latest owner clarification requires complete migration away from
-`LuckytoeUSTC/luckytoeustc.github.io`, including the reader under `bizhi/`.
-The last verified publication below is evidence of past delivery, not approval
-to continue that route. Future Feed publication must not write to that repository.
+## Independent reader transition
 
-The prepared independent target is `LuckytoeUSTC/BiZhi`, branch `gh-pages`, root
-reader files, expected URL <https://luckytoeustc.github.io/BiZhi/>. Canonical
-project material remains private on `main`. The repository currently reports
-`has_pages: false`; the cloud browser is not signed in, and account support for
-private-repository Pages has not been verified. No Pages enablement or live
-switch is claimed. The next work is to resolve activation and verify the
-independent reader, then remove the 296 old reader files while retaining the
-eight unrelated personal-site files.
+The reader uses public `LuckytoeUSTC/BiZhi`, branch `gh-pages`, root files, URL
+<https://luckytoeustc.github.io/BiZhi/>. `main` contains the complete project;
+`gh-pages` contains only the validated reader. No separate `bizhi-reader`
+repository was created. Future Feed publication must not write to
+`LuckytoeUSTC/luckytoeustc.github.io`.
 
-Keep the existing reader available until the replacement's exact public closure
-and behavior are verified. Then apply the reviewed cleanup to the old project
-paths while preserving unrelated personal-site files and Git history. Preserve
-source records, original content, authorization evidence, and all earlier
-publication receipts. Follow the latest owner instruction if the scope changes.
+<!-- hosting-status:start -->
+The independent migration is complete. Pages serves `gh-pages` at `/` from
+public `LuckytoeUSTC/BiZhi`; the live reader is
+<https://luckytoeustc.github.io/BiZhi/>.
 
-The December 6 and December 12 records establish inherited project authorization
-and recurring similar uploads. Apply them within the current scope; a later
-destination change takes precedence. See
-[authorization and continuation](authorization-and-continuation.md).
-No new Feed is needed for this documentation and hosting work.
+- Reader commit: `19a28fd8b65a72fc726fe2c571f8c830c8787da9`.
+- Reader tree: `06bd2d89bb72108317d74f581daacc2cc11a7ba2` (297 files,
+  comprising the 296 validated reader files plus empty `.nojekyll`).
+- Independent Pages workflow `49214416610` completed successfully.
+- All 296 reader files were fetched over HTTPS and matched local SHA-256
+  digests. Browser checks confirmed the current Tide, source time `12-14 10:30:26`,
+  a complete answer body and its AI Review.
+- New-URL receipt: `publication-37b29b17a49a115b207f-c476eed38a8c17088c53` (292 items, unchanged feed bytes).
+- The 296-file legacy `bizhi/` subtree was deleted from the personal repository
+  at commit `127069e754067726f842d2f012560596b3c1d741`, tree
+  `107f6619c94fa240bb05fc24be941dc8eb22d558`. All eight unrelated personal-site
+  files retained their exact previous blob SHAs.
+- Personal-site Pages workflow `49215004462` completed successfully.
+  The personal pages and independent reader were verified after cleanup;
+  the old lowercase `/bizhi/` URL returned HTTP 404.
+- The public-route changes passed 114 relevant tests and independent review.
+  The completed Feed checkpoint, item references and source freshness were
+  unchanged. No new Feed was started.
 
-The reader branch has been created and all 297 files verified at commit
-`19a28fd8b65a72fc726fe2c571f8c830c8787da9`, tree
-`06bd2d89bb72108317d74f581daacc2cc11a7ba2`. This is preparation only.
-Read `config/deployment.json.hosting_migration` and
-`data/workflow/evidence/independent-pages-20261214.json` for the activation blocker
-and exact next step. Eighteen completed cloud-browser source/intermediate tabs
-were closed; finished-tab cleanup is now normal project workflow.
+Current evidence: `data/workflow/evidence/independent-pages-20261214.json`, with
+separate full live, cutover and receipt proofs. Read `config/deployment.json`
+for the current route; this migration has no remaining follow-up action.
+<!-- hosting-status:end -->
+
+The December 6 and December 12 records retain inherited project authorization
+and recurring similar uploads. The latest owner instruction transfers the
+project scope to this public repository. See
+[authorization and continuation](authorization-and-continuation.md). This
+hosting transition does not require another Feed or change source freshness.
+
+Twenty finished cloud-browser source/intermediate/setup tabs were closed during
+this cleanup; the verified independent reader result is retained. Follow the current collection contract for normal tab cleanup.
 
 ## Latest completed Feed
 
@@ -61,9 +76,9 @@ December 14, 2026 at 10:30:26 Asia/Shanghai.
 Partial or inaccessible source content remains recorded as such. Do not reopen
 historical comment-only gaps automatically. Completion maintenance ran once;
 it deleted no local files and reclaimed no bytes. Preserve its journal and
-receipts in normal private synchronization.
+receipts in normal canonical synchronization on `main`.
 
-The last verified public delivery used the personal Pages reader. All 296
+The Feed initially delivered to the former personal Pages reader. All 296
 reader files matched the prepared build, and the eight unrelated personal-site
 files were unchanged. These are facts about that completed delivery.
 
@@ -97,8 +112,8 @@ This investigation does not require another source collection.
 On December 6 the owner took over deletion of the earlier extra Sites project.
 The saved evidence stops automated authentication and deletion and does not
 prove that deletion occurred. Do not resume that old authentication/deletion
-checklist without a new owner request. It is separate from the prepared
-independent GitHub Pages route. Preserve the
+checklist without a new owner request. It is separate from the independent
+GitHub Pages route. Preserve the
 [owner handoff evidence](https://github.com/LuckytoeUSTC/BiZhi/blob/303458ee6318391f64d47c06366864735f9d8302/bizhi-project/data/workflow/evidence/sites-retirement-owner-handoff-20261206.json).
 
 The December 14 supplement/checkpoint mismatch was repaired by an exact replay

@@ -1,0 +1,74 @@
+{
+  "schema_version": 1,
+  "id": "owner-approval-20261214-public-repository-transfer",
+  "recorded_at": "2026-12-14T04:47:08.563215+00:00",
+  "owner_evidence": {
+    "id": "owner-approval-20261214-public-repository-transfer",
+    "status": "active",
+    "at": "2026-12-14",
+    "recorded_at": "2026-12-14T04:47:08.563215+00:00",
+    "timezone": "Asia/Shanghai",
+    "source": "Latest direct owner message in the current BiZhiProof-Tool conversation, after the owner personally made the existing BiZhi repository public.",
+    "original_instruction": "\u516c\u5f00\u4e86\uff0c\u7b97\u4e86\u5c31\u8fd9\u6837\u516c\u5f00\u5427\uff0c\u6240\u6709\u6743\u9650\u8f6c\u79fb\u5230\u516c\u5f00\u4ed3\u5e93\uff0c\u8bb8\u53ef\u4e0a\u4f20\u3001\u53d1\u5e03",
+    "instruction": "Keep the existing LuckytoeUSTC/BiZhi repository public. Transfer all existing project upload and publication permissions to this public repository and continue the independent migration.",
+    "repository": {
+      "full_name": "LuckytoeUSTC/BiZhi",
+      "id": 1482265102,
+      "visibility": "public"
+    },
+    "project_uploads": "Public main contains the full authorized project: code, canonical state and history, authorized originals, media references, comment evidence, creator permission records, AI Reviews, workflow checkpoints, archives, maintenance records, approval evidence, prepared reader assets and final receipts.",
+    "reader_publication": "Public gh-pages contains only the validated current reader closure and empty root .nojekyll, served independently at https://luckytoeustc.github.io/BiZhi/.",
+    "inherited_scope": "All current and future BiZhiProof-Tool tasks and project chats inherit the existing indefinite recurring authorization at this updated destination, subject to later owner changes and existing creator grants.",
+    "expires_at": null,
+    "supersedes": "Earlier private-only repository requirements and exclusions for public canonical/workflow/permission records are superseded for this authorized public BiZhi repository. The requirement for complete separation from the personal website remains active.",
+    "limits": "No credentials, session cookies, unrelated personal information, unrelated repositories, force pushes, history rewriting, unrequested schedules, plugin permission changes or new hosting providers. Reader projection isolation remains in force.",
+    "platform_review_override": false
+  },
+  "observed_repository": {
+    "id": "1482265102",
+    "name": "BiZhi",
+    "owner": {
+      "login": "LuckytoeUSTC",
+      "id": 150586295,
+      "type": "User",
+      "avatar_url": "https://avatars.githubusercontent.com/u/150586295?v=4",
+      "url": "https://api.github.com/users/LuckytoeUSTC"
+    },
+    "repository_full_name": "LuckytoeUSTC/BiZhi",
+    "permissions": {
+      "admin": true,
+      "maintain": true,
+      "pull": true,
+      "push": true,
+      "triage": true
+    },
+    "allow_auto_merge": false,
+    "allow_merge_commit": true,
+    "allow_rebase_merge": true,
+    "allow_squash_merge": true,
+    "allow_update_branch": false,
+    "clone_url": "https://github.com/LuckytoeUSTC/BiZhi.git",
+    "size": 15308,
+    "default_branch": "main",
+    "git_commits_url": "https://api.github.com/repos/LuckytoeUSTC/BiZhi/git/commits{/sha}",
+    "git_refs_url": "https://api.github.com/repos/LuckytoeUSTC/BiZhi/git/refs{/sha}",
+    "git_url": "git://github.com/LuckytoeUSTC/BiZhi.git",
+    "master_branch": null,
+    "visibility": "public",
+    "archived": false,
+    "is_code_search_indexed": null
+  },
+  "pages_source": {
+    "branch": "gh-pages",
+    "directory": "/",
+    "saved": true,
+    "browser_confirmation": "GitHub Pages source saved."
+  },
+  "pages_workflow_run_id": 49214416610,
+  "pages_workflow_head_sha": "19a28fd8b65a72fc726fe2c571f8c830c8787da9",
+  "pages_workflow_conclusion": "success",
+  "new_repository_created": false,
+  "repository_visibility_changed_by_agent": false,
+  "permissions_renewal_required": false,
+  "platform_permissions_changed": false
+}

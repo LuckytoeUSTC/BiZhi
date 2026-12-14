@@ -3,27 +3,35 @@
 The owner asks to say only continue/resume in a new project conversation. The
 assistant should load this project's verified current state and applicable prior
 instructions, not ask the owner to repeat completed approvals or recreate work.
-config/authorization.json preserves the exact private-storage and public-reader boundaries and
+config/authorization.json preserves the current repository and reader boundaries and
 provenance. Creator grants remain in the existing registry and are resolved by
 helpers per target rather than printed wholesale.
 
-## Latest destination clarification
+## Current public repository and reader route
 
-The latest owner instruction requires complete departure from the personal
-website repository. The prepared target is the root of `gh-pages` in private
-`LuckytoeUSTC/BiZhi`, expected reader URL `https://luckytoeustc.github.io/BiZhi/`.
-Canonical material stays on `main`. Pages is not enabled yet; verify account
-support, activation, and live delivery before calling the move complete.
+The owner made `LuckytoeUSTC/BiZhi` public and explicitly authorized transferring
+the existing project permissions to this public repository, including uploads
+and publication. Verify repository ID `1482265102`, public visibility, and the
+actual branch snapshot. The complete project remains on `main`; the reader uses
+only the validated closure at the root of `gh-pages`, with URL
+`https://luckytoeustc.github.io/BiZhi/`. Pages is configured for that source.
 
-Future Feed publication must not write to the personal website repository. The
-December 12 destination below records that earlier approval and does not override
-the latest instruction. Preserve the previous delivery evidence; keep its reader
-until the independent replacement is verified, then apply the reviewed cleanup.
-See [the current handoff](handoff.md) for transition progress.
+The whole canonical repository is now public. Source, grants, canonical state,
+source evidence, archives, and workflow records uploaded to `main` are not
+private merely because they are excluded from the static reader. The reader
+branch remains restricted to its validated projection for deployment integrity.
+The exact later owner instruction and current boundaries belong in
+`config/authorization.json`; preserve all earlier approvals as historical records.
+
+Future Feed publication must not write to the personal website repository.
+Verify the independent reader before removing the reviewed old reader files;
+preserve unrelated personal-site files and Git history. The old private-source
+requirement and personal Pages route do not override this later instruction.
+See [the current handoff](handoff.md) for live verification and cleanup status.
 
 ## Indefinite approval for similar batches from December 12, 2026
 
-Use the private record
+Use the historical approval record
 `config/authorization.json#owner-approval-20261212-recurring-uploads-and-pages`.
 It contains the owner's exact instruction, the preceding question naming both
 repositories, the owner's answer and a link to the original batch receipt.
@@ -40,7 +48,8 @@ For a similar requested update, read the actual evidence and check both
 destinations before writing. Apply the existing creator rules. A new date,
 large full index, changed content count, or final receipt sync does not by
 itself require another owner confirmation. Keep the requested delivery option
-explicit. A private-only run stays private. No schedule is created.
+explicit. A persistence-only run updates public canonical state without
+asserting reader delivery. No schedule is created.
 
 New Feed, Seek and Launch checkpoints carry a compact recurring_evidence_ref
 when the active record matches the route. This preserves all caller references
@@ -64,18 +73,19 @@ retain that wording while keeping the source file ASCII.
 Future tasks and conversations should use this recorded approval together with
 applicable prior instructions. A task boundary, new chat or context reset is not
 by itself a reason to request the same approval again. Inheritance remains within
-the existing standing_scope, private write prefixes, public reader projection,
+the current standing_scope, canonical write prefixes, reader projection,
 maintenance rules and exclusions; follow any later user change or revocation.
-It does not grant access to unrelated repositories, make private data public,
+It does not grant access to unrelated repositories, expose unrelated private data,
 rewrite history, alter plugin permissions or create unrequested schedules.
 Platform review remains binding even when owner authorization is already clear.
 
 ## Destinations and review boundaries
 
-The private source repository remains LuckytoeUSTC/BiZhi, ID 1482265102. Only the
-validated reader may cross into the separately selected public hosting target.
+The canonical repository is public LuckytoeUSTC/BiZhi, ID 1482265102. Verify
+`main` for complete project persistence and `gh-pages` for reader delivery.
 Source, canonical state, permission records, workflow evidence, and archives
-remain private. Verify the actual destination and preserve unrelated files.
+remain on `main` under the latest owner authorization. Only validated reader
+files belong on `gh-pages`; preserve unrelated files in any cleanup.
 
 Private migration and public access were user instructions. The initial extra
 Sites host was an assistant implementation choice. The December 6 record later
@@ -92,7 +102,7 @@ accept a sensitive write. Changing that plugin setting is a separate user choice
 this workflow does not change it. No implementation can honestly guarantee that
 one word will bypass every future review.
 
-Normal continuation: verify the canonical repository identity/private visibility
+Normal continuation: verify the canonical repository identity/public visibility
 and exact head/tree; read compact workflow show; reconcile a legitimate persisted-parent
 head after verifying unchanged inputs; perform the one reported next action.
 Do not start a new discovery batch when resuming. Begin before a side effect,
@@ -101,7 +111,8 @@ If ingestion succeeded before interruption, record the existing canonical run
 instead of collecting it again. Verify a commit/branch before retrying transport.
 For public delivery, independently verify the selected hosting target. For Git
 delivery, verify its repository ID, visibility, branch, and complete tree; never
-substitute the private repository snapshot or assume a historical route is current.
+substitute a canonical-main snapshot for the reader branch or assume a
+historical route is current.
 
 Apply already recorded approval before deciding that another confirmation is
 missing. If platform review still refuses an operation, stop that action, retain

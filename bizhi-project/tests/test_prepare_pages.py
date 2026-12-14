@@ -1,4 +1,4 @@
-"""Independent Pages uses only the private repository reader branch root."""
+"""Independent Pages uses only the public repository reader branch root."""
 
 from copy import deepcopy
 import hashlib
@@ -33,7 +33,7 @@ class PreparePagesTests(unittest.TestCase):
                               self.row("old.js", b"obsolete reader asset\n"),
                               self.row(".nojekyll", b"")]}
         self.snapshot = {"repository_full_name": pages.REPOSITORY, "repository_id": pages.REPOSITORY_ID,
-                         "private": True, "branch": "gh-pages", "prefix": "", "head": "b" * 40,
+                         "private": False, "branch": "gh-pages", "prefix": "", "head": "b" * 40,
                          "tree": self.tree["sha"], "tree_sha": self.tree["sha"]}
         self.stage = self.parent / "frozen"
 
@@ -47,11 +47,13 @@ class PreparePagesTests(unittest.TestCase):
         state = (self.root / "data/state.json").read_bytes()
         result = self.prepare()
         self.assertEqual(result["format"], "bizhi-frozen-pages-transport-v1")
-        self.assertEqual(result["snapshot"]["private"], True)
+        self.assertEqual(result["snapshot"]["private"], False)
         self.assertEqual(result["snapshot"]["branch"], "gh-pages")
         self.assertEqual(result["expected_head"], self.snapshot["head"])
         self.assertEqual(result["plan_summary"]["files"], 5)
         self.assertEqual(result["plan_summary"]["prefix"], "")
+        self.assertTrue(result["plan_summary"]["canonical_repository_public"])
+        self.assertFalse(result["plan_summary"]["canonical_data_in_reader"])
         final = json.loads((self.stage / "final-tree.json").read_bytes())
         self.assertEqual(final["base_tree_sha"], self.tree["sha"])
         self.assertTrue(all(not row["path"].startswith("bizhi/") for row in final["tree_elements"]))
@@ -70,7 +72,7 @@ class PreparePagesTests(unittest.TestCase):
     def test_wrong_repository_visibility_branch_prefix_or_tree_never_creates_stage(self):
         original = dict(self.snapshot)
         for key, value in (("repository_full_name", "LuckytoeUSTC/luckytoeustc.github.io"), ("repository_id", 1450026826),
-                           ("private", False), ("branch", "main"), ("prefix", "bizhi/"),
+                           ("private", True), ("branch", "main"), ("prefix", "bizhi/"),
                            ("path_prefix", "bizhi/"),
                            ("tree", "c" * 40), ("head", "not-a-sha")):
             with self.subTest(key=key):

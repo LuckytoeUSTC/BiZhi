@@ -23,7 +23,7 @@ class MaintenancePublicationTests(unittest.TestCase):
 
     def snapshot(self, base):
         return {"repository_full_name": "LuckytoeUSTC/BiZhi", "repository_id": 1482265102,
-                "private": True, "branch": "main", "head": "b" * 40,
+                "private": False, "branch": "main", "head": "b" * 40,
                 "tree_sha": base["sha"], "tree": base["sha"]}
 
     def orphan(self, raw=b'{"id":"bilibili:dynamic:old","text":"old body"}\n'):

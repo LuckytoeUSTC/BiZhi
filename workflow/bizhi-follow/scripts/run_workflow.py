@@ -15,7 +15,7 @@ def parse_args():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("module", choices=("feed", "status", "seek", "launch", "resume", "continue"))
     parser.add_argument("--repo-root", type=Path, required=True)
-    parser.add_argument("--snapshot", type=Path, help="Caller-verified private repository identity/head/tree JSON")
+    parser.add_argument("--snapshot", type=Path, help="Caller-verified public main repository identity/head/tree JSON")
     parser.add_argument("--base-tree", type=Path, help="Matching verified recursive tree for read-only maintenance persistence status")
     parser.add_argument("--remote-head", help="Compatible head assertion; must match --snapshot when supplied")
     parser.add_argument("--days", type=int, default=10)
@@ -54,8 +54,9 @@ def progress(root, snapshot, arguments, base_tree=None):
 def reader_url_for(settings, deployment):
     expected = {
         "provider": "github_pages", "repository_full_name": "LuckytoeUSTC/BiZhi",
-        "repository_id": 1482265102, "required_visibility": "private", "branch": "gh-pages",
+        "repository_id": 1482265102, "required_visibility": "public", "branch": "gh-pages",
         "path_prefix": "", "audience": "public", "static_directory": "dist",
+        "canonical_data_in_reader": False, "canonical_repository_public": True,
         "expected_url": "https://luckytoeustc.github.io/BiZhi/",
     }
     reader = settings.get("public_reader")
@@ -73,7 +74,6 @@ def reader_url_for(settings, deployment):
             or deployment.get("mode") != settings["publication_mode"]
             or deployment.get("source_repository") != settings["repository_full_name"]
             or deployment.get("source_repository_id") != settings["repository_id"]
-            or deployment.get("canonical_data_public") is not False
             or deployment.get("reader_url") not in (None, url)
             or deployment.get("public_feed_url") not in (None, url + "data/feed.json")):
         raise ValueError("The verified deployment contract does not match the authorized Pages route; reconcile it before proceeding.")
@@ -134,9 +134,9 @@ def main():
     if missing:
         raise FileNotFoundError("Materialize the verified project first: " + ", ".join(missing))
     settings = json.loads((Path(__file__).resolve().parents[1] / "references/project.json").read_text())
-    if (settings.get("publication_mode") != "private_git_public_reader"
-            or settings.get("required_repository_visibility") != "private"):
-        raise ValueError("Expected private source with an independently deployed public reader.")
+    if (settings.get("publication_mode") != "public_git_public_reader"
+            or settings.get("required_repository_visibility") != "public"):
+        raise ValueError("Expected the public project repository with a separate reader branch.")
     deployment_path = root / "config/deployment.json"
     deployment = json.loads(deployment_path.read_text()) if deployment_path.is_file() else None
     reader_url = reader_url_for(settings, deployment)
@@ -151,10 +151,10 @@ def main():
         if (not isinstance(supplied, dict)
                 or supplied.get("repository_full_name") != settings["repository_full_name"]
                 or supplied.get("repository_id") != settings["repository_id"]
-                or supplied.get("private") is not True or supplied.get("branch") != "main"
+                or supplied.get("private") is not False or supplied.get("branch") != "main"
                 or not re.fullmatch(r"[0-9a-f]{40}", supplied.get("head", ""))
                 or not re.fullmatch(r"[0-9a-f]{40}", supplied.get("tree_sha", ""))):
-            raise ValueError("Snapshot identity, private visibility, main branch, head, and actual tree are required.")
+            raise ValueError("Snapshot identity, public visibility, main branch, head, and actual tree are required.")
         if args.remote_head and args.remote_head.lower() != supplied["head"]:
             raise ValueError("--remote-head does not match the supplied snapshot.")
     elif not args.remote_head or not re.fullmatch(r"[0-9a-fA-F]{40}", args.remote_head):

@@ -2,7 +2,9 @@
 
 This directory records the original private migration and its later recorded
 snapshots. It is historical evidence, not the current deployment configuration
-or a queue of operations to repeat. See the
+or a queue of operations to repeat. The repository is now public by the
+owner's explicit choice; that change does not rewrite the private status recorded
+in the original migration proofs. See the
 [current handoff](../../bizhi-project/docs/handoff.md),
 [authorization](../../bizhi-project/config/authorization.json), and
 [deployment state](../../bizhi-project/config/deployment.json) for current work.
@@ -36,5 +38,5 @@ change the meaning of these earlier records.
 
 Preserve these JSON records unchanged. The separate
 [historical item archive](../historical-items/README.md) retains 196 superseded
-files without loss. Private persistence does not deploy a reader, collect sources,
+files without loss. Repository persistence does not deploy a reader, collect sources,
 or create a delivery receipt.

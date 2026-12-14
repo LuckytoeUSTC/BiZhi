@@ -16,14 +16,13 @@ import stat
 import tarfile
 import tempfile
 
+from .deployment import REPOSITORY, REPOSITORY_ID, REPOSITORY_PRIVATE, SOURCE_BRANCH
 from .public_bundle import public_item_paths
 from .safety import ValidationError
 from .state_shards import _fsync_directory, _read_bytes, _safe_path, state_item_paths
 from .storage import StateLock, atomic_json
 
 
-REPOSITORY = "LuckytoeUSTC/BiZhi"
-REPOSITORY_ID = 1482265102
 JOURNAL = "data/maintenance/current.json"
 DELETE_MANIFEST = "data/maintenance/remote-delete-candidates.json"
 ARCHIVE_FORMAT = "bizhiproof-historical-items-tar-gzip-parts-v1"
@@ -506,7 +505,7 @@ def _save_proof(root, journal, archive_files, files, *, snapshot=None):
 
 
 def register_archive(root, archive_root, snapshot, base_tree, *, archive_prefix="archive/historical-items", now=None):
-    """Import only a complete archive bound to the supplied verified private tree."""
+    """Import only a complete archive bound to the supplied verified public main tree."""
     root = _safe_path(root)
     _safe_path(root / ".bizhi-state.lock")
     with StateLock(root):
@@ -515,19 +514,19 @@ def register_archive(root, archive_root, snapshot, base_tree, *, archive_prefix=
             return _summary("skipped", blocked_reason=blocker)
         _time(now)
         if (not isinstance(snapshot, dict) or snapshot.get("repository_full_name") != REPOSITORY
-                or snapshot.get("repository_id") != REPOSITORY_ID or snapshot.get("private") is not True
-                or not isinstance(snapshot.get("branch"), str) or not snapshot["branch"]
+                or type(snapshot.get("repository_id")) is not int or snapshot["repository_id"] != REPOSITORY_ID
+                or snapshot.get("private") is not REPOSITORY_PRIVATE or snapshot.get("branch") != SOURCE_BRANCH
                 or not HEX40.fullmatch(str(snapshot.get("head", "")))
                 or not HEX40.fullmatch(str(snapshot.get("tree_sha", "")))
                 or snapshot.get("tree", snapshot["tree_sha"]) != snapshot["tree_sha"]):
-            raise ValidationError("Archive import requires the exact caller-verified private identity")
+            raise ValidationError("Archive import requires the exact caller-verified public main identity")
         if (not isinstance(base_tree, dict) or base_tree.get("sha") != snapshot["tree_sha"]
                 or base_tree.get("recursive") is not True or base_tree.get("truncated") is not False
                 or not isinstance(base_tree.get("tree"), list)):
             raise ValidationError("Archive import requires the full recursive tree for the verified snapshot")
         _path(root, archive_prefix)
         if not archive_prefix.startswith("archive/"):
-            raise ValidationError("Imported history archives must use the private archive namespace")
+            raise ValidationError("Imported history archives must use the source archive namespace")
         local = _inventory(archive_root, archive_prefix)
         remote = {}
         for row in base_tree["tree"]:

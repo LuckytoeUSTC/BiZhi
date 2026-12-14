@@ -1388,5 +1388,61 @@
     "wrapper_resume": "passed_against_actual_completed_feed_and_root_staged_configuration",
     "workflow_checkpoint_and_run_files": "byte_unchanged"
   },
-  "independent_review": "No remaining substantive findings after correcting the two current creator-permissions hosting descriptions. All grants and historical evidence unchanged."
+  "independent_review": "No remaining substantive findings after correcting the two current creator-permissions hosting descriptions. All grants and historical evidence unchanged.",
+  "public_repository_transfer": {
+    "authority_evidence_ref": "owner-approval-20261214-public-repository-transfer",
+    "visibility": "public",
+    "source_branch": "main",
+    "reader_branch": "gh-pages"
+  },
+  "verified_legacy_cleanup": {
+    "repository_full_name": "LuckytoeUSTC/luckytoeustc.github.io",
+    "repository_id": 1450026826,
+    "branch": "main",
+    "commit": "127069e754067726f842d2f012560596b3c1d741",
+    "tree_sha": "107f6619c94fa240bb05fc24be941dc8eb22d558",
+    "deleted_files": 296,
+    "remaining_bizhi_files": 0,
+    "preserved_personal_files": 8,
+    "pages_workflow_run_id": 49215004462,
+    "pages_workflow_conclusion": "success",
+    "old_url_status": 404,
+    "verified_at": "2026-12-14T04:51:43.699235+00:00",
+    "evidence_ref": "data/workflow/evidence/independent-pages-20261214-cutover.json"
+  },
+  "complete_independent_reader_verified": true,
+  "followup_verification_ref": "data/workflow/evidence/independent-pages-20261214-live.json",
+  "public_route_validation": {
+    "public_route_related_tests": 114,
+    "result": "passed",
+    "independent_review": "passed",
+    "reader_files_verified": 296,
+    "legacy_files_removed": 296,
+    "personal_files_preserved": 8
+  },
+  "current_migration_status": "complete",
+  "post_receipt_storage_proof_refresh": {
+    "reason": "Update the cleanup candidate proof to the current state index after the new-URL receipt; do not repeat the completed Feed hook.",
+    "summary": {
+      "archived_files": 0,
+      "archived_raw_bytes": 0,
+      "candidates": 196,
+      "changed": true,
+      "deleted_local_files": 0,
+      "format": "bizhi-storage-maintenance-summary-v1",
+      "journal_sha256": "48cb5f89a0ffc87efc54509a20c8eb5247fb95bbd51c0ec35ceb31fe9e411617",
+      "metadata_pages_pruned": 0,
+      "next_pending": 0,
+      "persistence_status_basis": "changes_in_this_invocation",
+      "private_persistence_required": true,
+      "protected_plans": 1,
+      "reclaimed_bytes": 0,
+      "referenced": 585,
+      "remote_delete_manifest": "data/maintenance/remote-delete-candidates.json",
+      "remote_verified_by_helper": false,
+      "scanned": 708,
+      "status": "complete",
+      "waiting_for_grace": 225
+    }
+  }
 }

@@ -9,7 +9,7 @@ or transcode anything. Every supported video is an original Bilibili player embe
 
 - `config/sources.json`: the explicit collection scope.
 - `data/state.json`: the canonical index, with its referenced `data/items/` files,
-  including internal delivery and retry history. The verified private repository
+  including internal delivery and retry history. The verified canonical repository
   is the durable project copy. Retain the frozen initial migration evidence;
   temporary browser captures are not part of this data model.
 - `dist/data/feed.json`: a validated public projection. It contains
@@ -19,7 +19,7 @@ or transcode anything. Every supported video is an original Bilibili player embe
   reuse permissions, URLs, HTML, component readiness, and content hashes.
 - `web/`: independently maintained static frontend, copied by `build`.
 
-### Private repository migration
+### Repository history and current branch roles
 
 The December 3 owner instruction authorized moving all project files to
 a new private repository. The owner created `LuckytoeUSTC/BiZhi` (repository
@@ -30,14 +30,16 @@ source, configuration, tests, and canonical data under `bizhi-project/`; generat
 reader assets under `bizhi/`. Include the complete current reference closures,
 retaining all logical acquisition history, grants, and historical receipts.
 
-Private synchronization does not deploy a reader or create a delivery receipt.
-The prepared independent public reader uses the root of `gh-pages` in private
-`LuckytoeUSTC/BiZhi`, expected URL `https://luckytoeustc.github.io/BiZhi/`.
-Canonical material stays on `main`. The reader branch receives only the exact
-validated public closure, with no source, grants, canonical state, or operational
-checkpoints. Verify the hosting state and each branch independently. Pages is
-not enabled yet; the target is not evidence of live delivery. Future Feed
-publication must not write to the personal website repository.
+The owner subsequently made `LuckytoeUSTC/BiZhi` public and authorized the
+existing project uploads and publication there. Canonical material stays on
+public `main`. The reader uses the root of `gh-pages`, with URL
+`https://luckytoeustc.github.io/BiZhi/`; Pages is configured for that source.
+The reader branch receives only the validated reader closure, excluding source,
+grants, canonical state, and operational checkpoints. Those records remain
+accessible in public `main`, so this is a deployment boundary, not privacy.
+Verify each branch independently. Repository synchronization and Pages
+configuration do not establish live delivery. Future Feed publication must not
+write to the personal website repository.
 
 The earlier Sites choice and December 6 Pages restoration are historical stages.
 Their receipts retain their actual URLs, hashes, and provenance. The owner took
@@ -247,7 +249,7 @@ existing one. The historical sample migration remains available as
 `init --legacy-manifest PATH`. Neither belongs in a routine follow-up against an
 existing repository snapshot.
 
-Building or committing a private repository does not assert reader delivery.
+Building or committing the canonical repository does not assert reader delivery.
 Only after a separately authorized deployment has succeeded and its actual
 access scope, URL, and served result have been checked, record the receipt:
 
@@ -293,8 +295,8 @@ histories within the observed connector transport size. Smaller item files
 retain their existing bytes, and old uncompressed shards remain readable.
 
 Canonical item uploads use the current index reference closure. Maintenance adds
-verified archives, proof payloads, and its live metadata-page closure to private
-sync. Historical unreferenced shards are tracked for bounded
+verified archives, proof payloads, and its live metadata-page closure to canonical
+sync on `main`. Historical unreferenced shards are tracked for bounded
 retention instead of being uploaded again from a directory walk. Preserve their
 history in verified archives before removing canonical storage copies. Paths and
 content hashes are checked before loading, archiving, or publishing. A source
@@ -336,15 +338,15 @@ content, and retained historical revisions survive maintenance.
 
 An active checkpoint or a plan without proven workflow completion is protected.
 Starting another workflow preserves the preceding completed checkpoint. The
-completion hook runs after the final required successful private-persistence or
+completion hook runs after the final required successful canonical-persistence or
 delivery action, saves its real receipt first, and keeps any cleanup failure
 separate from that completed result. Changed maintenance evidence needs follow-up
-private synchronization; it is not an acquisition or delivery event.
+canonical synchronization; it is not an acquisition or delivery event.
 
 Only the latest public reader is supported. Obsolete public payloads may be
 removed immediately; old versions are not retained to keep old open tabs working.
-Archives remain private and may grow; cleanup of
-active files never rewrites existing Git history. See
+Archives remain in the canonical repository and may grow; cleanup of active
+files never rewrites existing Git history. See
 `docs/storage-maintenance.md` for the CLI, exact proof requirements, and compact
 maintenance report.
 
@@ -353,16 +355,17 @@ maintenance report.
 `tools/publication_manifest.py` owns the file allowlist, hashing, delta plan, and
 exact content reads. It performs no network access, Git write, deployment, or
 delivery acknowledgement. Source files map to `bizhi-project/` and built files
-to `bizhi/` in the verified private destination. The tool name and generated
-bundle format do not authorize public exposure or activate Pages.
-`tools/prepare_pages.py` is the separate public-projection planner for the owner's
-explicit original Pages target. It requires the caller-verified public snapshot,
-complete recursive public tree and expected feed SHA-256, and limits writes to
-`bizhi/` in repository ID `1450026826`, branch `main`. Its frozen expected leaf
-inventory preserves all paths outside that prefix. Source, canonical data,
-configuration, workflows, grants and private archives are excluded. The helper
-prepares bounded requests without uploading, committing, deploying or claiming
-live verification. Private snapshots and public snapshots are not interchangeable.
+to `bizhi/` on the verified canonical `main` branch. The tool name and generated
+bundle format do not activate Pages or prove live delivery.
+`tools/prepare_pages.py` is the separate reader-projection planner for public
+`LuckytoeUSTC/BiZhi`, ID `1482265102`, branch `gh-pages`, root prefix. It requires
+that branch's caller-verified public snapshot, complete recursive tree, and the
+expected feed SHA-256. It freezes only the validated reader closure and the
+required static-host marker. Source, canonical data, configuration, workflows,
+grants, and archives are excluded from that branch, but remain public on `main`.
+The helper prepares bounded requests without uploading, committing, deploying,
+or claiming live verification. The `main` and `gh-pages` snapshots are not
+interchangeable even though both branches share a repository.
 
 The `publication_manifest.py` modes accept `--root`, `--output` (default `dist`), and
 `--receipt-only`. Use the same output directory as build, including custom
@@ -422,7 +425,7 @@ chunk-append API. No newline conversion or additional escaping may alter bytes.
 The planner selects maintenance deletions only from verified SHA-bound evidence:
 each obsolete item path must still have its recorded blob SHA in the complete
 base tree, and canonical deletions require the corresponding archive and proof
-in the desired private inventory or verified base. Other obsolete owned blobs
+in the desired canonical inventory or verified base. Other obsolete owned blobs
 remain candidates. Repeated `--delete-path` arguments explicitly select separately
 reviewed deletions; paths must be existing blobs under the two project prefixes
 and absent from the current publication. Current files, directories, submodules,
@@ -433,9 +436,9 @@ incomplete local checkout, and refuses to replace a remote directory or submodul
 with a file.
 
 After uploading required blobs, create the tree on `base_tree_sha`, then commit
-and update the private destination's ref with the expected-head lease. Do not
-force. Verify the complete remote inventory; private migration stops at verified
-durable storage and does not create a delivery receipt. For a separately
+and update the canonical `main` ref with the expected-head lease. Do not force.
+Verify the complete remote inventory; canonical persistence stops at verified
+durable storage and does not create a reader-delivery receipt. For a separately
 authorized deployment, after verifying the actual access scope and URL, deployed
 page, asset versions, and exact feed bytes, record acknowledgement
 and prepare a new plan with `--receipt-only` against the fresh remote tree. That
@@ -575,9 +578,9 @@ recomputes policy for the verified owner. The existing item ID, first-seen time,
 source publication metadata, and official player remain; the correction is an
 edit and increments the version without creating a Tide discovery.
 
-An optional private `author_corrections` record keeps the reason, source evidence,
-and retired owner-dependent fields for recovery; it is excluded from public
-output. Replaying the exact recorded correction is idempotent and cannot clear
+An optional canonical `author_corrections` record keeps the reason, source
+evidence, and retired owner-dependent fields for recovery. It is excluded from
+the reader output, while retained in the public canonical repository. Replaying the exact recorded correction is idempotent and cannot clear
 protected content acquired later under the corrected owner's authorization.
 
 `kind` supports `answer`, `article`, `video`, `text_post`, `image_post`, `repost`,
@@ -913,8 +916,8 @@ only. No login credentials belong in config, batches, state, or public output.
 output directory into place. Internal retry/delivery history is not part of the
 reader projection. Source URLs and observed coverage remain in that projection
 for provenance. Canonical state, source code, permission evidence, and workflow
-checkpoints stay in the private GitHub repository. Only the prepared reader
-artifact belongs at the independently verified current public target. The latest
+checkpoints stay on the public canonical `main` branch. Only the prepared
+reader artifact belongs on the independently verified `gh-pages` branch. The latest
 owner instruction supersedes the former personal-repository route. A successful
 build or Git synchronization does not establish deployed bytes or reader
 delivery. Preserve unrelated files and keep unneeded account information out of
@@ -934,16 +937,25 @@ bind the exact plan and its original time window; changed inputs invalidate the
 cursor. Full canonical material stays in its existing item files, not in chat
 output. The compact helper never changes source timestamps or claims delivery.
 
-`tools/workflow_progress.py` maintains private `data/workflow/current.json` and
+`tools/workflow_progress.py` maintains canonical `data/workflow/current.json` and
 `data/workflow/runs/<run_id>.plan.json`. A frozen metadata plan and digest-bound
-progress distinguish acquisition, build, private persistence, and optional
+progress distinguish acquisition, build, canonical persistence, and optional
 verified deployment. Stable ingest run IDs and idempotent result records allow a
 new chat to continue an interrupted action without restarting the collection.
 Begin an acquisition action before its discovery and selected supplement writes.
 Record that action after those writes so its stored fingerprint includes them.
 Default feed and implicit seek do not require historical comment-only backlog.
 
-The helper checks caller-verified private repository identity, current head,
+The active deployment mode is `public_git_public_reader`, with
+`canonical_repository_public: true` and `canonical_data_in_reader: false`.
+Current canonical and reader snapshots both use `private: false`; canonical
+workflow snapshots name `main`, while reader plans name `gh-pages`. Historical
+private snapshots remain provenance. The compatibility stage name
+`private_persistence` and maintenance flag `private_persistence_required` remain
+in existing APIs and receipts; they mean canonical persistence and do not
+promise private visibility.
+
+The helper checks caller-verified public canonical repository identity, current head,
 canonical index and item closure, source/grant configuration, optional
 `config/authorization.json`, `config/deployment.json`, and `config/retention.json`, frozen plans, and
 artifact hashes. Saved authorization references are evidence only; they cannot

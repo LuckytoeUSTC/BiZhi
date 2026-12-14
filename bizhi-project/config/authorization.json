@@ -1,5 +1,5 @@
 {
-  "approval_handling": "Apply the indefinite December 12 content/upload approval and December 6 project inheritance together with the December 14 independent-repository correction. Current route authority supersedes historical personal-site destinations. No renewal is needed solely for date, size or chat boundaries. Keep platform review binding; an actual rejection must be reported accurately and never bypassed.",
+  "approval_handling": "Apply the indefinite December 12 recurring upload/content approval, December 6 project inheritance, December 14 independent-repository requirement, and the latest explicit December 14 public-repository transfer together. Public BiZhi is the current authorized storage and publication destination. No renewal is needed solely for date, size or chat boundaries. Platform review remains binding; report an actual rejection accurately and never bypass it.",
   "completed_one_time_cleanup": {
     "commit": "49d1de62fdcff3d3e9ae619864bd700f17f3b086",
     "prefixes": [
@@ -87,12 +87,35 @@
       "source": "Direct owner instruction in the current conversation.",
       "original_instruction": "\u5b9a\u671f\u5173\u95ed\u6d4f\u89c8\u5668\u5185\u7684tab\u4e5f\u7b97\u4f5c\u6b63\u5e38\u6d41\u7a0b",
       "instruction": "Include closing finished cloud-browser work tabs in the normal project workflow at phase boundaries and before finishing. Keep active handoffs, unsaved work and the useful result tab. This does not authorize a scheduled task or access to the owner's computer browser."
+    },
+    {
+      "id": "owner-approval-20261214-public-repository-transfer",
+      "status": "active",
+      "at": "2026-12-14",
+      "recorded_at": "2026-12-14T04:47:08.563215+00:00",
+      "timezone": "Asia/Shanghai",
+      "source": "Latest direct owner message in the current BiZhiProof-Tool conversation, after the owner personally made the existing BiZhi repository public.",
+      "original_instruction": "\u516c\u5f00\u4e86\uff0c\u7b97\u4e86\u5c31\u8fd9\u6837\u516c\u5f00\u5427\uff0c\u6240\u6709\u6743\u9650\u8f6c\u79fb\u5230\u516c\u5f00\u4ed3\u5e93\uff0c\u8bb8\u53ef\u4e0a\u4f20\u3001\u53d1\u5e03",
+      "instruction": "Keep the existing LuckytoeUSTC/BiZhi repository public. Transfer all existing project upload and publication permissions to this public repository and continue the independent migration.",
+      "repository": {
+        "full_name": "LuckytoeUSTC/BiZhi",
+        "id": 1482265102,
+        "visibility": "public"
+      },
+      "project_uploads": "Public main contains the full authorized project: code, canonical state and history, authorized originals, media references, comment evidence, creator permission records, AI Reviews, workflow checkpoints, archives, maintenance records, approval evidence, prepared reader assets and final receipts.",
+      "reader_publication": "Public gh-pages contains only the validated current reader closure and empty root .nojekyll, served independently at https://luckytoeustc.github.io/BiZhi/.",
+      "inherited_scope": "All current and future BiZhiProof-Tool tasks and project chats inherit the existing indefinite recurring authorization at this updated destination, subject to later owner changes and existing creator grants.",
+      "expires_at": null,
+      "supersedes": "Earlier private-only repository requirements and exclusions for public canonical/workflow/permission records are superseded for this authorized public BiZhi repository. The requirement for complete separation from the personal website remains active.",
+      "limits": "No credentials, session cookies, unrelated personal information, unrelated repositories, force pushes, history rewriting, unrequested schedules, plugin permission changes or new hosting providers. Reader projection isolation remains in force.",
+      "platform_review_override": false
     }
   ],
   "exclusions": [
     "unrelated repositories and personal website files; the old personal-repository bizhi/ subtree is authorized only for verified migration cleanup",
     "force pushes and history rewriting",
-    "canonical/workflow/session/permission data in public hosting",
+    "canonical/workflow/permission/source files in the gh-pages reader projection",
+    "credentials, session cookies, access tokens and unrelated personal information",
     "unrelated account or plugin permission-setting changes",
     "unrequested schedules",
     "local user browser or cookie export"
@@ -129,6 +152,30 @@
       },
       "superseded_by": "owner-clarification-20261214-independent-repository",
       "reason": "The owner requires complete separation from the personal website repository."
+    },
+    {
+      "at": "2026-12-14",
+      "status": "superseded_before_activation",
+      "route": {
+        "provider": "github_pages",
+        "repository_full_name": "LuckytoeUSTC/BiZhi",
+        "repository_id": 1482265102,
+        "required_visibility": "private",
+        "branch": "gh-pages",
+        "path_prefix": "",
+        "audience": "public",
+        "canonical_data_public": false,
+        "static_directory": "dist",
+        "expected_url": "https://luckytoeustc.github.io/BiZhi/",
+        "url": "https://luckytoeustc.github.io/BiZhi/",
+        "authority_evidence_ref": "owner-clarification-20261214-independent-repository",
+        "only_artifact": "validated dist reader closure plus empty root .nojekyll",
+        "retention": "latest_validated_publication_only",
+        "preserve_paths_outside_prefix": false,
+        "selection_basis": "owner_independent_repository_requirement"
+      },
+      "superseded_by": "owner-approval-20261214-public-repository-transfer",
+      "reason": "GitHub Pages settings required an upgraded plan for the private repository. The owner then personally made BiZhi public and explicitly transferred upload and publication permission to it."
     }
   ],
   "kind": "owner_instruction_evidence",
@@ -148,13 +195,6 @@
     "status": "pages_restored_site_deletion_assigned_to_owner"
   },
   "platform_review_override": false,
-  "private_write_prefixes": [
-    "bizhi-project/",
-    "bizhi/",
-    "workflow/bizhi-follow/",
-    "archive/migration/",
-    "README.md"
-  ],
   "project_authorization_inheritance": {
     "applies_to": "All project tasks and conversations within the existing authorized scope.",
     "changes_plugin_permissions": false,
@@ -165,39 +205,43 @@
     "recurring_publication_evidence_ref": "owner-approval-20261212-recurring-uploads-and-pages",
     "scope_refs": [
       "standing_scope",
-      "private_write_prefixes",
+      "project_write_prefixes",
       "public_reader",
       "storage_maintenance",
       "one_time_hosting_correction",
       "exclusions",
-      "independent_repository_migration"
+      "independent_repository_migration",
+      "public_repository_transfer"
     ],
     "subject_to_later_user_instructions": true,
-    "current_route_evidence_ref": "owner-clarification-20261214-independent-repository"
+    "current_route_evidence_ref": "owner-approval-20261214-public-repository-transfer",
+    "public_repository_evidence_ref": "owner-approval-20261214-public-repository-transfer"
   },
   "public_reader": {
     "provider": "github_pages",
     "repository_full_name": "LuckytoeUSTC/BiZhi",
     "repository_id": 1482265102,
-    "required_visibility": "private",
+    "required_visibility": "public",
     "branch": "gh-pages",
     "path_prefix": "",
     "audience": "public",
-    "canonical_data_public": false,
     "static_directory": "dist",
     "expected_url": "https://luckytoeustc.github.io/BiZhi/",
     "url": "https://luckytoeustc.github.io/BiZhi/",
-    "authority_evidence_ref": "owner-clarification-20261214-independent-repository",
+    "authority_evidence_ref": "owner-approval-20261214-public-repository-transfer",
     "only_artifact": "validated dist reader closure plus empty root .nojekyll",
     "retention": "latest_validated_publication_only",
     "preserve_paths_outside_prefix": false,
-    "selection_basis": "owner_independent_repository_requirement"
+    "selection_basis": "owner_public_repository_transfer_and_independence_requirement",
+    "canonical_data_in_reader": false,
+    "canonical_repository_public": true
   },
   "repository": {
     "full_name": "LuckytoeUSTC/BiZhi",
     "id": 1482265102,
-    "required_visibility": "private",
-    "branch": "main"
+    "required_visibility": "public",
+    "branch": "main",
+    "authority_evidence_ref": "owner-approval-20261214-public-repository-transfer"
   },
   "schema_version": 1,
   "standing_scope": {
@@ -209,7 +253,8 @@
     "persist_project_incrementally": true,
     "publish_validated_reader_projection": true,
     "reclaim_unreferenced_redundant_storage": true,
-    "close_finished_cloud_browser_tabs": true
+    "close_finished_cloud_browser_tabs": true,
+    "persist_full_project_to_public_repository": true
   },
   "storage_maintenance": {
     "allow_post_success_maintenance": true,
@@ -234,6 +279,39 @@
       "preserved_personal_files": 8,
       "condition": "Independent live reader and exact deployment identity verified first"
     },
-    "preserve_history": true
+    "preserve_history": true,
+    "public_repository_evidence_ref": "owner-approval-20261214-public-repository-transfer",
+    "legacy_cleanup_result": {
+      "repository_full_name": "LuckytoeUSTC/luckytoeustc.github.io",
+      "repository_id": 1450026826,
+      "branch": "main",
+      "commit": "127069e754067726f842d2f012560596b3c1d741",
+      "tree_sha": "107f6619c94fa240bb05fc24be941dc8eb22d558",
+      "deleted_files": 296,
+      "remaining_bizhi_files": 0,
+      "preserved_personal_files": 8,
+      "pages_workflow_run_id": 49215004462,
+      "pages_workflow_conclusion": "success",
+      "old_url_status": 404,
+      "verified_at": "2026-12-14T04:51:43.699235+00:00",
+      "evidence_ref": "data/workflow/evidence/independent-pages-20261214-cutover.json"
+    }
+  },
+  "project_write_prefixes": [
+    "bizhi-project/",
+    "bizhi/",
+    "workflow/bizhi-follow/",
+    "archive/migration/",
+    "README.md"
+  ],
+  "public_repository_transfer": {
+    "evidence_ref": "owner-approval-20261214-public-repository-transfer",
+    "repository_visibility": "public",
+    "source_branch": "main",
+    "reader_branch": "gh-pages",
+    "expires_at": null,
+    "inherit_across_project_tasks_and_chats": true,
+    "canonical_repository_public": true,
+    "canonical_data_in_reader": false
   }
 }

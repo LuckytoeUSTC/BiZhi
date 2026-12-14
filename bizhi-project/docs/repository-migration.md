@@ -2,19 +2,23 @@
 
 ## Current instruction and evidence limits
 
-The latest owner clarification requires the entire reader to leave the personal
-website repository, including its public `bizhi/` subtree. Private source remains
-on `main` in `LuckytoeUSTC/BiZhi`, repository ID `1482265102`. The prepared reader
-target is that repository's `gh-pages` root and expected URL
-`https://luckytoeustc.github.io/BiZhi/`. Pages is not enabled yet; account support,
-activation, and live delivery still need verification. Future Feed publication
-must not write to the personal repository. Keep its working reader until the
-replacement is verified, then apply the reviewed old-reader cleanup.
-Follow [the current handoff](handoff.md) for progress. The chronology below
-describes what earlier records establish; it does not reinstate an old route.
+The owner requires complete departure from the personal website repository,
+including its `bizhi/` reader. The owner subsequently made `LuckytoeUSTC/BiZhi`,
+ID `1482265102`, public and authorized all existing project uploads and
+publication there. The complete canonical project remains on `main`; the
+independent reader uses the root of `gh-pages` at
+`https://luckytoeustc.github.io/BiZhi/`. Pages is configured for that source.
+
+Follow [the current handoff](handoff.md) for live verification and old-reader
+cleanup. Future Feed publication must not write to the personal repository.
+Verify the independent reader before deleting the reviewed old reader files;
+preserve unrelated personal-site files and Git history.
 
 Historical authorization records, deployment receipts, source URLs, and Git
-objects stay unchanged. A later correction changes future work, not past facts.
+objects stay unchanged. Their earlier private-repository status remains a fact
+about those operations, not a promise about the repository's current visibility.
+The chronology below describes earlier evidence; it does not reinstate an old
+route or old visibility requirement.
 
 ## Verified routing chronology
 
@@ -26,7 +30,8 @@ objects stay unchanged. A later correction changes future work, not past facts.
 | December 6, 14:36-14:44 Shanghai | `launch-20261206-pages-restore` restored the validated reader to the personal Pages repository. Its saved authority reference identifies a conversation request to restore the original reader and delete the extra Site. |
 | December 6, 16:06 Shanghai | A later owner handoff stopped automated Sites authentication and deletion. The owner would handle deletion; no verified deletion is recorded. |
 | December 12 | The saved batch question explicitly named public `LuckytoeUSTC/luckytoeustc.github.io/bizhi/`; the saved answer approved that batch's private save and public publication. A separate instruction extended similar future batches without expiry, subject to later owner changes. |
-| Latest clarification | The owner requires complete departure from the personal repository. This instruction supersedes the earlier operational routing. The replacement must be verified before completion is claimed. |
+| Latest hosting clarification | The owner requires complete departure from the personal repository and an independent reader from BiZhi. This supersedes the earlier routing. |
+| Subsequent visibility decision | The owner made BiZhi public and expressly authorized transferring the existing project permissions, uploads, and publication to it. Pages is configured for gh-pages/root; live verification and old-reader cleanup are tracked separately. |
 
 The December 6 restoration record contains an English summary and an authority
 reference, but not the original verbatim user message or its exact instruction
@@ -42,7 +47,7 @@ unrelated personal-site files remained unchanged. It used the existing 192-item
 Stream and 19-item Tide, with no new source collection. Those are restoration-time
 counts, not current totals.
 
-Pinned evidence at the audited private commit:
+Pinned historical evidence at the earlier audited commit:
 
 - [Restoration completion and authority reference](https://github.com/LuckytoeUSTC/BiZhi/blob/303458ee6318391f64d47c06366864735f9d8302/bizhi-project/data/workflow/runs/launch-20261206-pages-restore.complete.json).
 - [Restoration live verification](https://github.com/LuckytoeUSTC/BiZhi/blob/303458ee6318391f64d47c06366864735f9d8302/bizhi-project/data/workflow/evidence/launch-20261206-pages-restore-live.json).
@@ -85,12 +90,12 @@ in these Git objects.
 
 ## Historical private-copy and cleanup boundaries
 
-Preserve the complete current source, configuration, tests, canonical state,
-current item-reference closures, generated reader bundle, historical acquisition
-records, creator grants, historical receipts, and prepared archival material in
-the verified private destination. Retain recoverable candidate bytes until the
-full remote copy has been verified. Do not replace the newer candidate with the
-older personal-repository state.
+The original migration preserved complete source, configuration, tests,
+canonical state, item-reference closures, the generated reader, acquisition
+history, creator grants, receipts, and archival material in the then-private
+destination. Its recovery rule was to retain candidate bytes until the full copy
+was verified, without replacing newer candidates with older personal-repository
+state. The latest public-repository decision leaves that history intact.
 
 The historical source snapshot was
 `ecce017f23669e9a984313dfbe5ac12d5c00ef2e`, with actual tree
@@ -117,8 +122,9 @@ and publication receipts remain provenance. They must not be globally replaced
 with the new destination. Canonical project updates use only `LuckytoeUSTC/BiZhi`.
 The later December 6 Pages restoration placed only the validated `bizhi/`
 projection there. The latest owner instruction now requires complete departure
-from that repository. Every public host remains limited to reader output; it
-must never receive private source, workflow evidence, grants, or archives.
+from that repository. The Pages reader branch remains limited to reader
+output. Complete source, workflow evidence, grants, and archives now stay on
+public BiZhi/main under the later explicit owner authorization.
 
 ## Verified private copy and completed old-directory cleanup
 

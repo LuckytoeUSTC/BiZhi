@@ -17,7 +17,7 @@ from bizhiproof.storage import load_json
 def main(argv=None):
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--root", type=Path, default=PROJECT_ROOT)
-    parser.add_argument("--snapshot", type=Path, required=True, help="Caller-verified private identity/head/tree JSON")
+    parser.add_argument("--snapshot", type=Path, required=True, help="Caller-verified public main identity/head/tree JSON")
     parser.add_argument("--base-tree", type=Path, help="Complete caller-verified recursive tree for read-only maintenance persistence comparison")
     commands = parser.add_subparsers(dest="command", required=True)
     start = commands.add_parser("start")

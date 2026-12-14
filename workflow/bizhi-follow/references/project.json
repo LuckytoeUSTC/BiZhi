@@ -1,9 +1,9 @@
 {
   "repository_full_name": "LuckytoeUSTC/BiZhi",
   "repository_id": 1482265102,
-  "required_repository_visibility": "private",
+  "required_repository_visibility": "public",
   "source_branch": "main",
-  "publication_mode": "private_git_public_reader",
+  "publication_mode": "public_git_public_reader",
   "project_prefix": "bizhi-project",
   "published_prefix": "bizhi",
   "instructions_path": "bizhi-project/AGENTS.md",
@@ -26,16 +26,18 @@
     "provider": "github_pages",
     "repository_full_name": "LuckytoeUSTC/BiZhi",
     "repository_id": 1482265102,
-    "required_visibility": "private",
+    "required_visibility": "public",
     "branch": "gh-pages",
     "path_prefix": "",
     "audience": "public",
-    "canonical_data_public": false,
     "static_directory": "dist",
     "expected_url": "https://luckytoeustc.github.io/BiZhi/",
     "automatic_provider_or_domain_switch": false,
     "allowed_artifact": "validated_dist_projection_and_empty_nojekyll_only",
-    "authority_evidence_ref": "owner-clarification-20261214-independent-repository"
+    "authority_evidence_ref": "owner-approval-20261214-public-repository-transfer",
+    "canonical_data_in_reader": false,
+    "canonical_repository_public": true,
+    "selection_basis": "owner_public_repository_transfer_and_independence_requirement"
   },
   "timezone": "Asia/Shanghai",
   "lookback_days": 10,
@@ -52,5 +54,6 @@
     "status": "owner_managed",
     "evidence_ref": "bizhi-project/data/workflow/evidence/sites-retirement-owner-handoff-20261206.json"
   },
-  "forbidden_publication_repository": "LuckytoeUSTC/luckytoeustc.github.io"
+  "forbidden_publication_repository": "LuckytoeUSTC/luckytoeustc.github.io",
+  "public_repository_authority_evidence_ref": "owner-approval-20261214-public-repository-transfer"
 }

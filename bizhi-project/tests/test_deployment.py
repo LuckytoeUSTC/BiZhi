@@ -26,9 +26,9 @@ class DeploymentTests(unittest.TestCase):
         with self.assertRaisesRegex(ValidationError, "configuration is required"):
             mark_published(self.root, self.feed, READER_URL)
         for key, value in (("repository_full_name", "LuckytoeUSTC/luckytoeustc.github.io"),
-                           ("repository_id", 1450026826), ("required_visibility", "public"),
+                           ("repository_id", 1450026826), ("required_visibility", "private"),
                            ("branch", "main"), ("path_prefix", "bizhi/"),
-                           ("canonical_data_public", True)):
+                           ("canonical_data_in_reader", True), ("canonical_repository_public", False)):
             atomic_json(self.root / "config/deployment.json", dict(READER_ROUTE, reader_url=READER_URL, **{key: value}))
             with self.subTest(key=key), self.assertRaisesRegex(ValidationError, "independent BiZhi"):
                 mark_published(self.root, self.feed, READER_URL)

@@ -1,4 +1,4 @@
-"""Freeze only public reader files for private BiZhi gh-pages at its root."""
+"""Freeze only reader files for public BiZhi gh-pages at its root."""
 
 from __future__ import annotations
 
@@ -16,7 +16,7 @@ if str(PROJECT_ROOT) not in sys.path:
 
 from bizhiproof.cli import read_sources, read_state
 from bizhiproof.deployment import (PAGES_BRANCH, PAGES_PREFIX as PREFIX, READER_URL,
-                                  REPOSITORY, REPOSITORY_ID, require_reader_configuration)
+                                  REPOSITORY, REPOSITORY_ID, REPOSITORY_PRIVATE, require_reader_configuration)
 from bizhiproof.layout import output_directory
 from bizhiproof.model import public_feed
 from bizhiproof.state_shards import _safe_path
@@ -29,16 +29,16 @@ from tools.prepare_transport import _freeze_transport
 def _snapshot(value, base_tree):
     if (not isinstance(value, dict) or value.get("repository_full_name") != REPOSITORY
             or type(value.get("repository_id")) is not int or value["repository_id"] != REPOSITORY_ID
-            or value.get("private") is not True or value.get("branch") != PAGES_BRANCH
+            or value.get("private") is not REPOSITORY_PRIVATE or value.get("branch") != PAGES_BRANCH
             or value.get("prefix", PREFIX) != PREFIX or value.get("path_prefix", PREFIX) != PREFIX):
-        raise ValueError("Supply the exact caller-verified private BiZhi repository, gh-pages branch, and root prefix")
+        raise ValueError("Supply the exact caller-verified public BiZhi repository, gh-pages branch, and root prefix")
     head = publication._sha(value.get("head"))
     tree = publication._sha(value.get("tree", value.get("tree_sha")))
     if (tree != base_tree.get("sha")
             or ("tree_sha" in value and publication._sha(value["tree_sha"]) != tree)):
         raise ValueError("Pages snapshot must bind the exact complete base tree")
     return {"repository_full_name": REPOSITORY, "repository_id": REPOSITORY_ID,
-            "private": True, "branch": PAGES_BRANCH, "head": head, "tree": tree}
+            "private": REPOSITORY_PRIVATE, "branch": PAGES_BRANCH, "head": head, "tree": tree}
 
 
 def _plan(files, remote, tree_sha, feed_sha256):
@@ -82,7 +82,8 @@ def _plan(files, remote, tree_sha, feed_sha256):
                "deleted_files": len(deletions), "upload_blobs": len(uploads),
                "upload_bytes": sum(row["bytes"] for row in uploads.values()),
                "preserved_outside_prefix": len(preserved), "prefix": PREFIX,
-               "branch": PAGES_BRANCH, "audience": "public", "canonical_data_public": False,
+               "branch": PAGES_BRANCH, "audience": "public",
+               "canonical_data_in_reader": False, "canonical_repository_public": True,
                "reader_url": READER_URL, "feed_sha256": feed_sha256, "noop": not elements}
     expected = preserved + [{key: row[key] for key in ("path", "mode", "type", "sha")} for row in files]
     return {"mode": "public_pages_plan", "base_tree_sha": tree_sha, "summary": summary,
@@ -107,7 +108,7 @@ def prepare_pages(root, base_tree, snapshot, staging, expected_feed_sha256,
         generation = publication._generation(root, source)
         feed_bytes, full_feed, allowed = validated_reader(source, expected_feed_sha256)
         if full_feed != public_feed(read_state(root), read_sources(root)):
-            raise ValueError("Reader differs from the current canonical public projection; private or stale metadata is prohibited")
+            raise ValueError("Reader differs from the current canonical public projection; source or stale metadata is prohibited")
         contents, files = {}, []
         for relative in sorted(allowed):
             raw = publication._read_file(root, source / relative, publication.PUBLIC_SUFFIXES)
