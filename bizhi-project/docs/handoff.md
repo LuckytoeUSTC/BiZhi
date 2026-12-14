@@ -9,6 +9,29 @@ owner-approval-20261212-recurring-uploads-and-pages. This later owner instructio
 covers complete private state uploads and validated public Pages delivery
 without a deadline. Follow later owner changes and platform controls.
 
+## Completed Feed feed-20261213T092318Z-94286674
+
+The manual delivery is complete. Discovery coverage was complete across 4 recorded sources.
+The latest successful source check was 2026-12-13T17:32:51+08:00 in Shanghai.
+Stream contains 281 items. Tide contains 12 items and 10 body images.
+Tide includes 1 ready AI reviews. The configured review author has
+0 Tide entries without a ready review.
+Requested comment coverage included complete 1, not_checked 7, partial 2. The reader displays 15 discussion
+roots and 13 replies in Tide, including 13 default previews.
+Keep partial coverage as recorded. Do not revisit comment gaps automatically.
+
+All 285 reader files at https://luckytoeustc.github.io/bizhi/ matched the build.
+The 8 personal-site files outside the reader remained unchanged.
+The owner manages the earlier Sites retirement.
+
+- Public commit 812716c307cb3f2b7b0029cb0a498000565083c2
+- Public tree 36e71a5ca90cc8b358a981cbf16e2ee3be2684cc
+- Successful Pages workflow 49093523693
+- Feed SHA-256 6df56fe4ef854247959cafa2c74b393153a3520a29bd5fc22250a5ea3248ac29
+- Receipt publication-6df56fe4ef854247959c
+- Live evidence data/workflow/evidence/feed-20261213T092318Z-94286674-public-live.json
+- Completion maintenance status complete
+
 ## Completed Feed feed-20261212T144942Z-e2d0868d
 
 The manual delivery is complete. Discovery coverage was complete across 4 recorded sources.
