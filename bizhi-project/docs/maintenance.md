@@ -500,3 +500,21 @@ owner-dependent fields are retired from the active item, permissions are reset,
 and the source policy is recomputed. Replaying identical correction evidence
 cannot discard subsequently acquired content for the corrected owner. The
 eight focused identity regressions and the complete 102-test Python gate passed.
+
+## 2026-12-16: bounded Feed transport recovery
+
+The December 15 Feed was interrupted during a combined 1.84 MB tree request.
+Resume reused the frozen inventory, uploaded small groups (18 KB target) and
+large blobs individually, then constructed the final SHA-only tree against the
+original verified base. Large blobs remain indivisible; the small batch target
+is not a hard cap on individual blobs. Verify ambiguous upload results by SHA,
+retain the last verified tree in scratch, and resume only missing blobs. Verify
+the exact final tree including duplicate-path references before the leased ref
+update. Reuse verified main blob SHAs for the reader branch in the same
+repository, rather than resending identical bytes. Never treat a platform
+approval refusal as a transport failure.
+
+The main freezer now uses an 18 KB soft grouping target and a separate 2.5 MB
+serialized request cap. Pages preparation accepts a separately verified main
+snapshot and recursive tree to exclude already present exact blob SHAs from
+its payload batches, without changing its independent reader closure or lease.

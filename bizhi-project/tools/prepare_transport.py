@@ -28,8 +28,12 @@ def encoded(value):
                        separators=(",", ":"), allow_nan=False) + "\n").encode("ascii")
 
 
+MAIN_REQUEST_CAP = 2500000
+MAIN_BATCH_TARGET = 18000
+
+
 def prepare_transport(root, base_tree, snapshot, staging, output="dist",
-                      max_request_bytes=350000, delete_paths=()):
+                      max_request_bytes=MAIN_REQUEST_CAP, delete_paths=()):
     root, staging = _safe_path(root), _safe_path(staging)
     if staging.is_relative_to(root) or root.is_relative_to(staging) or staging.exists():
         raise ValueError("Use a new staging directory outside the project; existing checkpoints are preserved")
@@ -59,16 +63,21 @@ def prepare_transport(root, base_tree, snapshot, staging, output="dist",
         if generation != publication._generation(root, destination):
             raise ValueError("Project generation changed while preparing transport; retry a fresh snapshot")
 
-    return _freeze_transport(plan, snapshot, staging, max_request_bytes, read_blob, verify_generation)
+    return _freeze_transport(plan, snapshot, staging, max_request_bytes, read_blob, verify_generation,
+                             batch_target_bytes=min(MAIN_BATCH_TARGET, max_request_bytes))
 
 
 def _freeze_transport(plan, snapshot, staging, max_request_bytes, read_blob, verify_generation,
-                      extra_artifacts=None, transport_format="bizhi-frozen-transport-v1"):
+                      extra_artifacts=None, transport_format="bizhi-frozen-transport-v1",
+                      batch_target_bytes=None):
     """Freeze an already validated plan; each entry point owns destination checks."""
     staging = _safe_path(staging)
     if staging.exists():
         raise ValueError("Existing transport checkpoints are preserved")
     repository = snapshot["repository_full_name"]
+    target_bytes = max_request_bytes if batch_target_bytes is None else batch_target_bytes
+    if type(target_bytes) is not int or not 512 <= target_bytes <= max_request_bytes:
+        raise ValueError("Batch target must fit the serialized request limit")
     final = {"repository_full_name": repository, "base_tree_sha": snapshot["tree"],
              "tree_elements": plan["tree_elements"]}
     if len(encoded(final)) > max_request_bytes:
@@ -98,7 +107,7 @@ def _freeze_transport(plan, snapshot, staging, max_request_bytes, read_blob, ver
             if len(encoded(one)) > max_request_bytes:
                 raise ValueError(f"One blob exceeds the request byte limit: {target}")
             request = {"repository_full_name": repository, "tree_elements": pending + [entry]}
-            if pending and len(encoded(request)) > max_request_bytes:
+            if pending and len(encoded(request)) > target_bytes:
                 batches.append(save(f"batches/{len(batches):03d}.json",
                                     {"repository_full_name": repository, "tree_elements": pending}))
                 pending = []
@@ -120,6 +129,7 @@ def _freeze_transport(plan, snapshot, staging, max_request_bytes, read_blob, ver
                    "snapshot_verification": "caller_verified", "network_actions": False,
                    "staging": str(staging), "batch_count": len(batches),
                    "upload_blobs": len(plan["blobs"]), "max_request_bytes": max_request_bytes,
+                   "batch_target_bytes": target_bytes,
                    "noop": plan["summary"]["noop"], "expected_head": snapshot["head"],
                    "maintenance_deleted_files": plan["summary"].get("maintenance_deleted_files", 0),
                    "missing_restore_candidates": plan["summary"].get("missing_restore_candidates", 0),
@@ -142,7 +152,7 @@ def main():
     parser.add_argument("--base-tree", type=Path, required=True)
     parser.add_argument("--snapshot", type=Path, required=True)
     parser.add_argument("--staging", type=Path, required=True)
-    parser.add_argument("--max-request-bytes", type=int, default=350000)
+    parser.add_argument("--max-request-bytes", type=int, default=MAIN_REQUEST_CAP)
     parser.add_argument("--delete-path", action="append", default=[])
     args = parser.parse_args()
     try:

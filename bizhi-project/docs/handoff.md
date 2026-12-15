@@ -57,7 +57,22 @@ hosting transition does not require another Feed or change source freshness.
 Twenty finished cloud-browser source/intermediate/setup tabs were closed during
 this cleanup; the verified independent reader result is retained. Follow the current collection contract for normal tab cleanup.
 
-## Latest completed Feed
+## Resumed Feed 2026-12-15
+
+The saved run `feed-20261215T145842Z-ede64fb5` completed delivery on December 16.
+23 new items (17 Bilibili, 6 Zhihu), 315 total; three discovery sources
+complete and Bilibili partial. Listing-level source collection does not establish
+complete originals, comments, or AI Reviews. The independent reader branch
+commit is `10b4e02268664759917bd1878fd558a7bd92064c`; Pages workflow
+`49666144969` succeeded. All 319 served files matched the built bytes.
+The public receipt is `publication-7c914ed0ed5f0110e933`. Source freshness
+remains December 15, 23:00:54 Asia/Shanghai. See
+`data/workflow/evidence/feed-20261215T145842Z-ede64fb5-public-live.json`.
+The previous transfer interruption was recovered using small groups, isolated
+large blobs, exact SHA-only final tree, and verified same-repository object reuse.
+The freezer and Pages reuse path now have regression coverage.
+
+## Previous completed Feed
 
 `feed-20261214T020930Z-5a651a08` is complete. Its four discovery sources have
 recorded complete coverage. The final successful source observation was

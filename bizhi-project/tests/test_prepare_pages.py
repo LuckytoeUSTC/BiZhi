@@ -199,6 +199,24 @@ class PreparePagesTests(unittest.TestCase):
             self.prepare(max_request_bytes=500000)
         self.assertFalse(self.stage.exists())
 
+    def test_same_repository_verified_main_blobs_skip_upload(self):
+        raw = b"a" * 600000
+        (self.root / "dist/app.js").write_bytes(raw)
+        snapshot = {**self.snapshot, "branch": "main", "tree": "d" * 40, "tree_sha": "d" * 40}
+        tree = {"sha": "d" * 40, "recursive": True, "truncated": False,
+                "tree": [self.row("bizhi/app.js", raw)]}
+        with self.assertRaisesRegex(ValueError, "request byte limit"):
+            self.prepare()
+        result = self.prepare(main_snapshot=snapshot, main_tree=tree)
+        plan = json.loads((self.stage / "final-tree.json").read_bytes())
+        self.assertTrue(any(row["path"] == "app.js" and row["sha"] == publication.git_blob_sha(raw)
+                            for row in plan["tree_elements"]))
+        self.assertFalse(any(row["path"] == "app.js" for p in (self.stage / "batches").glob("*.json")
+                             for row in json.loads(p.read_bytes())["tree_elements"]))
+        self.stage = self.parent / "wrong"
+        with self.assertRaisesRegex(ValueError, "same verified public repository"):
+            self.prepare(main_snapshot={**snapshot, "branch": "gh-pages"}, main_tree=tree)
+
     def test_asset_change_during_freeze_fails_and_does_not_overwrite_previous_stage(self):
         original = pages._plan
         def changed(*args):

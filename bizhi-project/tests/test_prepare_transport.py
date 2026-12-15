@@ -42,6 +42,22 @@ class PrepareTransportTests(unittest.TestCase):
             self.assertIs(result["snapshot"]["private"], False)
             self.assertEqual(result["snapshot"]["branch"], "main")
 
+    def test_small_batch_target_isolates_large_blob_and_preserves_content(self):
+        base = self.remote()
+        self.write("web/app.js", b"a" * 12000)
+        self.write("web/index.html", b"b" * 12000)
+        self.write("README.md", b"c" * 40000)
+        with tempfile.TemporaryDirectory() as directory:
+            target = Path(directory) / "checkpoint"
+            result = prepare_transport(self.root, base, self.snapshot(), target)
+            self.assertEqual(result["batch_target_bytes"], 18000)
+            self.assertEqual(result["batch_count"], 3)
+            batches = [json.loads(p.read_bytes())["tree_elements"]
+                       for p in sorted((target / "batches").glob("*.json"))]
+            self.assertTrue(all(len(batch) == 1 for batch in batches))
+            self.assertEqual(sorted(len(batch[0]["content"]) for batch in batches),
+                             [12000, 12000, 40000])
+
     def test_existing_checkpoint_and_untrusted_destination_are_never_replaced(self):
         with tempfile.TemporaryDirectory() as directory:
             target = Path(directory) / "checkpoint"

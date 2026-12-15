@@ -106,6 +106,16 @@ empty .nojekyll. Public main persistence and reader branch writes are mutually
 exclusive. The personal repository is allowed only for the exact reviewed legacy
 subtree deletion after independent live verification.
 
+For main transport, keep the 18 KB small-batch target and send any single larger
+blob alone under the serialized request cap. Do not combine large batches merely
+to reduce the number of calls. After an ambiguous upload, verify objects and
+preserve the verified intermediate tree; resume missing blobs only. Build the
+final SHA-only tree from the original verified base and verify its entire closure
+before updating the ref. For Pages, pass `--verified-main-snapshot` and
+`--verified-main-tree` from the freshly verified committed main branch to
+`tools/prepare_pages.py`, so exact blobs already in this repository need no
+second upload. These are transport controls, not changes to approval rules.
+
 Acquisition, build, main persistence and reader delivery have separate receipts.
 A main-branch commit is not deployment; successful deployment is not a source check.
 Only after verified public delivery may mark-published record its receipt.

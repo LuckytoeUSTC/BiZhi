@@ -41,7 +41,7 @@ def _snapshot(value, base_tree):
             "private": REPOSITORY_PRIVATE, "branch": PAGES_BRANCH, "head": head, "tree": tree}
 
 
-def _plan(files, remote, tree_sha, feed_sha256):
+def _plan(files, remote, tree_sha, feed_sha256, verified_main_shas=()):
     wanted = {entry["path"]: entry for entry in files}
     changed = []
     for entry in files:
@@ -71,6 +71,7 @@ def _plan(files, remote, tree_sha, feed_sha256):
     elements += [{"path": row["path"], "mode": row["mode"], "type": "blob", "sha": None} for row in deletions]
     elements.sort(key=lambda entry: entry["path"])
     existing = {row["sha"] for row in remote.values() if row["type"] == "blob"}
+    existing.update(verified_main_shas)
     uploads = {}
     for entry in changed:
         if entry["sha"] not in existing:
@@ -92,7 +93,8 @@ def _plan(files, remote, tree_sha, feed_sha256):
 
 
 def prepare_pages(root, base_tree, snapshot, staging, expected_feed_sha256,
-                  output="dist", max_request_bytes=350000):
+                  output="dist", max_request_bytes=350000,
+                  main_snapshot=None, main_tree=None):
     root, staging = _safe_path(root), _safe_path(staging)
     if staging.is_relative_to(root) or root.is_relative_to(staging) or staging.exists():
         raise ValueError("Use a new staging directory outside the project; existing checkpoints are preserved")
@@ -102,6 +104,21 @@ def prepare_pages(root, base_tree, snapshot, staging, expected_feed_sha256,
         raise ValueError("Require an exact feed SHA-256 and a serialized request limit between 512 and 500000 bytes")
     tree_sha, remote = publication._base_tree(base_tree)
     supplied = _snapshot(snapshot, base_tree)
+    main_shas = set()
+    if main_snapshot is not None or main_tree is not None:
+        if not isinstance(main_snapshot, dict) or not isinstance(main_tree, dict):
+            raise ValueError("Both caller-verified main snapshot and full tree are required")
+        if (main_snapshot.get("repository_full_name") != REPOSITORY
+                or type(main_snapshot.get("repository_id")) is not int
+                or main_snapshot["repository_id"] != REPOSITORY_ID
+                or main_snapshot.get("private") is not REPOSITORY_PRIVATE
+                or main_snapshot.get("branch") != "main"):
+            raise ValueError("Main blob reuse requires the same verified public repository and main branch")
+        publication._sha(main_snapshot.get("head"))
+        main_tree_sha, main_remote = publication._base_tree(main_tree)
+        if publication._sha(main_snapshot.get("tree", main_snapshot.get("tree_sha"))) != main_tree_sha:
+            raise ValueError("Main snapshot does not bind the supplied complete tree")
+        main_shas = {row["sha"] for row in main_remote.values() if row["type"] == "blob"}
     source = output_directory(root, output)
     with StateLock(root):
         require_reader_configuration(root)
@@ -123,7 +140,10 @@ def prepare_pages(root, base_tree, snapshot, staging, expected_feed_sha256,
         contents[".nojekyll"] = b""
         files.append({"path": ".nojekyll", "mode": "100644", "type": "blob",
                       "sha": publication.git_blob_sha(b""), "bytes": 0})
-        plan, expected = _plan(files, remote, tree_sha, expected_feed_sha256)
+        if main_shas:
+            plan, expected = _plan(files, remote, tree_sha, expected_feed_sha256, main_shas)
+        else:
+            plan, expected = _plan(files, remote, tree_sha, expected_feed_sha256)
 
         def verify_generation():
             require_reader_configuration(root)
@@ -150,11 +170,15 @@ def main():
     parser.add_argument("--staging", type=Path, required=True)
     parser.add_argument("--expect-feed-sha256", required=True)
     parser.add_argument("--max-request-bytes", type=int, default=350000)
+    parser.add_argument("--verified-main-snapshot", type=Path)
+    parser.add_argument("--verified-main-tree", type=Path)
     args = parser.parse_args()
     try:
         result = prepare_pages(args.root, json.loads(args.base_tree.read_bytes()),
                                json.loads(args.snapshot.read_bytes()), args.staging,
-                               args.expect_feed_sha256, args.output, args.max_request_bytes)
+                               args.expect_feed_sha256, args.output, args.max_request_bytes,
+                               json.loads(args.verified_main_snapshot.read_bytes()) if args.verified_main_snapshot else None,
+                               json.loads(args.verified_main_tree.read_bytes()) if args.verified_main_tree else None)
     except (OSError, ValueError, KeyError, TypeError) as error:
         parser.exit(1, f"Pages preparation rejected: {error}\n")
     print(json.dumps(result, ensure_ascii=True))
