@@ -1,0 +1,228 @@
+{
+  "observed_at": "2026-12-15T15:00:54.066Z",
+  "collection_id": "feed-20261215T145842Z-ede64fb5",
+  "purpose": "discovery",
+  "authors": {
+    "PiKaChu345": {
+      "id": "180947374",
+      "url": "https://space.bilibili.com/180947374"
+    },
+    "\u94b0\u5b50\u4e00": {
+      "id": "2061331764",
+      "url": "https://space.bilibili.com/2061331764"
+    },
+    "DuDu\u675c\u94f6\u73b2": {
+      "id": "355324923",
+      "url": "https://space.bilibili.com/355324923"
+    },
+    "\u7b51\u6865\u8005Hagi": {
+      "id": "617908",
+      "url": "https://space.bilibili.com/617908"
+    },
+    "\u9c7c\u6851\u306e\u60a6\u9171": {
+      "id": "3546919410338237",
+      "url": "https://space.bilibili.com/3546919410338237"
+    }
+  },
+  "bilibili": [
+    {
+      "author": "PiKaChu345",
+      "url": "https://t.bilibili.com/1282068237779992576",
+      "title": null,
+      "repost": false,
+      "display_time": "2026-12-15T21:59"
+    },
+    {
+      "author": "PiKaChu345",
+      "url": "https://t.bilibili.com/1282061447447183368",
+      "title": null,
+      "repost": true,
+      "display_time": "2026-12-15T21:33"
+    },
+    {
+      "author": "DuDu\u675c\u94f6\u73b2",
+      "url": "https://www.bilibili.com/video/BV1wsUKzcEfh/",
+      "title": "\u300a\u534a\u8fb9\u5c71\u534a\u8fb9\u6d77\u300b\u624b\u8bed\u7248| \u770b\u5230\u5408\u9002\u7684\u666f \u5c31\u5f55\u4e86",
+      "repost": false,
+      "display_time": "2026-12-15T20:33"
+    },
+    {
+      "author": "PiKaChu345",
+      "url": "https://t.bilibili.com/1282012746784702473",
+      "title": null,
+      "repost": false,
+      "display_time": "2026-12-15T18:24"
+    },
+    {
+      "author": "\u94b0\u5b50\u4e00",
+      "url": "https://www.bilibili.com/video/BV1MXUPzPERR/",
+      "title": "OpenAI\u518d\u53d14\u7bc7\u8bba\u6587\uff01\u653b\u514b\u767e\u4e07\u7f8e\u5143Beal\u731c\u60f3\uff0c\u7ed9\u51fa\u8d39\u9a6c\u5927\u5b9a\u7406\u65b0\u8bc1\u660e\uff01",
+      "repost": false,
+      "display_time": "2026-12-15T17:09"
+    },
+    {
+      "author": "\u94b0\u5b50\u4e00",
+      "url": "https://t.bilibili.com/1281888046691647490",
+      "title": "AI\u79bb\u653b\u514b\u6768\u2013\u7c73\u5c14\u65af\u96be\u9898\u8fd8\u6709\u591a\u8fdc\uff1f",
+      "repost": false,
+      "display_time": "2026-12-15T10:20"
+    },
+    {
+      "author": "\u94b0\u5b50\u4e00",
+      "url": "https://www.bilibili.com/video/BV1NEUPz4E7L/",
+      "title": "Levent\u76841400\u4e07\u884cLean\u4ee3\u7801\u7ec8\u4e8e\u516c\u5f00\uff01\u4ed6\u548cOpenAI\u5230\u5e95\u8c01\u5148\u8bc1\u660e\u7684\uff1f",
+      "repost": false,
+      "display_time": "2026-12-15T07:56"
+    },
+    {
+      "author": "\u7b51\u6865\u8005Hagi",
+      "url": "https://www.bilibili.com/video/BV12SUwz4EJB/",
+      "title": "Harshit Yadav - \u878d\u5408\u8303\u7574\u5bfc\u8bba\uff1a\u7740\u773c\u4e8e Stark \u5355\u4f4d\uff5c\ud83d\udcdd Stark-SIC \u7814\u8ba8\u73ed",
+      "repost": false,
+      "display_time": "2026-12-15T04:19"
+    },
+    {
+      "author": "PiKaChu345",
+      "url": "https://t.bilibili.com/1281758312950398976",
+      "title": null,
+      "repost": false,
+      "display_time": "2026-12-15T01:56"
+    },
+    {
+      "author": "PiKaChu345",
+      "url": "https://t.bilibili.com/1281711807004672004",
+      "title": null,
+      "repost": false,
+      "display_time": "2026-12-14T22:56"
+    },
+    {
+      "author": "PiKaChu345",
+      "url": "https://t.bilibili.com/1281709874305040422",
+      "title": null,
+      "repost": true,
+      "display_time": "2026-12-14T22:48"
+    },
+    {
+      "author": "\u9c7c\u6851\u306e\u60a6\u9171",
+      "url": "https://www.bilibili.com/video/BV1QVCRzPE25/",
+      "title": "\u548c\u7537\u53cb\u4eb2\u5bc6\u5bf9\u8bdd\u88ab\u670b\u53cb\u542c\u89c1\u4e86\u8be5\u600e\u4e48\u529e\u2026",
+      "repost": false,
+      "display_time": "2026-12-14T21:07"
+    },
+    {
+      "author": "\u94b0\u5b50\u4e00",
+      "url": "https://www.bilibili.com/video/BV1ZwCRzrELZ/",
+      "title": "OpenAI \u548c Anthropic \u7684\u6570\u5b66\u6210\u679c\u4e3a\u4ec0\u4e48\u9891\u9891\u649e\u8f66\uff1f",
+      "repost": false,
+      "display_time": "2026-12-14T20:28"
+    },
+    {
+      "author": "PiKaChu345",
+      "url": "https://t.bilibili.com/1281672400697556995",
+      "title": null,
+      "repost": false,
+      "display_time": "2026-12-14T20:23"
+    },
+    {
+      "author": "PiKaChu345",
+      "url": "https://t.bilibili.com/1281579543524540454",
+      "title": null,
+      "repost": false,
+      "display_time": "2026-12-14T14:23"
+    },
+    {
+      "author": "PiKaChu345",
+      "url": "https://t.bilibili.com/1281563471713927193",
+      "title": "\u4e3a\u4ec0\u4e48\u9879\u76ee\u8d44\u4ea7\u4f1a\u8ba9\u6a21\u578b\u8868\u73b0\u80fd\u529b\u98de\u8dc3\uff1f",
+      "repost": true,
+      "display_time": "2026-12-14T13:20"
+    },
+    {
+      "author": "PiKaChu345",
+      "url": "https://t.bilibili.com/1281558820285317176",
+      "title": "\u4e3a\u4ec0\u4e48\u9879\u76ee\u8d44\u4ea7\u4f1a\u8ba9\u6a21\u578b\u8868\u73b0\u80fd\u529b\u98de\u8dc3\uff1f",
+      "repost": false,
+      "display_time": "2026-12-14T13:02"
+    },
+    {
+      "author": "PiKaChu345",
+      "url": "https://t.bilibili.com/1281395233585627143",
+      "title": null,
+      "repost": false,
+      "display_time": "2026-12-14T02:27"
+    },
+    {
+      "author": "\u7b51\u6865\u8005Hagi",
+      "url": "https://www.bilibili.com/video/BV1rHCUzeEXn/",
+      "title": "\u6570\u5b66\u95ee\u9898\u90fd\u89e3\u51b3\u4e86\u5417\uff1fAI \u4e0e\u9ece\u66fc\u731c\u60f3\uff5c\ud83c\udf99\ufe0f aboutlogic\uff1a\u524d\u63d0 #13",
+      "repost": false,
+      "display_time": "2026-12-14T00:05"
+    }
+  ],
+  "permalinks": {
+    "0": {
+      "published_at": "2026-12-15T21:59:00+08:00"
+    },
+    "1": {
+      "published_at": "2026-12-15T21:33:00+08:00"
+    },
+    "2": {
+      "published_at": "2026-12-15T20:33:00+08:00"
+    },
+    "3": {
+      "published_at": "2026-12-15T18:24:00+08:00"
+    },
+    "4": {
+      "published_at": "2026-12-15T17:09:00+08:00"
+    },
+    "5": {
+      "published_at": "2026-12-15T10:20:00+08:00"
+    },
+    "6": {
+      "published_at": "2026-12-15T07:56:00+08:00"
+    },
+    "7": {
+      "published_at": "2026-12-15T04:19:00+08:00"
+    },
+    "8": {
+      "published_at": "2026-12-15T01:56:00+08:00"
+    },
+    "9": {
+      "published_at": "2026-12-14T22:56:00+08:00"
+    },
+    "10": {
+      "published_at": "2026-12-14T22:48:00+08:00"
+    },
+    "11": {
+      "published_at": "2026-12-14T21:07:00+08:00"
+    },
+    "12": {
+      "published_at": "2026-12-14T20:28:00+08:00"
+    },
+    "13": {
+      "published_at": "2026-12-14T20:23:00+08:00"
+    },
+    "14": {
+      "published_at": "2026-12-14T14:23:00+08:00"
+    },
+    "15": {
+      "published_at": "2026-12-14T13:20:00+08:00"
+    },
+    "16": {
+      "published_at": "2026-12-14T13:02:00+08:00"
+    },
+    "17": {
+      "published_at": "2026-12-14T02:27:00+08:00"
+    },
+    "18": {
+      "published_at": "2026-12-14T00:05:00+08:00"
+    }
+  },
+  "source_coverage": {
+    "bilibili": {
+      "status": "partial",
+      "reached_boundary": true,
+      "notes": "Scrolled all-following listing to 121 rendered cards and Dec 2; recorded exact displayed minute and links for 19 recent candidates, including overlap with previous run. Older dynamic permalinks not individually reconciled. Live card excluded. Three paid-only dynamic pages not accessible; no access bypass."
+    }
+  }
+}

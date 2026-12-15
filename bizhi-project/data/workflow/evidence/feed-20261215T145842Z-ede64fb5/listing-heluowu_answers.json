@@ -1,0 +1,44 @@
+{
+  "observed_at": "2026-12-15T15:00:24.734Z",
+  "collection_id": "feed-20261215T145842Z-ede64fb5",
+  "purpose": "discovery",
+  "heluowu_answers": [
+    {
+      "title": "\u5982\u4f55\u770b\u5f85 GPT-6.3 Astra \u4ec5\u51ed\u4e00\u6bb5\u6572\u952e\u76d8\u7684\u5f55\u97f3\uff0c\u5c31\u80fd\u63a8\u6d4b\u51fa\u7528\u6237\u6253\u4e86\u4ec0\u4e48\u5b57\uff1f",
+      "url": "https://www.zhihu.com/question/2115855807636160853/answer/2116244743529284129",
+      "published_at": "2026-12-15T10:54:24Z",
+      "edited_at": "2026-12-15T13:25:40Z"
+    },
+    {
+      "title": "Anthropic \u62ab\u9732\u672a\u53d1\u5e03 AI \u6a21\u578b\u8bd5\u56fe\u521b\u9020\u79d8\u5bc6\u8bed\u8a00\u9690\u85cf\u601d\u8003\uff0c\u8fd9\u66b4\u9732\u51fa\u54ea\u4e9b\u503c\u5f97\u5173\u6ce8\u7684\u98ce\u9669\uff1f",
+      "url": "https://www.zhihu.com/question/2114876854276469100/answer/2115146664717579152",
+      "published_at": "2026-12-12T10:11:02Z",
+      "edited_at": "2026-12-12T10:50:32Z"
+    },
+    {
+      "title": "\u4f60\u9047\u5230\u8fc7\u300c\u6bcf\u4e2a\u4eba\u90fd\u5728\u7528 AI \u63d0\u6548\uff0c\u5408\u4f5c\u8d77\u6765\u5374\u66f4\u8d39\u52b2\u300d\u7684\u60c5\u51b5\u5417\uff1f",
+      "url": "https://www.zhihu.com/question/2113717825437287335/answer/2114222807483793726",
+      "published_at": "2026-12-09T20:59:57Z",
+      "edited_at": "2026-12-09T21:12:55Z"
+    },
+    {
+      "title": "\u5f53\u4f60\u7684\u7ecf\u9a8c\u4e5f\u80fd\u88ab\u5199\u6210 Skill \u4e00\u952e\u590d\u73b0\uff0c\u4e00\u4e2a\u884c\u4e1a\u8001\u624b\u7684\u300c\u4e0d\u53ef\u66ff\u4ee3\u6027\u300d\u5230\u5e95\u8fd8\u5269\u4ec0\u4e48\uff1f",
+      "url": "https://www.zhihu.com/question/2113717825412125215/answer/2114189045945332674",
+      "published_at": "2026-12-09T18:45:48Z",
+      "edited_at": "2026-12-09T18:45:48Z"
+    },
+    {
+      "title": "Personal Agent\u7684\u672c\u8d28\u662f\u4ec0\u4e48\uff1f",
+      "url": "https://www.zhihu.com/question/2097399417561268765/answer/2113050691845502558",
+      "published_at": "2026-12-06T15:22:23Z",
+      "edited_at": "2026-12-06T15:26:22Z"
+    }
+  ],
+  "source_coverage": {
+    "heluowu_answers": {
+      "status": "complete",
+      "reached_boundary": true,
+      "notes": "Answer list crossed cutoff to Dec 3 and earlier."
+    }
+  }
+}
