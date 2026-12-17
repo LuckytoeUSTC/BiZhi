@@ -17,8 +17,8 @@
     }
   ],
   "format": "bizhi-storage-delete-candidates-v1",
-  "public_index_sha256": "0828de1b3ff79cf8920116847ba0e6b8cc42d5a051b0213d12b2c17f51cb4bd8",
+  "public_index_sha256": "7687473c344cc4eea95a3068f7c03cabbc396a91fe5365f0c147d7e857592618",
   "repository_full_name": "LuckytoeUSTC/BiZhi",
   "repository_id": 1482265102,
-  "state_index_sha256": "52d4b706afbac9f16b748684975b46bb47faaab50ba343500ac1905061c1a536"
+  "state_index_sha256": "6e5af1fc57acfeb79e857bec0841b1e45e68676d3f4504a7f4cb795696fed291"
 }

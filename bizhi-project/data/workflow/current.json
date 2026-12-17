@@ -6,11 +6,11 @@
   ],
   "base": {
     "branch": "main",
-    "head": "2c0f6461dffd997f6b7ae91134e575370b725923",
+    "head": "5c2a598b0dc902bcdab3d740f430c5c575965b3b",
     "private": false,
     "repository_full_name": "LuckytoeUSTC/BiZhi",
     "repository_id": 1482265102,
-    "tree_sha": "c8e7dd8c8f46c1ef77990ffe3780d4137c7228c8"
+    "tree_sha": "559dca297cbd9a8bdf1c1cd4671f6daac0d2c575"
   },
   "blocker": null,
   "created_at": "2026-12-17T14:08:16+00:00",
@@ -20,10 +20,26 @@
     "deployment_sha256": "59ae8b4e9b132fa5bb0b86e41c7b1791b77caeb4a436bf088369d61d0382f39f",
     "retention_sha256": "54e5b1bc6e735aec26b380d272295c61183e729b1560df466a51975cc0d4bb04",
     "sources_sha256": "4307c59e22aaee90ea0802467f0a7d6bfd9f20b35cd6d2c0aa04d40db1d0f67f",
-    "state_index_sha256": "338c367908090f64bb0005efcea4098af75c900bdf3468b8354bf6d1705d2c28"
+    "state_index_sha256": "6e5af1fc57acfeb79e857bec0841b1e45e68676d3f4504a7f4cb795696fed291"
   },
   "format": "bizhi-workflow-progress-v1",
-  "in_flight": "persist",
+  "in_flight": null,
+  "maintenance": {
+    "archived_files": 0,
+    "candidates": 196,
+    "changed": true,
+    "completed_at": "2026-12-17T14:19:40+00:00",
+    "deleted_local_files": 0,
+    "format": "bizhi-storage-maintenance-summary-v1",
+    "journal_sha256": "7c4834dcdea6331286bcd075eb2d794e0f2049410a0dd171fff6a4f031a3fe6f",
+    "private_persistence_required": true,
+    "reclaimed_bytes": 0,
+    "referenced": 683,
+    "remote_delete_manifest": "data/maintenance/remote-delete-candidates.json",
+    "scanned": 731,
+    "status": "complete",
+    "trigger": "workflow_completion"
+  },
   "plan_ref": {
     "path": "data/workflow/runs/seek-20261217T135900Z-bili-supplements.plan.json",
     "sha256": "a5bb30eede094a3f2ccf098e643724e29b708c3aef3a8e293be69b93a4c7fa49"
@@ -152,12 +168,36 @@
         "status": "complete"
       },
       "stage": "build"
+    },
+    "deliver": {
+      "recorded_at": "2026-12-17T14:19:39+00:00",
+      "result": {
+        "evidence": {
+          "receipt_id": "publication-7687473c344cc4eea95a",
+          "url": "https://luckytoeustc.github.io/BiZhi/",
+          "verification_ref": "data/workflow/evidence/seek-20261217T135900Z-bili-supplements-public-live.json"
+        },
+        "status": "complete"
+      },
+      "stage": "delivery"
+    },
+    "persist": {
+      "recorded_at": "2026-12-17T14:17:22+00:00",
+      "result": {
+        "evidence": {
+          "commit": "5c2a598b0dc902bcdab3d740f430c5c575965b3b",
+          "inventory_sha256": "39e4e64e8ee70f5a1b3b2678823585556fabbff142fa49108400db0019edaa7a",
+          "tree_sha": "559dca297cbd9a8bdf1c1cd4671f6daac0d2c575"
+        },
+        "status": "complete"
+      },
+      "stage": "private_persistence"
     }
   },
   "recurring_evidence_ref": "config/authorization.json#owner-approval-20261212-recurring-uploads-and-pages",
   "repository_authority_evidence_ref": "config/authorization.json#owner-approval-20261214-public-repository-transfer",
   "run_id": "seek-20261217T135900Z-bili-supplements",
-  "status": "active",
-  "updated_at": "2026-12-17T14:16:03+00:00",
+  "status": "complete",
+  "updated_at": "2026-12-17T14:19:40+00:00",
   "workflow": "seek"
 }
