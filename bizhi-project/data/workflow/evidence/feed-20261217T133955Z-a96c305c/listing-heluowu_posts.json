@@ -1,0 +1,32 @@
+{
+  "observed_at": "2026-12-17T13:45:29Z",
+  "collection_id": "feed-20261217T133955Z-a96c305c",
+  "purpose": "discovery",
+  "source_coverage": {
+    "heluowu_posts": {
+      "status": "complete",
+      "reached_boundary": true,
+      "notes": "Cloud profile listing sorted by time; observed items older than ten days, all in-window prior IDs and timestamps match; new entries recorded."
+    }
+  },
+  "heluowu_posts": [
+    {
+      "url": "https://zhuanlan.zhihu.com/p/2116196891176212355",
+      "title": "deepseek-v4-flash\u591a\u6b8b\u5dee\u6d41\u672b\u5c42hc_head\u5b66\u5230\u4e86\u4ec0\u4e48",
+      "published_at": "2026-12-15T09:47:47Z",
+      "edited_at": "2026-12-15T10:10:54Z"
+    },
+    {
+      "url": "https://zhuanlan.zhihu.com/p/2114783452616717861",
+      "title": "LLM\u5e7d\u9ed8\u611f\u53ef\u89e3\u91ca\u6027\uff08\u4e94\uff09\uff1aQwen3.6-27B\u5185\u5916\u4e00\u81f4",
+      "published_at": "2026-12-11T14:48:16Z",
+      "edited_at": "2026-12-11T18:52:19Z"
+    },
+    {
+      "url": "https://zhuanlan.zhihu.com/p/2114052153329317211",
+      "title": "LLM\u5e7d\u9ed8\u611f\u53ef\u89e3\u91ca\u6027\uff08\u56db\uff09\uff1aDSv4\u8bf4\u4e0d\u51fa\u5e7d\u9ed8",
+      "published_at": "2026-12-09T15:01:31Z",
+      "edited_at": "2026-12-11T10:12:43Z"
+    }
+  ]
+}

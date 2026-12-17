@@ -1,0 +1,408 @@
+{
+  "schema_version": 1,
+  "run": {
+    "id": "metadata-20261217134316-bilibili",
+    "source_id": "bilibili:following",
+    "collection_id": "feed-20261217T133955Z-a96c305c",
+    "purpose": "discovery",
+    "started_at": "2026-12-17T13:43:16+00:00",
+    "finished_at": "2026-12-17T13:43:16+00:00",
+    "status": "partial",
+    "coverage": {
+      "window_start": "2026-12-07T13:43:16+00:00",
+      "window_end": "2026-12-17T13:43:16+00:00",
+      "reached_boundary": true,
+      "notes": "Observed 120 following cards through Dec 4, beyond ten-day cutoff. Exact dates and permalinks for the newest 20 cards through the prior overlap; older cards not individually revalidated. Paid content metadata only, no access bypass."
+    }
+  },
+  "items": [
+    {
+      "platform": "bilibili",
+      "kind": "text_post",
+      "url": "https://t.bilibili.com/1282773153605484545",
+      "title": "\u56fe\u6587\u52a8\u6001",
+      "title_basis": "editorial_label",
+      "author": {
+        "id": "180947374",
+        "name": "PiKaChu345",
+        "url": "https://space.bilibili.com/180947374"
+      },
+      "reuse": {
+        "basis": "metadata_only",
+        "source": ""
+      },
+      "source_id": "1282773153605484545",
+      "published_at": "2026-12-17T19:34:00+08:00"
+    },
+    {
+      "platform": "bilibili",
+      "kind": "text_post",
+      "url": "https://t.bilibili.com/1282604739298590725",
+      "title": "\u56fe\u6587\u52a8\u6001",
+      "title_basis": "editorial_label",
+      "author": {
+        "id": "2061331764",
+        "name": "\u94b0\u5b50\u4e00",
+        "url": "https://space.bilibili.com/2061331764"
+      },
+      "reuse": {
+        "basis": "metadata_only",
+        "source": ""
+      },
+      "source_id": "1282604739298590725",
+      "published_at": "2026-12-17T08:41:00+08:00"
+    },
+    {
+      "platform": "bilibili",
+      "kind": "text_post",
+      "url": "https://t.bilibili.com/1282481469442228226",
+      "title": "\u56fe\u6587\u52a8\u6001",
+      "title_basis": "editorial_label",
+      "author": {
+        "id": "180947374",
+        "name": "PiKaChu345",
+        "url": "https://space.bilibili.com/180947374"
+      },
+      "reuse": {
+        "basis": "metadata_only",
+        "source": ""
+      },
+      "source_id": "1282481469442228226",
+      "published_at": "2026-12-17T00:43:00+08:00"
+    },
+    {
+      "platform": "bilibili",
+      "kind": "text_post",
+      "url": "https://t.bilibili.com/1282468786412191763",
+      "title": "\u56fe\u6587\u52a8\u6001",
+      "title_basis": "editorial_label",
+      "author": {
+        "id": "180947374",
+        "name": "PiKaChu345",
+        "url": "https://space.bilibili.com/180947374"
+      },
+      "reuse": {
+        "basis": "metadata_only",
+        "source": ""
+      },
+      "source_id": "1282468786412191763",
+      "published_at": "2026-12-16T23:53:00+08:00"
+    },
+    {
+      "platform": "bilibili",
+      "kind": "video",
+      "url": "https://www.bilibili.com/video/BV1CimSzmEVr/",
+      "title": "gpt 6.3 astra\u7814\u7a76\u7ea7\u6570\u5b66\u80fd\u529b\u6d4b\u8bd5",
+      "title_basis": "source_title",
+      "author": {
+        "id": "180947374",
+        "name": "PiKaChu345",
+        "url": "https://space.bilibili.com/180947374"
+      },
+      "reuse": {
+        "basis": "metadata_only",
+        "source": ""
+      },
+      "source_id": "BV1CimSzmEVr",
+      "video": {
+        "bvid": "BV1CimSzmEVr",
+        "p": 1
+      },
+      "published_at": "2026-12-16T23:08:00+08:00"
+    },
+    {
+      "platform": "bilibili",
+      "kind": "video",
+      "url": "https://www.bilibili.com/video/BV1wBmSz7E1G/",
+      "title": "Kiran S. Kedlaya - \u8bc1\u660e\u4e30\u88d5\u65f6\u4ee3\u7684\u6570\u5b66\u5b9e\u8df5\uff5c\ud83d\udcdd TIFR \u5b66\u672f\u62a5\u544a",
+      "title_basis": "source_title",
+      "author": {
+        "id": "617908",
+        "name": "\u7b51\u6865\u8005Hagi",
+        "url": "https://space.bilibili.com/617908"
+      },
+      "reuse": {
+        "basis": "metadata_only",
+        "source": ""
+      },
+      "source_id": "BV1wBmSz7E1G",
+      "video": {
+        "bvid": "BV1wBmSz7E1G",
+        "p": 1
+      },
+      "published_at": "2026-12-16T23:03:00+08:00"
+    },
+    {
+      "platform": "bilibili",
+      "kind": "video",
+      "url": "https://www.bilibili.com/video/BV1hjmmz9Et3/",
+      "title": "\u4eba\u518d\u7b28\uff0c8\u5c81\u8fd8\u5b66\u4e0d\u4f1a\u5fae\u79ef\u5206\u5417\uff1fAI\u65f6\u4ee3\u7684\u6570\u5b66\u795e\u7ae5\uff01",
+      "title_basis": "source_title",
+      "author": {
+        "id": "2061331764",
+        "name": "\u94b0\u5b50\u4e00",
+        "url": "https://space.bilibili.com/2061331764"
+      },
+      "reuse": {
+        "basis": "metadata_only",
+        "source": ""
+      },
+      "source_id": "BV1hjmmz9Et3",
+      "video": {
+        "bvid": "BV1hjmmz9Et3",
+        "p": 1
+      },
+      "published_at": "2026-12-16T19:26:00+08:00"
+    },
+    {
+      "platform": "bilibili",
+      "kind": "video",
+      "url": "https://www.bilibili.com/video/BV1oymmzeE4Q/",
+      "title": "\u6700\u98a0\u8986\u516c\u4e3b\u7ae5\u8bdd\uff1a\u738b\u5b50\u5bc6\u8c0b\u5165\u8d58\uff0c\u5973\u738b\u88ab\u903c\u4e0a\u5c71\uff01\u8fea\u58eb\u5c3c\u81ea\u5df1\u53cd\u81ea\u5df1\u300a\u51b0\u96ea\u5947\u7f18\u300b\u5168\u7f51\u6700\u7ec6\u62c9\u7247P2",
+      "title_basis": "source_title",
+      "author": {
+        "id": "14427045",
+        "name": "M\u7684\u8499\u592a\u5947\u7b14\u8bb0",
+        "url": "https://space.bilibili.com/14427045"
+      },
+      "reuse": {
+        "basis": "metadata_only",
+        "source": ""
+      },
+      "source_id": "BV1oymmzeE4Q",
+      "video": {
+        "bvid": "BV1oymmzeE4Q",
+        "p": 1
+      },
+      "published_at": "2026-12-16T18:26:00+08:00"
+    },
+    {
+      "platform": "bilibili",
+      "kind": "text_post",
+      "url": "https://t.bilibili.com/1282302901907095571",
+      "title": "\u56fe\u6587\u52a8\u6001",
+      "title_basis": "editorial_label",
+      "author": {
+        "id": "180947374",
+        "name": "PiKaChu345",
+        "url": "https://space.bilibili.com/180947374"
+      },
+      "reuse": {
+        "basis": "metadata_only",
+        "source": ""
+      },
+      "source_id": "1282302901907095571",
+      "published_at": "2026-12-16T13:10:00+08:00"
+    },
+    {
+      "platform": "bilibili",
+      "kind": "text_post",
+      "url": "https://t.bilibili.com/1282293075022970885",
+      "title": "\u56fe\u6587\u52a8\u6001",
+      "title_basis": "editorial_label",
+      "author": {
+        "id": "180947374",
+        "name": "PiKaChu345",
+        "url": "https://space.bilibili.com/180947374"
+      },
+      "reuse": {
+        "basis": "metadata_only",
+        "source": ""
+      },
+      "source_id": "1282293075022970885",
+      "published_at": "2026-12-16T12:32:00+08:00"
+    },
+    {
+      "platform": "bilibili",
+      "kind": "text_post",
+      "url": "https://t.bilibili.com/1282292731438170131",
+      "title": "\u56fe\u6587\u52a8\u6001",
+      "title_basis": "editorial_label",
+      "author": {
+        "id": "180947374",
+        "name": "PiKaChu345",
+        "url": "https://space.bilibili.com/180947374"
+      },
+      "reuse": {
+        "basis": "metadata_only",
+        "source": ""
+      },
+      "source_id": "1282292731438170131",
+      "published_at": "2026-12-16T12:30:00+08:00"
+    },
+    {
+      "platform": "bilibili",
+      "kind": "video",
+      "url": "https://www.bilibili.com/video/BV1kVUuzNEhg/",
+      "title": "\u3010\u7279\u6559\u624b\u8bed\u8bfe\u3011\u300a\u96ea\u82b1\u843d\u4e0b\u300b | \u96ea\u82b1\u843d\u4e0b\uff0c\u6211\u60f3\u53d8\u6210\u5b83",
+      "title_basis": "source_title",
+      "author": {
+        "id": "44549995",
+        "name": "\u8fdb\u51fb\u7684\u7279\u6559\u56e2",
+        "url": "https://space.bilibili.com/44549995"
+      },
+      "reuse": {
+        "basis": "metadata_only",
+        "source": ""
+      },
+      "source_id": "BV1kVUuzNEhg",
+      "video": {
+        "bvid": "BV1kVUuzNEhg",
+        "p": 1
+      },
+      "published_at": "2026-12-16T12:00:00+08:00"
+    },
+    {
+      "platform": "bilibili",
+      "kind": "repost",
+      "url": "https://t.bilibili.com/1282282204478570515",
+      "title": "\u56fe\u6587\u52a8\u6001",
+      "title_basis": "editorial_label",
+      "author": {
+        "id": "180947374",
+        "name": "PiKaChu345",
+        "url": "https://space.bilibili.com/180947374"
+      },
+      "reuse": {
+        "basis": "metadata_only",
+        "source": ""
+      },
+      "source_id": "1282282204478570515",
+      "published_at": "2026-12-16T11:49:00+08:00"
+    },
+    {
+      "platform": "bilibili",
+      "kind": "video",
+      "url": "https://www.bilibili.com/video/BV16HU3zqEP9/",
+      "title": "\u6d59\u5927\u535a\u4e00\u5b66\u751f\u81ea\u79f0\u5f7b\u5e95\u89e3\u51b3JEPA\uff0c\u5927\u8bed\u8a00\u6a21\u578b\u8d70\u9519\u8def\u4e86\uff1f\u8fde\u56fe\u7075\u5956\u5f97\u4e3b\u90fd\u6765\u5403\u74dc\u4e86\uff01",
+      "title_basis": "source_title",
+      "author": {
+        "id": "2061331764",
+        "name": "\u94b0\u5b50\u4e00",
+        "url": "https://space.bilibili.com/2061331764"
+      },
+      "reuse": {
+        "basis": "metadata_only",
+        "source": ""
+      },
+      "source_id": "BV16HU3zqEP9",
+      "video": {
+        "bvid": "BV16HU3zqEP9",
+        "p": 1
+      },
+      "published_at": "2026-12-16T11:00:00+08:00"
+    },
+    {
+      "platform": "bilibili",
+      "kind": "text_post",
+      "url": "https://t.bilibili.com/1282267103387189265",
+      "title": "\u56fe\u6587\u52a8\u6001",
+      "title_basis": "editorial_label",
+      "author": {
+        "id": "180947374",
+        "name": "PiKaChu345",
+        "url": "https://space.bilibili.com/180947374"
+      },
+      "reuse": {
+        "basis": "metadata_only",
+        "source": ""
+      },
+      "source_id": "1282267103387189265",
+      "published_at": "2026-12-16T10:51:00+08:00"
+    },
+    {
+      "platform": "bilibili",
+      "kind": "text_post",
+      "url": "https://t.bilibili.com/1282189510444056582",
+      "title": "\u56fe\u6587\u52a8\u6001",
+      "title_basis": "editorial_label",
+      "author": {
+        "id": "180947374",
+        "name": "PiKaChu345",
+        "url": "https://space.bilibili.com/180947374"
+      },
+      "reuse": {
+        "basis": "metadata_only",
+        "source": ""
+      },
+      "source_id": "1282189510444056582",
+      "published_at": "2026-12-16T05:50:00+08:00"
+    },
+    {
+      "platform": "bilibili",
+      "kind": "text_post",
+      "url": "https://t.bilibili.com/1282171922595971079",
+      "title": "\u56fe\u6587\u52a8\u6001",
+      "title_basis": "editorial_label",
+      "author": {
+        "id": "180947374",
+        "name": "PiKaChu345",
+        "url": "https://space.bilibili.com/180947374"
+      },
+      "reuse": {
+        "basis": "metadata_only",
+        "source": ""
+      },
+      "source_id": "1282171922595971079",
+      "published_at": "2026-12-16T04:41:00+08:00"
+    },
+    {
+      "platform": "bilibili",
+      "kind": "video",
+      "url": "https://www.bilibili.com/video/BV1jkUMz4E58/",
+      "title": "Valentin Blomer - \u62df\u9ece\u66fc\u731c\u60f3\uff5c\ud83d\udcdd \u6570\u8bba\u7f51\u7edc\u7814\u8ba8\u73ed #306",
+      "title_basis": "source_title",
+      "author": {
+        "id": "617908",
+        "name": "\u7b51\u6865\u8005Hagi",
+        "url": "https://space.bilibili.com/617908"
+      },
+      "reuse": {
+        "basis": "metadata_only",
+        "source": ""
+      },
+      "source_id": "BV1jkUMz4E58",
+      "video": {
+        "bvid": "BV1jkUMz4E58",
+        "p": 1
+      },
+      "published_at": "2026-12-15T22:59:00+08:00"
+    },
+    {
+      "platform": "bilibili",
+      "kind": "text_post",
+      "url": "https://t.bilibili.com/1282068237779992576",
+      "title": "\u56fe\u6587\u52a8\u6001",
+      "title_basis": "editorial_label",
+      "author": {
+        "id": "180947374",
+        "name": "PiKaChu345",
+        "url": "https://space.bilibili.com/180947374"
+      },
+      "reuse": {
+        "basis": "metadata_only",
+        "source": ""
+      },
+      "source_id": "1282068237779992576",
+      "published_at": "2026-12-15T21:59:00+08:00"
+    },
+    {
+      "platform": "bilibili",
+      "kind": "repost",
+      "url": "https://t.bilibili.com/1282061447447183368",
+      "title": "\u56fe\u6587\u52a8\u6001",
+      "title_basis": "editorial_label",
+      "author": {
+        "id": "180947374",
+        "name": "PiKaChu345",
+        "url": "https://space.bilibili.com/180947374"
+      },
+      "reuse": {
+        "basis": "metadata_only",
+        "source": ""
+      },
+      "source_id": "1282061447447183368",
+      "published_at": "2026-12-15T21:33:00+08:00"
+    }
+  ]
+}

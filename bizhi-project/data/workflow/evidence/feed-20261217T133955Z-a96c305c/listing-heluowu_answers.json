@@ -1,0 +1,62 @@
+{
+  "observed_at": "2026-12-17T13:45:29Z",
+  "collection_id": "feed-20261217T133955Z-a96c305c",
+  "purpose": "discovery",
+  "source_coverage": {
+    "heluowu_answers": {
+      "status": "complete",
+      "reached_boundary": true,
+      "notes": "Cloud profile listing sorted by time; observed items older than ten days, all in-window prior IDs and timestamps match; new entries recorded."
+    }
+  },
+  "heluowu_answers": [
+    {
+      "title": "\u73b0\u5728\u4e0d\u5c11\u56e2\u961f\u5f00\u4f1a\u5c31\u662f\u4e92\u4e22 AI \u751f\u6210\u7684\u4e07\u5b57\u6587\u6863\uff0c\u8fd9\u79cd\u300c\u770b\u8d77\u6765\u5f88\u63d0\u6548\u300d\u7684\u4f2a\u52aa\u529b\u8be5\u600e\u4e48\u6cbb\uff1f",
+      "url": "https://www.zhihu.com/question/2113717825412112986/answer/2116581321682305897",
+      "published_at": "2026-12-16T09:11:51Z",
+      "edited_at": "2026-12-16T09:11:51Z"
+    },
+    {
+      "title": "\u5de5\u4f5c\u4ea4\u7ed9 Agent \u540e\u51fa\u4e86\u9519\uff0c\u8fd9\u7b14\u8d26\u5e94\u8be5\u7b97\u5728\u8c01\u5934\u4e0a\uff1f",
+      "url": "https://www.zhihu.com/question/2113717825378570668/answer/2116893270739633436",
+      "published_at": "2026-12-17T05:51:25Z",
+      "edited_at": "2026-12-17T05:51:25Z"
+    },
+    {
+      "title": "\u5982\u4f55\u8bc4\u4ef7\u521a\u53d1\u5e03\u7684GPT\uff08Skydive\uff09\u5728\u5177\u8eab\u667a\u80fd\u4e0a\u5c55\u73b0\u51fa\u60ca\u4eba\u7684zero-shot \u6cdb\u5316\u80fd\u529b\uff1f",
+      "url": "https://www.zhihu.com/question/2116227615560299565/answer/2116959237804909624",
+      "published_at": "2026-12-17T10:13:33Z",
+      "edited_at": "2026-12-17T12:14:33Z"
+    },
+    {
+      "title": "\u4e09\u8054\u8c03\u7814\u79f0\u5e74\u8f7b\u4eba\u300c\u804c\u573a\u771f\u670b\u53cb\u300d\u6bd4\u4f8b\u5927\u964d\uff0c\u529e\u516c\u5ba4\u5f7b\u5e95\u544a\u522b\u4ea4\u5fc3\u3001\u53ea\u505a\u642d\u5b50\uff0c\u771f\u8ba9\u4e0a\u73ed\u66f4\u8f7b\u677e\u4e86\u5417\uff1f",
+      "url": "https://www.zhihu.com/question/2116501455796560865/answer/2117010139953770831",
+      "published_at": "2026-12-17T13:35:49Z",
+      "edited_at": "2026-12-17T13:38:39Z"
+    },
+    {
+      "url": "https://www.zhihu.com/question/2115855807636160853/answer/2116244743529284129",
+      "title": "\u5982\u4f55\u770b\u5f85 GPT-6.3 Astra \u4ec5\u51ed\u4e00\u6bb5\u6572\u952e\u76d8\u7684\u5f55\u97f3\uff0c\u5c31\u80fd\u63a8\u6d4b\u51fa\u7528\u6237\u6253\u4e86\u4ec0\u4e48\u5b57\uff1f",
+      "published_at": "2026-12-15T10:54:24Z",
+      "edited_at": "2026-12-15T13:25:40Z"
+    },
+    {
+      "url": "https://www.zhihu.com/question/2114876854276469100/answer/2115146664717579152",
+      "title": "Anthropic \u62ab\u9732\u672a\u53d1\u5e03 AI \u6a21\u578b\u8bd5\u56fe\u521b\u9020\u79d8\u5bc6\u8bed\u8a00\u9690\u85cf\u601d\u8003\uff0c\u8fd9\u66b4\u9732\u51fa\u54ea\u4e9b\u503c\u5f97\u5173\u6ce8\u7684\u98ce\u9669\uff1f",
+      "published_at": "2026-12-12T10:11:02Z",
+      "edited_at": "2026-12-12T10:50:32Z"
+    },
+    {
+      "url": "https://www.zhihu.com/question/2113717825437287335/answer/2114222807483793726",
+      "title": "\u4f60\u9047\u5230\u8fc7\u300c\u6bcf\u4e2a\u4eba\u90fd\u5728\u7528 AI \u63d0\u6548\uff0c\u5408\u4f5c\u8d77\u6765\u5374\u66f4\u8d39\u52b2\u300d\u7684\u60c5\u51b5\u5417\uff1f",
+      "published_at": "2026-12-09T20:59:57Z",
+      "edited_at": "2026-12-09T21:12:55Z"
+    },
+    {
+      "url": "https://www.zhihu.com/question/2113717825412125215/answer/2114189045945332674",
+      "title": "\u5f53\u4f60\u7684\u7ecf\u9a8c\u4e5f\u80fd\u88ab\u5199\u6210 Skill \u4e00\u952e\u590d\u73b0\uff0c\u4e00\u4e2a\u884c\u4e1a\u8001\u624b\u7684\u300c\u4e0d\u53ef\u66ff\u4ee3\u6027\u300d\u5230\u5e95\u8fd8\u5269\u4ec0\u4e48\uff1f",
+      "published_at": "2026-12-09T18:45:48Z",
+      "edited_at": null
+    }
+  ]
+}

@@ -526,7 +526,7 @@ def record_result(root, remote, *, action_id, expected_checkpoint, evidence, sta
         return {**_summary(root, record, plan, _file_hash(safe_path(root, CURRENT)), supplied), "recorded": True}
 
 
-def reconcile(root, remote, *, expected_checkpoint, evidence_ref, previous_head, unblock=False):
+def reconcile(root, remote, *, expected_checkpoint, evidence_ref, previous_head, unblock=False, supplement_run_ids=None):
     """Record a caller-reverified remote base; never execute or authorize the action."""
     root = Path(root).resolve()
     supplied = snapshot(remote)
@@ -535,7 +535,31 @@ def reconcile(root, remote, *, expected_checkpoint, evidence_ref, previous_head,
         record, plan, current_sha = _read(root)
         if current_sha != _sha(expected_checkpoint, 64) or previous_head != record["base"]["head"]:
             raise ValidationError("Reconciliation requires the current checkpoint and previous head")
-        _guard(record, supplied, fingerprint(root), allow_head_change=True)
+        current = fingerprint(root)
+        if supplement_run_ids:
+            # Explicitly recover only a pre-build, same-collection supplement tail.
+            if (record["status"] != "active" or record["in_flight"] is not None
+                    or (_next(record, plan) or {}).get("stage") != "build"):
+                raise ValidationError("Supplement recovery is allowed only between acquisition and build")
+            _guard(record, supplied, current, allow_local_change=True)
+            from .cli import read_state
+            canonical = read_state(root)
+            planned = [a["ingest_run_id"] for a in plan["actions"] if a["stage"] == "acquisition"]
+            runs = canonical["runs"]
+            positions = [j for j, r in enumerate(runs) if r["id"] in planned]
+            if len(positions) != len(planned):
+                raise ValidationError("Missing planned acquisition receipts")
+            tail = runs[max(positions) + 1:]
+            if (not tail or len(set(supplement_run_ids)) != len(supplement_run_ids)
+                    or set(supplement_run_ids) != {r["id"] for r in tail}
+                    or any(r.get("purpose") != "supplement" or r.get("collection_id") != record["run_id"]
+                           for r in tail)):
+                raise ValidationError("Recovery must enumerate exactly the same-collection supplement tail")
+            _verify_artifacts(root, record)
+            record["fingerprint"] = current
+            record["supplement_reconciliation"] = {"run_ids": sorted(supplement_run_ids), "evidence_ref": evidence_ref}
+        else:
+            _guard(record, supplied, current, allow_head_change=True)
         record["base"] = supplied
         record["last_reconciliation_evidence"] = evidence_ref
         if unblock:

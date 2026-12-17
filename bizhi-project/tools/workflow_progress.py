@@ -42,6 +42,7 @@ def main(argv=None):
     reconcile.add_argument("--previous-head", required=True)
     reconcile.add_argument("--evidence-ref", required=True)
     reconcile.add_argument("--unblock", action="store_true", help="Record externally supplied approval/resolution evidence; never grant permission")
+    reconcile.add_argument("--supplement-run-id", action="append", default=[], help="Explicit same-collection supplement receipt for pre-build recovery")
     args = parser.parse_args(argv)
     try:
         remote = load_json(args.snapshot)
@@ -58,7 +59,7 @@ def main(argv=None):
                                            evidence=load_json(args.evidence), previous_head=args.previous_head)
         else:
             result = handoff.reconcile(args.root, remote, expected_checkpoint=args.expect_checkpoint,
-                                       evidence_ref=args.evidence_ref, previous_head=args.previous_head, unblock=args.unblock)
+                                       evidence_ref=args.evidence_ref, previous_head=args.previous_head, unblock=args.unblock, supplement_run_ids=args.supplement_run_id)
         if args.base_tree and result.get("status") == "complete":
             from tools.publication_manifest import maintenance_persistence_status
             persistence = maintenance_persistence_status(args.root, load_json(args.base_tree), remote)
