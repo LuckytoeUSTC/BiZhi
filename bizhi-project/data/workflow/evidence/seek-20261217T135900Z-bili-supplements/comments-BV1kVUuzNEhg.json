@@ -1,0 +1,97 @@
+{
+  "acquisition": {
+    "continuation": "root 0: \u51711\u6761\u56de\u590d\uff0c\u70b9\u51fb\u67e5\u770b; root 1: \u51711\u6761\u56de\u590d\uff0c\u70b9\u51fb\u67e5\u770b",
+    "notes": "Rendered DOM snapshot. Comment times retain displayed precision. The root-list terminal marker is visible. Expanded reply pages require separate traversal evidence.",
+    "omitted_media": [],
+    "replies_complete": false,
+    "root_count": null,
+    "root_scan_complete": true,
+    "total_count": 4
+  },
+  "adapter_version": "bilibili-comments-dom-v4",
+  "capture_kind": "snapshot",
+  "diagnostics": {
+    "end_text": "\u6ca1\u6709\u66f4\u591a\u8bc4\u8bba",
+    "loaded_comment_count": 2,
+    "loaded_root_count": 2,
+    "paused": true,
+    "pending_expansions": [
+      {
+        "root_index": 0,
+        "text": "\u51711\u6761\u56de\u590d\uff0c\u70b9\u51fb\u67e5\u770b"
+      },
+      {
+        "root_index": 1,
+        "text": "\u51711\u6761\u56de\u590d\uff0c\u70b9\u51fb\u67e5\u770b"
+      }
+    ],
+    "preview_phase": "initial",
+    "readiness": {
+      "end_text": "\u6ca1\u6709\u66f4\u591a\u8bc4\u8bba",
+      "host_present": true,
+      "incomplete_node_count": 0,
+      "loaded_root_count": 2,
+      "problem_text": "",
+      "shadow_root_present": true,
+      "state": "ready",
+      "total_display": "4"
+    },
+    "total_display": "4",
+    "warnings": []
+  },
+  "item_id": "bilibili:video:BV1kVUuzNEhg",
+  "observed_at": "2026-12-17T14:11:31.171Z",
+  "observed_author_id": "44549995",
+  "threads": [
+    {
+      "author": {
+        "id": "516877231",
+        "name": "\u8c37\u6bd5\u6d77RC"
+      },
+      "created_at": null,
+      "created_display": "2026-12-16 12:05",
+      "images": [
+        {
+          "alt": "Comment attachment",
+          "source_url": "https://www.bilibili.com/video/BV1kVUuzNEhg/",
+          "url": "https://i0.hdslb.com/bfs/new_dyn/4539d0603930271350c426d13a913306516877231.jpg@176w_176h_1c_1s.avif"
+        },
+        {
+          "alt": "Comment attachment",
+          "source_url": "https://www.bilibili.com/video/BV1kVUuzNEhg/",
+          "url": "https://i0.hdslb.com/bfs/new_dyn/cba76994c8a51bda8fbb010d92e77723516877231.jpg@176w_176h_1c_1s.avif"
+        }
+      ],
+      "is_default_preview": false,
+      "likes_display": "1",
+      "platform_comment_id": null,
+      "replies": [],
+      "reply_to_author_id": "",
+      "reply_to_name": "",
+      "text": "\u96ea\u82b1\u2744\ufe0f\u843d\u4e0b\uff0c\u4f60\u770b\u89c1\u4e86\u5417"
+    },
+    {
+      "author": {
+        "id": "293579724",
+        "name": "Mr_Future_Memory"
+      },
+      "created_at": null,
+      "created_display": "2026-12-16 12:40",
+      "images": [
+        {
+          "alt": "Comment attachment",
+          "source_url": "https://www.bilibili.com/video/BV1kVUuzNEhg/",
+          "url": "https://i0.hdslb.com/bfs/new_dyn/76cc27ec3bb8151b539ef4dd5b42ce90293579724.jpg@270w_360h_1s.avif"
+        }
+      ],
+      "is_default_preview": false,
+      "likes_display": "",
+      "platform_comment_id": null,
+      "replies": [],
+      "reply_to_author_id": "",
+      "reply_to_name": "",
+      "text": "\ud83c\udfb6\ud83c\udfb6\u96ea\u82b1\u843d\u4e0b\uff0c\u4f60\u770b\u89c1\u4e86\u5417"
+    }
+  ],
+  "url": "https://www.bilibili.com/video/BV1kVUuzNEhg/"
+}

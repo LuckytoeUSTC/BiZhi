@@ -1,0 +1,426 @@
+{
+  "acquisition": {
+    "continuation": "root 0: \u51715\u6761\u56de\u590d\uff0c\u70b9\u51fb\u67e5\u770b; root 2: \u51711\u6761\u56de\u590d\uff0c\u70b9\u51fb\u67e5\u770b; root 6: \u51711\u6761\u56de\u590d\uff0c\u70b9\u51fb\u67e5\u770b; root 9: \u51712\u6761\u56de\u590d\uff0c\u70b9\u51fb\u67e5\u770b; root 10: \u51715\u6761\u56de\u590d\uff0c\u70b9\u51fb\u67e5\u770b; root 17: \u51712\u6761\u56de\u590d\uff0c\u70b9\u51fb\u67e5\u770b",
+    "notes": "Rendered DOM snapshot. Comment times retain displayed precision. The root-list terminal marker is not visible. Expanded reply pages require separate traversal evidence.",
+    "omitted_media": [],
+    "replies_complete": false,
+    "root_count": null,
+    "root_scan_complete": false,
+    "total_count": 36
+  },
+  "adapter_version": "bilibili-comments-dom-v4",
+  "capture_kind": "snapshot",
+  "diagnostics": {
+    "end_text": "",
+    "loaded_comment_count": 22,
+    "loaded_root_count": 20,
+    "paused": true,
+    "pending_expansions": [
+      {
+        "root_index": 0,
+        "text": "\u51715\u6761\u56de\u590d\uff0c\u70b9\u51fb\u67e5\u770b"
+      },
+      {
+        "root_index": 2,
+        "text": "\u51711\u6761\u56de\u590d\uff0c\u70b9\u51fb\u67e5\u770b"
+      },
+      {
+        "root_index": 6,
+        "text": "\u51711\u6761\u56de\u590d\uff0c\u70b9\u51fb\u67e5\u770b"
+      },
+      {
+        "root_index": 9,
+        "text": "\u51712\u6761\u56de\u590d\uff0c\u70b9\u51fb\u67e5\u770b"
+      },
+      {
+        "root_index": 10,
+        "text": "\u51715\u6761\u56de\u590d\uff0c\u70b9\u51fb\u67e5\u770b"
+      },
+      {
+        "root_index": 17,
+        "text": "\u51712\u6761\u56de\u590d\uff0c\u70b9\u51fb\u67e5\u770b"
+      }
+    ],
+    "preview_phase": "initial",
+    "readiness": {
+      "end_text": "",
+      "host_present": true,
+      "incomplete_node_count": 0,
+      "loaded_root_count": 20,
+      "problem_text": "",
+      "shadow_root_present": true,
+      "state": "ready",
+      "total_display": "36"
+    },
+    "total_display": "36",
+    "warnings": []
+  },
+  "item_id": "bilibili:dynamic:1282481469442228226",
+  "observed_at": "2026-12-17T14:09:59.628Z",
+  "observed_author_id": null,
+  "threads": [
+    {
+      "author": {
+        "id": "180947374",
+        "name": "PiKaChu345"
+      },
+      "created_at": null,
+      "created_display": "20\u5c0f\u65f6\u524d",
+      "images": [],
+      "is_default_preview": false,
+      "likes_display": "147",
+      "platform_comment_id": null,
+      "replies": [
+        {
+          "author": {
+            "id": "394935399",
+            "name": "Lipee33"
+          },
+          "created_at": null,
+          "created_display": "20\u5c0f\u65f6\u524d",
+          "images": [],
+          "is_default_preview": true,
+          "likes_display": "72",
+          "platform_comment_id": null,
+          "replies": [],
+          "reply_to_author_id": "",
+          "reply_to_name": "",
+          "text": "\u4eba\u7c7b\u7684\u5927\u8111\u53c8\u5360\u9886\u9ad8\u5730\u4e86"
+        }
+      ],
+      "reply_to_author_id": "",
+      "reply_to_name": "",
+      "text": "\u4e3a\u4ec0\u4e48\u6211\u8981\u4e0e\u73b0\u5b9e\u5bf9\u9f50\uff1f\u56e0\u4e3a\u6211token\u7528\u5b8c\u4e86\u3002",
+      "selection": {
+        "include": true,
+        "reason": "Substantive creator context or clarification."
+      }
+    },
+    {
+      "author": {
+        "id": "9392389",
+        "name": "wozuineng"
+      },
+      "created_at": null,
+      "created_display": "20\u5c0f\u65f6\u524d",
+      "images": [],
+      "is_default_preview": false,
+      "likes_display": "16",
+      "platform_comment_id": null,
+      "replies": [],
+      "reply_to_author_id": "",
+      "reply_to_name": "",
+      "text": "\u534a\u5e74\u4ee5\u540e\u53c8\u4f1a\u89c9\u5f97\u592a\u4fdd\u5b88\uff0c\u4e00\u7ebf\u662f\u8fd9\u6837\u3002"
+    },
+    {
+      "author": {
+        "id": "3537109669382584",
+        "name": "\u4e0d\u63a5\u53d7\u4efb\u4f55\u8d1f\u9762\u60c5\u7eea"
+      },
+      "created_at": null,
+      "created_display": "9\u5c0f\u65f6\u524d",
+      "images": [],
+      "is_default_preview": false,
+      "likes_display": "2",
+      "platform_comment_id": null,
+      "replies": [],
+      "reply_to_author_id": "",
+      "reply_to_name": "",
+      "text": "\u7075\u6d3b\u591a\u53d8\u7684\u76ae\u5361\u4e18"
+    },
+    {
+      "author": {
+        "id": "539480814",
+        "name": "limpersist"
+      },
+      "created_at": null,
+      "created_display": "6\u5c0f\u65f6\u524d",
+      "images": [],
+      "is_default_preview": false,
+      "likes_display": "",
+      "platform_comment_id": null,
+      "replies": [],
+      "reply_to_author_id": "",
+      "reply_to_name": "",
+      "text": "[doge_\u91d1\u7b8d]"
+    },
+    {
+      "author": {
+        "id": "400465047",
+        "name": "\u7a97\u7ba1\u5bb6"
+      },
+      "created_at": null,
+      "created_display": "14\u5c0f\u65f6\u524d",
+      "images": [],
+      "is_default_preview": false,
+      "likes_display": "",
+      "platform_comment_id": null,
+      "replies": [],
+      "reply_to_author_id": "",
+      "reply_to_name": "",
+      "text": "\u54c8\u54c8\u54c8"
+    },
+    {
+      "author": {
+        "id": "518903004",
+        "name": "MacswareX"
+      },
+      "created_at": null,
+      "created_display": "21\u5c0f\u65f6\u524d",
+      "images": [],
+      "is_default_preview": false,
+      "likes_display": "8",
+      "platform_comment_id": null,
+      "replies": [],
+      "reply_to_author_id": "",
+      "reply_to_name": "",
+      "text": "\u8c28\u614e\u4e50\u89c2[Ave Mujica_\u6109\u5feb]"
+    },
+    {
+      "author": {
+        "id": "3493257287830414",
+        "name": "\u7a7f\u8d8a\u65f6\u7a7a\u7684\u50b2\u5a07\u7ea2\u6bdb"
+      },
+      "created_at": null,
+      "created_display": "21\u5c0f\u65f6\u524d",
+      "images": [],
+      "is_default_preview": false,
+      "likes_display": "",
+      "platform_comment_id": null,
+      "replies": [],
+      "reply_to_author_id": "",
+      "reply_to_name": "",
+      "text": "[doge]"
+    },
+    {
+      "author": {
+        "id": "412809612",
+        "name": "Asrfea1"
+      },
+      "created_at": null,
+      "created_display": "21\u5c0f\u65f6\u524d",
+      "images": [],
+      "is_default_preview": false,
+      "likes_display": "4",
+      "platform_comment_id": null,
+      "replies": [],
+      "reply_to_author_id": "",
+      "reply_to_name": "",
+      "text": "\u5237\u65b0\u4e86\uff08"
+    },
+    {
+      "author": {
+        "id": "89420388",
+        "name": "zzzz250WAQ"
+      },
+      "created_at": null,
+      "created_display": "21\u5c0f\u65f6\u524d",
+      "images": [],
+      "is_default_preview": false,
+      "likes_display": "2",
+      "platform_comment_id": null,
+      "replies": [],
+      "reply_to_author_id": "",
+      "reply_to_name": "",
+      "text": "\u5b9e\u4e8b\u6c42\u662f\u5b9e\u4e8b\u6c42\u662f[doge_\u91d1\u7b8d]"
+    },
+    {
+      "author": {
+        "id": "443382476",
+        "name": "\u8863\u67dc\u91cc\u7684\u6d41\u6c13\u5154"
+      },
+      "created_at": null,
+      "created_display": "2\u5c0f\u65f6\u524d",
+      "images": [],
+      "is_default_preview": false,
+      "likes_display": "",
+      "platform_comment_id": null,
+      "replies": [
+        {
+          "author": {
+            "id": "180947374",
+            "name": "PiKaChu345"
+          },
+          "created_at": null,
+          "created_display": "1\u5c0f\u65f6\u524d",
+          "images": [],
+          "is_default_preview": true,
+          "likes_display": "",
+          "platform_comment_id": null,
+          "replies": [],
+          "reply_to_author_id": "",
+          "reply_to_name": "",
+          "text": "\u6211\u89c9\u5f97\u80fd\u529b\u4e0a\u6765\u8bf4\uff0c\u6bd4\u4e0d\u4e866.3"
+        }
+      ],
+      "reply_to_author_id": "",
+      "reply_to_name": "",
+      "text": "\u8001\u76ae\u6709\u7528Gemini\u505a\u6570\u5b66\u561b\uff1f\u6700\u8fd1\u88abgpt plus\u6076\u5fc3\u7684\u591f\u545b\uff0c\u60f3\u770b\u770b\u5176\u4ed6\u5bb6\u7684\u6a21\u578b\u548b\u6837\uff0c\u5728\u6570\u5b66\u65b9\u9762\u3002",
+      "selection": {
+        "include": true,
+        "reason": "Substantive creator context or clarification."
+      }
+    },
+    {
+      "author": {
+        "id": "626610091",
+        "name": "\u53e4\u5e0c\u814a\u638c\u7ba1\u767d\u996d\u7684\u9c7c"
+      },
+      "created_at": null,
+      "created_display": "21\u5c0f\u65f6\u524d",
+      "images": [],
+      "is_default_preview": false,
+      "likes_display": "11",
+      "platform_comment_id": null,
+      "replies": [],
+      "reply_to_author_id": "",
+      "reply_to_name": "",
+      "text": "\u8fd9\u73a9\u610f\u611f\u89c9\u521a\u66f4\u65b0\u6a21\u578b\u6ee1\u8840\u5f88\u5bb9\u6613\u4e50\u89c2\uff0c\u8fc7\u4e24\u5929\u964d\u667a\u5c31\u4e0d\u4e50\u4e86"
+    },
+    {
+      "author": {
+        "id": "475063776",
+        "name": "\u9a6c\u53ef\u548c\u6ce2\u7f57111"
+      },
+      "created_at": null,
+      "created_display": "21\u5c0f\u65f6\u524d",
+      "images": [],
+      "is_default_preview": false,
+      "likes_display": "6",
+      "platform_comment_id": null,
+      "replies": [],
+      "reply_to_author_id": "",
+      "reply_to_name": "",
+      "text": "\u4e0d\u8fc7\u6211\u4eec\u53ef\u4ee5\u4e00\u8d77\u770b\u5b9d\u53ef\u68a6\u52a8\u753b\uff0cpikachu\u53ef\u7231\u634f\uff08\u4e0d\u662f\uff09[\u8e72\u8e72][\u5403\u74dc][doge_\u91d1\u7b8d]"
+    },
+    {
+      "author": {
+        "id": "89294933",
+        "name": "\u69d0\u590f\u8d30\u67d2"
+      },
+      "created_at": null,
+      "created_display": "21\u5c0f\u65f6\u524d",
+      "images": [],
+      "is_default_preview": false,
+      "likes_display": "17",
+      "platform_comment_id": null,
+      "replies": [],
+      "reply_to_author_id": "",
+      "reply_to_name": "",
+      "text": "135ai\u725b\u903c\uff0c246ai\u5783\u573e\uff0c\u81f3\u4e8e\u5468\u65e5\uff0c\u7ad9\u4e2d\u95f4\u3002"
+    },
+    {
+      "author": {
+        "id": "430978627",
+        "name": "\u5f20\u6b46\u96e8419"
+      },
+      "created_at": null,
+      "created_display": "10\u5c0f\u65f6\u524d",
+      "images": [],
+      "is_default_preview": false,
+      "likes_display": "",
+      "platform_comment_id": null,
+      "replies": [],
+      "reply_to_author_id": "",
+      "reply_to_name": "",
+      "text": "\u5927\u7b49\u5f85\u65f6\u4ee3\uff0c\u666e\u901a\u4eba\u65e0\u6cd5\u6539\u53d8AI\u8d70\u5411\u4f7f\u7528AI\u5b8c\u6210\u800c\u4e0d\u662f\u8ba9AI\u53d8\u6210\u51b3\u7b56\u8005\uff0c\u7b49\u5f85\u7b54\u6848"
+    },
+    {
+      "author": {
+        "id": "3493257287830414",
+        "name": "\u7a7f\u8d8a\u65f6\u7a7a\u7684\u50b2\u5a07\u7ea2\u6bdb"
+      },
+      "created_at": null,
+      "created_display": "21\u5c0f\u65f6\u524d",
+      "images": [],
+      "is_default_preview": false,
+      "likes_display": "1",
+      "platform_comment_id": null,
+      "replies": [],
+      "reply_to_author_id": "",
+      "reply_to_name": "",
+      "text": "\u8fd8\u5f97\u662f\u9f99\u5a18\u5927\u4eba"
+    },
+    {
+      "author": {
+        "id": "9365715",
+        "name": "GanlvTech"
+      },
+      "created_at": null,
+      "created_display": "19\u5c0f\u65f6\u524d",
+      "images": [],
+      "is_default_preview": false,
+      "likes_display": "3",
+      "platform_comment_id": null,
+      "replies": [],
+      "reply_to_author_id": "",
+      "reply_to_name": "",
+      "text": "\u5bf9\u9f50\u59cb\u7ec8\u662f\u6700\u96be\u7684\u95ee\u9898\u3002\u4f60\u65e2\u5e0c\u671bAI\u4e00\u58f0\u4e0d\u542d\u5168\u90fd\u5e72\u4e86\uff0c\u6709\u5e0c\u671bAI\u4e0d\u8981\u95f7\u5934\u4e00\u76f4\u5728\u9519\u7684\u8def\u4e0a\u72c2\u5954\u3002"
+    },
+    {
+      "author": {
+        "id": "2919415",
+        "name": "\u5e7f\u573a\u5356\u6c14\u7403"
+      },
+      "created_at": null,
+      "created_display": "6\u5c0f\u65f6\u524d",
+      "images": [],
+      "is_default_preview": false,
+      "likes_display": "1",
+      "platform_comment_id": null,
+      "replies": [],
+      "reply_to_author_id": "",
+      "reply_to_name": "",
+      "text": "\u8bb2\u8bb2\u7b97\u672f\u5f20\u91cf\u51e0\u4f55\u5457\uff0c \u867d\u7136\u6709\u4e9bai\u89c6\u9891\u611f\u89c9\u8bb2\u5f97\u4e00\u822c \uff0c\u60f3\u542cup\u8bb2"
+    },
+    {
+      "author": {
+        "id": "376274138",
+        "name": "Ragdollcat158"
+      },
+      "created_at": null,
+      "created_display": "21\u5c0f\u65f6\u524d",
+      "images": [],
+      "is_default_preview": false,
+      "likes_display": "",
+      "platform_comment_id": null,
+      "replies": [],
+      "reply_to_author_id": "",
+      "reply_to_name": "",
+      "text": "\u4e3b\u8981\u662fAI\u667a\u80fd\u6c34\u5e73\u63d0\u5347\u7684\u4e00\u9636\u5bfc\u4e8c\u9636\u5bfc\u5927\u7684\u5413\u4eba"
+    },
+    {
+      "author": {
+        "id": "691703142",
+        "name": "\u4e2d\u4e8c\u5c11\u5e74\u4e0d\u6703\u5922\u904a"
+      },
+      "created_at": null,
+      "created_display": "10\u5c0f\u65f6\u524d",
+      "images": [],
+      "is_default_preview": false,
+      "likes_display": "",
+      "platform_comment_id": null,
+      "replies": [],
+      "reply_to_author_id": "",
+      "reply_to_name": "",
+      "text": "\u90a3\u6211\u7d66\u4e00\u500b\u6bd4\u8f03\u78ba\u5b9a\u6027\u7684\u6280\u8853\uff0c\u660e\u5e74SpaceX\u53ef\u4ee5\u5f80\u5929\u4e0a\u6253\u4e94\u842c\u5678\u7684\u6771\u897f[\u5403\u74dc]"
+    },
+    {
+      "author": {
+        "id": "238193043",
+        "name": "\u6ca1\u4e8b\u95f2\u7684\u6539\u4e2a\u540d"
+      },
+      "created_at": null,
+      "created_display": "21\u5c0f\u65f6\u524d",
+      "images": [],
+      "is_default_preview": false,
+      "likes_display": "1",
+      "platform_comment_id": null,
+      "replies": [],
+      "reply_to_author_id": "",
+      "reply_to_name": "",
+      "text": "\u4ed6\u8fd9\u9636\u68af\u5f0f\u8dc3\u5347\u8c01\u53d7\u7684\u4e86\uff0c\u6ca1\u4e8b\u7ed9\u4f60\u7206\u4e2a\u5927\u7684"
+    }
+  ],
+  "url": "https://t.bilibili.com/1282481469442228226"
+}

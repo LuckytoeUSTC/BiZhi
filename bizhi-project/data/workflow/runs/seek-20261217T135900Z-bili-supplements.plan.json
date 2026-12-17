@@ -1,0 +1,820 @@
+{
+  "actions": [
+    {
+      "collection_id": "seek-20261217T135900Z-bili-supplements",
+      "id": "acquire-4f29740feb4a5763",
+      "ingest_run_id": "seek-20261217T135900Z-bili-supplements-acquire-4f29740feb4a5763",
+      "purpose": "supplement",
+      "stage": "acquisition",
+      "target_id": "bilibili:dynamic:1282282204478570515"
+    },
+    {
+      "collection_id": "seek-20261217T135900Z-bili-supplements",
+      "id": "acquire-278a5a5bceb56eec",
+      "ingest_run_id": "seek-20261217T135900Z-bili-supplements-acquire-278a5a5bceb56eec",
+      "purpose": "supplement",
+      "stage": "acquisition",
+      "target_id": "bilibili:dynamic:1282302901907095571"
+    },
+    {
+      "collection_id": "seek-20261217T135900Z-bili-supplements",
+      "id": "acquire-4024b92660a3e811",
+      "ingest_run_id": "seek-20261217T135900Z-bili-supplements-acquire-4024b92660a3e811",
+      "purpose": "supplement",
+      "stage": "acquisition",
+      "target_id": "bilibili:dynamic:1282481469442228226"
+    },
+    {
+      "collection_id": "seek-20261217T135900Z-bili-supplements",
+      "id": "acquire-786d6e7f2db9212f",
+      "ingest_run_id": "seek-20261217T135900Z-bili-supplements-acquire-786d6e7f2db9212f",
+      "purpose": "supplement",
+      "stage": "acquisition",
+      "target_id": "bilibili:dynamic:1282773153605484545"
+    },
+    {
+      "collection_id": "seek-20261217T135900Z-bili-supplements",
+      "id": "acquire-5704c19d7aabe751",
+      "ingest_run_id": "seek-20261217T135900Z-bili-supplements-acquire-5704c19d7aabe751",
+      "purpose": "supplement",
+      "stage": "acquisition",
+      "target_id": "bilibili:video:BV16HU3zqEP9"
+    },
+    {
+      "collection_id": "seek-20261217T135900Z-bili-supplements",
+      "id": "acquire-4a9fef3759c71fb5",
+      "ingest_run_id": "seek-20261217T135900Z-bili-supplements-acquire-4a9fef3759c71fb5",
+      "purpose": "supplement",
+      "stage": "acquisition",
+      "target_id": "bilibili:video:BV1CimSzmEVr"
+    },
+    {
+      "collection_id": "seek-20261217T135900Z-bili-supplements",
+      "id": "acquire-f2211f8273a894c8",
+      "ingest_run_id": "seek-20261217T135900Z-bili-supplements-acquire-f2211f8273a894c8",
+      "purpose": "supplement",
+      "stage": "acquisition",
+      "target_id": "bilibili:video:BV1hjmmz9Et3"
+    },
+    {
+      "collection_id": "seek-20261217T135900Z-bili-supplements",
+      "id": "acquire-98f8375edb19424b",
+      "ingest_run_id": "seek-20261217T135900Z-bili-supplements-acquire-98f8375edb19424b",
+      "purpose": "supplement",
+      "stage": "acquisition",
+      "target_id": "bilibili:video:BV1jkUMz4E58"
+    },
+    {
+      "collection_id": "seek-20261217T135900Z-bili-supplements",
+      "id": "acquire-453f563ae43ecc70",
+      "ingest_run_id": "seek-20261217T135900Z-bili-supplements-acquire-453f563ae43ecc70",
+      "purpose": "supplement",
+      "stage": "acquisition",
+      "target_id": "bilibili:video:BV1kVUuzNEhg"
+    },
+    {
+      "collection_id": "seek-20261217T135900Z-bili-supplements",
+      "id": "acquire-c44567837299b5fa",
+      "ingest_run_id": "seek-20261217T135900Z-bili-supplements-acquire-c44567837299b5fa",
+      "purpose": "supplement",
+      "stage": "acquisition",
+      "target_id": "bilibili:video:BV1oymmzeE4Q"
+    },
+    {
+      "collection_id": "seek-20261217T135900Z-bili-supplements",
+      "id": "acquire-e34dd229e8dee2bf",
+      "ingest_run_id": "seek-20261217T135900Z-bili-supplements-acquire-e34dd229e8dee2bf",
+      "purpose": "supplement",
+      "stage": "acquisition",
+      "target_id": "bilibili:video:BV1wBmSz7E1G"
+    },
+    {
+      "id": "build",
+      "stage": "build"
+    },
+    {
+      "id": "persist",
+      "stage": "private_persistence"
+    },
+    {
+      "id": "deliver",
+      "stage": "delivery"
+    }
+  ],
+  "base": {
+    "branch": "main",
+    "head": "2c0f6461dffd997f6b7ae91134e575370b725923",
+    "private": false,
+    "repository_full_name": "LuckytoeUSTC/BiZhi",
+    "repository_id": 1482265102,
+    "tree_sha": "c8e7dd8c8f46c1ef77990ffe3780d4137c7228c8"
+  },
+  "fingerprint": {
+    "authorization_sha256": "6f75cf2e1ddfc24e4d2e3ede75e199909f69e1c744495508f81e9e5db075d9e8",
+    "creator-permissions_sha256": "db245f8f949f4bb3b55cc4d07791b845b4dcdb020496d100d7f0f069b839d2e8",
+    "deployment_sha256": "59ae8b4e9b132fa5bb0b86e41c7b1791b77caeb4a436bf088369d61d0382f39f",
+    "retention_sha256": "54e5b1bc6e735aec26b380d272295c61183e729b1560df466a51975cc0d4bb04",
+    "sources_sha256": "4307c59e22aaee90ea0802467f0a7d6bfd9f20b35cd6d2c0aa04d40db1d0f67f",
+    "state_index_sha256": "52d4b706afbac9f16b748684975b46bb47faaab50ba343500ac1905061c1a536"
+  },
+  "options": {
+    "days": 10,
+    "delivery_requested": true,
+    "item_ids": [
+      "bilibili:dynamic:1282282204478570515",
+      "bilibili:dynamic:1282302901907095571",
+      "bilibili:dynamic:1282481469442228226",
+      "bilibili:dynamic:1282773153605484545",
+      "bilibili:video:BV16HU3zqEP9",
+      "bilibili:video:BV1CimSzmEVr",
+      "bilibili:video:BV1hjmmz9Et3",
+      "bilibili:video:BV1jkUMz4E58",
+      "bilibili:video:BV1kVUuzNEhg",
+      "bilibili:video:BV1oymmzeE4Q",
+      "bilibili:video:BV1wBmSz7E1G"
+    ]
+  },
+  "plan": {
+    "discussion_refresh": [],
+    "generated_at": "2026-12-17T14:08:15+00:00",
+    "initial_window_days": 10,
+    "mode": "manual",
+    "notes": [
+      "Discovery is not delivery. Summaries do not satisfy original-body requirements.",
+      "No scraping, login, cookies, video downloading, or transcoding is performed by this CLI.",
+      "Old edited items are updates, not new publications. Partial failures remain retryable.",
+      "discussion_refresh is a feed recheck list, not missing data or a requirement to revisit sources during launch."
+    ],
+    "pending": [
+      {
+        "ai_review_policy": null,
+        "ai_review_status": null,
+        "ai_review_waits_for_body": false,
+        "comment_policy": {
+          "permission_grant": "comments-20261202-180947374",
+          "scope": "uploader_selected",
+          "version": "2026-12-02"
+        },
+        "components": [
+          "body",
+          "images",
+          "comments"
+        ],
+        "id": "bilibili:dynamic:1282282204478570515",
+        "reuse_authorization_required_for_publication": [
+          "body",
+          "images",
+          "comments"
+        ],
+        "source_body_hash": null,
+        "stale_components": [],
+        "status": {
+          "body": "missing",
+          "comments": "missing",
+          "images": "missing",
+          "metadata": "ready",
+          "video": "not_applicable"
+        },
+        "url": "https://t.bilibili.com/1282282204478570515"
+      },
+      {
+        "ai_review_policy": null,
+        "ai_review_status": null,
+        "ai_review_waits_for_body": false,
+        "comment_policy": {
+          "permission_grant": "comments-20261202-180947374",
+          "scope": "uploader_selected",
+          "version": "2026-12-02"
+        },
+        "components": [
+          "body",
+          "images",
+          "comments"
+        ],
+        "id": "bilibili:dynamic:1282302901907095571",
+        "reuse_authorization_required_for_publication": [],
+        "source_body_hash": null,
+        "stale_components": [],
+        "status": {
+          "body": "partial",
+          "comments": "missing",
+          "images": "partial",
+          "metadata": "ready",
+          "video": "not_applicable"
+        },
+        "url": "https://t.bilibili.com/1282302901907095571"
+      },
+      {
+        "ai_review_policy": null,
+        "ai_review_status": null,
+        "ai_review_waits_for_body": false,
+        "comment_policy": {
+          "permission_grant": "comments-20261202-180947374",
+          "scope": "uploader_selected",
+          "version": "2026-12-02"
+        },
+        "components": [
+          "body",
+          "images",
+          "comments"
+        ],
+        "id": "bilibili:dynamic:1282481469442228226",
+        "reuse_authorization_required_for_publication": [],
+        "source_body_hash": null,
+        "stale_components": [],
+        "status": {
+          "body": "partial",
+          "comments": "missing",
+          "images": "partial",
+          "metadata": "ready",
+          "video": "not_applicable"
+        },
+        "url": "https://t.bilibili.com/1282481469442228226"
+      },
+      {
+        "ai_review_policy": null,
+        "ai_review_status": null,
+        "ai_review_waits_for_body": false,
+        "comment_policy": {
+          "permission_grant": "comments-20261202-180947374",
+          "scope": "uploader_selected",
+          "version": "2026-12-02"
+        },
+        "components": [
+          "body",
+          "images",
+          "comments"
+        ],
+        "id": "bilibili:dynamic:1282773153605484545",
+        "reuse_authorization_required_for_publication": [
+          "body",
+          "images",
+          "comments"
+        ],
+        "source_body_hash": null,
+        "stale_components": [],
+        "status": {
+          "body": "missing",
+          "comments": "missing",
+          "images": "missing",
+          "metadata": "ready",
+          "video": "not_applicable"
+        },
+        "url": "https://t.bilibili.com/1282773153605484545"
+      },
+      {
+        "ai_review_policy": null,
+        "ai_review_status": null,
+        "ai_review_waits_for_body": false,
+        "comment_policy": {
+          "permission_grant": "comments-20261202-2061331764",
+          "scope": "uploader_selected",
+          "version": "2026-12-02"
+        },
+        "components": [
+          "body",
+          "images",
+          "comments"
+        ],
+        "id": "bilibili:video:BV16HU3zqEP9",
+        "reuse_authorization_required_for_publication": [
+          "body",
+          "images",
+          "comments"
+        ],
+        "source_body_hash": null,
+        "stale_components": [],
+        "status": {
+          "body": "missing",
+          "comments": "missing",
+          "images": "missing",
+          "metadata": "ready",
+          "video": "ready"
+        },
+        "url": "https://www.bilibili.com/video/BV16HU3zqEP9/"
+      },
+      {
+        "ai_review_policy": null,
+        "ai_review_status": null,
+        "ai_review_waits_for_body": false,
+        "comment_policy": {
+          "permission_grant": "comments-20261202-180947374",
+          "scope": "uploader_selected",
+          "version": "2026-12-02"
+        },
+        "components": [
+          "body",
+          "images",
+          "comments"
+        ],
+        "id": "bilibili:video:BV1CimSzmEVr",
+        "reuse_authorization_required_for_publication": [
+          "body",
+          "images",
+          "comments"
+        ],
+        "source_body_hash": null,
+        "stale_components": [],
+        "status": {
+          "body": "missing",
+          "comments": "missing",
+          "images": "missing",
+          "metadata": "ready",
+          "video": "ready"
+        },
+        "url": "https://www.bilibili.com/video/BV1CimSzmEVr/"
+      },
+      {
+        "ai_review_policy": null,
+        "ai_review_status": null,
+        "ai_review_waits_for_body": false,
+        "comment_policy": {
+          "permission_grant": "comments-20261202-2061331764",
+          "scope": "uploader_selected",
+          "version": "2026-12-02"
+        },
+        "components": [
+          "body",
+          "images",
+          "comments"
+        ],
+        "id": "bilibili:video:BV1hjmmz9Et3",
+        "reuse_authorization_required_for_publication": [
+          "body",
+          "images",
+          "comments"
+        ],
+        "source_body_hash": null,
+        "stale_components": [],
+        "status": {
+          "body": "missing",
+          "comments": "missing",
+          "images": "missing",
+          "metadata": "ready",
+          "video": "ready"
+        },
+        "url": "https://www.bilibili.com/video/BV1hjmmz9Et3/"
+      },
+      {
+        "ai_review_policy": null,
+        "ai_review_status": null,
+        "ai_review_waits_for_body": false,
+        "comment_policy": {
+          "scope": "not_requested",
+          "version": "2026-12-02"
+        },
+        "components": [
+          "body",
+          "images"
+        ],
+        "id": "bilibili:video:BV1jkUMz4E58",
+        "reuse_authorization_required_for_publication": [
+          "body",
+          "images"
+        ],
+        "source_body_hash": null,
+        "stale_components": [],
+        "status": {
+          "body": "missing",
+          "comments": "not_applicable",
+          "images": "missing",
+          "metadata": "ready",
+          "video": "ready"
+        },
+        "url": "https://www.bilibili.com/video/BV1jkUMz4E58/"
+      },
+      {
+        "ai_review_policy": null,
+        "ai_review_status": null,
+        "ai_review_waits_for_body": false,
+        "comment_policy": {
+          "permission_grant": "comments-20261202-44549995",
+          "scope": "full",
+          "version": "2026-12-02"
+        },
+        "components": [
+          "body",
+          "images",
+          "comments"
+        ],
+        "id": "bilibili:video:BV1kVUuzNEhg",
+        "reuse_authorization_required_for_publication": [
+          "body",
+          "images",
+          "comments"
+        ],
+        "source_body_hash": null,
+        "stale_components": [],
+        "status": {
+          "body": "missing",
+          "comments": "missing",
+          "images": "missing",
+          "metadata": "ready",
+          "video": "ready"
+        },
+        "url": "https://www.bilibili.com/video/BV1kVUuzNEhg/"
+      },
+      {
+        "ai_review_policy": null,
+        "ai_review_status": null,
+        "ai_review_waits_for_body": false,
+        "comment_policy": {
+          "scope": "not_requested",
+          "version": "2026-12-02"
+        },
+        "components": [
+          "body",
+          "images"
+        ],
+        "id": "bilibili:video:BV1oymmzeE4Q",
+        "reuse_authorization_required_for_publication": [
+          "body",
+          "images"
+        ],
+        "source_body_hash": null,
+        "stale_components": [],
+        "status": {
+          "body": "missing",
+          "comments": "not_applicable",
+          "images": "missing",
+          "metadata": "ready",
+          "video": "ready"
+        },
+        "url": "https://www.bilibili.com/video/BV1oymmzeE4Q/"
+      },
+      {
+        "ai_review_policy": null,
+        "ai_review_status": null,
+        "ai_review_waits_for_body": false,
+        "comment_policy": {
+          "scope": "not_requested",
+          "version": "2026-12-02"
+        },
+        "components": [
+          "body",
+          "images"
+        ],
+        "id": "bilibili:video:BV1wBmSz7E1G",
+        "reuse_authorization_required_for_publication": [
+          "body",
+          "images"
+        ],
+        "source_body_hash": null,
+        "stale_components": [],
+        "status": {
+          "body": "missing",
+          "comments": "not_applicable",
+          "images": "missing",
+          "metadata": "ready",
+          "video": "ready"
+        },
+        "url": "https://www.bilibili.com/video/BV1wBmSz7E1G/"
+      }
+    ],
+    "schema_version": 1,
+    "selected_item_ids": [
+      "bilibili:dynamic:1282282204478570515",
+      "bilibili:dynamic:1282302901907095571",
+      "bilibili:dynamic:1282481469442228226",
+      "bilibili:dynamic:1282773153605484545",
+      "bilibili:video:BV16HU3zqEP9",
+      "bilibili:video:BV1CimSzmEVr",
+      "bilibili:video:BV1hjmmz9Et3",
+      "bilibili:video:BV1jkUMz4E58",
+      "bilibili:video:BV1kVUuzNEhg",
+      "bilibili:video:BV1oymmzeE4Q",
+      "bilibili:video:BV1wBmSz7E1G"
+    ],
+    "sources": [],
+    "targets": [
+      {
+        "ai_review_policy": null,
+        "ai_review_status": null,
+        "ai_review_waits_for_body": false,
+        "comment_policy": {
+          "permission_grant": "comments-20261202-180947374",
+          "scope": "uploader_selected",
+          "version": "2026-12-02"
+        },
+        "components": [
+          "body",
+          "images",
+          "comments"
+        ],
+        "id": "bilibili:dynamic:1282282204478570515",
+        "reuse_authorization_required_for_publication": [
+          "body",
+          "images",
+          "comments"
+        ],
+        "source_body_hash": null,
+        "stale_components": [],
+        "status": {
+          "body": "missing",
+          "comments": "missing",
+          "images": "missing",
+          "metadata": "ready",
+          "video": "not_applicable"
+        },
+        "url": "https://t.bilibili.com/1282282204478570515"
+      },
+      {
+        "ai_review_policy": null,
+        "ai_review_status": null,
+        "ai_review_waits_for_body": false,
+        "comment_policy": {
+          "permission_grant": "comments-20261202-180947374",
+          "scope": "uploader_selected",
+          "version": "2026-12-02"
+        },
+        "components": [
+          "body",
+          "images",
+          "comments"
+        ],
+        "id": "bilibili:dynamic:1282302901907095571",
+        "reuse_authorization_required_for_publication": [],
+        "source_body_hash": null,
+        "stale_components": [],
+        "status": {
+          "body": "partial",
+          "comments": "missing",
+          "images": "partial",
+          "metadata": "ready",
+          "video": "not_applicable"
+        },
+        "url": "https://t.bilibili.com/1282302901907095571"
+      },
+      {
+        "ai_review_policy": null,
+        "ai_review_status": null,
+        "ai_review_waits_for_body": false,
+        "comment_policy": {
+          "permission_grant": "comments-20261202-180947374",
+          "scope": "uploader_selected",
+          "version": "2026-12-02"
+        },
+        "components": [
+          "body",
+          "images",
+          "comments"
+        ],
+        "id": "bilibili:dynamic:1282481469442228226",
+        "reuse_authorization_required_for_publication": [],
+        "source_body_hash": null,
+        "stale_components": [],
+        "status": {
+          "body": "partial",
+          "comments": "missing",
+          "images": "partial",
+          "metadata": "ready",
+          "video": "not_applicable"
+        },
+        "url": "https://t.bilibili.com/1282481469442228226"
+      },
+      {
+        "ai_review_policy": null,
+        "ai_review_status": null,
+        "ai_review_waits_for_body": false,
+        "comment_policy": {
+          "permission_grant": "comments-20261202-180947374",
+          "scope": "uploader_selected",
+          "version": "2026-12-02"
+        },
+        "components": [
+          "body",
+          "images",
+          "comments"
+        ],
+        "id": "bilibili:dynamic:1282773153605484545",
+        "reuse_authorization_required_for_publication": [
+          "body",
+          "images",
+          "comments"
+        ],
+        "source_body_hash": null,
+        "stale_components": [],
+        "status": {
+          "body": "missing",
+          "comments": "missing",
+          "images": "missing",
+          "metadata": "ready",
+          "video": "not_applicable"
+        },
+        "url": "https://t.bilibili.com/1282773153605484545"
+      },
+      {
+        "ai_review_policy": null,
+        "ai_review_status": null,
+        "ai_review_waits_for_body": false,
+        "comment_policy": {
+          "permission_grant": "comments-20261202-2061331764",
+          "scope": "uploader_selected",
+          "version": "2026-12-02"
+        },
+        "components": [
+          "body",
+          "images",
+          "comments"
+        ],
+        "id": "bilibili:video:BV16HU3zqEP9",
+        "reuse_authorization_required_for_publication": [
+          "body",
+          "images",
+          "comments"
+        ],
+        "source_body_hash": null,
+        "stale_components": [],
+        "status": {
+          "body": "missing",
+          "comments": "missing",
+          "images": "missing",
+          "metadata": "ready",
+          "video": "ready"
+        },
+        "url": "https://www.bilibili.com/video/BV16HU3zqEP9/"
+      },
+      {
+        "ai_review_policy": null,
+        "ai_review_status": null,
+        "ai_review_waits_for_body": false,
+        "comment_policy": {
+          "permission_grant": "comments-20261202-180947374",
+          "scope": "uploader_selected",
+          "version": "2026-12-02"
+        },
+        "components": [
+          "body",
+          "images",
+          "comments"
+        ],
+        "id": "bilibili:video:BV1CimSzmEVr",
+        "reuse_authorization_required_for_publication": [
+          "body",
+          "images",
+          "comments"
+        ],
+        "source_body_hash": null,
+        "stale_components": [],
+        "status": {
+          "body": "missing",
+          "comments": "missing",
+          "images": "missing",
+          "metadata": "ready",
+          "video": "ready"
+        },
+        "url": "https://www.bilibili.com/video/BV1CimSzmEVr/"
+      },
+      {
+        "ai_review_policy": null,
+        "ai_review_status": null,
+        "ai_review_waits_for_body": false,
+        "comment_policy": {
+          "permission_grant": "comments-20261202-2061331764",
+          "scope": "uploader_selected",
+          "version": "2026-12-02"
+        },
+        "components": [
+          "body",
+          "images",
+          "comments"
+        ],
+        "id": "bilibili:video:BV1hjmmz9Et3",
+        "reuse_authorization_required_for_publication": [
+          "body",
+          "images",
+          "comments"
+        ],
+        "source_body_hash": null,
+        "stale_components": [],
+        "status": {
+          "body": "missing",
+          "comments": "missing",
+          "images": "missing",
+          "metadata": "ready",
+          "video": "ready"
+        },
+        "url": "https://www.bilibili.com/video/BV1hjmmz9Et3/"
+      },
+      {
+        "ai_review_policy": null,
+        "ai_review_status": null,
+        "ai_review_waits_for_body": false,
+        "comment_policy": {
+          "scope": "not_requested",
+          "version": "2026-12-02"
+        },
+        "components": [
+          "body",
+          "images"
+        ],
+        "id": "bilibili:video:BV1jkUMz4E58",
+        "reuse_authorization_required_for_publication": [
+          "body",
+          "images"
+        ],
+        "source_body_hash": null,
+        "stale_components": [],
+        "status": {
+          "body": "missing",
+          "comments": "not_applicable",
+          "images": "missing",
+          "metadata": "ready",
+          "video": "ready"
+        },
+        "url": "https://www.bilibili.com/video/BV1jkUMz4E58/"
+      },
+      {
+        "ai_review_policy": null,
+        "ai_review_status": null,
+        "ai_review_waits_for_body": false,
+        "comment_policy": {
+          "permission_grant": "comments-20261202-44549995",
+          "scope": "full",
+          "version": "2026-12-02"
+        },
+        "components": [
+          "body",
+          "images",
+          "comments"
+        ],
+        "id": "bilibili:video:BV1kVUuzNEhg",
+        "reuse_authorization_required_for_publication": [
+          "body",
+          "images",
+          "comments"
+        ],
+        "source_body_hash": null,
+        "stale_components": [],
+        "status": {
+          "body": "missing",
+          "comments": "missing",
+          "images": "missing",
+          "metadata": "ready",
+          "video": "ready"
+        },
+        "url": "https://www.bilibili.com/video/BV1kVUuzNEhg/"
+      },
+      {
+        "ai_review_policy": null,
+        "ai_review_status": null,
+        "ai_review_waits_for_body": false,
+        "comment_policy": {
+          "scope": "not_requested",
+          "version": "2026-12-02"
+        },
+        "components": [
+          "body",
+          "images"
+        ],
+        "id": "bilibili:video:BV1oymmzeE4Q",
+        "reuse_authorization_required_for_publication": [
+          "body",
+          "images"
+        ],
+        "source_body_hash": null,
+        "stale_components": [],
+        "status": {
+          "body": "missing",
+          "comments": "not_applicable",
+          "images": "missing",
+          "metadata": "ready",
+          "video": "ready"
+        },
+        "url": "https://www.bilibili.com/video/BV1oymmzeE4Q/"
+      },
+      {
+        "ai_review_policy": null,
+        "ai_review_status": null,
+        "ai_review_waits_for_body": false,
+        "comment_policy": {
+          "scope": "not_requested",
+          "version": "2026-12-02"
+        },
+        "components": [
+          "body",
+          "images"
+        ],
+        "id": "bilibili:video:BV1wBmSz7E1G",
+        "reuse_authorization_required_for_publication": [
+          "body",
+          "images"
+        ],
+        "source_body_hash": null,
+        "stale_components": [],
+        "status": {
+          "body": "missing",
+          "comments": "not_applicable",
+          "images": "missing",
+          "metadata": "ready",
+          "video": "ready"
+        },
+        "url": "https://www.bilibili.com/video/BV1wBmSz7E1G/"
+      }
+    ],
+    "workflow": "seek"
+  },
+  "run_id": "seek-20261217T135900Z-bili-supplements",
+  "schema_version": 1,
+  "workflow": "seek"
+}

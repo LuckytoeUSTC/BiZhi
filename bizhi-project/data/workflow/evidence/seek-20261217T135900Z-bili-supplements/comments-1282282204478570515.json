@@ -1,0 +1,80 @@
+{
+  "acquisition": {
+    "continuation": "root 0: \u51712\u6761\u56de\u590d\uff0c\u70b9\u51fb\u67e5\u770b; root 1: \u51711\u6761\u56de\u590d\uff0c\u70b9\u51fb\u67e5\u770b",
+    "notes": "Rendered DOM snapshot. Comment times retain displayed precision. The root-list terminal marker is visible. Expanded reply pages require separate traversal evidence.",
+    "omitted_media": [],
+    "replies_complete": false,
+    "root_count": null,
+    "root_scan_complete": true,
+    "total_count": 5
+  },
+  "adapter_version": "bilibili-comments-dom-v4",
+  "capture_kind": "snapshot",
+  "diagnostics": {
+    "end_text": "\u6ca1\u6709\u66f4\u591a\u8bc4\u8bba",
+    "loaded_comment_count": 2,
+    "loaded_root_count": 2,
+    "paused": true,
+    "pending_expansions": [
+      {
+        "root_index": 0,
+        "text": "\u51712\u6761\u56de\u590d\uff0c\u70b9\u51fb\u67e5\u770b"
+      },
+      {
+        "root_index": 1,
+        "text": "\u51711\u6761\u56de\u590d\uff0c\u70b9\u51fb\u67e5\u770b"
+      }
+    ],
+    "preview_phase": "initial",
+    "readiness": {
+      "end_text": "\u6ca1\u6709\u66f4\u591a\u8bc4\u8bba",
+      "host_present": true,
+      "incomplete_node_count": 0,
+      "loaded_root_count": 2,
+      "problem_text": "",
+      "shadow_root_present": true,
+      "state": "ready",
+      "total_display": "5"
+    },
+    "total_display": "5",
+    "warnings": []
+  },
+  "item_id": "bilibili:dynamic:1282282204478570515",
+  "observed_at": "2026-12-17T14:09:59.595Z",
+  "observed_author_id": null,
+  "threads": [
+    {
+      "author": {
+        "id": "628483986",
+        "name": "\u9234\u6728\u6696\u51ac"
+      },
+      "created_at": null,
+      "created_display": "2026-12-16 11:54",
+      "images": [],
+      "is_default_preview": false,
+      "likes_display": "16",
+      "platform_comment_id": null,
+      "replies": [],
+      "reply_to_author_id": "",
+      "reply_to_name": "",
+      "text": "\u4f60\u7518\u5fc3\u5417\u76ae\u5361\uff0c\u8f9b\u8f9b\u82e6\u82e6\u7684\u6570\u636e\u5e93\u5c31\u8fd9\u6837\u88ab\u62ff\u8d70\u4e86[\u65e0\u9650\u6696\u6696_\u6bdb\u7ebf\u6c6a\u6c6a]"
+    },
+    {
+      "author": {
+        "id": "235632049",
+        "name": "\u4eca\u665a\u996d\u540e\u4e2a\u5496\u5561"
+      },
+      "created_at": null,
+      "created_display": "2026-12-16 12:03",
+      "images": [],
+      "is_default_preview": false,
+      "likes_display": "",
+      "platform_comment_id": null,
+      "replies": [],
+      "reply_to_author_id": "",
+      "reply_to_name": "",
+      "text": "\u636e\u8bf4\u662f\u63a8\u7406\u6210\u672c\u9650\u5236\u964d\u4f4e\u4e86\uff0c\u53ef\u4ee5\u81ea\u5df1\u4e0d\u65ad\u81ea\u8fed\u4ee3\u7ed3\u679c"
+    }
+  ],
+  "url": "https://t.bilibili.com/1282282204478570515"
+}

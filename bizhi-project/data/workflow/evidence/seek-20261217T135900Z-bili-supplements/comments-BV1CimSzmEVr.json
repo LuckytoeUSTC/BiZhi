@@ -1,0 +1,24 @@
+{
+  "adapter_version": "bilibili-comments-dom-v4",
+  "attempt_status": "failed",
+  "capture_kind": "failure",
+  "diagnostics": {
+    "observed_url": "https://www.bilibili.com/video/BV1CimSzmEVr/",
+    "preview_phase": "initial",
+    "readiness": {
+      "end_text": "",
+      "host_present": true,
+      "incomplete_node_count": 0,
+      "loaded_root_count": 0,
+      "problem_text": "",
+      "shadow_root_present": true,
+      "state": "loading",
+      "total_display": ""
+    }
+  },
+  "error": "The initial comment content is not ready; no comment snapshot was acquired.",
+  "error_code": "comment_content_loading",
+  "item_id": "bilibili:video:BV1CimSzmEVr",
+  "observed_at": "2026-12-17T14:11:21.130Z",
+  "url": "https://www.bilibili.com/video/BV1CimSzmEVr/"
+}
