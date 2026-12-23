@@ -1,0 +1,362 @@
+[
+  {
+    "adapter_version": "bilibili-comments-dom-v4",
+    "attempt_status": "failed",
+    "capture_kind": "failure",
+    "diagnostics": {
+      "observed_url": "https://t.bilibili.com/1284861598615207937",
+      "preview_phase": "initial",
+      "readiness": {
+        "end_text": "",
+        "host_present": true,
+        "incomplete_node_count": 0,
+        "loaded_root_count": 0,
+        "problem_text": "",
+        "shadow_root_present": true,
+        "state": "loading",
+        "total_display": ""
+      }
+    },
+    "error": "The initial comment content is not ready; no comment snapshot was acquired.",
+    "error_code": "comment_content_loading",
+    "item_id": "bilibili:dynamic:1284861598615207937",
+    "observed_at": "2026-12-23T03:05:32.805Z",
+    "url": "https://t.bilibili.com/1284861598615207937"
+  },
+  {
+    "adapter_version": "bilibili-comments-dom-v4",
+    "attempt_status": "failed",
+    "capture_kind": "failure",
+    "diagnostics": {
+      "observed_url": "https://t.bilibili.com/1284858467600826370",
+      "preview_phase": "initial",
+      "readiness": {
+        "end_text": "",
+        "host_present": true,
+        "incomplete_node_count": 0,
+        "loaded_root_count": 0,
+        "problem_text": "",
+        "shadow_root_present": true,
+        "state": "loading",
+        "total_display": ""
+      }
+    },
+    "error": "The initial comment content is not ready; no comment snapshot was acquired.",
+    "error_code": "comment_content_loading",
+    "item_id": "bilibili:dynamic:1284858467600826370",
+    "observed_at": "2026-12-23T03:05:34.229Z",
+    "url": "https://t.bilibili.com/1284858467600826370"
+  },
+  {
+    "adapter_version": "bilibili-comments-dom-v4",
+    "attempt_status": "failed",
+    "capture_kind": "failure",
+    "diagnostics": {
+      "observed_url": "https://t.bilibili.com/1284840660642299911",
+      "preview_phase": "initial",
+      "readiness": {
+        "end_text": "",
+        "host_present": true,
+        "incomplete_node_count": 0,
+        "loaded_root_count": 0,
+        "problem_text": "",
+        "shadow_root_present": true,
+        "state": "loading",
+        "total_display": ""
+      }
+    },
+    "error": "The initial comment content is not ready; no comment snapshot was acquired.",
+    "error_code": "comment_content_loading",
+    "item_id": "bilibili:dynamic:1284840660642299911",
+    "observed_at": "2026-12-23T03:05:35.625Z",
+    "url": "https://t.bilibili.com/1284840660642299911"
+  },
+  {
+    "adapter_version": "bilibili-comments-dom-v4",
+    "attempt_status": "failed",
+    "capture_kind": "failure",
+    "diagnostics": {
+      "observed_url": "https://t.bilibili.com/1284790839005937666",
+      "preview_phase": "initial",
+      "readiness": {
+        "end_text": "",
+        "host_present": true,
+        "incomplete_node_count": 0,
+        "loaded_root_count": 0,
+        "problem_text": "",
+        "shadow_root_present": true,
+        "state": "loading",
+        "total_display": ""
+      }
+    },
+    "error": "The initial comment content is not ready; no comment snapshot was acquired.",
+    "error_code": "comment_content_loading",
+    "item_id": "bilibili:dynamic:1284790839005937666",
+    "observed_at": "2026-12-23T03:05:36.908Z",
+    "url": "https://t.bilibili.com/1284790839005937666"
+  },
+  {
+    "adapter_version": "bilibili-comments-dom-v4",
+    "attempt_status": "failed",
+    "capture_kind": "failure",
+    "diagnostics": {
+      "observed_url": "https://t.bilibili.com/1284736370218106886",
+      "preview_phase": "initial",
+      "readiness": {
+        "end_text": "",
+        "host_present": true,
+        "incomplete_node_count": 0,
+        "loaded_root_count": 0,
+        "problem_text": "",
+        "shadow_root_present": true,
+        "state": "loading",
+        "total_display": ""
+      }
+    },
+    "error": "The initial comment content is not ready; no comment snapshot was acquired.",
+    "error_code": "comment_content_loading",
+    "item_id": "bilibili:dynamic:1284736370218106886",
+    "observed_at": "2026-12-23T03:05:38.226Z",
+    "url": "https://t.bilibili.com/1284736370218106886"
+  },
+  {
+    "adapter_version": "bilibili-comments-dom-v4",
+    "attempt_status": "failed",
+    "capture_kind": "failure",
+    "diagnostics": {
+      "observed_url": "https://t.bilibili.com/1284641880984780823",
+      "preview_phase": "initial",
+      "readiness": {
+        "end_text": "",
+        "host_present": true,
+        "incomplete_node_count": 0,
+        "loaded_root_count": 0,
+        "problem_text": "",
+        "shadow_root_present": true,
+        "state": "loading",
+        "total_display": ""
+      }
+    },
+    "error": "The initial comment content is not ready; no comment snapshot was acquired.",
+    "error_code": "comment_content_loading",
+    "item_id": "bilibili:dynamic:1284641880984780823",
+    "observed_at": "2026-12-23T03:05:52.884Z",
+    "url": "https://t.bilibili.com/1284641880984780823"
+  },
+  {
+    "adapter_version": "bilibili-comments-dom-v4",
+    "attempt_status": "failed",
+    "capture_kind": "failure",
+    "diagnostics": {
+      "observed_url": "https://t.bilibili.com/1284639883796676613",
+      "preview_phase": "initial",
+      "readiness": {
+        "end_text": "",
+        "host_present": true,
+        "incomplete_node_count": 0,
+        "loaded_root_count": 0,
+        "problem_text": "",
+        "shadow_root_present": true,
+        "state": "loading",
+        "total_display": ""
+      }
+    },
+    "error": "The initial comment content is not ready; no comment snapshot was acquired.",
+    "error_code": "comment_content_loading",
+    "item_id": "bilibili:dynamic:1284639883796676613",
+    "observed_at": "2026-12-23T03:05:54.571Z",
+    "url": "https://t.bilibili.com/1284639883796676613"
+  },
+  {
+    "adapter_version": "bilibili-comments-dom-v4",
+    "attempt_status": "failed",
+    "capture_kind": "failure",
+    "diagnostics": {
+      "observed_url": "https://t.bilibili.com/1284638127148761094",
+      "preview_phase": "initial",
+      "readiness": {
+        "end_text": "",
+        "host_present": true,
+        "incomplete_node_count": 0,
+        "loaded_root_count": 0,
+        "problem_text": "",
+        "shadow_root_present": true,
+        "state": "loading",
+        "total_display": ""
+      }
+    },
+    "error": "The initial comment content is not ready; no comment snapshot was acquired.",
+    "error_code": "comment_content_loading",
+    "item_id": "bilibili:dynamic:1284638127148761094",
+    "observed_at": "2026-12-23T03:05:56.298Z",
+    "url": "https://t.bilibili.com/1284638127148761094"
+  },
+  {
+    "adapter_version": "bilibili-comments-dom-v4",
+    "attempt_status": "failed",
+    "capture_kind": "failure",
+    "diagnostics": {
+      "observed_url": "https://t.bilibili.com/1284392205927055364",
+      "preview_phase": "initial",
+      "readiness": {
+        "end_text": "",
+        "host_present": true,
+        "incomplete_node_count": 0,
+        "loaded_root_count": 0,
+        "problem_text": "",
+        "shadow_root_present": true,
+        "state": "loading",
+        "total_display": ""
+      }
+    },
+    "error": "The initial comment content is not ready; no comment snapshot was acquired.",
+    "error_code": "comment_content_loading",
+    "item_id": "bilibili:dynamic:1284392205927055364",
+    "observed_at": "2026-12-23T03:05:58.021Z",
+    "url": "https://t.bilibili.com/1284392205927055364"
+  },
+  {
+    "adapter_version": "bilibili-comments-dom-v4",
+    "attempt_status": "failed",
+    "capture_kind": "failure",
+    "diagnostics": {
+      "observed_url": "https://www.bilibili.com/video/BV1LoU2zhEsM/",
+      "preview_phase": "initial",
+      "readiness": {
+        "end_text": "",
+        "host_present": false,
+        "incomplete_node_count": 0,
+        "loaded_root_count": 0,
+        "problem_text": "",
+        "shadow_root_present": false,
+        "state": "missing_component",
+        "total_display": ""
+      }
+    },
+    "error": "The initial comment content is not ready; no comment snapshot was acquired.",
+    "error_code": "comment_component_missing",
+    "item_id": "bilibili:video:BV1LoU2zhEsM",
+    "observed_at": "2026-12-23T03:06:35.620Z",
+    "url": "https://www.bilibili.com/video/BV1LoU2zhEsM/"
+  },
+  {
+    "adapter_version": "bilibili-comments-dom-v4",
+    "attempt_status": "failed",
+    "capture_kind": "failure",
+    "diagnostics": {
+      "observed_url": "https://www.bilibili.com/video/BV1hjUkzGEER/",
+      "preview_phase": "initial",
+      "readiness": {
+        "end_text": "",
+        "host_present": false,
+        "incomplete_node_count": 0,
+        "loaded_root_count": 0,
+        "problem_text": "",
+        "shadow_root_present": false,
+        "state": "missing_component",
+        "total_display": ""
+      }
+    },
+    "error": "The initial comment content is not ready; no comment snapshot was acquired.",
+    "error_code": "comment_component_missing",
+    "item_id": "bilibili:video:BV1hjUkzGEER",
+    "observed_at": "2026-12-23T03:06:39.926Z",
+    "url": "https://www.bilibili.com/video/BV1hjUkzGEER/"
+  },
+  {
+    "adapter_version": "bilibili-comments-dom-v4",
+    "attempt_status": "failed",
+    "capture_kind": "failure",
+    "diagnostics": {
+      "observed_url": "https://www.bilibili.com/video/BV1wbU6zxEdA/",
+      "preview_phase": "initial",
+      "readiness": {
+        "end_text": "",
+        "host_present": false,
+        "incomplete_node_count": 0,
+        "loaded_root_count": 0,
+        "problem_text": "",
+        "shadow_root_present": false,
+        "state": "missing_component",
+        "total_display": ""
+      }
+    },
+    "error": "The initial comment content is not ready; no comment snapshot was acquired.",
+    "error_code": "comment_component_missing",
+    "item_id": "bilibili:video:BV1wbU6zxEdA",
+    "observed_at": "2026-12-23T03:06:42.543Z",
+    "url": "https://www.bilibili.com/video/BV1wbU6zxEdA/"
+  },
+  {
+    "adapter_version": "bilibili-comments-dom-v4",
+    "attempt_status": "failed",
+    "capture_kind": "failure",
+    "diagnostics": {
+      "observed_url": "https://www.bilibili.com/video/BV1whSAzWEmc/",
+      "preview_phase": "initial",
+      "readiness": {
+        "end_text": "",
+        "host_present": false,
+        "incomplete_node_count": 0,
+        "loaded_root_count": 0,
+        "problem_text": "",
+        "shadow_root_present": false,
+        "state": "missing_component",
+        "total_display": ""
+      }
+    },
+    "error": "The initial comment content is not ready; no comment snapshot was acquired.",
+    "error_code": "comment_component_missing",
+    "item_id": "bilibili:video:BV1whSAzWEmc",
+    "observed_at": "2026-12-23T03:06:51.213Z",
+    "url": "https://www.bilibili.com/video/BV1whSAzWEmc/"
+  },
+  {
+    "adapter_version": "bilibili-comments-dom-v4",
+    "attempt_status": "failed",
+    "capture_kind": "failure",
+    "diagnostics": {
+      "observed_url": "https://www.bilibili.com/video/BV1BiU7zHEN5/",
+      "preview_phase": "initial",
+      "readiness": {
+        "end_text": "",
+        "host_present": false,
+        "incomplete_node_count": 0,
+        "loaded_root_count": 0,
+        "problem_text": "",
+        "shadow_root_present": false,
+        "state": "missing_component",
+        "total_display": ""
+      }
+    },
+    "error": "The initial comment content is not ready; no comment snapshot was acquired.",
+    "error_code": "comment_component_missing",
+    "item_id": "bilibili:video:BV1BiU7zHEN5",
+    "observed_at": "2026-12-23T03:06:52.690Z",
+    "url": "https://www.bilibili.com/video/BV1BiU7zHEN5/"
+  },
+  {
+    "adapter_version": "bilibili-comments-dom-v4",
+    "attempt_status": "failed",
+    "capture_kind": "failure",
+    "diagnostics": {
+      "observed_url": "https://www.bilibili.com/video/BV1qiU7zHE2D/",
+      "preview_phase": "initial",
+      "readiness": {
+        "end_text": "",
+        "host_present": false,
+        "incomplete_node_count": 0,
+        "loaded_root_count": 0,
+        "problem_text": "",
+        "shadow_root_present": false,
+        "state": "missing_component",
+        "total_display": ""
+      }
+    },
+    "error": "The initial comment content is not ready; no comment snapshot was acquired.",
+    "error_code": "comment_component_missing",
+    "item_id": "bilibili:video:BV1qiU7zHE2D",
+    "observed_at": "2026-12-23T03:06:54.119Z",
+    "url": "https://www.bilibili.com/video/BV1qiU7zHE2D/"
+  }
+]
