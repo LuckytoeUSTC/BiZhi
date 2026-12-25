@@ -32,3 +32,13 @@ Evidence: data/workflow/evidence/feed-20261225T040006Z-b7c32a19/diagnostics.json
 - Keep comment failures separate from source-window coverage. Do not silently
   mark a partial root/reply list complete. Close completed project tabs and
   leave unrelated tabs untouched.
+
+- Aggregate Tide coverage is conservative: each source run reports complete
+  traversal, but prepare_intake computed each window start independently from
+  the observation time. The later Zhihu snapshots therefore start about five
+  minutes later than the earliest Bilibili window. The reader correctly marks
+  this combination partial even though physical traversal crossed the frozen
+  boundary. Future runs should pass one observed, frozen shared window-start
+  to the normalizer, preserving actual per-source observation/end times and
+  testing the aggregate coverage rule. Do not alter timestamps or republish
+  a finished run just to change that badge.
