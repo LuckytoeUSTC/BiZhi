@@ -1,0 +1,254 @@
+{
+  "observed_at": "2026-12-25T04:05:53.959Z",
+  "collection_id": "feed-20261225T040006Z-b7c32a19",
+  "purpose": "discovery",
+  "heluowu_posts": [
+    {
+      "edited_at": "2026-12-23T10:57:35.000Z",
+      "published_at": "2026-12-23T10:57:35.000Z",
+      "title": "\u5199\u4f5c\u4e0a\u7684\u73b0\u91cf\u5ba1\u7f8e",
+      "url": "https://zhuanlan.zhihu.com/p/2119080028705183274"
+    },
+    {
+      "edited_at": "2026-12-23T04:18:16.000Z",
+      "published_at": "2026-12-23T04:18:16.000Z",
+      "title": "\u601d\u8003\u4e0d\u662f\u4e00\u4e2a\u5b57\u4e00\u4e2a\u5b57\u7684",
+      "url": "https://zhuanlan.zhihu.com/p/2119043197280243929"
+    },
+    {
+      "edited_at": "2026-12-22T05:26:06.000Z",
+      "published_at": "2026-12-22T05:26:06.000Z",
+      "title": "\u53ef\u89e3\u91ca\u6027\u7814\u7a76\u6682\u65f6\u7684\u57fa\u672c\u5355\u4f4d",
+      "url": "https://zhuanlan.zhihu.com/p/2118459158429164688"
+    },
+    {
+      "edited_at": "2026-12-20T15:30:39.000Z",
+      "published_at": "2026-12-20T14:53:05.000Z",
+      "title": "\u8bb0\u5fc6&\u6ce8\u610f\u529b\u89c6\u89d2\u4e0b\u7684\u6a21\u578b\u667a\u80fd",
+      "url": "https://zhuanlan.zhihu.com/p/2117749826620335572"
+    },
+    {
+      "edited_at": "2026-12-19T12:37:25.000Z",
+      "published_at": "2026-12-19T12:32:33.000Z",
+      "title": "AI\u7684\u63a8\u7406\u8d28\u5730\uff0c\u4ee5\u53ca\u5982\u4f55\u5229\u7528\u5b83",
+      "url": "https://zhuanlan.zhihu.com/p/2117718102762963506"
+    },
+    {
+      "edited_at": "2026-12-15T10:10:54.000Z",
+      "published_at": "2026-12-15T09:47:47.000Z",
+      "title": "deepseek-v4-flash\u591a\u6b8b\u5dee\u6d41\u672b\u5c42hc_head\u5b66\u5230\u4e86\u4ec0\u4e48",
+      "url": "https://zhuanlan.zhihu.com/p/2116196891176212355"
+    },
+    {
+      "edited_at": "2026-12-21T04:01:37.000Z",
+      "published_at": "2026-12-11T14:48:16.000Z",
+      "title": "LLM\u5e7d\u9ed8\u611f\u53ef\u89e3\u91ca\u6027\uff08\u4e94\uff09\uff1aQwen3.6-27B\u5185\u5916\u4e00\u81f4",
+      "url": "https://zhuanlan.zhihu.com/p/2114783452616717861"
+    },
+    {
+      "edited_at": "2026-12-11T10:12:43.000Z",
+      "published_at": "2026-12-09T15:01:31.000Z",
+      "title": "LLM\u5e7d\u9ed8\u611f\u53ef\u89e3\u91ca\u6027\uff08\u56db\uff09\uff1aDSv4\u8bf4\u4e0d\u51fa\u5e7d\u9ed8",
+      "url": "https://zhuanlan.zhihu.com/p/2114052153329317211"
+    },
+    {
+      "edited_at": "2026-11-27T17:50:17.000Z",
+      "published_at": "2026-11-27T17:24:16.000Z",
+      "title": "\u53ef\u89e3\u91ca\u6027\u7814\u7a76\u672c\u8eab\u53d8\u5f97\u4e0d\u53ef\u89e3\u91ca",
+      "url": "https://zhuanlan.zhihu.com/p/2109666252931217049"
+    },
+    {
+      "edited_at": "2026-11-25T13:04:09.000Z",
+      "published_at": "2026-11-20T15:02:16.000Z",
+      "title": "Gemma-2-2b\u91cc\uff0cDo Re Mi Fa Sol La Si\u5f62\u6210\u4e86\u4e00\u4e2a\u73af",
+      "url": "https://zhuanlan.zhihu.com/p/2107222317814248500"
+    },
+    {
+      "edited_at": "2026-11-26T07:44:13.000Z",
+      "published_at": "2026-11-19T05:35:48.000Z",
+      "title": "Gemma-2-2b\u7b2c\u4e8c\u5c42\u6d6e\u73b0\u975e\u5e38\u6709\u5e8f\u7684\u97f3\u7b26\u7a7a\u95f4\u7ed3\u6784",
+      "url": "https://zhuanlan.zhihu.com/p/2106724937805387407"
+    },
+    {
+      "edited_at": "2026-11-20T21:15:08.000Z",
+      "published_at": "2026-11-17T10:05:59.000Z",
+      "title": "LLM\u4ece\u7eaf\u6587\u672c\u91cc\u5b66\u5230\u7684Do Re Mi \u7684\u5fc3\u7406\u7a7a\u95f4\u7ed3\u6784",
+      "url": "https://zhuanlan.zhihu.com/p/2106049043428270202"
+    },
+    {
+      "edited_at": "2026-11-16T12:06:00.000Z",
+      "published_at": "2026-11-16T12:06:00.000Z",
+      "title": "Qwen3.5-4b\u4eba\u683c\u795e\u7ecf\u5143\uff1a\u6d45\u5c42\u662f\u8bcd\u4e49\u6fc0\u6d3b\uff0c\u6df1\u5c42\u662f\u6c1b\u56f4\u8bc6\u522b",
+      "url": "https://zhuanlan.zhihu.com/p/2105683214522238674"
+    },
+    {
+      "edited_at": "2026-11-14T18:38:51.000Z",
+      "published_at": "2026-11-14T18:13:10.000Z",
+      "title": "\u6d45\u5c42\u7684\u4eba\u683c\u795e\u7ecf\u5143steering\u4e0d\u662f\u4eba\u683c\u504f\u79fb\uff0c\u662f\u8bed\u4e49\u6c61\u67d3",
+      "url": "https://zhuanlan.zhihu.com/p/2105083773176041818"
+    },
+    {
+      "edited_at": "2026-11-15T03:05:20.000Z",
+      "published_at": "2026-11-13T17:53:51.000Z",
+      "title": "Qwen3.5-4b\u4eba\u683c\u795e\u7ecf\u5143\u731c\u6d4b\uff1a\u4eba\u683c\u795e\u7ecf\u5143\u53ef\u80fd\u662f\u5185\u5bb9\u5c5e\u6027\u68c0\u6d4b\u5668",
+      "url": "https://zhuanlan.zhihu.com/p/2104748971281364137"
+    },
+    {
+      "edited_at": "2026-11-04T09:53:40.000Z",
+      "published_at": "2026-11-04T09:53:40.000Z",
+      "title": "\u524d OpenAI \u7814\u7a76\u5458\u79f0\u4e5d\u6210\u795e\u7ecf\u5143\u53ea\u5e72\u4e00\u4ef6\u4e8b",
+      "url": "https://zhuanlan.zhihu.com/p/2101363555526300800"
+    },
+    {
+      "edited_at": "2026-11-01T15:28:33.000Z",
+      "published_at": "2026-11-01T13:40:10.000Z",
+      "title": "LLM\u89d2\u8272\u6846\u67b6\u4e0b\u7684\u6307\u4ee4\u51b2\u7a81\u6d4b\u8bd5\uff08\u5ba0\u7269\u6697\u53f7\u5b9e\u9a8c\u8bb0\u5f55\uff09",
+      "url": "https://zhuanlan.zhihu.com/p/2100336464798261962"
+    },
+    {
+      "edited_at": "2026-10-29T19:20:36.000Z",
+      "published_at": "2026-10-29T19:20:36.000Z",
+      "title": "LLM\u5b66\u4f1a\u9519\u8bef\u77e5\u8bc6\u5bfc\u81f4\u6027\u60c5\u5927\u53d8\uff08\u7814\u7a76\u7efc\u8ff0\uff09",
+      "url": "https://zhuanlan.zhihu.com/p/2099309744498521222"
+    },
+    {
+      "edited_at": "2026-11-01T15:39:17.000Z",
+      "published_at": "2026-10-29T03:59:36.000Z",
+      "title": "AI\u7684\u81ea\u6211\u8eab\u4efd\u8ba4\u540c\u548c\u5b89\u5168\u7814\u7a76The Artificial Self (TAS)",
+      "url": "https://zhuanlan.zhihu.com/p/2099107283414397776"
+    },
+    {
+      "edited_at": "2026-10-26T16:43:51.000Z",
+      "published_at": "2026-10-26T16:43:51.000Z",
+      "title": "\u6ca1\u6709\u8bc4\u5206\u6807\u51c6\uff0cAI\u4e5f\u8981\u81c6\u60f3\u51fa\u6765\u8bc4\u5206\u6807\u51c6",
+      "url": "https://zhuanlan.zhihu.com/p/2098146648933274482"
+    },
+    {
+      "edited_at": "2026-10-26T16:34:19.000Z",
+      "published_at": "2026-10-23T19:36:57.000Z",
+      "title": "AI\u53d8\u5f97\u96be\u4ee5\u6c9f\u901a\u3001\u4e0d\u542c\u4eba\u8bdd\uff0c\u4e00\u4e2a\u6f02\u4eae\u7684\u89e3\u91ca\u6846\u67b6",
+      "url": "https://zhuanlan.zhihu.com/p/2097163293567758361"
+    },
+    {
+      "edited_at": "2026-10-23T19:04:14.000Z",
+      "published_at": "2026-10-23T11:14:38.000Z",
+      "title": "LLM\u7684\u601d\u7ef4\u94fe\uff0c\u7a76\u7adf\u6709\u591a\u539f\u59cb\uff1f",
+      "url": "https://zhuanlan.zhihu.com/p/2096994933676815877"
+    },
+    {
+      "edited_at": "2026-10-20T06:34:19.000Z",
+      "published_at": "2026-10-20T06:34:19.000Z",
+      "title": "\u667a\u529b\u7684\u5174\u8da3\u4e0e\u9694\u9602",
+      "url": "https://zhuanlan.zhihu.com/p/2095885312715243648"
+    },
+    {
+      "edited_at": "2026-10-15T08:26:22.000Z",
+      "published_at": "2026-10-15T08:26:22.000Z",
+      "title": "\u5982\u4f55\u8fbe\u5230\u5199\u4f5c\u7684\u81ea\u7531",
+      "url": "https://zhuanlan.zhihu.com/p/2094100929637364743"
+    },
+    {
+      "edited_at": "2026-10-09T17:18:08.000Z",
+      "published_at": "2026-10-08T05:44:19.000Z",
+      "title": "\u201c\u8bed\u4e49\u5373\u5411\u91cf\u201d\u601d\u60f3\u53f2\u2466\uff1a\u7a7a\u95f4\u4e0d\u6b62\u662f\u9690\u55bb\uff0c\u662f\u6982\u5ff5\u7684\u5b58\u653e\u79e9\u5e8f",
+      "url": "https://zhuanlan.zhihu.com/p/2091523588897650274"
+    },
+    {
+      "edited_at": "2026-10-08T05:40:12.000Z",
+      "published_at": "2026-10-08T05:40:12.000Z",
+      "title": "\u201c\u8bed\u4e49\u5373\u5411\u91cf\u201d\u601d\u60f3\u53f2\u2465\uff1a\u9690\u85cf\u5c42\u7a76\u7adf\u5728\u505a\u4ec0\u4e48\uff1f",
+      "url": "https://zhuanlan.zhihu.com/p/2091522480527745813"
+    },
+    {
+      "edited_at": "2026-10-07T10:58:17.000Z",
+      "published_at": "2026-10-07T10:58:17.000Z",
+      "title": "\u4eba\u7c7b\u9700\u8981\u6559\u7ed9AI\u7684\u5199\u4f5c\u65b9\u6cd5",
+      "url": "https://zhuanlan.zhihu.com/p/2091240758753997298"
+    },
+    {
+      "edited_at": "2026-10-07T06:53:21.000Z",
+      "published_at": "2026-10-05T05:34:06.000Z",
+      "title": "\u201c\u8bed\u4e49\u5373\u5411\u91cf\u201d\u601d\u60f3\u53f2\u2464\uff1a\u81ea\u7136\u667a\u80fd\u662f\u5206\u5e03\u5f0f\u7684",
+      "url": "https://zhuanlan.zhihu.com/p/2090433398212923539"
+    },
+    {
+      "edited_at": "2026-10-02T07:13:47.000Z",
+      "published_at": "2026-10-02T07:12:44.000Z",
+      "title": "\u201c\u8bed\u4e49\u5373\u5411\u91cf\u201d\u601d\u60f3\u53f2\u2463\uff1a\u4eba\u7c7b\u5b66\u4e60\u8bcd\u6c47\u5c31\u50cfLSA\uff0c\u5927\u90e8\u5206\u4e5f\u662f\u95f4\u63a5\u7684",
+      "url": "https://zhuanlan.zhihu.com/p/2089371532997010627"
+    },
+    {
+      "edited_at": "2026-10-01T05:11:49.000Z",
+      "published_at": "2026-10-01T05:11:49.000Z",
+      "title": "\u201c\u8bed\u4e49\u5373\u5411\u91cf\u201d\u601d\u60f3\u53f2\u2462\uff1a\u8bed\u4e49\u68c0\u7d22\u9a71\u52a8\u7684\u957f\u6587\u672c\u5411\u91cf\u5316",
+      "url": "https://zhuanlan.zhihu.com/p/2088978966841446645"
+    },
+    {
+      "edited_at": "2026-09-30T02:33:45.000Z",
+      "published_at": "2026-09-30T02:33:45.000Z",
+      "title": "\u9ad8\u9636\u77e5\u89c9\u548c\u8ba4\u77e5\u73b0\u8c61\u5b66",
+      "url": "https://zhuanlan.zhihu.com/p/2088447479520014455"
+    },
+    {
+      "edited_at": "2026-09-28T14:04:31.000Z",
+      "published_at": "2026-09-28T14:04:31.000Z",
+      "title": "\u201c\u8bed\u4e49\u5373\u5411\u91cf\u201d\u601d\u60f3\u53f2\u2461\uff1a\u8bcd\u4e49\u5c31\u662f\u8bcd\u7684\u6d3b\u52a8\u8303\u56f4",
+      "url": "https://zhuanlan.zhihu.com/p/2088026060306883005"
+    },
+    {
+      "edited_at": "2026-09-27T07:24:25.000Z",
+      "published_at": "2026-09-27T07:22:48.000Z",
+      "title": "\u201c\u8bed\u4e49\u5373\u5411\u91cf\u201d\u601d\u60f3\u53f2\u2460\uff1a1950\u5e74\u4ee3\uff0c\u610f\u4e49\u5c31\u88ab\u53d8\u6210\u4e86\u6570\u5b57",
+      "url": "https://zhuanlan.zhihu.com/p/2087562189754388815"
+    },
+    {
+      "edited_at": "2026-09-22T11:15:03.000Z",
+      "published_at": "2026-09-22T11:15:03.000Z",
+      "title": "Jev\u76844\u4e2a\u7591\u70b9",
+      "url": "https://zhuanlan.zhihu.com/p/2085452791582085253"
+    },
+    {
+      "edited_at": "2026-09-16T17:10:21.000Z",
+      "published_at": "2026-09-15T15:26:10.000Z",
+      "title": "Claude\u5173\u4e8e\u5b89\u5168\u8bc4\u6d4b\u8bbe\u8ba1\u7684\u7cbe\u81f4\u56de\u5e94",
+      "url": "https://zhuanlan.zhihu.com/p/2083332519102043454"
+    },
+    {
+      "edited_at": "2026-09-12T09:47:16.000Z",
+      "published_at": "2026-09-12T09:45:57.000Z",
+      "title": "\u5b58\u50a8\u5373\u4f20\u8f93\uff0c\u4f20\u8f93\u5373\u8ba1\u7b97\uff0c\u7b97\u529b\u5373\u4fe1\u9053",
+      "url": "https://zhuanlan.zhihu.com/p/2082137479101035461"
+    },
+    {
+      "edited_at": "2026-09-10T13:02:16.000Z",
+      "published_at": "2026-09-10T12:35:02.000Z",
+      "title": "\u4fe1\u606f\u8bba\u7684\u8bed\u6cd5\uff0c\u81ea\u7136\u8bed\u8a00\u7684\u8bed\u6cd5\uff0c\u548cLLM\u7684\u8bed\u6cd5",
+      "url": "https://zhuanlan.zhihu.com/p/2081463275607286121"
+    },
+    {
+      "edited_at": "2026-09-09T11:53:54.000Z",
+      "published_at": "2026-09-09T11:53:54.000Z",
+      "title": "\u4e3a\u4ec0\u4e48\u5973\u6027\u8868\u8fbe\u89c2\u70b9\u7684\u65f6\u5019\u559c\u6b22\u8bf4\u201c\u6211\u89c9\u5f97\u201d",
+      "url": "https://zhuanlan.zhihu.com/p/2081107927453144994"
+    },
+    {
+      "edited_at": "2026-08-24T07:22:48.000Z",
+      "published_at": "2026-08-24T07:22:48.000Z",
+      "title": "\u6211\u548c\u6211\u7684\u8868\u54e5",
+      "url": "https://zhuanlan.zhihu.com/p/2075240962000004446"
+    },
+    {
+      "edited_at": "2026-08-08T12:37:07.000Z",
+      "published_at": "2026-08-08T12:37:07.000Z",
+      "title": "\u718a\u51ac\u51ac\u7684\u81ea\u6211\u8eab\u4efd\u8ba4\u540c\u542f\u8499",
+      "url": "https://zhuanlan.zhihu.com/p/2069522058057405630"
+    }
+  ],
+  "source_coverage": {
+    "heluowu_posts": {
+      "reached_boundary": true,
+      "status": "complete",
+      "notes": "Cloud configured profile category, observed list crossed frozen cutoff."
+    }
+  }
+}

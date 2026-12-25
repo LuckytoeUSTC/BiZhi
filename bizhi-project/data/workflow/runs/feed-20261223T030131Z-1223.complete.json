@@ -1,0 +1,133 @@
+{
+  "authority_note": "Evidence only; this record cannot grant permission or override current approval review.",
+  "authorization_evidence": [
+    "config/authorization.json#owner-approval-20261212-recurring-uploads-and-pages",
+    "config/authorization.json#owner-approval-20261214-public-repository-transfer"
+  ],
+  "base": {
+    "branch": "main",
+    "head": "43538d029fcda7ac407a471f3008bdf63375222b",
+    "private": false,
+    "repository_full_name": "LuckytoeUSTC/BiZhi",
+    "repository_id": 1482265102,
+    "tree_sha": "e92b277e9e1b52521ed627fff53b529bfad2b487"
+  },
+  "blocker": null,
+  "created_at": "2026-12-23T03:01:34+00:00",
+  "fingerprint": {
+    "authorization_sha256": "6f75cf2e1ddfc24e4d2e3ede75e199909f69e1c744495508f81e9e5db075d9e8",
+    "creator-permissions_sha256": "db245f8f949f4bb3b55cc4d07791b845b4dcdb020496d100d7f0f069b839d2e8",
+    "deployment_sha256": "59ae8b4e9b132fa5bb0b86e41c7b1791b77caeb4a436bf088369d61d0382f39f",
+    "retention_sha256": "54e5b1bc6e735aec26b380d272295c61183e729b1560df466a51975cc0d4bb04",
+    "sources_sha256": "4307c59e22aaee90ea0802467f0a7d6bfd9f20b35cd6d2c0aa04d40db1d0f67f",
+    "state_index_sha256": "cb07eab89ddbaaea70edb146f7633efd1eed99d7b986620e9e4addbd62b61c58"
+  },
+  "format": "bizhi-workflow-progress-v1",
+  "in_flight": null,
+  "maintenance": {
+    "archived_files": 0,
+    "candidates": 196,
+    "changed": true,
+    "completed_at": "2026-12-23T03:15:29+00:00",
+    "deleted_local_files": 0,
+    "format": "bizhi-storage-maintenance-summary-v1",
+    "journal_sha256": "0c34442227f031a6b999b5f6b439214df2561595ad8dfa427e598ee9ac414e54",
+    "private_persistence_required": true,
+    "reclaimed_bytes": 0,
+    "referenced": 843,
+    "remote_delete_manifest": "data/maintenance/remote-delete-candidates.json",
+    "scanned": 1042,
+    "status": "complete",
+    "trigger": "workflow_completion"
+  },
+  "plan_ref": {
+    "path": "data/workflow/runs/feed-20261223T030131Z-1223.plan.json",
+    "sha256": "aeb7580024fad2ff1a229e625437c52a8b97d37a07f8cb6119de78aecdbfacbb"
+  },
+  "reader_route_evidence_ref": "config/authorization.json#owner-approval-20261214-public-repository-transfer",
+  "receipts": {
+    "acquire-22b751e20045f2ee": {
+      "recorded_at": "2026-12-23T03:11:20+00:00",
+      "result": {
+        "evidence": {
+          "run_id": "feed-20261223T030131Z-1223-acquire-22b751e20045f2ee"
+        },
+        "status": "complete"
+      },
+      "stage": "acquisition"
+    },
+    "acquire-59c37a5220e94b39": {
+      "recorded_at": "2026-12-23T03:11:08+00:00",
+      "result": {
+        "evidence": {
+          "run_id": "feed-20261223T030131Z-1223-acquire-59c37a5220e94b39"
+        },
+        "status": "complete"
+      },
+      "stage": "acquisition"
+    },
+    "acquire-c041478246c141f3": {
+      "recorded_at": "2026-12-23T03:10:37+00:00",
+      "result": {
+        "evidence": {
+          "run_id": "feed-20261223T030131Z-1223-acquire-c041478246c141f3"
+        },
+        "status": "complete"
+      },
+      "stage": "acquisition"
+    },
+    "acquire-eff3150682b3de4b": {
+      "recorded_at": "2026-12-23T03:10:55+00:00",
+      "result": {
+        "evidence": {
+          "run_id": "feed-20261223T030131Z-1223-acquire-eff3150682b3de4b"
+        },
+        "status": "complete"
+      },
+      "stage": "acquisition"
+    },
+    "build": {
+      "recorded_at": "2026-12-23T03:11:27+00:00",
+      "result": {
+        "evidence": {
+          "artifact": {
+            "path": "dist/data/feed.json",
+            "sha256": "69f61359e3a37e36437f90276fa2249d8dfd9120b845a8e566052a63902f758b"
+          }
+        },
+        "status": "complete"
+      },
+      "stage": "build"
+    },
+    "deliver": {
+      "recorded_at": "2026-12-23T03:15:28+00:00",
+      "result": {
+        "evidence": {
+          "receipt_id": "publication-69f61359e3a37e36437f",
+          "url": "https://luckytoeustc.github.io/BiZhi/",
+          "verification_ref": "data/workflow/evidence/feed-20261223T030131Z-1223-public-live.json"
+        },
+        "status": "complete"
+      },
+      "stage": "delivery"
+    },
+    "persist": {
+      "recorded_at": "2026-12-23T03:12:41+00:00",
+      "result": {
+        "evidence": {
+          "commit": "43538d029fcda7ac407a471f3008bdf63375222b",
+          "inventory_sha256": "825fe49baa54ddabf6a81dd5a27f7eae3802b042de33cce5369343d6a128cdfd",
+          "tree_sha": "e92b277e9e1b52521ed627fff53b529bfad2b487"
+        },
+        "status": "complete"
+      },
+      "stage": "private_persistence"
+    }
+  },
+  "recurring_evidence_ref": "config/authorization.json#owner-approval-20261212-recurring-uploads-and-pages",
+  "repository_authority_evidence_ref": "config/authorization.json#owner-approval-20261214-public-repository-transfer",
+  "run_id": "feed-20261223T030131Z-1223",
+  "status": "complete",
+  "updated_at": "2026-12-23T03:15:29+00:00",
+  "workflow": "feed"
+}

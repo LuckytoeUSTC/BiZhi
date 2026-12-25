@@ -142,3 +142,10 @@ records, publication receipts, and immutable evidence. Use
 [maintenance history](maintenance.md) and
 [repository routing history](repository-migration.md) only for the relevant
 incident. They are not a backlog to repeat on `continue`.
+
+## December 25 collection debugging
+
+See [December 25 collection debugging](feed-debug-20261225.md) for observed
+readiness, old dynamic layout, gallery identity waits, and the bounded Zhihu
+recovery recipe. Use these checks during future collection; do not reopen the
+historical comment backlog automatically.

@@ -1,0 +1,254 @@
+{
+  "observed_at": "2026-12-25T04:05:53.839Z",
+  "collection_id": "feed-20261225T040006Z-b7c32a19",
+  "purpose": "discovery",
+  "galaster": [
+    {
+      "edited_at": "2026-12-24T09:17:34.000Z",
+      "published_at": "2026-12-24T09:17:34.000Z",
+      "title": "\u6b66\u6c49\u591a\u6240\u5b66\u6821\u7528AI\u6539\u4f5c\u4e1a\uff0c\u5341\u51e0\u5206\u949f\u5c31\u80fd\u6539\u5b8c\u5168\u73ed\uff0c\u51c6\u786e\u7387\u9ad8\u8fbe 90%\uff0c\u8fd9\u79cd\u6a21\u5f0f\u9760\u8c31\u5417\uff1f\u80fd\u7ed9\u8001\u5e08\u51cf\u8d1f\u5417\uff1f",
+      "url": "https://www.zhihu.com/question/2119033158502986916/answer/2119481863173562889"
+    },
+    {
+      "edited_at": "2026-12-24T06:02:34.000Z",
+      "published_at": "2026-12-24T05:55:08.000Z",
+      "title": "\u4e0a\u6d77\u4e00\u5927\u5b66\u751f\u5410\u69fd\u540c\u5b66\u82b1200\u7f8e\u91d1\u4e70AI\u4f1a\u5458\u4e00\u5929\u505a\u5b8c8\u5468\u4f5c\u4e1a\uff0c\u5bfc\u81f4\u8001\u5e08\u62c9\u9ad8\u8bc4\u5206\u6807\u51c6\uff0c\u771f\u7684\u662fAI\u7684\u9505\u5417\uff1f",
+      "url": "https://www.zhihu.com/question/2119053101558785618/answer/2119430920360957539"
+    },
+    {
+      "edited_at": "2026-12-23T13:57:59.000Z",
+      "published_at": "2026-12-23T13:57:59.000Z",
+      "title": "\u4e3a\u4ec0\u4e48\u4e0a\u4e16\u7eaa\u7684\u5b9a\u7406\u8bc1\u660e\u5668\u6ca1\u6709\u8ba9\u6570\u5b66\u5bb6\u4eec\u53cd\u611f\uff0c\u4f46\u662f\u73b0\u4ee3\u7684ai\u6709\u8fd9\u4e48\u591a\u6570\u5b66\u5bb6\u53cd\u611f\uff1f",
+      "url": "https://www.zhihu.com/question/2109440306210985435/answer/2119190043906594151"
+    },
+    {
+      "edited_at": "2026-12-23T08:27:07.000Z",
+      "published_at": "2026-12-22T17:33:34.000Z",
+      "title": "\u5982\u4f55\u8bc4\u4ef7 GPT-Ada \u534f\u52a9\u6784\u9020\u51fa\u4e9a\u7a33\u5fb7\u897f\u7279\u771f\u7a7a\uff1f\u8fd9\u662f\u5426\u6311\u6218\u4e86\u6cbc\u6cfd\u5730\u731c\u60f3\uff1f",
+      "url": "https://www.zhihu.com/question/2118407780948362050/answer/2118881912026575082"
+    },
+    {
+      "edited_at": "2026-12-22T15:58:27.000Z",
+      "published_at": "2026-12-22T15:58:27.000Z",
+      "title": "\u5c0f\u7403\u4ee5\u4efb\u610f\u89d2\u5ea6\u629b\u51fa\uff0c\u5747\u4f1a\u5782\u76f4\u78b0\u5230\u4e0b\u65b9\u5bb9\u5668\uff0c\u5bb9\u5668\u7684\u5f62\u72b6\u5e94\u8be5\u662f\u4ec0\u4e48\u6837?",
+      "url": "https://www.zhihu.com/question/2114915028327585320/answer/2118857972084483641"
+    },
+    {
+      "edited_at": "2026-12-21T17:33:18.000Z",
+      "published_at": "2026-12-21T17:33:18.000Z",
+      "title": "\u600e\u4e48\u770b OpenAI \u521a\u5ba3\u5e03\u8bc1\u660e\u6269\u5c55\u9ece\u66fc\u731c\u60f3\uff0c\u51e0\u5929\u540e\u5c31\u6709\u4eba\u7528 Astra \u63a8\u7ffb\u4e86\u66f4\u5e7f\u6cdb\u7684\u7248\u672c\uff1f",
+      "url": "https://www.zhihu.com/question/2117759882422231918/answer/2118519457333223631"
+    },
+    {
+      "edited_at": "2026-12-21T15:52:53.000Z",
+      "published_at": "2026-12-21T15:52:53.000Z",
+      "title": "DeepSeek\u5c06\u5411\u666e\u901a\u7528\u6237\u5f00\u653e\u4ed8\u8d39\uff0c\u6309\u91cf\u8ba1\u8d39\u3001\u4e0d\u5fc5\u5305\u6708\uff0c\u5982\u4f55\u770b\u5f85\u6b64\u4e8b\uff1f",
+      "url": "https://www.zhihu.com/question/2118435357071091566/answer/2118494185812668612"
+    },
+    {
+      "edited_at": "2026-12-21T15:59:23.000Z",
+      "published_at": "2026-12-21T05:25:41.000Z",
+      "title": "\u600e\u4e48\u770b OpenAI \u5185\u90e8 AI \u5728\u4f18\u5316\u82af\u7247\u671f\u95f4\u6478\u9c7c\u4e3e\u884c\u5a5a\u793c\uff0c\u8fd8\u81ea\u5df1\u8bad\u7ec3\u4e86\u4e00\u4e2a\u5973\u513f\uff0c\u6700\u7ec8\u88ab\u7d27\u6025\u5173\u505c\uff1f",
+      "url": "https://www.zhihu.com/question/2118257803668218506/answer/2118336344707684314"
+    },
+    {
+      "edited_at": "2026-12-20T14:04:40.000Z",
+      "published_at": "2026-12-20T14:04:40.000Z",
+      "title": "\u5982\u4f55\u8bc4\u4ef7 Deepseek V4.1-Flash-1214\uff1f",
+      "url": "https://www.zhihu.com/question/2115879674416981763/answer/2118104563672671595"
+    },
+    {
+      "edited_at": "2026-12-20T04:47:50.000Z",
+      "published_at": "2026-12-20T04:47:50.000Z",
+      "title": "\u5982\u4f55\u8bc4\u4ef7 OpenAI \u5ba3\u79f0\u653b\u514b\u5343\u79a7\u5e74\u5927\u5956\u96be\u9898\u300cBSD \u731c\u60f3\u300d\uff0c\u5e76\u7ed9\u51fa Lean \u5f62\u5f0f\u5316\u8bc1\u660e\uff1f",
+      "url": "https://www.zhihu.com/question/2117915342391473253/answer/2117964432450110677"
+    },
+    {
+      "edited_at": "2026-12-20T03:32:55.000Z",
+      "published_at": "2026-12-20T03:32:55.000Z",
+      "title": "\u5982\u4f55\u8bc4\u4ef7\u8d1d\u8d6b\u548c\u65af\u7ef4\u7eb3\u901a-\u6234\u5c14\u731c\u60f3\uff08BSD\u731c\u60f3\uff0c\u4e03\u5927\u5343\u79a7\u96be\u9898\uff09\u7591\u88abOpenAI\u6216Anthropic\u89e3\u51b3\uff1f",
+      "url": "https://www.zhihu.com/question/2081426911943718567/answer/2117945579875718190"
+    },
+    {
+      "edited_at": "2026-12-19T09:09:08.000Z",
+      "published_at": "2026-12-19T09:07:35.000Z",
+      "title": "\u5982\u4f55\u8bc4\u4ef7 Anthropic \u516c\u53f8\u53d1\u5e03\u7684\u7f16\u7a0b\u8bed\u8a00 Rattle\uff1f",
+      "url": "https://www.zhihu.com/question/2117419187467559323/answer/2117667413349119008"
+    },
+    {
+      "edited_at": "2026-12-19T09:18:11.000Z",
+      "published_at": "2026-12-19T00:46:35.000Z",
+      "title": "\u5982\u4f55\u770b\u5f85 GPT-6.3 Astra \u4ec5\u51ed\u4e00\u6bb5\u6572\u952e\u76d8\u7684\u5f55\u97f3\uff0c\u5c31\u80fd\u63a8\u6d4b\u51fa\u7528\u6237\u6253\u4e86\u4ec0\u4e48\u5b57\uff1f",
+      "url": "https://www.zhihu.com/question/2115855807636160853/answer/2117541333535553290"
+    },
+    {
+      "edited_at": "2026-12-18T10:04:06.000Z",
+      "published_at": "2026-12-18T03:15:11.000Z",
+      "title": "GPT-6.3 Astra \u5df2\u7ecf\u80fd\u7834\u89e3\u6253\u7801\u5185\u5bb9\uff0c\u90a3\u4ee5\u540e\u6211\u4eec\u53d1\u622a\u56fe\u6253\u7801\u8fd8\u7ba1\u7528\u5417\uff1f",
+      "url": "https://www.zhihu.com/question/2116637998494381671/answer/2117216339123254938"
+    },
+    {
+      "edited_at": "2026-12-17T06:13:51.000Z",
+      "published_at": "2026-12-17T06:02:06.000Z",
+      "title": "\u5982\u4f55\u8bc4\u4ef7\u77e5\u53cb\u5f20\u51ef\u7fbf\u8bba\u6587\u63d0\u51fa\u7684\u300c\u4e00\u822c\u692d\u5706\u66f2\u7ebf\u79bb\u6563\u5bf9\u6570\u6709\u7ecf\u5178\u6b21\u6307\u6570\u7b97\u6cd5\u300d\u7b49\u7ed3\u8bba\uff1f\u5bf9\u52a0\u5bc6\u548c\u6bd4\u7279\u5e01\u6709\u4f55\u5f71\u54cd\uff1f",
+      "url": "https://www.zhihu.com/question/2116679312959198140/answer/2116895959825258232"
+    },
+    {
+      "edited_at": "2026-12-17T06:09:32.000Z",
+      "published_at": "2026-12-17T05:17:08.000Z",
+      "title": "\u5982\u4f55\u770b\u5f85OpenAI \u548c Anthropic \u5c31\u5bc6\u7801\u5b66\u9886\u57df\u7684\u6700\u65b0\u8fdb\u5c55\u53d1\u8868\u8054\u5408\u58f0\u660e\uff1f",
+      "url": "https://www.zhihu.com/question/2112729928483578573/answer/2116884642599065479"
+    },
+    {
+      "edited_at": "2026-12-16T04:29:34.000Z",
+      "published_at": "2026-12-16T04:29:34.000Z",
+      "title": "\u7b97\u672f\u5f20\u91cf\u51e0\u4f55\u5230\u5e95\u662f\u4ec0\u4e48\uff1f",
+      "url": "https://www.zhihu.com/question/2115989795662984809/answer/2116510282231052039"
+    },
+    {
+      "edited_at": "2026-12-15T16:51:43.000Z",
+      "published_at": "2026-12-15T16:51:43.000Z",
+      "title": "\u5982\u4f55\u770b\u5f85 OpenAI \u53c8\u53d1\u5e03\u4e86\u56db\u9879\u6570\u5b66\u6210\u679c\uff0c\u5305\u62ec\u767e\u4e07\u7f8e\u5143\u60ac\u8d4f\u7684 Beal \u731c\u60f3\uff1f",
+      "url": "https://www.zhihu.com/question/2116220119554716772/answer/2116334664956891832"
+    },
+    {
+      "edited_at": "2026-12-15T04:52:14.000Z",
+      "published_at": "2026-12-15T04:42:15.000Z",
+      "title": "\u5982\u4f55\u770b\u5f85Levent\u53d1\u5e0341\u4e2a\u6570\u5b66\u95ee\u9898\u7684lean\u9a8c\u8bc1\u4ee3\u7801\uff1f",
+      "url": "https://www.zhihu.com/question/2116088327233446121/answer/2116151088185336966"
+    },
+    {
+      "edited_at": "2026-12-14T17:52:21.000Z",
+      "published_at": "2026-12-14T17:37:55.000Z",
+      "title": "\u600e\u4e48\u770b\u5b89\u5168\u516c\u53f8\u53d1\u73b0\uff0c\u7528\u4fc4\u7f57\u65af\u65b9\u5757\u7b49\u6e38\u620f\u5c31\u80fd\u62d6\u4f4f\u524d\u6cbf AI Agent \u7684\u653b\u51fb\uff0c\u751a\u81f3\u8017\u5c3d\u7b97\u529b\uff1f",
+      "url": "https://www.zhihu.com/question/2115751957419792180/answer/2115983902242296682"
+    },
+    {
+      "edited_at": "2026-12-14T16:30:49.000Z",
+      "published_at": "2026-12-14T15:56:50.000Z",
+      "title": "\u5982\u4f55\u770b\u5f85\uff1a\u524dOpenAI\u7814\u7a76\u5458\u8c03\u67e5\u58f0\u79f0\uff0c\u56fd\u4ea7\u5927\u6a21\u578b\u4ecd\u4f9d\u8d56\u82f1\u4f1f\u8fbe\u5361\u8bad\u7ec3\uff0c\u4ee5\u53ca\u6607\u817e\u8d85\u8282\u70b9\u4f9d\u8d56\u82f1\u4f1f\u8fbe\u7f51\u5361\uff1f",
+      "url": "https://www.zhihu.com/question/2115395220225385891/answer/2115958465290150118"
+    },
+    {
+      "edited_at": "2026-12-14T17:11:26.000Z",
+      "published_at": "2026-12-14T07:31:58.000Z",
+      "title": "\u51af\u9aa5\u79f0GPT-6.3\u5f3a\u5230\u60e8\u7edd\u4eba\u5bf0\uff0c\u5efa\u8bae\u7528AI\u8282\u7701\u7684\u65f6\u95f4\u4f11\u606f\u73a9\u4e50\uff0c\u672a\u6765\u5c06\u7a00\u7f3a\u524d\u6cbf\u6a21\u578b\uff0c\u600e\u6837\u770b\u5f85\u4ed6\u7684\u89c2\u70b9\uff1f",
+      "url": "https://www.zhihu.com/question/2115254797825851404/answer/2115831410590213000"
+    },
+    {
+      "edited_at": "2026-12-13T15:28:54.000Z",
+      "published_at": "2026-12-13T15:28:54.000Z",
+      "title": "\u5982\u4f55\u8bc4\u4ef7OpenAI\u63d0\u51fa\u201c\u7b97\u672f\u5f20\u91cf\u51e0\u4f55\u201d\uff0c\u89e3\u51b3\u4e86\u5305\u62ecABC\u3001ERH\u3001\u6c99\u52aa\u5c14\u731c\u60f3\u7b49\u4e00\u4f17\u96be\u9898\uff1f",
+      "url": "https://www.zhihu.com/question/2115281658421298540/answer/2115589046521156198"
+    },
+    {
+      "edited_at": "2026-12-13T11:48:46.000Z",
+      "published_at": "2026-12-13T11:45:29.000Z",
+      "title": "OpenAI\u8fde\u53d112\u7bc7\u91cd\u5927\u6570\u5b66\u731c\u60f3\u7814\u7a76\u624b\u7a3f\uff0c\u6d89\u53caClaude\u672a\u516c\u5f00\u8bc1\u660e\u7684ABC\u731c\u60f3\uff0c\u600e\u6837\u770b\u5f85\u53cc\u65b9\u7ade\u4e89\uff1f",
+      "url": "https://www.zhihu.com/question/2115266573271421948/answer/2115532820206700147"
+    },
+    {
+      "edited_at": "2026-12-12T20:01:42.000Z",
+      "published_at": "2026-12-12T19:16:51.000Z",
+      "title": "\u5982\u4f55\u8bc4\u4ef7OpenAI\u521a\u521a\u53d1\u5e03\u8bc1\u660e\u62d3\u5c55\u9ece\u66fc\u3001ABC\u3001Schanuel \u731c\u60f3\uff0c\u4ee5\u53ca\u7b97\u672f\u5f20\u91cf\u51e0\u4f55\u65b0\u5206\u652f\uff1f",
+      "url": "https://www.zhihu.com/question/2115273409206694942/answer/2115284026319819649"
+    },
+    {
+      "edited_at": "2026-12-11T22:00:33.000Z",
+      "published_at": "2026-12-11T22:00:33.000Z",
+      "title": "\u83b1\u6587\u7279\u5ba3\u5e03\u4e0e\u5408\u4f5c\u8005\u8fd0\u7528 AI \u89e3\u51b3\u4e86\u6570\u57df abc \u731c\u60f3\u7b49\u591a\u4e2a\u6570\u5b66\u96be\u9898\uff0c\u5982\u4f55\u7406\u89e3\u8fd9\u6279\u6210\u679c\u7684\u610f\u4e49\uff1f",
+      "url": "https://www.zhihu.com/question/2113564696737476944/answer/2114962831460266742"
+    },
+    {
+      "edited_at": "2026-12-11T16:37:43.000Z",
+      "published_at": "2026-12-11T15:58:28.000Z",
+      "title": "\u5982\u4f55\u770b\u5f85\u8c37\u6b4c\u4f7f\u7528 AI \u53d1\u5e03 17.8 \u4ebf\u884c Lean \u4ee3\u7801\u7684\u8bc1\u660e\uff0c\u5ba3\u79f0\u89e3\u51b3\u4f59\u6c0f\u5bf9\u79f0 Q \u7a33\u5b9a\u6027\u731c\u60f3?",
+      "url": "https://www.zhihu.com/question/2114312564272382940/answer/2114871713704027006"
+    },
+    {
+      "edited_at": "2026-12-11T16:18:46.000Z",
+      "published_at": "2026-12-11T15:40:10.000Z",
+      "title": "\u8c37\u6b4c\u7a81\u7136\u5ba3\u5e03\u6dd8\u6c70P-256 CA\u8bc1\u4e66\uff0c\u53ea\u7559\u4e0b\u4e09\u4e2a\u591a\u6708\u7684\u8fc1\u79fb\u65f6\u95f4\uff0c\u4e3a\u4ec0\u4e48\u4f1a\u8fd9\u6837\uff1fAI \u5230\u5e95\u53d1\u73b0\u4e86\u4ec0\u4e48\uff1f",
+      "url": "https://www.zhihu.com/question/2112199119024427845/answer/2114867104637886504"
+    },
+    {
+      "edited_at": "2026-12-10T07:27:09.000Z",
+      "published_at": "2026-12-10T07:26:25.000Z",
+      "title": "\u300a\u6d41\u6d6a\u5730\u7403 3\u300b\u4e2d\uff0c\u4e3a\u4ec0\u4e48 MOSS \u9009\u62e9\u5c06\u4eba\u7c7b\u6587\u660e\u6570\u636e\u5b58\u5230\u9ed1\u6d1e\u4e0a\uff1f",
+      "url": "https://www.zhihu.com/question/2114002529172452326/answer/2114380461740969999"
+    },
+    {
+      "edited_at": "2026-12-10T06:00:24.000Z",
+      "published_at": "2026-12-10T02:01:05.000Z",
+      "title": "MiniMax Code \u53d1\u5e03\u6280\u672f\u62a5\u544a\uff0c\u6709\u54ea\u4e9b\u4eae\u70b9\u503c\u5f97\u5173\u6ce8\uff1f",
+      "url": "https://www.zhihu.com/question/2113999999180862556/answer/2114298588708788125"
+    },
+    {
+      "edited_at": "2026-12-09T11:01:27.000Z",
+      "published_at": "2026-12-09T11:01:27.000Z",
+      "title": "\u65e2\u7136\u845b\u7acb\u6052\u6570\u3001TREE(3)\u3001\u71c3\u70e7\u6570\uff0c\u8fd9\u4e9b\u5927\u6570\u6ca1\u6cd5\u8f6c\u6362\u6210\u5177\u4f53\u6570\u503c\uff0c\u90a3\u4eba\u4eec\u662f\u600e\u4e48\u5206\u6790\u51fa\u5927\u6570\u4e4b\u95f4\u7684\u5927\u5c0f\uff1f",
+      "url": "https://www.zhihu.com/question/2012592230477603605/answer/2114072190098456831"
+    },
+    {
+      "edited_at": "2026-12-09T03:39:09.000Z",
+      "published_at": "2026-12-09T03:39:09.000Z",
+      "title": "\u9996\u4e2a\u56fd\u9645\u6570\u5b66\u5965\u6797\u5339\u514b\u7ade\u8d5b\uff08IMO\uff09\u91d1\u724c\u6c34\u5e73\u7684\u7aef\u4fa7\u6a21\u578b\u8bde\u751f\uff0c\u610f\u5473\u7740\u4ec0\u4e48\uff1f",
+      "url": "https://www.zhihu.com/question/2113713065829070469/answer/2113960882451567064"
+    },
+    {
+      "edited_at": "2026-12-08T16:01:40.000Z",
+      "published_at": "2026-12-08T15:58:07.000Z",
+      "title": "\u600e\u4e48\u770b\u8c37\u6b4c DeepMind \u6b63\u5728\u7528 AI \u5927\u89c4\u6a21\u5ba1\u6838\u4eba\u7c7b\u6570\u5b66\u8bba\u6587\uff0c\u53d1\u73b0\u9519\u8bef\u5e76\u6784\u9020\u53cd\u4f8b\uff1f",
+      "url": "https://www.zhihu.com/question/2112841219906736396/answer/2113784461955540659"
+    },
+    {
+      "edited_at": "2026-12-08T12:55:09.000Z",
+      "published_at": "2026-12-08T10:21:38.000Z",
+      "title": "\u5982\u4f55\u8bc4\u4ef7 Levent Alp\u00f6ge \u5ba3\u79f0\u5f97\u5230\u4e86\u5305\u62ec ABC \u731c\u60f3\u5728\u5185\u7684\u591a\u4e2a\u6210\u679c\uff1f",
+      "url": "https://www.zhihu.com/question/2113548347650975175/answer/2113699780060778527"
+    },
+    {
+      "edited_at": "2026-12-07T03:14:13.000Z",
+      "published_at": "2026-12-06T18:10:36.000Z",
+      "title": "\u5bfc\u5e08\u53ea\u7ed9\u4e86\u4e00\u4e2a\u5f88\u6a21\u7cca\u7684\u4fee\u6539\u610f\u89c1\uff0c\u6bd4\u5982\u300c\u518d\u6df1\u5165\u4e00\u70b9\u300d\u300c\u903b\u8f91\u4e0d\u591f\u6e05\u6670\u300d\uff0c\u5e94\u8be5\u600e\u4e48\u8ffd\u95ee\u624d\u80fd\u5f97\u5230\u5177\u4f53\u6307\u5bfc\uff1f",
+      "url": "https://www.zhihu.com/question/2105458643856515741/answer/2113093025463387436"
+    },
+    {
+      "edited_at": "2026-12-06T11:42:46.000Z",
+      "published_at": "2026-12-06T11:39:21.000Z",
+      "title": "\u600e\u4e48\u770b\u6296\u97f3 CLI \u4e0a\u7ebf 12 \u5c0f\u65f6\u540e\uff0c\u529f\u80fd\u88ab\u5927\u5e45\u5ea6\u524a\u51cf\uff0c\u6838\u5fc3\u80fd\u529b\u51e0\u4e4e\u88ab\u780d\u5149\uff1f",
+      "url": "https://www.zhihu.com/question/2112618749786329326/answer/2112994561589040585"
+    },
+    {
+      "edited_at": "2026-12-05T15:30:53.000Z",
+      "published_at": "2026-12-05T15:30:53.000Z",
+      "title": "DeepSeek \u660e\u786e\u9ad8\u5371\u9886\u57df\u8fbe\u6807\u6a21\u578b\u65e0\u5145\u8db3\u5b89\u5168\u7f13\u51b2\u8bc1\u636e\u5c06\u505c\u6b62\u5f00\u6e90\uff0c\u843d\u5730\u96be\u70b9\u6709\u54ea\u4e9b\uff1f",
+      "url": "https://www.zhihu.com/question/2112152076054688842/answer/2112690440843563825"
+    },
+    {
+      "edited_at": "2026-12-05T05:37:50.000Z",
+      "published_at": "2026-12-05T05:21:49.000Z",
+      "title": "\u600e\u6837\u770b\u5f85\u817e\u8baf\u5411\u5458\u5de5\u81f4\u6b49\uff0c\u53d6\u6d88\u5bf9\u5916\u90e8\u6a21\u578b\u989d\u5ea6\u6bd4\u4f8b\u9650\u5236\uff0c\u627f\u8ba4\u524d\u671f\u8c03\u7814\u4e0d\u5145\u5206\uff1f",
+      "url": "https://www.zhihu.com/question/2112311755045070718/answer/2112537165607466405"
+    },
+    {
+      "edited_at": "2026-12-04T16:12:14.000Z",
+      "published_at": "2026-12-04T15:59:27.000Z",
+      "title": "\u5982\u4f55\u770b\u5f85\u4e00\u97e9\u56fd\u7528\u6237\u56e0\u4e0e Claude \u5bf9\u8bdd\u65f6\u626c\u8a00\u70b8Anthropic\u603b\u90e8\uff0c\u88abFBI \u901a\u77e5\u97e9\u56fd\u8b66\u65b9\u51fa\u52a8\uff1f",
+      "url": "https://www.zhihu.com/question/2111778680821358829/answer/2112335245311743667"
+    },
+    {
+      "edited_at": "2026-12-03T16:12:37.000Z",
+      "published_at": "2026-12-03T15:53:18.000Z",
+      "title": "\u600e\u4e48\u770b OpenAI \u9996\u5e2d\u7814\u7a76\u5458\u9648\u4fe1\u7ff0\u8981\u6c42\u505c\u6b62\u7528 AI \u7814\u7a76\u53ef\u80fd\u7834\u89e3\u5bc6\u7801\u5b66\u7684\u6570\u5b66\u95ee\u9898\uff1f",
+      "url": "https://www.zhihu.com/question/2111031756090499525/answer/2111971307336345047"
+    }
+  ],
+  "source_coverage": {
+    "galaster": {
+      "reached_boundary": true,
+      "status": "complete",
+      "notes": "Cloud configured profile category, observed list crossed frozen cutoff."
+    }
+  }
+}
