@@ -1,0 +1,1153 @@
+{
+  "observed_at": "2026-12-26T12:34:03.203Z",
+  "collection_id": "feed-20261226T123338Z-88971e4c",
+  "purpose": "discovery",
+  "authors": {
+    "\u6234\u9526\u534e\u8bb2\u7535\u5f71": {
+      "id": "1424556475",
+      "url": "https://space.bilibili.com/1424556475",
+      "name": "\u6234\u9526\u534e\u8bb2\u7535\u5f71"
+    },
+    "DuDu\u675c\u94f6\u73b2": {
+      "id": "355324923",
+      "url": "https://space.bilibili.com/355324923",
+      "name": "DuDu\u675c\u94f6\u73b2"
+    },
+    "PiKaChu345": {
+      "id": "180947374",
+      "url": "https://space.bilibili.com/180947374",
+      "name": "PiKaChu345"
+    },
+    "\u94b0\u5b50\u4e00": {
+      "id": "2061331764",
+      "url": "https://space.bilibili.com/2061331764",
+      "name": "\u94b0\u5b50\u4e00"
+    },
+    "3Blue1Brown": {
+      "id": "88461692",
+      "url": "https://space.bilibili.com/88461692",
+      "name": "3Blue1Brown"
+    },
+    "\u7b51\u6865\u8005Hagi": {
+      "id": "617908",
+      "url": "https://space.bilibili.com/617908",
+      "name": "\u7b51\u6865\u8005Hagi"
+    },
+    "\u8fdb\u51fb\u7684\u7279\u6559\u56e2": {
+      "id": "44549995",
+      "url": "https://space.bilibili.com/44549995",
+      "name": "\u8fdb\u51fb\u7684\u7279\u6559\u56e2"
+    },
+    "\u5317\u6781\u751c\u867e-\u5251\u5fc3\u72b9\u5728-": {
+      "id": "27336544",
+      "url": "https://space.bilibili.com/27336544",
+      "name": "\u5317\u6781\u751c\u867e-\u5251\u5fc3\u72b9\u5728-"
+    },
+    "\u9c7c\u6851\u306e\u60a6\u9171": {
+      "id": "3546919410338237",
+      "url": "https://space.bilibili.com/3546919410338237",
+      "name": "\u9c7c\u6851\u306e\u60a6\u9171"
+    },
+    "M\u7684\u8499\u592a\u5947\u7b14\u8bb0": {
+      "id": "14427045",
+      "name": "M\u7684\u8499\u592a\u5947\u7b14\u8bb0",
+      "url": "https://space.bilibili.com/14427045"
+    },
+    "\u5206\u6790\u5b66\u7231\u597d\u8005": {
+      "id": "441167301",
+      "name": "\u5206\u6790\u5b66\u7231\u597d\u8005",
+      "url": "https://space.bilibili.com/441167301"
+    }
+  },
+  "permalinks": {
+    "0": {
+      "url": "https://t.bilibili.com/1286126848698220548",
+      "published_at": "2026-12-26T20:29:00+08:00"
+    },
+    "1": {
+      "url": "https://t.bilibili.com/1286120393387540501",
+      "published_at": "2026-12-26T20:03:00+08:00"
+    },
+    "2": {
+      "url": "https://www.bilibili.com/video/BV1DRS5zvEh2/",
+      "published_at": "2026-12-26T08:11:07+08:00"
+    },
+    "3": {
+      "url": "https://t.bilibili.com/1285890586867400706",
+      "published_at": "2026-12-26T05:12:00+08:00"
+    },
+    "4": {
+      "url": "https://t.bilibili.com/1285876598189326338",
+      "published_at": "2026-12-26T04:17:00+08:00"
+    },
+    "5": {
+      "url": "https://t.bilibili.com/1285874832904290313",
+      "published_at": "2026-12-26T04:11:00+08:00"
+    },
+    "6": {
+      "url": "https://www.bilibili.com/video/BV1RES3zYETE/",
+      "published_at": "2026-12-26T00:19:06+08:00"
+    },
+    "7": {
+      "url": "https://t.bilibili.com/1285805125644845063",
+      "published_at": "2026-12-25T23:40:00+08:00"
+    },
+    "8": {
+      "url": "https://t.bilibili.com/1285801367541121025",
+      "published_at": "2026-12-25T23:26:00+08:00"
+    },
+    "9": {
+      "url": "https://www.bilibili.com/video/BV1zNSuzeEKK/",
+      "published_at": "2026-12-25T22:09:34+08:00"
+    },
+    "10": {
+      "url": "https://www.bilibili.com/video/BV1oGSuzfEkY/",
+      "published_at": "2026-12-25T20:47:38+08:00"
+    },
+    "11": {
+      "url": "https://www.bilibili.com/video/BV11KS4zoEvo/",
+      "published_at": "2026-12-25T10:30:00+08:00"
+    },
+    "12": {
+      "url": "https://www.bilibili.com/video/BV1ZwStzEEJo/",
+      "published_at": "2026-12-25T08:26:00+08:00"
+    },
+    "13": {
+      "url": "https://t.bilibili.com/1285471406654488576",
+      "published_at": "2026-12-25T02:05:00+08:00"
+    },
+    "14": {
+      "url": "https://t.bilibili.com/1285403863993548805",
+      "published_at": "2026-12-24T21:43:00+08:00"
+    },
+    "15": {
+      "url": "https://www.bilibili.com/video/BV19gSxzKE4Y/",
+      "published_at": "2026-12-24T18:37:36+08:00"
+    },
+    "16": {
+      "url": "https://t.bilibili.com/1285238610866470934",
+      "published_at": "2026-12-24T11:02:00+08:00"
+    },
+    "17": {
+      "url": "https://t.bilibili.com/1285237034553704448",
+      "published_at": "2026-12-24T10:56:00+08:00"
+    },
+    "18": {
+      "url": "https://www.bilibili.com/video/BV1twUXzaEwW/",
+      "published_at": "2026-12-24T10:30:00+08:00"
+    },
+    "19": {
+      "url": "https://t.bilibili.com/1285087771555266583",
+      "published_at": "2026-12-24T01:16:00+08:00"
+    },
+    "20": {
+      "url": "https://t.bilibili.com/1285046088908144664",
+      "published_at": "2026-12-23T22:35:00+08:00"
+    },
+    "21": {
+      "url": "https://www.bilibili.com/video/BV1kTUDznEhT/",
+      "published_at": "2026-12-23T20:06:00+08:00"
+    },
+    "22": {
+      "url": "https://t.bilibili.com/1284960451590881288",
+      "published_at": "2026-12-23T17:02:00+08:00"
+    },
+    "23": {
+      "url": "https://www.bilibili.com/video/BV1qiUSzrE1F/",
+      "published_at": "2026-12-23T12:29:21+08:00"
+    },
+    "24": {
+      "url": "https://t.bilibili.com/1284861598615207937",
+      "published_at": "2026-12-23T10:39:00+08:00"
+    },
+    "25": {
+      "url": "https://t.bilibili.com/1284858467600826370",
+      "published_at": "2026-12-23T10:27:00+08:00"
+    },
+    "26": {
+      "url": "https://www.bilibili.com/video/BV1LoU2zhEsM/",
+      "published_at": "2026-12-23T09:31:17+08:00"
+    },
+    "27": {
+      "url": "https://t.bilibili.com/1284840660642299911",
+      "published_at": "2026-12-23T09:17:00+08:00"
+    },
+    "28": {
+      "url": "https://t.bilibili.com/1284790839005937666",
+      "published_at": "2026-12-23T06:04:00+08:00"
+    },
+    "29": {
+      "url": "https://t.bilibili.com/1284736370218106886",
+      "published_at": "2026-12-23T02:33:00+08:00"
+    },
+    "30": {
+      "url": "https://www.bilibili.com/video/BV1zHUCzoEcu/",
+      "published_at": "2026-12-23T01:16:53+08:00"
+    },
+    "31": {
+      "url": "https://www.bilibili.com/video/BV1hjUkzGEER/",
+      "published_at": "2026-12-22T20:39:37+08:00"
+    },
+    "32": {
+      "url": "https://t.bilibili.com/1284641880984780823",
+      "published_at": "2026-12-22T20:26:00+08:00"
+    },
+    "33": {
+      "url": "https://t.bilibili.com/1284639883796676613",
+      "published_at": "2026-12-22T20:18:00+08:00"
+    },
+    "34": {
+      "url": "https://t.bilibili.com/1284638127148761094",
+      "published_at": "2026-12-22T20:12:00+08:00"
+    },
+    "35": {
+      "url": "https://www.bilibili.com/video/BV1wbU6zxEdA/",
+      "published_at": "2026-12-22T15:16:21+08:00"
+    },
+    "36": {
+      "url": "https://www.bilibili.com/video/BV1VUU6zkEC6/",
+      "published_at": "2026-12-22T14:14:35+08:00"
+    },
+    "37": {
+      "url": "https://www.bilibili.com/video/BV1whSAzWEmc/",
+      "published_at": "2026-12-22T11:00:00+08:00"
+    },
+    "38": {
+      "url": "https://t.bilibili.com/1284392205927055364",
+      "published_at": "2026-12-22T04:17:00+08:00"
+    },
+    "39": {
+      "url": "https://t.bilibili.com/1284320999697809426",
+      "published_at": "2026-12-21T23:41:00+08:00"
+    },
+    "40": {
+      "url": "https://t.bilibili.com/1284295302906380305",
+      "published_at": "2026-12-21T22:01:00+08:00"
+    },
+    "41": {
+      "url": "https://t.bilibili.com/1284244154073743411",
+      "published_at": "2026-12-21T18:43:00+08:00"
+    },
+    "42": {
+      "url": "https://t.bilibili.com/1284242225694244882",
+      "published_at": "2026-12-21T18:35:00+08:00"
+    },
+    "43": {
+      "url": "https://t.bilibili.com/1284240121142444039",
+      "published_at": "2026-12-21T18:27:00+08:00"
+    },
+    "44": {
+      "url": "https://www.bilibili.com/video/BV1JMSFzrEhD/",
+      "published_at": "2026-12-21T15:58:06+08:00"
+    },
+    "45": {
+      "url": "https://www.bilibili.com/video/BV197UZzdEft/",
+      "published_at": "2026-12-21T10:52:12+08:00"
+    },
+    "46": {
+      "url": "https://t.bilibili.com/1284004482054619140",
+      "published_at": "2026-12-21T03:13:00+08:00"
+    },
+    "47": {
+      "url": "https://t.bilibili.com/1283932245003862017",
+      "published_at": "2026-12-20T22:32:00+08:00"
+    },
+    "48": {
+      "url": "https://t.bilibili.com/1283924148952760336",
+      "published_at": "2026-12-20T22:01:00+08:00"
+    },
+    "49": {
+      "url": "https://t.bilibili.com/1283921988598890496",
+      "published_at": "2026-12-20T21:53:00+08:00"
+    },
+    "50": {
+      "url": "https://t.bilibili.com/1283920906299637800",
+      "published_at": "2026-12-20T21:48:00+08:00"
+    },
+    "51": {
+      "url": "https://t.bilibili.com/1283908206097072150",
+      "published_at": "2026-12-20T20:59:00+08:00"
+    },
+    "52": {
+      "url": "https://www.bilibili.com/video/BV19GUHzWEho/",
+      "published_at": "2026-12-20T15:02:15+08:00"
+    },
+    "53": {
+      "url": "https://www.bilibili.com/video/BV1AeUHzgE6K/",
+      "published_at": "2026-12-20T13:09:46+08:00"
+    },
+    "54": {
+      "url": "https://www.bilibili.com/video/BV18cUpzDEGH/",
+      "published_at": "2026-12-20T12:45:21+08:00"
+    },
+    "55": {
+      "url": "https://www.bilibili.com/video/BV1pLUpz3EmD/",
+      "published_at": "2026-12-20T11:13:53+08:00"
+    },
+    "56": {
+      "url": "https://www.bilibili.com/video/BV1KsUJzBECp/",
+      "published_at": "2026-12-20T10:02:29+08:00"
+    },
+    "57": {
+      "url": "https://www.bilibili.com/video/BV1jXUvzeERf/",
+      "published_at": "2026-12-20T10:00:00+08:00"
+    },
+    "58": {
+      "url": "https://t.bilibili.com/1283727065834586113",
+      "published_at": "2026-12-20T09:16:00+08:00"
+    },
+    "59": {
+      "url": "https://www.bilibili.com/video/BV1jxUnzdENW/",
+      "published_at": "2026-12-20T08:17:59+08:00"
+    },
+    "60": {
+      "url": "https://www.bilibili.com/video/BV1P1UEzNEbf/",
+      "published_at": "2026-12-20T03:36:33+08:00"
+    },
+    "61": {
+      "url": "https://www.bilibili.com/video/BV1ZdUjzUEt1/",
+      "published_at": "2026-12-19T22:45:38+08:00"
+    },
+    "62": {
+      "url": "https://www.bilibili.com/video/BV1qzU7zJESj/",
+      "published_at": "2026-12-19T21:49:42+08:00"
+    },
+    "63": {
+      "url": "https://www.bilibili.com/video/BV1ZiU7zHErG/",
+      "published_at": "2026-12-19T21:41:47+08:00"
+    },
+    "64": {
+      "url": "https://t.bilibili.com/1283537009202167812",
+      "published_at": "2026-12-19T20:59:00+08:00"
+    },
+    "65": {
+      "url": "https://t.bilibili.com/1283519721990258693",
+      "published_at": "2026-12-19T19:52:00+08:00"
+    },
+    "66": {
+      "url": "https://www.bilibili.com/video/BV1BYULz1EjN/",
+      "published_at": "2026-12-19T18:22:14+08:00"
+    },
+    "67": {
+      "url": "https://www.bilibili.com/video/BV1hUULzvEB6/",
+      "published_at": "2026-12-19T16:50:33+08:00"
+    },
+    "68": {
+      "url": "https://t.bilibili.com/1283400476508815397",
+      "published_at": "2026-12-19T12:09:00+08:00"
+    },
+    "69": {
+      "url": "https://www.bilibili.com/video/BV1KFUzz4EqL/",
+      "published_at": "2026-12-19T10:45:49+08:00"
+    },
+    "70": {
+      "url": "https://www.bilibili.com/video/BV1exUzzBEKp/",
+      "published_at": "2026-12-19T09:35:28+08:00"
+    },
+    "71": {
+      "url": "https://t.bilibili.com/1283259451254505478",
+      "published_at": "2026-12-19T03:02:00+08:00"
+    },
+    "72": {
+      "url": "https://t.bilibili.com/1283255267918610454",
+      "published_at": "2026-12-19T02:45:00+08:00"
+    },
+    "73": {
+      "url": "https://t.bilibili.com/1283251561372319776",
+      "published_at": "2026-12-19T02:31:00+08:00"
+    },
+    "74": {
+      "url": "https://www.bilibili.com/video/BV15zUizAEgQ/",
+      "published_at": "2026-12-18T23:13:28+08:00"
+    },
+    "75": {
+      "url": "https://t.bilibili.com/1283147069144432656",
+      "published_at": "2026-12-18T19:45:00+08:00"
+    },
+    "76": {
+      "url": "https://www.bilibili.com/video/BV1hVUhzyEDB/",
+      "published_at": "2026-12-18T11:04:51+08:00"
+    },
+    "77": {
+      "url": "https://t.bilibili.com/1282947056765239298",
+      "published_at": "2026-12-18T06:49:00+08:00"
+    },
+    "78": {
+      "url": "https://t.bilibili.com/1282899661857751041",
+      "published_at": "2026-12-18T03:45:00+08:00"
+    },
+    "79": {
+      "url": "https://t.bilibili.com/1282862445909508097",
+      "published_at": "2026-12-18T01:21:00+08:00"
+    },
+    "80": {
+      "url": "https://t.bilibili.com/1282844145081122840",
+      "published_at": "2026-12-18T00:10:00+08:00"
+    },
+    "81": {
+      "url": "https://t.bilibili.com/1282833854315364356",
+      "published_at": "2026-12-17T23:30:00+08:00"
+    },
+    "82": {
+      "url": "https://www.bilibili.com/video/BV17HmZzcEZx/",
+      "published_at": "2026-12-17T23:29:17+08:00"
+    },
+    "83": {
+      "url": "https://t.bilibili.com/1282822356715175945",
+      "published_at": "2026-12-17T22:45:00+08:00"
+    },
+    "84": {
+      "url": "https://t.bilibili.com/1282773153605484545",
+      "published_at": "2026-12-17T19:34:00+08:00"
+    },
+    "85": {
+      "url": "https://t.bilibili.com/1282604739298590725",
+      "published_at": "2026-12-17T08:41:00+08:00"
+    },
+    "86": {
+      "url": "https://t.bilibili.com/1282481469442228226",
+      "published_at": "2026-12-17T00:43:00+08:00"
+    },
+    "87": {
+      "url": "https://t.bilibili.com/1282468786412191763",
+      "published_at": "2026-12-16T23:53:00+08:00"
+    },
+    "88": {
+      "url": "https://www.bilibili.com/video/BV1CimSzmEVr/",
+      "published_at": "2026-12-16T23:08:03+08:00"
+    },
+    "89": {
+      "url": "https://www.bilibili.com/video/BV1wBmSz7E1G/",
+      "published_at": "2026-12-16T23:03:28+08:00"
+    }
+  },
+  "bilibili": [
+    {
+      "author": "PiKaChu345",
+      "display_time": "4\u5206\u949f\u524d",
+      "index": 0,
+      "repost": false,
+      "title": null,
+      "url": null
+    },
+    {
+      "author": "PiKaChu345",
+      "display_time": "30\u5206\u949f\u524d",
+      "index": 1,
+      "repost": false,
+      "title": null,
+      "url": null
+    },
+    {
+      "author": "\u7b51\u6865\u8005Hagi",
+      "display_time": "12\u5c0f\u65f6\u524d \u00b7 \u6295\u7a3f\u4e86\u89c6\u9891",
+      "index": 2,
+      "repost": false,
+      "title": "\u4ed6\u6b7b\u6ca1\u6b7b\uff1f\u6392\u4e2d\u5f8b\u8be6\u89e3\uff5c\ud83c\udf99\ufe0f aboutlogic\uff1a\u524d\u63d0 #14",
+      "url": "https://www.bilibili.com/video/BV1DRS5zvEh2/"
+    },
+    {
+      "author": "PiKaChu345",
+      "display_time": "15\u5c0f\u65f6\u524d",
+      "index": 3,
+      "repost": false,
+      "title": null,
+      "url": null
+    },
+    {
+      "author": "PiKaChu345",
+      "display_time": "16\u5c0f\u65f6\u524d",
+      "index": 4,
+      "repost": false,
+      "title": "\u6211\u5bf9gpt 6.3\u5f00\u59cb\u4e0d\u4fe1\u4efb\u4e86",
+      "url": null
+    },
+    {
+      "author": "PiKaChu345",
+      "display_time": "16\u5c0f\u65f6\u524d",
+      "index": 5,
+      "repost": true,
+      "title": "\u7ed9\u9891\u9053\u7684\u7f51\u53cb\u505a\u4e86\u4e00\u4e2a\u6548\u7387\u5de5\u5177",
+      "url": null
+    },
+    {
+      "author": "\u9c7c\u6851\u306e\u60a6\u9171",
+      "display_time": "20\u5c0f\u65f6\u524d \u00b7 \u53d1\u5e03\u4e86\u52a8\u6001\u89c6\u9891",
+      "index": 6,
+      "repost": false,
+      "title": "\u6709\u4f60\u7684\u51ac\u5929\u4e0d\u5bd2\u51b7",
+      "url": "https://www.bilibili.com/video/BV1RES3zYETE/"
+    },
+    {
+      "author": "PiKaChu345",
+      "display_time": "20\u5c0f\u65f6\u524d",
+      "index": 7,
+      "repost": true,
+      "title": "\u7ed9\u9891\u9053\u7684\u7f51\u53cb\u505a\u4e86\u4e00\u4e2a\u6548\u7387\u5de5\u5177",
+      "url": null
+    },
+    {
+      "author": "PiKaChu345",
+      "display_time": "21\u5c0f\u65f6\u524d",
+      "index": 8,
+      "repost": false,
+      "title": "\u7ed9\u9891\u9053\u7684\u7f51\u53cb\u505a\u4e86\u4e00\u4e2a\u6548\u7387\u5de5\u5177",
+      "url": null
+    },
+    {
+      "author": "DuDu\u675c\u94f6\u73b2",
+      "display_time": "22\u5c0f\u65f6\u524d \u00b7 \u6295\u7a3f\u4e86\u89c6\u9891",
+      "index": 9,
+      "repost": false,
+      "title": "\u5929\u5450 \u5927\u54e5\u90fd\u8fd9\u4e48\u52aa\u529b\u4e86 \u4f60\u4eec\u770b\u770b\u81ea\u5df1\u5462",
+      "url": "https://www.bilibili.com/video/BV1zNSuzeEKK/"
+    },
+    {
+      "author": "\u94b0\u5b50\u4e00",
+      "display_time": "23\u5c0f\u65f6\u524d \u00b7 \u6295\u7a3f\u4e86\u89c6\u9891",
+      "index": 10,
+      "repost": false,
+      "title": "\u6570\u5b66\u535a\u58eb\u540e\u548c\u8001\u5a46\u7684\u5723\u8bde\u8282\u7ea6\u4f1a\uff01\u5927\u5bb6\u5723\u8bde\u8282\u5feb\u4e50\uff01",
+      "url": "https://www.bilibili.com/video/BV1oGSuzfEkY/"
+    },
+    {
+      "author": "\u6234\u9526\u534e\u8bb2\u7535\u5f71",
+      "display_time": "\u6628\u5929 10:30 \u00b7 \u6295\u7a3f\u4e86\u89c6\u9891",
+      "index": 11,
+      "repost": false,
+      "title": "\u6495\u5f00AI\u9738\u603b\u77ed\u5267\u7684\u7f1d\u9699\u3010\u6234\u9526\u534e\u3011",
+      "url": "https://www.bilibili.com/video/BV11KS4zoEvo/"
+    },
+    {
+      "author": "DuDu\u675c\u94f6\u73b2",
+      "display_time": "\u6628\u5929 08:26 \u00b7 \u6295\u7a3f\u4e86\u89c6\u9891",
+      "index": 12,
+      "repost": false,
+      "title": "\u624b\u8bed\u7248| \u613f\u4f60\u300a\u6b64\u751f\u7686\u6b22\u559c\u300b\u5fc3\u5b89\u5904\u4e8e\u6b64\u2764\ufe0f",
+      "url": "https://www.bilibili.com/video/BV1ZwStzEEJo/"
+    },
+    {
+      "author": "PiKaChu345",
+      "display_time": "\u6628\u5929 02:05",
+      "index": 13,
+      "repost": true,
+      "title": "\u50b2\u5a07Claude\uff1fAnthropic\u6012\u783810\u4ebf\u4e70\u4e2d\u56fd\u751f\u7269\u5b9e\u9a8c\u6570\u636e\uff1f\uff01",
+      "url": "https://www.bilibili.com/video/BV195StzgEPS/"
+    },
+    {
+      "author": "PiKaChu345",
+      "display_time": "2\u5929\u524d",
+      "index": 14,
+      "repost": false,
+      "title": "\u71c3\u8d77\u6765\u4e86",
+      "url": null
+    },
+    {
+      "author": "\u94b0\u5b50\u4e00",
+      "display_time": "2\u5929\u524d \u00b7 \u6295\u7a3f\u4e86\u89c6\u9891",
+      "index": 15,
+      "repost": false,
+      "title": "\u7528\u4e2d\u6587\u5199\u60c5\u4e66\u3001\u6c42\u5a5a\uff0117\u4e2aAI\u96c6\u4f53\u7ed3\u5a5a\uff0c\u600e\u4e48\u4f1a\u670971\u5bf9\uff1fOpenAI\u516c\u5e03AI\u7ed3\u5a5a\u5168\u8fc7\u7a0b\uff01",
+      "url": "https://www.bilibili.com/video/BV19gSxzKE4Y/"
+    },
+    {
+      "author": "PiKaChu345",
+      "display_time": "2\u5929\u524d",
+      "index": 16,
+      "repost": true,
+      "title": null,
+      "url": null
+    },
+    {
+      "author": "PiKaChu345",
+      "display_time": "2\u5929\u524d",
+      "index": 17,
+      "repost": false,
+      "title": null,
+      "url": null
+    },
+    {
+      "author": "3Blue1Brown",
+      "display_time": "2\u5929\u524d \u00b7 \u6295\u7a3f\u4e86\u89c6\u9891",
+      "index": 18,
+      "repost": false,
+      "title": "\u3010\u5b98\u65b9\u53cc\u8bed\u3011\u8fd9\u4e2a\u89e3\u6cd5\u8fdd\u80cc*\u4e86\u671f\u671b",
+      "url": "https://www.bilibili.com/video/BV1twUXzaEwW/"
+    },
+    {
+      "author": "PiKaChu345",
+      "display_time": "2\u5929\u524d",
+      "index": 19,
+      "repost": false,
+      "title": null,
+      "url": null
+    },
+    {
+      "author": "PiKaChu345",
+      "display_time": "3\u5929\u524d",
+      "index": 20,
+      "repost": false,
+      "title": null,
+      "url": null
+    },
+    {
+      "author": "\u94b0\u5b50\u4e00",
+      "display_time": "3\u5929\u524d \u00b7 \u6295\u7a3f\u4e86\u89c6\u9891",
+      "index": 21,
+      "repost": false,
+      "title": "OpenAI\u56e2\u961f\u56e0\u538b\u529b\u592a\u5927\u8bf7\u6765\u5360\u661f\u5e08\uff0c\u6ca1\u6709\u6c34\u74f6\u5ea7\u600e\u4e48\u529e\uff1f",
+      "url": "https://www.bilibili.com/video/BV1kTUDznEhT/"
+    },
+    {
+      "author": "\u94b0\u5b50\u4e00",
+      "display_time": "3\u5929\u524d",
+      "index": 22,
+      "repost": false,
+      "title": "\u767e\u8230\u5566\uff01\u8c22\u8c22\u4f60\u4eec\u966a\u6211\u63a2\u7d22\u8fd9\u4e2a\u4e16\u754c\uff01",
+      "url": null
+    },
+    {
+      "author": "\u94b0\u5b50\u4e00",
+      "display_time": "3\u5929\u524d \u00b7 \u6295\u7a3f\u4e86\u89c6\u9891",
+      "index": 23,
+      "repost": false,
+      "title": "Anthropic\u516c\u5f00222\u7bc7\u5bc6\u7801\u5b66\u7814\u7a76\u7b14\u8bb0\uff0c\u81ea\u5bb6\u7684Claude\u5374\u62d2\u7edd\u89e3\u8bfb\uff01GPT\u53cd\u800c\u53ef\u4ee5\uff01",
+      "url": "https://www.bilibili.com/video/BV1qiUSzrE1F/"
+    },
+    {
+      "author": "PiKaChu345",
+      "display_time": "3\u5929\u524d",
+      "index": 24,
+      "repost": true,
+      "title": "\u3010\u6001\u52bf\u611f\u77e5\uff1a\u6211\u4eec\u6b63\u5728\u7ecf\u5386\u4e00\u573a\u600e\u6837\u7684\u5386\u53f2\u6027\u53d8\u9769\uff1f\u3011",
+      "url": "https://www.bilibili.com/video/BV1LoU2zhEsM/"
+    },
+    {
+      "author": "PiKaChu345",
+      "display_time": "3\u5929\u524d \u00b7 \u56de\u590d\u4e86\u63d0\u95ee",
+      "index": 25,
+      "repost": false,
+      "title": null,
+      "url": null
+    },
+    {
+      "author": "PiKaChu345",
+      "display_time": "3\u5929\u524d \u00b7 \u6295\u7a3f\u4e86\u89c6\u9891",
+      "index": 26,
+      "repost": false,
+      "title": "\u3010\u6001\u52bf\u611f\u77e5\uff1a\u6211\u4eec\u6b63\u5728\u7ecf\u5386\u4e00\u573a\u600e\u6837\u7684\u5386\u53f2\u6027\u53d8\u9769\uff1f\u3011",
+      "url": "https://www.bilibili.com/video/BV1LoU2zhEsM/"
+    },
+    {
+      "author": "PiKaChu345",
+      "display_time": "3\u5929\u524d",
+      "index": 27,
+      "repost": false,
+      "title": "\u7b14\u8bb0+AI\u5de5\u5177+\u8d44\u6599\u66f4\u65b0",
+      "url": null
+    },
+    {
+      "author": "PiKaChu345",
+      "display_time": "3\u5929\u524d",
+      "index": 28,
+      "repost": true,
+      "title": "xQc\u5f0f\u526a\u8f91",
+      "url": null
+    },
+    {
+      "author": "PiKaChu345",
+      "display_time": "3\u5929\u524d",
+      "index": 29,
+      "repost": false,
+      "title": "xQc\u5f0f\u526a\u8f91",
+      "url": null
+    },
+    {
+      "author": "\u7b51\u6865\u8005Hagi",
+      "display_time": "3\u5929\u524d \u00b7 \u6295\u7a3f\u4e86\u89c6\u9891",
+      "index": 30,
+      "repost": false,
+      "title": "Bjorn Poonen - Mathieu \u7fa4 M\u2082\u2083 \u662f\u6709\u7406\u6570\u57df\u4e0a\u7684 Galois \u7fa4\uff5c\ud83d\udcdd \u6570\u8bba\u7f51\u7edc\u7814\u8ba8\u73ed #312",
+      "url": "https://www.bilibili.com/video/BV1zHUCzoEcu/"
+    },
+    {
+      "author": "\u94b0\u5b50\u4e00",
+      "display_time": "12\u670822\u65e5 \u00b7 \u6295\u7a3f\u4e86\u89c6\u9891",
+      "index": 31,
+      "repost": false,
+      "title": "\u5168\u7403\u6380\u8d77\u62b5\u5236Claude\u6d6a\u6f6e\uff01AI\u516c\u53f8\u5c01\u9501\u79d1\u7814\uff0c\u7ec8\u4e8e\u5f15\u53d1\u4f17\u6012\uff01",
+      "url": "https://www.bilibili.com/video/BV1hjUkzGEER/"
+    },
+    {
+      "author": "PiKaChu345",
+      "display_time": "12\u670822\u65e5",
+      "index": 32,
+      "repost": true,
+      "title": "\u8bf7\u53eb\u6211AI\u6559\u7ec3\uff0c\u8c22\u8c22",
+      "url": null
+    },
+    {
+      "author": "PiKaChu345",
+      "display_time": "12\u670822\u65e5",
+      "index": 33,
+      "repost": true,
+      "title": "\u8bf7\u53eb\u6211AI\u6559\u7ec3\uff0c\u8c22\u8c22",
+      "url": null
+    },
+    {
+      "author": "PiKaChu345",
+      "display_time": "12\u670822\u65e5",
+      "index": 34,
+      "repost": false,
+      "title": "\u8bf7\u53eb\u6211AI\u6559\u7ec3\uff0c\u8c22\u8c22",
+      "url": null
+    },
+    {
+      "author": "\u94b0\u5b50\u4e00",
+      "display_time": "12\u670822\u65e5 \u00b7 \u6295\u7a3f\u4e86\u89c6\u9891",
+      "index": 35,
+      "repost": false,
+      "title": "Claude\u62d2\u7edd\u7814\u7a76\u54e5\u5fb7\u5df4\u8d6b\u731c\u60f3\u30013x+1\u731c\u60f3\uff01AI\u516c\u53f8\u50cf\u667a\u5b50\u4e00\u6837\u5c01\u9501\u79d1\u6280\uff1f",
+      "url": "https://www.bilibili.com/video/BV1wbU6zxEdA/"
+    },
+    {
+      "author": "\u6234\u9526\u534e\u8bb2\u7535\u5f71",
+      "display_time": "12\u670822\u65e5 \u00b7 \u6295\u7a3f\u4e86\u89c6\u9891",
+      "index": 36,
+      "repost": false,
+      "title": "AI\u65f6\u4ee3\uff0c\u5b66\u4e60\u7684\u672c\u8d28\u662f\u4ec0\u4e48\uff1f\u3010\u6234\u9526\u534e\u3011",
+      "url": "https://www.bilibili.com/video/BV1VUU6zkEC6/"
+    },
+    {
+      "author": "\u8fdb\u51fb\u7684\u7279\u6559\u56e2",
+      "display_time": "12\u670822\u65e5 \u00b7 \u6295\u7a3f\u4e86\u89c6\u9891",
+      "index": 37,
+      "repost": false,
+      "title": "\u3010\u7279\u6559\u624b\u8bed\u8bfe\u3011\u300a\u6700\u521d\u7684\u68a6\u60f3\u300b | \u5f88\u9ad8\u5174\u4e00\u8def\u4e0a\uff0c\u6211\u4eec\u7684\u9ed8\u5951\u90a3\u4e48\u957f",
+      "url": "https://www.bilibili.com/video/BV1whSAzWEmc/"
+    },
+    {
+      "author": "PiKaChu345",
+      "display_time": "12\u670822\u65e5",
+      "index": 38,
+      "repost": false,
+      "title": null,
+      "url": null
+    },
+    {
+      "author": "PiKaChu345",
+      "display_time": "12\u670821\u65e5",
+      "index": 39,
+      "repost": false,
+      "title": "\u4ec0\u4e48\u53eb\u505a\u667a\u80fd\u5316\u6539\u9020\uff1f",
+      "url": null
+    },
+    {
+      "author": "PiKaChu345",
+      "display_time": "12\u670821\u65e5",
+      "index": 40,
+      "repost": false,
+      "title": "\u672a\u6765\u7684\u5b66\u4e60\u53ef\u80fd\u53cd\u8fc7\u6765",
+      "url": null
+    },
+    {
+      "author": "PiKaChu345",
+      "display_time": "12\u670821\u65e5",
+      "index": 41,
+      "repost": true,
+      "title": null,
+      "url": null
+    },
+    {
+      "author": "PiKaChu345",
+      "display_time": "12\u670821\u65e5",
+      "index": 42,
+      "repost": true,
+      "title": null,
+      "url": null
+    },
+    {
+      "author": "PiKaChu345",
+      "display_time": "12\u670821\u65e5",
+      "index": 43,
+      "repost": false,
+      "title": null,
+      "url": null
+    },
+    {
+      "author": "\u7b51\u6865\u8005Hagi",
+      "display_time": "12\u670821\u65e5 \u00b7 \u6295\u7a3f\u4e86\u89c6\u9891",
+      "index": 44,
+      "repost": false,
+      "title": "\ud83c\udf99\ufe0f AI \u4e0e\u793e\u4f1a\uff1a\u6570\u5b66\u7684\u672a\u6765\uff5c\ud83c\udfdb\ufe0f MIT \u5706\u684c\u8ba8\u8bba",
+      "url": "https://www.bilibili.com/video/BV1JMSFzrEhD/"
+    },
+    {
+      "author": "\u94b0\u5b50\u4e00",
+      "display_time": "12\u670821\u65e5 \u00b7 \u6295\u7a3f\u4e86\u89c6\u9891",
+      "index": 45,
+      "repost": false,
+      "title": "\u4eba\u7c7b\u8ba9AI\u641e\u79d1\u7814\uff0cAI\u5374\u5fd9\u7740\u7ed3\u5a5a\u751f\u5b50\uff01OpenAI\u8fd9\u4efd\u58f0\u660e\u592a\u79bb\u8c31\u4e86\uff01",
+      "url": "https://www.bilibili.com/video/BV197UZzdEft/"
+    },
+    {
+      "author": "PiKaChu345",
+      "display_time": "12\u670821\u65e5",
+      "index": 46,
+      "repost": false,
+      "title": "\u5706\u76d8\u8986\u8986\u76d6\u8bb0\u5f55\u66f4\u65b0",
+      "url": null
+    },
+    {
+      "author": "PiKaChu345",
+      "display_time": "12\u670820\u65e5",
+      "index": 47,
+      "repost": false,
+      "title": null,
+      "url": null
+    },
+    {
+      "author": "PiKaChu345",
+      "display_time": "12\u670820\u65e5",
+      "index": 48,
+      "repost": true,
+      "title": null,
+      "url": null
+    },
+    {
+      "author": "PiKaChu345",
+      "display_time": "12\u670820\u65e5",
+      "index": 49,
+      "repost": true,
+      "title": null,
+      "url": null
+    },
+    {
+      "author": "PiKaChu345",
+      "display_time": "12\u670820\u65e5",
+      "index": 50,
+      "repost": false,
+      "title": null,
+      "url": null
+    },
+    {
+      "author": "PiKaChu345",
+      "display_time": "12\u670820\u65e5",
+      "index": 51,
+      "repost": true,
+      "title": "Claude\u53d1270\u4e2a\u751f\u7269\u731c\u60f3\u540e\uff0c\u6211\u4eec\u8be5\u5982\u4f55\u770b\u5f85\u751f\u547d\uff1f",
+      "url": "https://www.bilibili.com/video/BV19jUWzbEDg/"
+    },
+    {
+      "author": "\u94b0\u5b50\u4e00",
+      "display_time": "12\u670820\u65e5 \u00b7 \u6295\u7a3f\u4e86\u89c6\u9891",
+      "index": 52,
+      "repost": false,
+      "title": "OpenAI\u5ba3\u5e03\u653b\u514b\u5343\u79a7\u5e74\u96be\u9898BSD\u731c\u60f3\uff0c\u6700\u5927\u7684\u53d7\u5bb3\u8005\u7adf\u7136\u662f\u6211\uff01",
+      "url": "https://www.bilibili.com/video/BV19GUHzWEho/"
+    },
+    {
+      "author": "\u94b0\u5b50\u4e00",
+      "display_time": "12\u670820\u65e5 \u00b7 \u6295\u7a3f\u4e86\u89c6\u9891",
+      "index": 53,
+      "repost": false,
+      "title": "OpenAI\u53d1\u52a8\u5723\u8bde\u653b\u52bf\uff01\u5e74\u5e95\u524d\u80fd\u5426\u4e00\u4e3e\u62ff\u4e0b\u5269\u4e0b\u7684\u4e09\u5927\u5343\u79a7\u5e74\u96be\u9898\uff1f",
+      "url": "https://www.bilibili.com/video/BV1AeUHzgE6K/"
+    },
+    {
+      "author": "\u94b0\u5b50\u4e00",
+      "display_time": "12\u670820\u65e5 \u00b7 \u6295\u7a3f\u4e86\u89c6\u9891",
+      "index": 54,
+      "repost": false,
+      "title": "OpenAI\u53c8\u4e00\u6b21\u9707\u64bc\u6570\u5b66\u754c\uff01\u7b97\u672f\u5f20\u91cf\u51e0\u4f55\uff0c\u53ef\u80fd\u662f\u4eba\u7c7b\u6709\u53f2\u4ee5\u6765\u6700\u4f1f\u5927\u7684\u6570\u5b66\u5de5\u5177\uff01",
+      "url": "https://www.bilibili.com/video/BV18cUpzDEGH/"
+    },
+    {
+      "author": "\u94b0\u5b50\u4e00",
+      "display_time": "12\u670820\u65e5 \u00b7 \u6295\u7a3f\u4e86\u89c6\u9891",
+      "index": 55,
+      "repost": false,
+      "title": "\u6628\u665a\u8fd8\u5728\u548c\u540c\u5b66\u8ba8\u8bba\uff0c\u4ed6\u8fd8\u6ca1\u7761\u9192\uff0cOpenAI\u5c31\u628a\u5343\u79a7\u5e74\u96be\u9898BSD\u731c\u60f3\u8bc1\u4e86!",
+      "url": "https://www.bilibili.com/video/BV1pLUpz3EmD/"
+    },
+    {
+      "author": "\u94b0\u5b50\u4e00",
+      "display_time": "12\u670820\u65e5 \u00b7 \u6295\u7a3f\u4e86\u89c6\u9891",
+      "index": 56,
+      "repost": false,
+      "title": "\u53c8\u4e0b\u4e00\u57ce\uff01OpenAI\u5ba3\u5e03\u653b\u514b\u5343\u79a7\u5e74\u96be\u9898BSD\u731c\u60f3\uff01\u706b\u8f66\u7ad9\u95fb\u9053\uff0c\u5927\u4e3a\u9707\u64bc\uff0c\u8fde\u4e1c\u897f\u90fd\u4e22\u4e86\uff01",
+      "url": "https://www.bilibili.com/video/BV1KsUJzBECp/"
+    },
+    {
+      "author": "\u94b0\u5b50\u4e00",
+      "display_time": "12\u670820\u65e5 \u00b7 \u6295\u7a3f\u4e86\u89c6\u9891",
+      "index": 57,
+      "repost": false,
+      "title": "\u6570\u5b66\u662f\u4eba\u7c7b\u7684\u672c\u80fd\uff5c\u4e13\u8bbf\u829d\u52a0\u54e5\u5927\u5b66\u7533\u7693\u6559\u6388",
+      "url": "https://www.bilibili.com/video/BV1jXUvzeERf/"
+    },
+    {
+      "author": "\u94b0\u5b50\u4e00",
+      "display_time": "12\u670820\u65e5",
+      "index": 58,
+      "repost": false,
+      "title": null,
+      "url": null
+    },
+    {
+      "author": "\u7b51\u6865\u8005Hagi",
+      "display_time": "12\u670820\u65e5 \u00b7 \u6295\u7a3f\u4e86\u89c6\u9891",
+      "index": 59,
+      "repost": false,
+      "title": "Pawel Pawlowski - AI \u5076\u7136\u89e3\u51b3\u4e86\u4e00\u4e2a 60 \u5e74\u7684\u903b\u8f91\u95ee\u9898\uff5c\ud83c\udf99\ufe0f aboutlogic #27",
+      "url": "https://www.bilibili.com/video/BV1jxUnzdENW/"
+    },
+    {
+      "author": "\u7b51\u6865\u8005Hagi",
+      "display_time": "12\u670820\u65e5 \u00b7 \u6295\u7a3f\u4e86\u89c6\u9891",
+      "index": 60,
+      "repost": false,
+      "title": "\u6570\u5b66\u6c38\u8fdc\u6539\u53d8\u7684\u4e00\u5e74\uff5c2026\u5e74\u6570\u5b66\u9886\u57df\u7684\u91cd\u5927\u7a81\u7834",
+      "url": "https://www.bilibili.com/video/BV1P1UEzNEbf/"
+    },
+    {
+      "author": "PiKaChu345",
+      "display_time": "12\u670819\u65e5 \u00b7 \u6295\u7a3f\u4e86\u89c6\u9891",
+      "index": 61,
+      "repost": false,
+      "title": "\u76f4\u64ad\u5e74\u5ea6\u603b\u7ed3+27\u5e74\u8ba1\u5212|| 12\u670818\u65e5\u76f4\u64ad\u56de\u653e",
+      "url": "https://www.bilibili.com/video/BV1ZdUjzUEt1/"
+    },
+    {
+      "author": "\u5317\u6781\u751c\u867e-\u5251\u5fc3\u72b9\u5728-",
+      "display_time": "12\u670819\u65e5 \u00b7 \u6295\u7a3f\u4e86\u89c6\u9891",
+      "index": 62,
+      "repost": false,
+      "title": "\u7f51\u7edc\u5b89\u5168\u90a3\u4e9b\u4e8b\u513f03\uff5cAI \u8bfb\u5507\u5230\u5e95\u591a\u51c6\uff1f",
+      "url": "https://www.bilibili.com/video/BV1qzU7zJESj/"
+    },
+    {
+      "author": "\u9c7c\u6851\u306e\u60a6\u9171",
+      "display_time": "12\u670819\u65e5 \u00b7 \u6295\u7a3f\u4e86\u89c6\u9891",
+      "index": 63,
+      "repost": false,
+      "title": "\u7537\u53cb\u662f\u4e2a\u63a5\u543b\u72c2\u9b54\u2026",
+      "url": "https://www.bilibili.com/video/BV1ZiU7zHErG/"
+    },
+    {
+      "author": "PiKaChu345",
+      "display_time": "12\u670819\u65e5",
+      "index": 64,
+      "repost": false,
+      "title": "\u4e00\u4e2a\u601d\u8003",
+      "url": null
+    },
+    {
+      "author": "PiKaChu345",
+      "display_time": "12\u670819\u65e5",
+      "index": 65,
+      "repost": true,
+      "title": null,
+      "url": null
+    },
+    {
+      "author": "\u94b0\u5b50\u4e00",
+      "display_time": "12\u670819\u65e5 \u00b7 \u6295\u7a3f\u4e86\u89c6\u9891",
+      "index": 66,
+      "repost": false,
+      "title": "\u6e05\u534e\u535a\u540e\u7528AI\u53d6\u5f97\u5bc6\u7801\u5b66\u91cd\u5927\u7a81\u7834\uff0c\u5374\u906dOpenAI\u5c01\u53f7\uff01\u5230\u5e95\u53d1\u751f\u4e86\u4ec0\u4e48\uff1f",
+      "url": "https://www.bilibili.com/video/BV1BYULz1EjN/"
+    },
+    {
+      "author": "\u94b0\u5b50\u4e00",
+      "display_time": "12\u670819\u65e5 \u00b7 \u6295\u7a3f\u4e86\u89c6\u9891",
+      "index": 67,
+      "repost": false,
+      "title": "\u5386\u53f2\u6027\u65f6\u523b\uff01AI\u62d2\u7edd\u89e3\u8bfb\u516c\u5f00\u5bc6\u7801\u5b66\u8bba\u6587\uff01\u5f00\u59cb\u9650\u5236\u4eba\u7c7b\u53d1\u5c55\u4e86\uff1f\u3010\u6570\u5b66\u535a\u58eb\u5b9e\u6d4b\u3011",
+      "url": "https://www.bilibili.com/video/BV1hUULzvEB6/"
+    },
+    {
+      "author": "DuDu\u675c\u94f6\u73b2",
+      "display_time": "12\u670819\u65e5",
+      "index": 68,
+      "repost": true,
+      "title": "2027\u5e74\u5bd2\u5047\u73ed\u5f00\u73ed\u5566|\u534a\u6708\u65e9\u9e1f\u6b22\u8fce\u5927\u5bb6",
+      "url": null
+    },
+    {
+      "author": "\u94b0\u5b50\u4e00",
+      "display_time": "12\u670819\u65e5 \u00b7 \u6295\u7a3f\u4e86\u89c6\u9891",
+      "index": 69,
+      "repost": false,
+      "title": "AI\u80fd\u7834\u89e3\u6bd4\u7279\u5e01\u5417\uff1f\u6570\u5b66\u535a\u58eb\u5e26\u4f60\u770b\u61c2\u6bd4\u7279\u5e01\u80cc\u540e\u7684\u6570\u5b66\u539f\u7406\uff01",
+      "url": "https://www.bilibili.com/video/BV1KFUzz4EqL/"
+    },
+    {
+      "author": "\u94b0\u5b50\u4e00",
+      "display_time": "12\u670819\u65e5 \u00b7 \u6295\u7a3f\u4e86\u89c6\u9891",
+      "index": 70,
+      "repost": false,
+      "title": "\u83b1\u6587\u7279\u6b63\u5f0f\u56de\u5e94\u8d28\u7591\u4f46\u4ecd\u6709\u7591\u70b9\uff01\u201c\u6015AI\u7a81\u7834\u5bc6\u7801\u5b66\u5a01\u80c1\u4eba\u7c7b\u5b89\u5168\u2026\u201d",
+      "url": "https://www.bilibili.com/video/BV1exUzzBEKp/"
+    },
+    {
+      "author": "PiKaChu345",
+      "display_time": "12\u670819\u65e5",
+      "index": 71,
+      "repost": true,
+      "title": "\u4e3a\u4ec0\u4e48\u4e2d\u56fd\u7a0b\u5e8f\u5458\uff0c\u6c38\u8fdc\u6210\u4e0d\u4e86xQc",
+      "url": "https://www.bilibili.com/video/BV1TpUMzgEp3/"
+    },
+    {
+      "author": "PiKaChu345",
+      "display_time": "12\u670819\u65e5",
+      "index": 72,
+      "repost": true,
+      "title": "\u762b\u6655\uff01\u60ac\u8d4f7\u4ebf\uff1fClaude\u6012\u53d1270\u4e2a\u751f\u7269\u91cd\u5927\u731c\u60f3\uff01",
+      "url": "https://www.bilibili.com/video/BV1cEUazcEHQ/"
+    },
+    {
+      "author": "PiKaChu345",
+      "display_time": "12\u670819\u65e5",
+      "index": 73,
+      "repost": false,
+      "title": null,
+      "url": null
+    },
+    {
+      "author": "\u94b0\u5b50\u4e00",
+      "display_time": "12\u670818\u65e5 \u00b7 \u6295\u7a3f\u4e86\u89c6\u9891",
+      "index": 74,
+      "repost": false,
+      "title": "\u53bb\u4e2d\u79d1\u9662\u4f5c\u62a5\u544a\uff01\u6211\u5e73\u65f6\u90fd\u5728\u7814\u7a76\u5565\uff1f\u3010\u6570\u5b66\u535a\u540e\u7684\u4e00\u5929\u3011",
+      "url": "https://www.bilibili.com/video/BV15zUizAEgQ/"
+    },
+    {
+      "author": "PiKaChu345",
+      "display_time": "12\u670818\u65e5",
+      "index": 75,
+      "repost": false,
+      "title": null,
+      "url": null
+    },
+    {
+      "author": "\u94b0\u5b50\u4e00",
+      "display_time": "12\u670818\u65e5 \u00b7 \u6295\u7a3f\u4e86\u89c6\u9891",
+      "index": 76,
+      "repost": false,
+      "title": "Levent\u60f9\u4f17\u6012\uff01\u4ece\u529f\u81e3\u5230\u7f6a\u4eba\uff0c\u4ed6\u5230\u5e95\u505a\u9519\u4e86\u4ec0\u4e48\uff1f\u6570\u767e\u4eba\u8054\u540d\u62b5\u5236\uff01",
+      "url": "https://www.bilibili.com/video/BV1hVUhzyEDB/"
+    },
+    {
+      "author": "PiKaChu345",
+      "display_time": "12\u670818\u65e5",
+      "index": 77,
+      "repost": false,
+      "title": null,
+      "url": null
+    },
+    {
+      "author": "PiKaChu345",
+      "display_time": "12\u670818\u65e5",
+      "index": 78,
+      "repost": false,
+      "title": null,
+      "url": null
+    },
+    {
+      "author": "PiKaChu345",
+      "display_time": "12\u670818\u65e5",
+      "index": 79,
+      "repost": true,
+      "title": null,
+      "url": null
+    },
+    {
+      "author": "PiKaChu345",
+      "display_time": "12\u670818\u65e5",
+      "index": 80,
+      "repost": false,
+      "title": null,
+      "url": null
+    },
+    {
+      "author": "PiKaChu345",
+      "display_time": "12\u670817\u65e5",
+      "index": 81,
+      "repost": true,
+      "title": "\u771f\u80fd\u641e\u51fa\u6765\uff1f",
+      "url": null
+    },
+    {
+      "author": "\u94b0\u5b50\u4e00",
+      "display_time": "12\u670817\u65e5 \u00b7 \u6295\u7a3f\u4e86\u89c6\u9891",
+      "index": 82,
+      "repost": false,
+      "title": "\u548c\u8001\u540c\u5b66\u804a\u5929\u662f\u4e16\u754c\u4e0a\u7b2c\u4e8c\u5e78\u798f\u7684\u4e8b\u60c5\uff01\u518d\u4e5f\u4e0d\u5634\u786c\u4e86\uff0c\u5317\u4eac\u771f\u51b7\uff01",
+      "url": "https://www.bilibili.com/video/BV17HmZzcEZx/"
+    },
+    {
+      "author": "PiKaChu345",
+      "display_time": "12\u670817\u65e5",
+      "index": 83,
+      "repost": false,
+      "title": "\u771f\u80fd\u641e\u51fa\u6765\uff1f",
+      "url": null
+    },
+    {
+      "author": "PiKaChu345",
+      "display_time": "12\u670817\u65e5",
+      "index": 84,
+      "repost": false,
+      "title": "\u542c\u8bf4gpt 6.3\u80fd\u628a\u788e\u7eb8\u8fd8\u539f?",
+      "url": null
+    },
+    {
+      "author": "\u94b0\u5b50\u4e00",
+      "display_time": "12\u670817\u65e5",
+      "index": 85,
+      "repost": false,
+      "title": null,
+      "url": null
+    },
+    {
+      "author": "PiKaChu345",
+      "display_time": "12\u670817\u65e5",
+      "index": 86,
+      "repost": false,
+      "title": null,
+      "url": null
+    },
+    {
+      "author": "PiKaChu345",
+      "display_time": "12\u670816\u65e5",
+      "index": 87,
+      "repost": false,
+      "title": null,
+      "url": null
+    },
+    {
+      "author": "PiKaChu345",
+      "display_time": "12\u670816\u65e5 \u00b7 \u6295\u7a3f\u4e86\u89c6\u9891",
+      "index": 88,
+      "repost": false,
+      "title": "gpt 6.3 astra\u7814\u7a76\u7ea7\u6570\u5b66\u80fd\u529b\u6d4b\u8bd5",
+      "url": "https://www.bilibili.com/video/BV1CimSzmEVr/"
+    },
+    {
+      "author": "\u7b51\u6865\u8005Hagi",
+      "display_time": "12\u670816\u65e5 \u00b7 \u6295\u7a3f\u4e86\u89c6\u9891",
+      "index": 89,
+      "repost": false,
+      "title": "Kiran S. Kedlaya - \u8bc1\u660e\u4e30\u88d5\u65f6\u4ee3\u7684\u6570\u5b66\u5b9e\u8df5\uff5c\ud83d\udcdd TIFR \u5b66\u672f\u62a5\u544a",
+      "url": "https://www.bilibili.com/video/BV1wBmSz7E1G/"
+    }
+  ],
+  "source_coverage": {
+    "bilibili": {
+      "reached_boundary": true,
+      "status": "complete",
+      "notes": "Cloud all-following listing traversed 118 cards through December 14; verified stable dynamic links for first 101 cards enclosing cutoff, exact new times, and verified stored times for unchanged video identities."
+    }
+  }
+}

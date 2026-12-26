@@ -42,3 +42,10 @@ Evidence: data/workflow/evidence/feed-20261225T040006Z-b7c32a19/diagnostics.json
   to the normalizer, preserving actual per-source observation/end times and
   testing the aggregate coverage rule. Do not alter timestamps or republish
   a finished run just to change that badge.
+
+December 26 follow-up: prepare_intake.py now accepts an explicit
+--window-start timezone-aware cutoff. Freeze this once with the workflow
+start, use it on every source listing, and retain individual observation
+times. Regression coverage verifies that an item between the common cutoff
+and a later source's rolling cutoff is retained. The December 26 intake
+was checked against the new converter for exact item-list equivalence.

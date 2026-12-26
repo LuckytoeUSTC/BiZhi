@@ -1,0 +1,380 @@
+{
+  "comment_readiness": [
+    {
+      "id": "bilibili:dynamic:1286126848698220548",
+      "probe": {
+        "end_text": "\u6ca1\u6709\u66f4\u591a\u8bc4\u8bba",
+        "host_present": true,
+        "incomplete_node_count": 0,
+        "loaded_root_count": 3,
+        "problem_text": "",
+        "shadow_root_present": true,
+        "state": "ready",
+        "total_display": "3"
+      },
+      "waitError": "",
+      "snapshot": {
+        "end_text": "\u6ca1\u6709\u66f4\u591a\u8bc4\u8bba",
+        "loaded_comment_count": 3,
+        "loaded_root_count": 3,
+        "paused": true,
+        "pending_expansions": [],
+        "preview_phase": "initial",
+        "readiness": {
+          "end_text": "\u6ca1\u6709\u66f4\u591a\u8bc4\u8bba",
+          "host_present": true,
+          "incomplete_node_count": 0,
+          "loaded_root_count": 3,
+          "problem_text": "",
+          "shadow_root_present": true,
+          "state": "ready",
+          "total_display": "3"
+        },
+        "total_display": "3",
+        "warnings": []
+      }
+    },
+    {
+      "id": "bilibili:dynamic:1286120393387540501",
+      "probe": {
+        "end_text": "",
+        "host_present": true,
+        "incomplete_node_count": 0,
+        "loaded_root_count": 0,
+        "problem_text": "",
+        "shadow_root_present": true,
+        "state": "loading",
+        "total_display": ""
+      },
+      "waitError": "",
+      "snapshot": {
+        "end_text": "",
+        "loaded_comment_count": 13,
+        "loaded_root_count": 11,
+        "paused": true,
+        "pending_expansions": [
+          {
+            "root_index": 0,
+            "text": "\u51716\u6761\u56de\u590d\uff0c\u70b9\u51fb\u67e5\u770b"
+          },
+          {
+            "root_index": 5,
+            "text": "\u51712\u6761\u56de\u590d\uff0c\u70b9\u51fb\u67e5\u770b"
+          },
+          {
+            "root_index": 6,
+            "text": "\u51712\u6761\u56de\u590d\uff0c\u70b9\u51fb\u67e5\u770b"
+          },
+          {
+            "root_index": 7,
+            "text": "\u51713\u6761\u56de\u590d\uff0c\u70b9\u51fb\u67e5\u770b"
+          },
+          {
+            "root_index": 9,
+            "text": "\u51711\u6761\u56de\u590d\uff0c\u70b9\u51fb\u67e5\u770b"
+          }
+        ],
+        "preview_phase": "initial",
+        "readiness": {
+          "end_text": "",
+          "host_present": true,
+          "incomplete_node_count": 0,
+          "loaded_root_count": 11,
+          "problem_text": "",
+          "shadow_root_present": true,
+          "state": "ready",
+          "total_display": "25"
+        },
+        "total_display": "25",
+        "warnings": []
+      }
+    },
+    {
+      "id": "bilibili:dynamic:1285890586867400706",
+      "probe": {
+        "end_text": "",
+        "host_present": true,
+        "incomplete_node_count": 0,
+        "loaded_root_count": 0,
+        "problem_text": "",
+        "shadow_root_present": true,
+        "state": "loading",
+        "total_display": ""
+      },
+      "waitError": "",
+      "snapshot": {
+        "end_text": "",
+        "loaded_comment_count": 6,
+        "loaded_root_count": 6,
+        "paused": true,
+        "pending_expansions": [
+          {
+            "root_index": 2,
+            "text": "\u51711\u6761\u56de\u590d\uff0c\u70b9\u51fb\u67e5\u770b"
+          },
+          {
+            "root_index": 5,
+            "text": "\u51716\u6761\u56de\u590d\uff0c\u70b9\u51fb\u67e5\u770b"
+          }
+        ],
+        "preview_phase": "initial",
+        "readiness": {
+          "end_text": "",
+          "host_present": true,
+          "incomplete_node_count": 0,
+          "loaded_root_count": 6,
+          "problem_text": "",
+          "shadow_root_present": true,
+          "state": "ready",
+          "total_display": "13"
+        },
+        "total_display": "13",
+        "warnings": []
+      }
+    },
+    {
+      "id": "bilibili:dynamic:1285876598189326338",
+      "probe": {
+        "end_text": "",
+        "host_present": true,
+        "incomplete_node_count": 0,
+        "loaded_root_count": 0,
+        "problem_text": "",
+        "shadow_root_present": true,
+        "state": "loading",
+        "total_display": ""
+      },
+      "waitError": "",
+      "snapshot": {
+        "end_text": "",
+        "loaded_comment_count": 6,
+        "loaded_root_count": 6,
+        "paused": true,
+        "pending_expansions": [
+          {
+            "root_index": 1,
+            "text": "\u51713\u6761\u56de\u590d\uff0c\u70b9\u51fb\u67e5\u770b"
+          }
+        ],
+        "preview_phase": "initial",
+        "readiness": {
+          "end_text": "",
+          "host_present": true,
+          "incomplete_node_count": 0,
+          "loaded_root_count": 6,
+          "problem_text": "",
+          "shadow_root_present": true,
+          "state": "ready",
+          "total_display": "9"
+        },
+        "total_display": "9",
+        "warnings": []
+      }
+    },
+    {
+      "id": "bilibili:dynamic:1285874832904290313",
+      "probe": {
+        "end_text": "",
+        "host_present": true,
+        "incomplete_node_count": 0,
+        "loaded_root_count": 0,
+        "problem_text": "",
+        "shadow_root_present": true,
+        "state": "loading",
+        "total_display": ""
+      },
+      "waitError": "Error: Error: Playwright selector deadline exceeded\nlocator.waitFor(visible) timed out for selector bili-comments bili-comment-renderer:has(bili-comment-user-info #user-name a:not(:empty)):has(bili-rich-text #contents:not(:empty), bili-comment-pictures-renderer #content img):visible, bili-comments #end:text-matches(\"\u6ca1\u6709\u66f4\u591a\u8bc4\u8bba\"):visible, bili-comments #error:not(:empty):visible, bili-comments [role=\"alert\"]:not(:empty):visible >> nth=0\nLocator diagnostics: {\"kind\":\"no_matches\",\"action\":\"waitFor\",\"locator\":\"bili-comments bili-comment-renderer:has(bili-comment-user-info #user-name a:not(:empty)):has(bili-rich-text #contents:not(:empty), bili-comment-pictures-renderer #content img):visible, bili-comments #end:text-matches(\\\"\u6ca1\u6709\u66f4\u591a\u8bc4\u8bba\\\"):visible, bili-comments #error:not(:empty):visible, bili-comments [role=\\\"alert\\\"]:not(:empty):visible >> nth=0\",\"matchCount\":0,\"matches\":[],\"visibleCount\":0,\"truncated\":false}",
+      "snapshot": {
+        "observed_url": "https://t.bilibili.com/1285874832904290313",
+        "preview_phase": "initial",
+        "readiness": {
+          "end_text": "\u6ca1\u6709\u66f4\u591a\u8bc4\u8bba",
+          "host_present": true,
+          "incomplete_node_count": 0,
+          "loaded_root_count": 0,
+          "problem_text": "",
+          "shadow_root_present": true,
+          "state": "empty",
+          "total_display": "0"
+        }
+      }
+    },
+    {
+      "id": "bilibili:dynamic:1285805125644845063",
+      "probe": {
+        "end_text": "",
+        "host_present": true,
+        "incomplete_node_count": 0,
+        "loaded_root_count": 0,
+        "problem_text": "",
+        "shadow_root_present": true,
+        "state": "loading",
+        "total_display": ""
+      },
+      "waitError": "",
+      "snapshot": {
+        "end_text": "",
+        "loaded_comment_count": 3,
+        "loaded_root_count": 2,
+        "paused": true,
+        "pending_expansions": [
+          {
+            "root_index": 1,
+            "text": "\u51712\u6761\u56de\u590d\uff0c\u70b9\u51fb\u67e5\u770b"
+          }
+        ],
+        "preview_phase": "initial",
+        "readiness": {
+          "end_text": "",
+          "host_present": true,
+          "incomplete_node_count": 0,
+          "loaded_root_count": 2,
+          "problem_text": "",
+          "shadow_root_present": true,
+          "state": "ready",
+          "total_display": "4"
+        },
+        "total_display": "4",
+        "warnings": []
+      }
+    },
+    {
+      "id": "bilibili:dynamic:1285801367541121025",
+      "probe": {
+        "end_text": "",
+        "host_present": true,
+        "incomplete_node_count": 0,
+        "loaded_root_count": 0,
+        "problem_text": "",
+        "shadow_root_present": true,
+        "state": "loading",
+        "total_display": ""
+      },
+      "waitError": "",
+      "snapshot": {
+        "end_text": "",
+        "loaded_comment_count": 12,
+        "loaded_root_count": 6,
+        "paused": true,
+        "pending_expansions": [
+          {
+            "root_index": 0,
+            "text": "\u51713\u6761\u56de\u590d\uff0c\u70b9\u51fb\u67e5\u770b"
+          },
+          {
+            "root_index": 3,
+            "text": "\u51714\u6761\u56de\u590d\uff0c\u70b9\u51fb\u67e5\u770b"
+          },
+          {
+            "root_index": 5,
+            "text": "\u51712\u6761\u56de\u590d\uff0c\u70b9\u51fb\u67e5\u770b"
+          }
+        ],
+        "preview_phase": "initial",
+        "readiness": {
+          "end_text": "",
+          "host_present": true,
+          "incomplete_node_count": 0,
+          "loaded_root_count": 6,
+          "problem_text": "",
+          "shadow_root_present": true,
+          "state": "ready",
+          "total_display": "18"
+        },
+        "total_display": "18",
+        "warnings": []
+      }
+    },
+    {
+      "id": "bilibili:video:BV1oGSuzfEkY",
+      "probe": {
+        "end_text": "",
+        "host_present": false,
+        "incomplete_node_count": 0,
+        "loaded_root_count": 0,
+        "problem_text": "",
+        "shadow_root_present": false,
+        "state": "missing_component",
+        "total_display": ""
+      },
+      "waitError": "Error: Error: Playwright selector deadline exceeded\nlocator.waitFor(visible) timed out for selector bili-comments bili-comment-renderer:has(bili-comment-user-info #user-name a:not(:empty)):has(bili-rich-text #contents:not(:empty), bili-comment-pictures-renderer #content img):visible, bili-comments #end:text-matches(\"\u6ca1\u6709\u66f4\u591a\u8bc4\u8bba\"):visible, bili-comments #error:not(:empty):visible, bili-comments [role=\"alert\"]:not(:empty):visible >> nth=0\nLocator diagnostics: {\"kind\":\"no_matches\",\"action\":\"waitFor\",\"locator\":\"bili-comments bili-comment-renderer:has(bili-comment-user-info #user-name a:not(:empty)):has(bili-rich-text #contents:not(:empty), bili-comment-pictures-renderer #content img):visible, bili-comments #end:text-matches(\\\"\u6ca1\u6709\u66f4\u591a\u8bc4\u8bba\\\"):visible, bili-comments #error:not(:empty):visible, bili-comments [role=\\\"alert\\\"]:not(:empty):visible >> nth=0\",\"matchCount\":0,\"matches\":[],\"visibleCount\":0,\"truncated\":false}",
+      "snapshot": {
+        "observed_url": "https://www.bilibili.com/video/BV1oGSuzfEkY/",
+        "preview_phase": "initial",
+        "readiness": {
+          "end_text": "",
+          "host_present": true,
+          "incomplete_node_count": 0,
+          "loaded_root_count": 0,
+          "problem_text": "",
+          "shadow_root_present": true,
+          "state": "loading",
+          "total_display": ""
+        }
+      }
+    }
+  ],
+  "errors": [],
+  "gallery_verified": [
+    {
+      "url": "https://t.bilibili.com/1285874832904290313",
+      "images": [
+        {
+          "height": 618,
+          "url": "https://i1.hdslb.com/bfs/new_dyn/89de8f86256183a05c23a2873e412dab180947374.jpg@1052w_!web-dynamic.avif",
+          "width": 1052
+        },
+        {
+          "height": 614,
+          "url": "https://i1.hdslb.com/bfs/new_dyn/aca1db285badb45183936e8aa285d77d180947374.png@1052w_!web-dynamic.avif",
+          "width": 1052
+        },
+        {
+          "height": 566,
+          "url": "https://i1.hdslb.com/bfs/new_dyn/0ead4ddc22a7bd5839f198ceaa0337a1180947374.png@1052w_!web-dynamic.avif",
+          "width": 1052
+        }
+      ]
+    },
+    {
+      "url": "https://t.bilibili.com/1285805125644845063",
+      "images": [
+        {
+          "height": 618,
+          "url": "https://i1.hdslb.com/bfs/new_dyn/89de8f86256183a05c23a2873e412dab180947374.jpg@1052w_!web-dynamic.avif",
+          "width": 1052
+        },
+        {
+          "height": 614,
+          "url": "https://i1.hdslb.com/bfs/new_dyn/aca1db285badb45183936e8aa285d77d180947374.png@1052w_!web-dynamic.avif",
+          "width": 1052
+        },
+        {
+          "height": 566,
+          "url": "https://i1.hdslb.com/bfs/new_dyn/0ead4ddc22a7bd5839f198ceaa0337a1180947374.png@1052w_!web-dynamic.avif",
+          "width": 1052
+        }
+      ]
+    },
+    {
+      "url": "https://t.bilibili.com/1285801367541121025",
+      "images": [
+        {
+          "height": 618,
+          "url": "https://i1.hdslb.com/bfs/new_dyn/89de8f86256183a05c23a2873e412dab180947374.jpg@1052w_!web-dynamic.avif",
+          "width": 1052
+        },
+        {
+          "height": 614,
+          "url": "https://i1.hdslb.com/bfs/new_dyn/aca1db285badb45183936e8aa285d77d180947374.png@1052w_!web-dynamic.avif",
+          "width": 1052
+        },
+        {
+          "height": 566,
+          "url": "https://i1.hdslb.com/bfs/new_dyn/0ead4ddc22a7bd5839f198ceaa0337a1180947374.png@1052w_!web-dynamic.avif",
+          "width": 1052
+        }
+      ]
+    }
+  ]
+}

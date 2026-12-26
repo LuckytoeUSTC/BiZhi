@@ -40,11 +40,13 @@ def dynamic_id(url):
     return match.group(1) if match else None
 
 
-def convert(document, days=10):
+def convert(document, days=10, window_start=None):
     observed = iso_time(document["observed_at"])
     collection_id = document.get("collection_id") or "collection-" + observed.astimezone(timezone.utc).strftime("%Y%m%dT%H%M%SZ")
     purpose = document.get("purpose", "discovery")
-    cutoff = observed - timedelta(days=days)
+    cutoff = iso_time(window_start) if window_start is not None else observed - timedelta(days=days)
+    if cutoff > observed or observed - cutoff > timedelta(days=366):
+        raise ValueError("Frozen window start must precede observation and remain within 366 days")
     lookup = document.get("authors", {})
     batches = []
     unresolved = []
@@ -173,11 +175,12 @@ def main():
     parser.add_argument("--input", type=Path, required=True)
     parser.add_argument("--output", type=Path, required=True)
     parser.add_argument("--days", type=int, default=10)
+    parser.add_argument("--window-start", help="Shared timezone-aware discovery cutoff frozen at workflow start")
     args = parser.parse_args()
     if not 1 <= args.days <= 365:
         parser.error("days must be between 1 and 365")
     document = json.loads(args.input.read_text(encoding="utf-8"))
-    batches, unresolved = convert(document, args.days)
+    batches, unresolved = convert(document, args.days, args.window_start)
     args.output.mkdir(parents=True, exist_ok=True)
     written = []
     for key, batch in batches:
