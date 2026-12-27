@@ -1,0 +1,60 @@
+{
+  "comment_readiness": [],
+  "errors": [
+    {
+      "i": 27,
+      "error": "Error: {\"author\":\"PiKaChu345\",\"time\":\"2026\u5e7412\u670824\u65e5 01:16\",\"url\":\"https://t.bilibili.com/1285087771555266583?spm_id_from=333.1365.list.card_time.click\"}"
+    },
+    {
+      "i": 32,
+      "error": "Error: {\"author\":\"\u94b0\u5b50\u4e00\",\"time\":\"2026\u5e7412\u670823\u65e5 17:02\",\"url\":\"https://t.bilibili.com/1284960451590881288?spm_id_from=333.1365.list.card_time.click\"}"
+    }
+  ],
+  "gallery_verified": [
+    {
+      "url": "https://t.bilibili.com/1286153739540889604",
+      "images": [
+        {
+          "height": 701,
+          "url": "https://i1.hdslb.com/bfs/new_dyn/a8a5499a4c891a72b5b82e6a9697ef59355324923.jpg@1052w_!web-dynamic.avif",
+          "width": 1052
+        },
+        {
+          "height": 701,
+          "url": "https://i1.hdslb.com/bfs/new_dyn/ae312502ca2f8ce38600672d4238b061355324923.jpg@1052w_!web-dynamic.avif",
+          "width": 1052
+        },
+        {
+          "height": 701,
+          "url": "https://i1.hdslb.com/bfs/new_dyn/93000a3cd8bc7cf40f25f720d3501d33355324923.jpg@1052w_!web-dynamic.avif",
+          "width": 1052
+        },
+        {
+          "height": 701,
+          "url": "https://i1.hdslb.com/bfs/new_dyn/7db4278384f9bbd80ce7c6c89a21b9d1355324923.jpg@1052w_!web-dynamic.avif",
+          "width": 1052
+        },
+        {
+          "height": 701,
+          "url": "https://i1.hdslb.com/bfs/new_dyn/fa43371565c2f1da311e32b79c0c7bcd355324923.jpg@1052w_!web-dynamic.avif",
+          "width": 1052
+        },
+        {
+          "height": 701,
+          "url": "https://i1.hdslb.com/bfs/new_dyn/bb0424fd6a561c6288c6a84cc9d0ff7f355324923.jpg@1052w_!web-dynamic.avif",
+          "width": 1052
+        },
+        {
+          "height": 701,
+          "url": "https://i1.hdslb.com/bfs/new_dyn/2cd1467f997db8667d0350890777eef7355324923.jpg@1052w_!web-dynamic.avif",
+          "width": 1052
+        },
+        {
+          "height": 701,
+          "url": "https://i1.hdslb.com/bfs/new_dyn/37a19bc3d90d424c40f2755dc06f3ea5355324923.jpg@1052w_!web-dynamic.avif",
+          "width": 1052
+        }
+      ]
+    }
+  ]
+}

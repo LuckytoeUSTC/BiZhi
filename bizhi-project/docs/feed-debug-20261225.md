@@ -49,3 +49,14 @@ start, use it on every source listing, and retain individual observation
 times. Regression coverage verifies that an item between the common cutoff
 and a later source's rolling cutoff is retained. The December 26 intake
 was checked against the new converter for exact item-list equivalence.
+
+December 27 follow-up: the listing adapter indexes .bili-dyn-item__main,
+not .bili-dyn-item. Empty placeholder elements can shift the outer-card
+index; use the exact adapter selector when opening date controls. A batch
+of opened tabs may appear out of click order. Verify observed permalinks
+as a set against the previously verified continuous listing sequence rather
+than assuming browser-tab enumeration order. Treat repost cards containing
+video URLs as dynamics and verify the date-control permalink, not the
+embedded video's ID. The five such historical reposts were verified in a
+second bounded pass. All eight gallery images were confirmed in the enlarged
+viewer with matching filenames and nonzero dimensions.
